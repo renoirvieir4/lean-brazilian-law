@@ -1,0 +1,38 @@
+{
+  "title": "Parecer preliminar simulado sobre idade ao tempo do fato",
+  "as_of": "2026-12-10",
+  "jurisdiction": "Brasil, direito federal. Caso fictício.",
+  "facts": [
+    {
+      "id": "F1",
+      "text": "A pessoa tinha 17 anos completos na data indicada para o fato.",
+      "source": "Hipótese didática, sem certidão ou cronologia confirmada.",
+      "status": "assumed"
+    }
+  ],
+  "issues": [
+    {
+      "question": "A idade informada permite prosseguir na análise da responsabilização penal comum?",
+      "scope": "Pessoa A, imputação penal comum, idade no momento do fato hipotético. Não se examina o regime especial.",
+      "fact_ids": ["F1"],
+      "citations": [
+        {"ref": "CF:228", "quote": "São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial.", "applications": []},
+        {"ref": "CP:27", "quote": "Os menores de 18 (dezoito) anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.", "applications": []}
+      ],
+      "tests": [
+        {
+          "domain": "criminal",
+          "refs": ["CF:228", "CP:27"],
+          "basis": "Apenas a idade de F1 foi estipulada. As demais circunstâncias permanecem em aberto.",
+          "query": {
+            "legality": {"ageAtOffense": 17, "priorDefinition": null, "priorPenalty": null, "decriminalized": null, "retroactive": null, "beneficial": "pending"}
+          },
+          "expected": {"blocked": {"reason": "offenseAge"}}
+        }
+      ],
+      "argument": "Se confirmada a idade de F1, a análise de imputabilidade penal comum encontra o limite previsto no art. 228 da Constituição e no art. 27 do Código Penal.",
+      "counterargument": "A cronologia pode ser impugnada. O resultado do teste não decide consequências previstas em legislação especial nem resolve questões de autoria ou materialidade.",
+      "request": "Verificar as datas e a prova da idade, delimitar o regime aplicável e submeter a conclusão condicional à revisão jurídica."
+    }
+  ]
+}

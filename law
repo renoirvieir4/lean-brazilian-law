@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+exec python3 -I "$(dirname "$0")/skills/brazilian-law/scripts/law.py" "$@"

@@ -1,0 +1,64 @@
+{
+  "title": "Nota técnica simulada sobre usucapião urbana",
+  "as_of": "2026-12-10",
+  "jurisdiction": "Brasil, direito federal. Caso fictício para teste.",
+  "facts": [
+    {
+      "id": "F1",
+      "text": "No cenário de teste, o Município consta como titular de um imóvel público urbano de 250 m² durante todo o período considerado.",
+      "source": "Matrícula fictícia A, premissa fixada no exercício.",
+      "status": "documented"
+    },
+    {
+      "id": "F2",
+      "text": "O ocupante alega cinco anos de posse como sua, sem oposição, para moradia. Declara não ter outro imóvel nem benefício anterior.",
+      "source": "Depoimento fictício B. Para testar a tese mais favorável, os dados declarados entram como verdadeiros no cenário.",
+      "status": "documented"
+    }
+  ],
+  "issues": [
+    {
+      "question": "O caráter público do imóvel impede a aquisição pretendida?",
+      "scope": "Ocupante A, aquisição do mesmo imóvel por usucapião especial urbana, de 2021 a 2026, mantida a titularidade pública.",
+      "fact_ids": ["F1", "F2"],
+      "citations": [
+        {
+          "ref": "CF:183#p3",
+          "quote": "Os imóveis públicos não serão adquiridos por usucapião.",
+          "applications": [
+            {"index": 0, "trigger": "affirmed", "exception": "denied", "basis": "F1 identifica o imóvel público. A hipótese de aquisição descrita em F2 coincide com a proibição. Nenhuma exceção foi indicada no exercício."}
+          ]
+        },
+        {
+          "ref": "CC:102",
+          "quote": "Os bens públicos não estão sujeitos a usucapião.",
+          "applications": [
+            {"index": 0, "trigger": "affirmed", "exception": "denied", "basis": "O mesmo bem público de F1 é objeto do pedido. O exercício não fornece exceção."}
+          ]
+        },
+        {
+          "ref": "CC:1.240",
+          "quote": "Aquele que possuir, como sua, área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.",
+          "applications": []
+        }
+      ],
+      "tests": [
+        {
+          "domain": "civil",
+          "refs": ["CF:183#p3", "CC:102", "CC:1.240"],
+          "basis": "Mesmo concedendo os pressupostos de F2 para este teste, o atributo público de F1 permanece.",
+          "query": {
+            "possession": {
+              "facts": {"creditedYears": 5, "publicProperty": true, "possessedAsOwn": "affirmed"},
+              "route": {"urban": {"squareMetres": 250, "ownsOther": false, "home": true, "priorAward": false}}
+            }
+          },
+          "expected": {"blocked": {"reason": "publicProperty"}}
+        }
+      ],
+      "argument": "A vedação constitucional alcança o imóvel identificado em F1. O art. 102 do Código Civil reforça esse limite. Sob essa premissa, os elementos de posse alegados em F2 não permitem concluir pela aquisição pretendida.",
+      "counterargument": "O ocupante pode invocar os requisitos do art. 1.240 do Código Civil e contestar a titularidade pública. Se a natureza pública do imóvel for afastada, será necessário reexaminar as provas e os demais requisitos.",
+      "request": "Conferir a cadeia de titularidade e o período de posse. Mantida a premissa de F1, opinar pelo não acolhimento da aquisição por esta via. Reservar outras pretensões para análise própria."
+    }
+  ]
+}

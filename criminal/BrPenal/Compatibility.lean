@@ -5,7 +5,7 @@ import BrReview
 import BrPenal.Catalog
 import BrPenal.Cases.Prescription
 
-/-! The code is subordinate to the pinned Constitution. The reader groups
+/-! The code is subordinate to the local Constitution. The reader groups
 citations on the same actor, act, time and context. -/
 
 namespace BrPenal.Compatibility

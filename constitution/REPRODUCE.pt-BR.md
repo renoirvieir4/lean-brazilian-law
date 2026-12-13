@@ -1,5 +1,7 @@
 # Reprodução
 
+> Execute os comandos `lake` na [raiz do projeto](../README.md) e os scripts de dados neste diretório.
+
 Tudo o que o repositório afirma pode ser refeito a partir das páginas oficiais que ele leu.
 
 1. **Instale o Lean** com o elan; a versão está fixada em `lean-toolchain` (Lean 4.23.0). Sem Mathlib. Python 3.11 ou
@@ -16,12 +18,9 @@ Tudo o que o repositório afirma pode ser refeito a partir das páginas oficiais
    `sorry`, `admit` ou `native_decide`, lista os axiomas de cada teorema principal e escreve os relatórios (`results/`,
    `REPORT.md`, `LOGIC.md`) e os READMEs, cujos números vêm todos de `results/`. O núcleo também lê do texto as
    partilhas, cronogramas, idades, quóruns e faixas de `BrConst/Quantities.lean`.
-   O mesmo script executa `lake test` e `lake env lean examples/Cases.lean` para verificar os
+   O mesmo script executa `lake exe law constitution` e `lake env lean constitution/examples/Cases.lean` para verificar os
    [modelos executáveis](CASES.md) e os exemplos.
-   A biblioteca `BrConst` não depende dos códigos. Para refazer a auditoria conjunta, use
-   `sh tools/build-cross.sh`. O pacote em `audit/` importa a Constituição local e baixa os dois códigos
-   nas revisões de `audit/lake-manifest.json`. O script regenera `BrReview/Data.lean` e o relatório
-   e verifica as citações nos três textos com `lake -d audit build BrCross`.
+   Execute `sh tools/build-cross.sh` para regenerar `BrReview/Data.lean` e a auditoria dos dois códigos locais.
 4. **As leituras** (as normas tipadas, os defeitos achados por leitura, a varredura lógica) são dados em `review/`: as
    especificações que os leitores seguiram (`review/rules/SPEC.md`, `REVIEW.md`, `FOCUS.md`; `review/logic/SPEC.md`,
    `REVIEW.md`), suas entradas, suas saídas e os registros da segunda leitura. Para refazer uma, dê a um leitor a

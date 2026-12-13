@@ -1,4 +1,4 @@
--- Run after lake build with lake env lean examples/Cases.lean
+-- Run after lake build with lake env lean civil/examples/Cases.lean
 import BrLaw.Cases
 
 open BrLaw BrLaw.Cases

@@ -1,9 +1,11 @@
 import BrConst.CaseJson
 import BrConst.Cases.Tests
 
-/-! Run `lake exe cases` for samples or pass one JSON query. -/
+/-! Run `lake exe law constitution` for samples or pass one JSON query. -/
 
 open Lean BrConst BrConst.Cases BrConst.Reasoning
+
+namespace BrConst.Run
 
 deriving instance FromJson, ToJson for Legislation.Quorum
 deriving instance FromJson, ToJson for Legislation.House
@@ -15,8 +17,6 @@ deriving instance ToJson for Legislation.Reason
 deriving instance ToJson for Elections.Reason
 deriving instance ToJson for Elections.Service
 deriving instance ToJson for Municipality.Reason
-
-namespace BrConst.Run
 
 inductive Query where
   | vote (quorum : Legislation.Quorum) (members yes : Nat)
@@ -87,12 +87,10 @@ def cli (args : List String) : IO UInt32 := do
     match run input with
     | .ok result => IO.println result.compress; return 0
     | .error msg =>
-      IO.eprintln s!"Invalid case ({msg}). Run 'lake exe cases' for sample inputs."
+      IO.eprintln s!"Invalid case ({msg}). Run 'lake exe law constitution' for sample inputs."
       return 1
   | _ =>
     IO.eprintln "Pass one JSON object or '-' to read from standard input."
     return 1
 
 end BrConst.Run
-
-def main (args : List String) : IO UInt32 := BrConst.Run.cli args

@@ -1,5 +1,7 @@
 # Reproduce from the official source
 
+> Run `lake` commands from the [project root](../README.md) and data scripts in this directory.
+
 *Em português: [REPRODUCE.pt-BR.md](REPRODUCE.pt-BR.md).*
 
 ## 1. The source
@@ -49,9 +51,8 @@ curl -H "Accept: application/json" https://legis.senado.leg.br/dadosabertos/mate
 Python 3 (standard library only) and Lean 4.23.0 (pinned in `lean-toolchain`; install with
 [elan](https://github.com/leanprover/elan)).
 
-On the first build Lake fetches the Constitution revision in `lake-manifest.json`.
+Lake uses the Constitution from this checkout.
 Each build checks `BrLaw/Compatibility.lean` and the quotations under review.
-To upgrade the reference, change `rev` in `lakefile.toml`, run `lake update` and rebuild.
 
 ```sh
 sh tools/build-all.sh
@@ -75,7 +76,7 @@ which runs, in order:
 | the bill in Lean | `tools/bill_gen.py` | `BrLaw/Bill/Data*.lean`, `BrLaw/Bill/Amended.lean`, `BrLaw/Bill/Lint/*.lean` |
 | index | `tools/index.py` | `index/`, `docs/search.json` |
 | proof | `lake build BrLaw` | every theorem checked by the kernel |
-| cases | `lake test`, `lake env lean examples/Cases.lean` | [executable rules](CASES.md), boundary tests and examples |
+| cases | `lake test`, `lake env lean civil/examples/Cases.lean` | [executable rules](CASES.md), boundary tests and examples |
 | audit | `tools/no_sorry.py`, `tools/axioms.lean` | no forbidden tactic; the axioms each headline theorem uses |
 
 Then `python3 -I tools/results.py` writes `results/counts.json`, the source of every number in the README. The reading

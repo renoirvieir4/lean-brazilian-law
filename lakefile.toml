@@ -1,0 +1,31 @@
+name = "lean-brazilian-law"
+version = "1.0.0"
+defaultTargets = ["BrazilLaw", "BrCross.Axioms", "law"]
+testDriver = "law"
+
+[[lean_lib]]
+name = "BrConst"
+srcDir = "constitution"
+
+[[lean_lib]]
+name = "BrReview"
+srcDir = "constitution"
+
+[[lean_lib]]
+name = "BrLaw"
+srcDir = "civil"
+
+[[lean_lib]]
+name = "BrPenal"
+srcDir = "criminal"
+
+[[lean_lib]]
+name = "BrCross"
+srcDir = "constitution"
+
+[[lean_lib]]
+name = "BrazilLaw"
+
+[[lean_exe]]
+name = "law"
+root = "Main"

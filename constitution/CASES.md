@@ -1,18 +1,18 @@
 # Constitutional cases in Lean
 
-Run these commands from this repository with the pinned Lean toolchain.
+Run these commands from the [project root](../README.md) with the pinned Lean toolchain.
 
 ```sh
 lake build
-lake env lean examples/Cases.lean
-lake exe cases
-lake exe cases '{"vote":{"quorum":"amendment","members":81,"yes":48}}'
+lake env lean constitution/examples/Cases.lean
+lake exe law constitution
+lake exe law constitution '{"vote":{"quorum":"amendment","members":81,"yes":48}}'
 lake test
 ```
 
 [Cases.lean](examples/Cases.lean) is editable Lean with `#eval` examples and theorem signatures.
 The executable prints one JSON object per example. Copy an `input` object as the only argument,
-or use `lake exe cases -` to read a single object from standard input. Include the fields shown
+or use `lake exe law constitution -` to read a single object from standard input. Include the fields shown
 in the example. Supply `null` for an unknown optional fact. A judgment is `"affirmed"`,
 `"denied"` or `"pending"`. Invalid requests exit with a nonzero status.
 
@@ -22,7 +22,7 @@ in the example. Supply `null` for an unknown optional fact. A judgment is `"affi
 and [priority rule](BrConst/Compatibility.lean). Try a hypothetical conflict on one act.
 
 ```sh
-lake exe cases '{"priority":{"constitution":["prohibition"],"code":["permission"]}}'
+lake exe law constitution '{"priority":{"constitution":["prohibition"],"code":["permission"]}}'
 ```
 
 The result is `displaced`. Only the constitutional prohibition controls. This example assumes
@@ -42,7 +42,7 @@ identify the same actor, act, time and context. Modal consistency alone cannot s
 [Guarantees.lean](BrConst/Guarantees.lean) specifies additional requirements for urban and rural
 possession, criminal liability and ordinary prescription. The code projects prove the corresponding
 properties during their own builds. The [combined audit](CROSSCHECK.md) checks citations against the
-two code revisions pinned in [the audit manifest](audit/lake-manifest.json). Run `sh tools/build-cross.sh`
+two code libraries in [this package](../lakefile.toml). Run `sh constitution/tools/build-cross.sh`
 to regenerate it. The audit checks textual evidence and keeps the readings and holdings distinct.
 
 ## What runs
@@ -92,9 +92,9 @@ unit and its original wording. Other kinds, such as powers and definitions, stay
 analysis. The table above describes the separately programmed fact-to-outcome models.
 
 ```sh
-lake exe cases '{"catalog":{"label":"CF:60","path":"p1"}}'
-lake exe cases '{"audit":[{"label":"CF:60","path":"p1","index":0,"trigger":"affirmed","exception":"denied"}]}'
-lake exe cases '{"consistent":["permission","prohibition"]}'
+lake exe law constitution '{"catalog":{"label":"CF:60","path":"p1"}}'
+lake exe law constitution '{"audit":[{"label":"CF:60","path":"p1","index":0,"trigger":"affirmed","exception":"denied"}]}'
+lake exe law constitution '{"consistent":["permission","prohibition"]}'
 ```
 
 The first command lists the unit's entries. The second activates the first entry in that list.
@@ -126,5 +126,5 @@ one, and prohibition in none. Seriality means each world has at least one ideal 
 `consistent_iff` proves that the Boolean test accepts exactly the finite lists on one act
 that have a model on a serial frame. This theorem is independent of the statute.
 
-Run `lake build BrReview` followed by `lake env lean tools/axioms.lean` to inspect proof
+Run `lake build BrReview` followed by `lake env lean constitution/tools/axioms.lean` to inspect proof
 dependencies. The existing fault reports retain their original evidence labels.

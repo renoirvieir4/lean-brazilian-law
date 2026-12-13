@@ -1,5 +1,7 @@
 # Reproduce
 
+> Run `lake` commands from the [project root](../README.md) and data scripts in this directory.
+
 Everything the repository states can be rebuilt from the official pages it read.
 
 1. **Install Lean** with elan; the toolchain is pinned in `lean-toolchain` (Lean 4.23.0). No Mathlib. Python 3.11 or
@@ -15,12 +17,9 @@ Everything the repository states can be rebuilt from the official pages it read.
    proof uses `sorry`, `admit` or `native_decide`, prints the axioms of every headline theorem, and writes the reports
    (`results/`, `REPORT.md`, `LOGIC.md`) and the READMEs, whose numbers all come from `results/`. The kernel also reads
    the shares, schedules, ages, quorums and bracket tables of `BrConst/Quantities.lean` from the words.
-   The same script runs `lake test` and `lake env lean examples/Cases.lean` to check the
+   The same script runs `lake exe law constitution` and `lake env lean constitution/examples/Cases.lean` to check the
    [executable models](CASES.md) and examples.
-   The `BrConst` library has no code dependencies. To rebuild the optional combined audit, run
-   `sh tools/build-cross.sh`. The separate package in `audit/` uses this local Constitution and fetches
-   the two code revisions in `audit/lake-manifest.json`. It regenerates `BrReview/Data.lean` and the
-   report and checks the quotations in all three sources with `lake -d audit build BrCross`.
+   Run `sh tools/build-cross.sh` to regenerate `BrReview/Data.lean` and the cross-check report against both sibling libraries.
 4. **The readings** (the typed rules, the faults found by reading, the logic sweep) are data in `review/`: the specs
    the readers followed (`review/rules/SPEC.md`, `REVIEW.md`, `FOCUS.md`; `review/logic/SPEC.md`, `REVIEW.md`),
    their inputs, their outputs and the second readers' logs. To re-run one, give a reader the spec and the input file;

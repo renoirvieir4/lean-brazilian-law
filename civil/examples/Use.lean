@@ -1,4 +1,4 @@
--- Examples: run with `lake env lean examples/Use.lean` after `lake build BrLaw`.
+-- Examples: run with `lake env lean civil/examples/Use.lean` after `lake build BrLaw`.
 import BrLaw
 open BrLaw
 

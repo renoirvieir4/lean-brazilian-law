@@ -1,6 +1,8 @@
 # Lean Brazilian Civil Code
 
-[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml)
+> Run `lake` commands from the [project root](../README.md) and data scripts in this directory.
+
+[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml)
 
 **O Código Civil brasileiro em Lean.** The Brazilian Civil Code, Lei nº 10.406, de 10 de janeiro de 2002, written in
 Lean 4, so a proof checker can check what the Code says about itself and find where it fails.
@@ -14,8 +16,8 @@ evidence, and with the law that introduced them where the compilation records it
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
 
-**The [Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) governs this model.**
-The project imports a pinned revision. Each build checks [compatibility proofs](BrLaw/Compatibility.lean)
+**The [Federal Constitution](../constitution/) governs this model.**
+Both codes import the local Constitution. Each build checks [compatibility proofs](BrLaw/Compatibility.lean)
 for urban and rural acquisition by possession and the protection of public property.
 Use [`compatibility` and `review`](CASES.md) to compare citations and inspect the 12 recorded findings.
 The constitutional rule prevails in a direct conflict on the same issue. The proofs cover the modeled rules.
@@ -26,8 +28,8 @@ Calculate the period for a claim, check a contractual penalty or notice period, 
 acquisition by possession. In the rent example, two credited years leave one year in the model.
 
 ```sh
-lake exe cases '{"prescription":{"claim":"rent","creditedYears":2}}'
-lake exe cases
+lake exe law civil '{"prescription":{"claim":"rent","creditedYears":2}}'
+lake exe law civil
 lake test
 ```
 
@@ -194,7 +196,7 @@ open BrLaw
 #eval (faults.filter (·.kind == .staleName)).map (fun f => (f.site.label, f.words))
 ```
 
-More in [examples/Use.lean](examples/Use.lean) (`lake env lean examples/Use.lean`). To state and prove a new fact
+More in [examples/Use.lean](examples/Use.lean) (`lake env lean civil/examples/Use.lean`). To state and prove a new fact
 about the Code, write a theorem over `code` and prove it with `decide +kernel`, as `BrLaw/Checks.lean` does; to model a
 provision, follow `BrLaw/Logic/`, tying each definition to its words with `says`.
 
@@ -565,7 +567,7 @@ lake build BrLaw          # every theorem, checked by the kernel
 sh tools/build-all.sh     # regenerate everything (Code, bill, index) from the sources, then build and audit
 ```
 
-The first build fetches the Constitution revision pinned in `lake-manifest.json`.
+The build uses the local Constitution.
 
 No `sorry`, no `native_decide`, no `admit` (`tools/no_sorry.py` checks). Every data theorem is proved by
 `decide +kernel`, which the kernel checks by evaluation: most depend on no axiom at all, the rest only on `propext`.

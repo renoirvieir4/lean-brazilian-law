@@ -1,13 +1,13 @@
 # The Civil Code and the criminal laws, checked against the Constitution
 
-Every unit in force of the Civil Code (Lei 10.406/2002) and of the criminal laws of [lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code) (the Criminal Code and ten laws on white-collar, financial and organized crime) read against the Federal Constitution of 1988, the ADCT and the amendments' own articles, for the faults Lexifina reported in US law ([blog](https://lexifina.com/blog/logical-errors-in-us-law), [lean-us-law](https://github.com/lexifina/lean-us-law)), with the same criteria and the same evidence standards. Vague wording is reported only where it is one of Lexifina's kinds (a circular or conflicting definition, a gap, a vacuous condition); a vague term alone is not a fault here.
+Every unit in force of the Civil Code (Lei 10.406/2002) and of the criminal laws of [the criminal library](../criminal/) (the Criminal Code and ten laws on white-collar, financial and organized crime) read against the Federal Constitution of 1988, the ADCT and the amendments' own articles, for the faults Lexifina reported in US law ([blog](https://lexifina.com/blog/logical-errors-in-us-law), [lean-us-law](https://github.com/lexifina/lean-us-law)), with the same criteria and the same evidence standards. Vague wording is reported only where it is one of Lexifina's kinds (a circular or conflicting definition, a gap, a vacuous condition); a vague term alone is not a fault here.
 
 ## Constitutional priority in Lean
 
-The Constitution builds independently. Each code checks the [constitutional requirements](BrConst/Guarantees.lean) during its own build. The separate [audit](audit/lake-manifest.json) checks both against this Constitution. To reproduce it run `sh tools/build-cross.sh`.
+The Constitution builds independently. Each code checks the [constitutional requirements](BrConst/Guarantees.lean) during its own build. The [shared build](../lakefile.toml) checks both against this Constitution. To reproduce it run `sh tools/build-cross.sh`.
 
-- The [civil proofs](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/BrLaw/Compatibility.lean) cover the public property bar and the urban and rural possession routes.
-- The [criminal proofs](https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/BrPenal/Compatibility.lean) cover selected limits on punishment, the age bar and ordinary prescription.
+- The [civil proofs](../civil/BrLaw/Compatibility.lean) cover the public property bar and the urban and rural possession routes.
+- The [criminal proofs](../criminal/BrPenal/Compatibility.lean) cover selected limits on punishment, the age bar and ordinary prescription.
 - The [priority proof](BrConst/Compatibility.lean) keeps only constitutional forces when resolved rules on the same issue conflict. [Examples and limits](CASES.md) explain how to select a comparison.
 
 [Lean checks](BrCross/Review.lean) that every one of the 24 entries below reaches its code's `review` and `compatibility` queries. A matching finding prevents automatic approval. The findings preserve the distinction between a reading and a recorded court decision. Confirming that the words are printed does not settle their interpretation.

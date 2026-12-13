@@ -1,6 +1,8 @@
 # O Código Civil brasileiro em Lean
 
-[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml)
+> Execute os comandos `lake` na [raiz do projeto](../README.md) e os scripts de dados neste diretório.
+
+[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml)
 
 **Lean Brazilian Civil Code.** O Código Civil, Lei nº 10.406, de 10 de janeiro de 2002, escrito em Lean 4, para que
 um verificador de provas confira o que o Código diz sobre si mesmo e encontre onde ele falha.
@@ -14,8 +16,8 @@ estão listados com sua evidência e, quando a compilação o registra, com a le
 
 *Read in English: [README.md](README.md).*
 
-**A [Constituição Federal](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) rege o modelo.**
-O projeto importa uma revisão fixa da Constituição. O Lean verifica, em cada compilação,
+**A [Constituição Federal](../constitution/) rege o modelo.**
+Os dois códigos importam a Constituição local. O Lean verifica, em cada compilação,
 [provas de compatibilidade](BrLaw/Compatibility.lean) sobre as condições de usucapião urbana e rural e a proteção dos imóveis públicos.
 Use [`compatibility` e `review`](CASES.md) para comparar dispositivos e consultar as 12 ocorrências
 registradas. Em caso de conflito direto na mesma situação, prevalece a regra constitucional.
@@ -27,8 +29,8 @@ Calcule o prazo de uma pretensão, confira a cláusula penal ou o aviso prévio 
 de usucapião. No exemplo de aluguéis, após dois anos computáveis, resta um ano no modelo.
 
 ```sh
-lake exe cases '{"prescription":{"claim":"rent","creditedYears":2}}'
-lake exe cases
+lake exe law civil '{"prescription":{"claim":"rent","creditedYears":2}}'
+lake exe law civil
 lake test
 ```
 
@@ -199,7 +201,7 @@ open BrLaw
 #eval (faults.filter (·.kind == .staleName)).map (fun f => (f.site.label, f.words))
 ```
 
-Mais em [examples/Use.lean](examples/Use.lean) (`lake env lean examples/Use.lean`). Para enunciar e provar um fato
+Mais em [examples/Use.lean](examples/Use.lean) (`lake env lean civil/examples/Use.lean`). Para enunciar e provar um fato
 novo sobre o Código, escreva um teorema sobre `code` e prove-o com `decide +kernel`, como faz `BrLaw/Checks.lean`;
 para modelar uma disposição, siga `BrLaw/Logic/`, ligando cada definição às suas palavras com `says`.
 
@@ -588,7 +590,7 @@ lake build BrLaw          # cada teorema, verificado pelo núcleo
 sh tools/build-all.sh     # regera tudo (Código, projeto, índice) a partir das fontes, compila e audita
 ```
 
-A primeira compilação baixa a revisão da Constituição fixada no `lake-manifest.json`.
+A compilação usa a Constituição local.
 
 Nenhum `sorry`, `native_decide` ou `admit` (`tools/no_sorry.py` verifica). Cada teorema sobre os dados é provado por
 `decide +kernel`, que o núcleo verifica por avaliação: a maioria não depende de axioma algum, os demais só de

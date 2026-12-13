@@ -1,6 +1,8 @@
 # Lean Brazilian Federal Constitution
 
-[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/actions/workflows/lean.yml)
+> Run `lake` commands from the [project root](../README.md) and data scripts in this directory.
+
+[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml)
 
 **A Constituição da República Federativa do Brasil de 1988 em Lean.** The Brazilian Federal Constitution of 1988, the
 Ato das Disposições Constitucionais Transitórias (ADCT) and the own articles of every one of its 148 amendments (EC 1/1992
@@ -19,11 +21,11 @@ brackets of arts. 29 and 29-A are checked value by value at every boundary. Ever
 Faults are listed with their evidence, in the form of Lexifina's reports, and with where they come from: the
 Constitution as promulgated or amended, or the compilation the Presidency publishes.
 
-**The Constitution governs both code projects.** The [Civil Code](https://github.com/renoirvieir4/lean-brazilian-civil-code)
-and the [criminal laws](https://github.com/renoirvieir4/lean-brazilian-criminal-code) import this library
+**The Constitution governs both code projects.** The [Civil Code](../civil/)
+and the [criminal laws](../criminal/) import this library
 and prove selected rules against its [constitutional guarantees](BrConst/Guarantees.lean).
 [Constitutional priority](BrConst/Compatibility.lean) resolves a direct conflict on the same issue.
-`BrConst` builds independently. Run `sh tools/build-cross.sh` for the optional [combined audit](CROSSCHECK.md),
+`BrConst` builds independently. Run `sh tools/build-cross.sh` to regenerate the [combined audit](CROSSCHECK.md),
 which preserves unresolved findings for review.
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
@@ -34,8 +36,8 @@ Check quorums, the two rounds of an amendment, selected candidacy conditions, mi
 municipal limits. With 81 members the example needs 49 votes, so 48 fall short.
 
 ```sh
-lake exe cases '{"vote":{"quorum":"amendment","members":81,"yes":48}}'
-lake exe cases
+lake exe law constitution '{"vote":{"quorum":"amendment","members":81,"yes":48}}'
+lake exe law constitution
 lake test
 ```
 
@@ -86,7 +88,7 @@ gives the numbers of the sweep.
 ## The Civil Code and the criminal laws, checked against the Constitution
 
 [CROSSCHECK.md](CROSSCHECK.md) reads every article in force of the Civil Code and of the criminal laws of
-[lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code) against this Constitution,
+[lean-brazilian-criminal-code](../criminal/) against this Constitution,
 with Lexifina's kinds and evidence standards: {{x_articles}} articles in {{x_batches}} batches, two readers and a third
 for every finding they did not share, and the Supreme Court's decisions researched with sources. It lists
 **{{x_total}}** faults, {{x_cc}} in the Civil Code and {{x_penal}} in the criminal laws:
@@ -142,8 +144,8 @@ its origin, and a corpus anyone can search and build on.
   the logical kinds, its evidence standard and the form of its reports.
 - **Canada.** [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law): Canadian statutes in
   Lean, with exact fault lists proved by the kernel; the "exact list" theorems here follow it.
-- **Brazil.** [lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code) and
-  [lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code): the Civil and Criminal
+- **Brazil.** [lean-brazilian-civil-code](../civil/) and
+  [lean-brazilian-criminal-code](../criminal/): the Civil and Criminal
   Codes by the same method; this project shares their kernel, parser and reading protocol.
 
 ## How to use it

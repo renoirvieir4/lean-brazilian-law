@@ -1,6 +1,8 @@
 # Código Penal brasileiro em Lean
 
-[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-criminal-code/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-criminal-code/actions/workflows/lean.yml)
+> Execute os comandos `lake` na [raiz do projeto](../README.md) e os scripts de dados neste diretório.
+
+[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml)
 
 **The Brazilian Criminal Code and the white-collar crime laws in Lean.** O Código Penal brasileiro (Decreto-Lei nº 2.848,
 de 7 de dezembro de 1940) e as leis de crimes de colarinho branco, financeiros e de lavagem de dinheiro, escritos em
@@ -17,12 +19,12 @@ um leitor e conferido por um segundo. Os defeitos são listados com sua evidênc
 com sua origem: a lei, ou a compilação que a Presidência publica.
 
 Este é o segundo projeto do gênero para o direito brasileiro, depois do
-[lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code).
+[lean-brazilian-civil-code](../civil/).
 
 *Read in English: [README.md](README.md).*
 
-**A [Constituição Federal](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) rege o modelo.**
-O projeto importa uma revisão fixa da Constituição. O Lean verifica, em cada compilação,
+**A [Constituição Federal](../constitution/) rege o modelo.**
+Os dois códigos importam a Constituição local. O Lean verifica, em cada compilação,
 [provas de compatibilidade](BrPenal/Compatibility.lean) sobre a legalidade penal, a retroatividade, a idade e os limites da prescrição.
 Use [`compatibility` e `review`](CASES.md) para comparar dispositivos e consultar as 12 ocorrências
 registradas. Em caso de conflito direto na mesma situação, prevalece a regra constitucional.
@@ -34,8 +36,8 @@ Examine a proposta de acordo de não persecução penal, a substituição da pen
 ou um prazo de prescrição. O exemplo aplica o saldo mínimo de 30 dias após o desconto do tempo cumprido.
 
 ```sh
-lake exe cases '{"balance":{"imposedDays":360,"servedDays":340}}'
-lake exe cases
+lake exe law criminal '{"balance":{"imposedDays":360,"servedDays":340}}'
+lake exe law criminal
 lake test
 ```
 
@@ -183,7 +185,7 @@ cada um com sua evidência e sua origem, e um corpus que qualquer um pode pesqui
   seus relatórios.
 - **Canadá.** [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law): leis canadenses em
   Lean, com listas exatas de defeitos provadas pelo núcleo; os teoremas de "lista exata" daqui seguem esse modelo.
-- **Brasil, direito civil.** [lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code): o
+- **Brasil, direito civil.** [lean-brazilian-civil-code](../civil/): o
   Código Civil pelo mesmo método; este projeto partilha seu núcleo, seu analisador e seu protocolo de leitura.
 
 ## Como usar

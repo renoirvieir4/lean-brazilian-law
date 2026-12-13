@@ -1,30 +1,30 @@
 # Criminal cases in Lean
 
-Run these commands from this repository with the pinned Lean toolchain.
+Run these commands from the [project root](../README.md) with the pinned Lean toolchain.
 
 ```sh
 lake build
-lake env lean examples/Cases.lean
-lake exe cases
-lake exe cases '{"balance":{"imposedDays":360,"servedDays":340}}'
+lake env lean criminal/examples/Cases.lean
+lake exe law criminal
+lake exe law criminal '{"balance":{"imposedDays":360,"servedDays":340}}'
 lake test
 ```
 
 [Cases.lean](examples/Cases.lean) is editable Lean with `#eval` examples and theorem signatures.
 The executable prints one JSON object per example. Copy an `input` object as the only argument,
-or use `lake exe cases -` to read a single object from standard input. Include the fields shown
+or use `lake exe law criminal -` to read a single object from standard input. Include the fields shown
 in the example. Supply `null` for an unknown optional fact. A judgment is `"affirmed"`,
 `"denied"` or `"pending"`. Invalid requests exit with a nonzero status.
 
 ## Constitutional priority
 
-The build pins the [Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/tree/8202a3672b2017774ac4038d6dd2b5041c910c38) and checks
+The build uses the local [Federal Constitution](../constitution) and checks
 [compatibility proofs](BrPenal/Compatibility.lean). The local `audit` query checks consistency
 within the code. Use `compatibility` to compare actual citations across the two levels.
 
 ```sh
-lake exe cases '{"compatibility":{"constitution":[{"label":"CF:5","path":"XL","index":0,"trigger":"affirmed","exception":"denied"}],"code":[{"label":"CP:1","path":"","index":0,"trigger":"affirmed","exception":"denied"}]}}'
-lake exe cases '{"review":{"label":"CP:181","path":"II"}}'
+lake exe law criminal '{"compatibility":{"constitution":[{"label":"CF:5","path":"XL","index":0,"trigger":"affirmed","exception":"denied"}],"code":[{"label":"CP:1","path":"","index":0,"trigger":"affirmed","exception":"denied"}]}}'
+lake exe law criminal '{"review":{"label":"CP:181","path":"II"}}'
 ```
 
 The example concerns applying a newly created offense to earlier conduct. CF 5 XL
@@ -32,13 +32,13 @@ and CP 1 both prohibit it on the stated premises. The second command shows the r
 on the caput and the separate reading on inciso II.
 
 Select only rules on the same actor, act, time and context. Use each project's `catalog`
-to choose indices. The [constitutional procedure](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/BrConst/Compatibility.lean) checks
+to choose indices. The [constitutional procedure](../constitution/BrConst/Compatibility.lean) checks
 the higher rules first. Only resolved, active rules on both sides can yield `compatible`.
 A direct conflict yields `displaced` and preserves only the constitutional forces.
 A missing or internally inconsistent layer gives no approval. The result concerns the
 supplied comparison. It cannot establish constitutionality of an entire provision.
 
-`review` looks up matching [findings](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/CROSSCHECK.md) even for units with no deontic
+`review` looks up matching [findings](../constitution/CROSSCHECK.md) even for units with no deontic
 entry. It includes findings on the caput and ancestor paths. `ruling` identifies a
 court case when present. The build checks all 12 recorded code quotations. A match
 prevents automatic approval while the scope of the finding remains for human review.
@@ -59,8 +59,8 @@ both an adult at the time of the offense and ordinary scope. The Lean helpers `l
 `months` and `calculate` provide intermediate arithmetic.
 
 ```sh
-lake exe cases '{"legality":{"ageAtOffense":18,"priorDefinition":true,"priorPenalty":true,"decriminalized":false,"retroactive":true,"beneficial":"denied"}}'
-lake exe cases '{"prescription":{"citation":{"label":"L9613:1","path":"pena","rangeIndex":null},"facts":{"ageAtOffense":20,"over70AtSentence":null,"sexualViolenceAgainstWoman":false},"scope":"ordinary"}}'
+lake exe law criminal '{"legality":{"ageAtOffense":18,"priorDefinition":true,"priorPenalty":true,"decriminalized":false,"retroactive":true,"beneficial":"denied"}}'
+lake exe law criminal '{"prescription":{"citation":{"label":"L9613:1","path":"pena","rangeIndex":null},"facts":{"ageAtOffense":20,"over70AtSentence":null,"sexualViolenceAgainstWoman":false},"scope":"ordinary"}}'
 ```
 
 ## What runs
@@ -114,9 +114,9 @@ unit and its original wording. Other kinds, such as powers and definitions, stay
 analysis. The table above describes the separately programmed fact-to-outcome models.
 
 ```sh
-lake exe cases '{"catalog":{"label":"CPP:28-A","path":"p2/I"}}'
-lake exe cases '{"audit":[{"label":"CPP:28-A","path":"p2/I","index":0,"trigger":"affirmed","exception":"denied"}]}'
-lake exe cases '{"consistent":["permission","prohibition"]}'
+lake exe law criminal '{"catalog":{"label":"CPP:28-A","path":"p2/I"}}'
+lake exe law criminal '{"audit":[{"label":"CPP:28-A","path":"p2/I","index":0,"trigger":"affirmed","exception":"denied"}]}'
+lake exe law criminal '{"consistent":["permission","prohibition"]}'
 ```
 
 The first command lists the unit's entries. The second activates the first entry in that list.
@@ -148,7 +148,7 @@ one, and prohibition in none. Seriality means each world has at least one ideal 
 `consistent_iff` proves that the Boolean test accepts exactly the finite lists on one act
 that have a model on a serial frame. This theorem is independent of the statute.
 
-The project re-exports [reasoning](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/BrConst/Reasoning.lean) and
-[deontic logic](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/BrConst/Deontic.lean) from the same pinned revision.
-Run `lake env lean tools/axioms.lean` to inspect proof
+The project re-exports [reasoning](../constitution/BrConst/Reasoning.lean) and
+[deontic logic](../constitution/BrConst/Deontic.lean) from the same pinned revision.
+Run `lake env lean criminal/tools/axioms.lean` to inspect proof
 dependencies. The existing fault reports retain their original evidence labels.

@@ -8,8 +8,7 @@ import BrConst
 
 The Civil Code (`BrLaw.code`, labels as the Code numbers its articles: "1.240"), the criminal laws (`BrPenal.corpus`,
 labels qualified by the instrument: "CP:27", "L9613:17-D") and the Constitution with the ADCT and the amendments' own
-articles (`BrConst.corpus`: "CF:183", "ADCT:99", "EC103:20"), each from its own project at the revision pinned in
-`audit/lake-manifest.json`. A cross-check fault or figure names its units by source, label and path; these functions read
+articles (`BrConst.corpus`: "CF:183", "ADCT:99", "EC103:20"), all from this checkout. A cross-check fault or figure names its units by source, label and path; these functions read
 their words and status.
 -/
 

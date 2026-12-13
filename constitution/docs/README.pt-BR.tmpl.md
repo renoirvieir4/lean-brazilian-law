@@ -1,6 +1,8 @@
 # Constituição Federal do Brasil em Lean
 
-[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/actions/workflows/lean.yml)
+> Execute os comandos `lake` na [raiz do projeto](../README.md) e os scripts de dados neste diretório.
+
+[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml)
 
 **The Brazilian Federal Constitution in Lean.** A Constituição da República Federativa do Brasil de 1988, o Ato das
 Disposições Constitucionais Transitórias (ADCT) e os artigos próprios de cada uma das suas 148 emendas (EC 1/1992 a EC
@@ -19,12 +21,11 @@ codificado em normas tipadas (direitos, deveres, competências, destinações de
 leitor e conferido por um segundo. Os defeitos são listados com a sua evidência, na forma dos relatórios da Lexifina, e
 com a sua origem: a Constituição como promulgada ou emendada, ou a compilação que a Presidência publica.
 
-**A Constituição é a referência dos dois códigos.** O [Código Civil](https://github.com/renoirvieir4/lean-brazilian-civil-code)
-e as [leis penais](https://github.com/renoirvieir4/lean-brazilian-criminal-code) importam esta biblioteca
+**A Constituição é a referência dos dois códigos.** O [Código Civil](../civil/)
+e as [leis penais](../criminal/) importam esta biblioteca
 e provam a conformidade de regras selecionadas com as [garantias constitucionais](BrConst/Guarantees.lean).
 Em caso de conflito na mesma situação, [prevalece a regra constitucional](BrConst/Compatibility.lean).
-A compilação de `BrConst` independe dos códigos. A [auditoria conjunta](CROSSCHECK.md) é opcional
-e pode ser refeita com `sh tools/build-cross.sh`. Os pontos em revisão continuam identificados.
+A compilação de `BrConst` independe dos códigos. A [auditoria conjunta](CROSSCHECK.md) pode ser refeita com `sh tools/build-cross.sh`. Os pontos em revisão continuam identificados.
 
 *Read in English: [README.md](README.md).*
 
@@ -34,8 +35,8 @@ Confira quóruns, os dois turnos de uma emenda, condições de elegibilidade, se
 municipais. Com 81 membros, o exemplo exige 49 votos e 48 são insuficientes.
 
 ```sh
-lake exe cases '{"vote":{"quorum":"amendment","members":81,"yes":48}}'
-lake exe cases
+lake exe law constitution '{"vote":{"quorum":"amendment","members":81,"yes":48}}'
+lake exe law constitution
 lake test
 ```
 
@@ -86,7 +87,7 @@ números da varredura.
 ## O Código Civil e as leis penais, conferidos com a Constituição
 
 [CROSSCHECK.md](CROSSCHECK.md) (em inglês) lê cada artigo em vigor do Código Civil e das leis penais do
-[lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code) contra esta Constituição,
+[lean-brazilian-criminal-code](../criminal/) contra esta Constituição,
 com os tipos e os padrões de evidência da Lexifina: {{x_articles}} artigos em {{x_batches}} lotes, dois leitores e um
 terceiro para cada achado que os dois não compartilharam, e as decisões do Supremo Tribunal Federal pesquisadas com
 fontes. Lista **{{x_total}}** defeitos, {{x_cc}} no Código Civil e {{x_penal}} nas leis penais:
@@ -144,8 +145,8 @@ com sua evidência e sua origem, e um corpus que qualquer um pode pesquisar e am
   critérios para os tipos lógicos, o seu padrão de evidência e a forma dos seus relatórios.
 - **Canadá.** [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law): leis canadenses em
   Lean, com listas exatas de defeitos provadas pelo núcleo; os teoremas de "lista exata" daqui seguem esse modelo.
-- **Brasil.** [lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code) e
-  [lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code): os Códigos Civil e Penal
+- **Brasil.** [lean-brazilian-civil-code](../civil/) e
+  [lean-brazilian-criminal-code](../criminal/): os Códigos Civil e Penal
   pelo mesmo método; este projeto compartilha o núcleo, o analisador e o protocolo de leitura.
 
 ## Como usar

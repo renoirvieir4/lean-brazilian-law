@@ -1,12 +1,13 @@
 # Reproduce
 
+> Run `lake` commands from the [project root](../README.md) and data scripts in this directory.
+
 Everything the repository states can be rebuilt from the official pages it read.
 
 1. **Install Lean** with elan; the toolchain is pinned in `lean-toolchain` (Lean 4.23.0). No Mathlib. Python 3.11 or
    later, standard library only.
-   On the first build Lake fetches the Constitution revision in `lake-manifest.json`.
+   Lake uses the Constitution from this checkout.
    Each build checks `BrPenal/Compatibility.lean` and the quotations under review.
-   To upgrade the reference, change `rev` in `lakefile.toml`, run `lake update` and rebuild.
 2. **The sources.** `data/source/` holds the Presidency's compiled pages as read on 8 December 2026 (their SHA-256 is
    recorded in `data/corpus.json`); `data/source2/` the enacted texts and amending laws each fault was checked against.
    To read the pages afresh, fetch the URLs listed in `tools/parse.py` (`INSTRUMENTS`) into `data/source/`; a newer
@@ -15,7 +16,7 @@ Everything the repository states can be rebuilt from the official pages it read.
    gathers the faults, writes the Lean files, builds them (the kernel re-proves every list and table), checks that no
    proof uses `sorry`, `admit` or `native_decide`, prints the axioms of every headline theorem, and writes the reports
    (`results/`, `REPORT.md`, `LOGIC.md`) and the READMEs, whose numbers all come from `results/`.
-   The same script runs `lake test` and `lake env lean examples/Cases.lean` to check the
+   The same script runs `lake exe law criminal` and `lake env lean criminal/examples/Cases.lean` to check the
    [executable models](CASES.md) and examples.
 4. **The readings** (the typed rules, the faults found by reading, the logic sweep) are data in `review/`: the specs
    the readers followed (`review/rules/SPEC.md`, `REVIEW.md`, `WHITECOLLAR.md`; `review/logic/SPEC.md`, `REVIEW.md`),

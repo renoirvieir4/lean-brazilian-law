@@ -1,4 +1,4 @@
--- Search examples: run with `lake env lean examples/Search.lean` after `lake build BrLaw`.
+-- Search examples: run with `lake env lean civil/examples/Search.lean` after `lake build BrLaw`.
 import BrLaw
 open BrLaw BrLaw.Index
 

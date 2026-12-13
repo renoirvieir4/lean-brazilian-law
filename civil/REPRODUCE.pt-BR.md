@@ -1,5 +1,7 @@
 # Reprodução a partir da fonte oficial
 
+> Execute os comandos `lake` na [raiz do projeto](../README.md) e os scripts de dados neste diretório.
+
 *English: [REPRODUCE.md](REPRODUCE.md).*
 
 ## 1. A fonte
@@ -50,9 +52,8 @@ O `pdftotext` (poppler) lê os PDFs; o modo `-layout` é obrigatório (o modo si
 Python 3 (só a biblioteca padrão) e Lean 4.23.0 (fixado em `lean-toolchain`; instale com
 [elan](https://github.com/leanprover/elan)).
 
-Na primeira compilação, o Lake baixa a Constituição na revisão de `lake-manifest.json`.
+O Lake usa a Constituição local.
 As provas em `BrLaw/Compatibility.lean` e as citações em revisão são verificadas em cada compilação.
-Para atualizar a referência, altere `rev` em `lakefile.toml`, execute `lake update` e refaça a compilação.
 
 ```sh
 sh tools/build-all.sh
@@ -76,7 +77,7 @@ que roda, em ordem:
 | o projeto em Lean | `tools/bill_gen.py` | `BrLaw/Bill/Data*.lean`, `BrLaw/Bill/Amended.lean`, `BrLaw/Bill/Lint/*.lean` |
 | índice | `tools/index.py` | `index/`, `docs/search.json` |
 | prova | `lake build BrLaw` | cada teorema verificado pelo núcleo |
-| casos | `lake test`, `lake env lean examples/Cases.lean` | [regras executáveis](CASES.md), testes de limite e exemplos |
+| casos | `lake test`, `lake env lean civil/examples/Cases.lean` | [regras executáveis](CASES.md), testes de limite e exemplos |
 | auditoria | `tools/no_sorry.py`, `tools/axioms.lean` | nenhuma tática proibida; os axiomas de cada teorema principal |
 
 Depois, `python3 -I tools/results.py` escreve `results/counts.json`, a fonte de todos os números dos READMEs.

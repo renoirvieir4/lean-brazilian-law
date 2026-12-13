@@ -13,8 +13,7 @@ similarity), and kept as a candidate when the pair could hold one of Lexifina's 
                a code crime beside a constitutional freedom, a code penalty beside a constitutional ban), or a code rule
                that puts conditions on a constitutional right or permission (contradiction, vacuousCondition, gap)
 
-The codes are read from the pinned Lake packages (audit/.lake/packages), so the candidates are reproducible from the revisions
-in audit/lake-manifest.json. Only units in force on both sides are paired.
+The codes are read from the sibling directories in this checkout. Only units in force on both sides are paired.
 
 Output: review/cross/input/<code>-<kind>[-n].md (for the readers), review/cross/input/candidates.json
 
@@ -29,10 +28,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PKG = ROOT / "audit/.lake/packages"
+PKG = ROOT.parent
 OUT = ROOT / "review/cross/input"
-CIVIL = PKG / "lean-brazilian-civil-code"
-PENAL = PKG / "lean-brazilian-criminal-code"
+CIVIL = PKG / "civil"
+PENAL = PKG / "criminal"
 
 STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por pelo pela pelos pelas para com sem sob
 sobre entre ate que se ou e nao mais menos como quando onde qual quais cujo cuja seu sua seus suas lhe lhes ele ela

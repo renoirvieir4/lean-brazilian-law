@@ -1,6 +1,8 @@
 # Lean Brazilian Criminal Code
 
-[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-criminal-code/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-criminal-code/actions/workflows/lean.yml)
+> Run `lake` commands from the [project root](../README.md) and data scripts in this directory.
+
+[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml)
 
 **O Código Penal brasileiro e as leis de crimes de colarinho branco em Lean.** The Brazilian Criminal Code (Decreto-Lei
 nº 2.848, de 7 de dezembro de 1940) and the laws on white-collar, financial and money-laundering crime, written in
@@ -17,12 +19,12 @@ definitions, ...) by one reader and checked by a second. Faults are listed with 
 Lexifina's reports, and with where they come from: the law, or the compilation the Presidency publishes.
 
 This is the second project of its kind for Brazilian law, after
-[lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code).
+[lean-brazilian-civil-code](../civil/).
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
 
-**The [Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) governs this model.**
-The project imports a pinned revision. Each build checks [compatibility proofs](BrPenal/Compatibility.lean)
+**The [Federal Constitution](../constitution/) governs this model.**
+Both codes import the local Constitution. Each build checks [compatibility proofs](BrPenal/Compatibility.lean)
 for criminal legality, retroactivity, age and the limits on prescription.
 Use [`compatibility` and `review`](CASES.md) to compare citations and inspect the 12 recorded findings.
 The constitutional rule prevails in a direct conflict on the same issue. The proofs cover the modeled rules.
@@ -33,8 +35,8 @@ Check a proposed non-prosecution agreement, substitution of a custodial sentence
 conversion or a prescription period. The example applies the 30-day floor after credit for time served.
 
 ```sh
-lake exe cases '{"balance":{"imposedDays":360,"servedDays":340}}'
-lake exe cases
+lake exe law criminal '{"balance":{"imposedDays":360,"servedDays":340}}'
+lake exe law criminal
 lake test
 ```
 
@@ -176,7 +178,7 @@ origin, and a corpus anyone can search and build on.
   the logical kinds, its evidence standard (a reading-only fault is never marked proved) and the form of its reports.
 - **Canada.** [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law): Canadian statutes in
   Lean, with exact fault lists proved by the kernel; the "exact list" theorems here follow it.
-- **Brazil, civil law.** [lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code): the Civil
+- **Brazil, civil law.** [lean-brazilian-civil-code](../civil/): the Civil
   Code by the same method; this project shares its kernel, its parser and its reading protocol.
 
 ## How to use it

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Where a cross-check fault's code words come from: the law as enacted or amended, or the compilation only. Each code's
-own check (its tools/verify_faults.py, against the texts as published in its data/source2/) is run from the pinned
-package, so the answer is the one that code's project gives for its own faults.
+own check (its tools/verify_faults.py, against the texts as published in its data/source2/) is run from the sibling
+directory, so the answer is the one that code's project gives for its own faults.
 
     from cross_origin import origin   # origin("cc" | "penal", label, path, words, kind) -> (origin, reason)
 """
@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PKG = ROOT / "audit/.lake/packages"
+PKG = ROOT.parent
 _mods, _penal_units = {}, None
 
 
@@ -30,14 +30,14 @@ def _load(name, pkg):
 def origin(code, label, path, words, kind):
     global _penal_units
     if code == "cc":
-        vf = _load("cc_verify", "lean-brazilian-civil-code")
+        vf = _load("cc_verify", "civil")
         lab = label[3:] if label.startswith("CC:") else label
         return vf.origin_of({"site": [lab, path], "words": words, "kind": kind, "introducedBy": "",
                              "evidence": {"type": "reading"}})
-    vf = _load("penal_verify", "lean-brazilian-criminal-code")
+    vf = _load("penal_verify", "criminal")
     if _penal_units is None:
         _penal_units = {}
-        c = json.loads((PKG / "lean-brazilian-criminal-code/data/corpus.json").read_text(encoding="utf-8"))
+        c = json.loads((PKG / "criminal/data/corpus.json").read_text(encoding="utf-8"))
         for i in c["instruments"]:
             for a in i["articles"]:
                 for u in a["units"]:

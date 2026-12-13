@@ -1,9 +1,11 @@
 import BrReview.Json
 import BrLaw.Cases.Tests
 
-/-! Run `lake exe cases` for samples or pass one JSON query. -/
+/-! Run `lake exe law civil` for samples or pass one JSON query. -/
 
 open Lean BrLaw BrLaw.Cases BrLaw.Reasoning
+
+namespace BrLaw.Run
 
 deriving instance FromJson, ToJson for Penalty.Facts
 deriving instance FromJson, ToJson for Notice.PayPeriod
@@ -18,8 +20,6 @@ deriving instance ToJson for Notice.Interval
 deriving instance ToJson for Prescription.Period
 deriving instance ToJson for Prescription.Reason
 deriving instance ToJson for Possession.Reason
-
-namespace BrLaw.Run
 
 inductive Query where
   | penalty : Penalty.Facts → Query
@@ -85,12 +85,10 @@ def cli (args : List String) : IO UInt32 := do
     match run input with
     | .ok result => IO.println result.compress; return 0
     | .error msg =>
-      IO.eprintln s!"Invalid case ({msg}). Run 'lake exe cases' for sample inputs."
+      IO.eprintln s!"Invalid case ({msg}). Run 'lake exe law civil' for sample inputs."
       return 1
   | _ =>
     IO.eprintln "Pass one JSON object or '-' to read from standard input."
     return 1
 
 end BrLaw.Run
-
-def main (args : List String) : IO UInt32 := BrLaw.Run.cli args

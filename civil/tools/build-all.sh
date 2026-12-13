@@ -24,11 +24,11 @@ python3 -I tools/bill_gen.py
 # the text index and the search page
 python3 -I tools/index.py
 # proofs
-lake build BrLaw
-lake test
-lake env lean examples/Cases.lean
+lake -d .. build BrLaw
+lake -d .. exe law civil
+(cd .. && lake env lean civil/examples/Cases.lean)
 python3 -I tools/no_sorry.py
-lake env lean tools/axioms.lean
+(cd .. && lake env lean civil/tools/axioms.lean)
 python3 -I tools/results.py > /dev/null
 # reports in the form of Lexifina's: results/faults.csv and friends, REPORT.md, LOGIC.md
 python3 -I tools/report.py > /dev/null

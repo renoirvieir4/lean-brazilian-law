@@ -51,14 +51,11 @@ def main():
     holdings = load("data/cross-holdings.json", [])
     rejected = load("review/cross/rejected.json", [])
     cands = load("review/cross/input/candidates.json", {})
-    packages = load("audit/lake-manifest.json", {})["packages"]
-    pins = {p["url"].removesuffix(".git").split("/")[-1]: p["url"].removesuffix(".git") + "/blob/" + p["rev"]
-            for p in packages if p["type"] == "git"}
-    civil = pins["lean-brazilian-civil-code"] + "/BrLaw/Compatibility.lean"
-    penal = pins["lean-brazilian-criminal-code"] + "/BrPenal/Compatibility.lean"
+    civil = "../civil/BrLaw/Compatibility.lean"
+    penal = "../criminal/BrPenal/Compatibility.lean"
     md = ["# The Civil Code and the criminal laws, checked against the Constitution", "",
           "Every unit in force of the Civil Code (Lei 10.406/2002) and of the criminal laws of "
-          "[lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code) (the Criminal "
+          "[the criminal library](../criminal/) (the Criminal "
           "Code and ten laws on white-collar, financial and organized crime) read against the Federal Constitution of 1988, "
           "the ADCT and the amendments' own articles, for the faults Lexifina reported in US law "
           "([blog](https://lexifina.com/blog/logical-errors-in-us-law), [lean-us-law](https://github.com/lexifina/lean-us-law)), "
@@ -67,7 +64,7 @@ def main():
           "not a fault here.", "",
           "## Constitutional priority in Lean", "",
           "The Constitution builds independently. Each code checks the [constitutional requirements](BrConst/Guarantees.lean) "
-          "during its own build. The separate [audit](audit/lake-manifest.json) checks both against this Constitution. "
+          "during its own build. The [shared build](../lakefile.toml) checks both against this Constitution. "
           "To reproduce it run `sh tools/build-cross.sh`.", "",
           f"- The [civil proofs]({civil}) cover the public property bar and the urban and rural possession routes.",
           f"- The [criminal proofs]({penal}) cover selected limits on punishment, the age bar and ordinary prescription.",

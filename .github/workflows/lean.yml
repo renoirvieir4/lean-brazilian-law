@@ -1,0 +1,33 @@
+name: Lean CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    name: Brazilian law, constitutional audit and agent tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Serializing the largest two citation proofs limits peak memory on hosted runners.
+      - name: Install the pinned toolchain and verify bill citations
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        env:
+          LEAN_NUM_THREADS: "1"
+        with:
+          auto-config: false
+          build: true
+          build-args: +BrLaw.Bill.Lint.LintRefs +BrLaw.Bill.Lint.BillRefsSites
+          use-github-cache: false
+          use-mathlib-cache: false
+
+      - name: Check the three libraries, cross-check, examples and agent
+        run: sh tools/check.sh

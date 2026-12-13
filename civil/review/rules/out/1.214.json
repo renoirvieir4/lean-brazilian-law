@@ -1,0 +1,47 @@
+{
+  "art": "1.214",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "possuidor de boa-fé",
+          "what": "O possuidor de boa-fé tem direito aos frutos percebidos enquanto ela durar.",
+          "cond": [
+            "boa-fé"
+          ],
+          "exc": [],
+          "when": "enquanto durar a boa-fé",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O possuidor de boa-fé tem direito, enquanto ela durar, aos frutos percebidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "possuidor de boa-fé",
+          "what": "Cessada a boa-fé, os frutos pendentes devem ser restituídos, deduzidas as despesas da produção e custeio, e também devem ser restituídos os frutos colhidos com antecipação.",
+          "cond": [
+            "cessação da boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os frutos pendentes ao tempo em que cessar a boa-fé devem ser restituídos, depois de deduzidas as despesas da produção e custeio; devem ser também restituídos os frutos colhidos com antecipação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

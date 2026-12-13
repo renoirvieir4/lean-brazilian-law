@@ -1,0 +1,52 @@
+{
+  "art": "591",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "mutuário",
+          "what": "Destinando-se o mútuo a fins econômicos, presumem-se devidos juros.",
+          "cond": [
+            "mútuo destinado a fins econômicos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Destinando-se o mútuo a fins econômicos, presumem-se devidos juros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário",
+          "what": "Se a taxa de juros não for pactuada, aplica-se a taxa legal do art. 406.",
+          "cond": [
+            "taxa de juros não pactuada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "406",
+              "path": ""
+            }
+          ],
+          "quote": "Se a taxa de juros não for pactuada, aplica-se a taxa legal prevista no art. 406 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

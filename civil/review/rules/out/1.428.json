@@ -1,0 +1,43 @@
+{
+ "art": "1.428",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "invalidity",
+     "who": "credor pignoratício; credor anticrético; credor hipotecário",
+     "what": "É nula a cláusula que autoriza o credor a ficar com o objeto da garantia se a dívida não for paga no vencimento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É nula a cláusula que autoriza o credor pignoratício, anticrético ou hipotecário a ficar com o objeto da garantia, se a dívida não for paga no vencimento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor",
+     "what": "Após o vencimento, o devedor pode dar a coisa em pagamento da dívida.",
+     "cond": [],
+     "exc": [],
+     "when": "após o vencimento",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Após o vencimento, poderá o devedor dar a coisa em pagamento da dívida."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

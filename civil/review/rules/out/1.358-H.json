@@ -1,0 +1,45 @@
+{
+  "art": "1.358-H",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "instrumento de instituição ou convenção de multipropriedade",
+          "what": "Pode estabelecer o limite máximo de frações de tempo do mesmo imóvel que uma mesma pessoa, natural ou jurídica, pode deter.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá estabelecer o limite máximo de frações de tempo no mesmo imóvel que poderão ser detidas pela mesma pessoa natural ou jurídica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "instituidor que promove a venda das frações a terceiros",
+          "what": "Se a multipropriedade for instituída para posterior venda das frações a terceiros, o limite por titular só é obrigatório após a venda.",
+          "cond": [
+            "instituição para posterior venda das frações a terceiros"
+          ],
+          "exc": [],
+          "when": "somente após a venda das frações",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o atendimento a eventual limite de frações de tempo por titular estabelecido no instrumento de instituição será obrigatório somente após a venda das frações"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

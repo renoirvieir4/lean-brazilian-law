@@ -1,0 +1,185 @@
+{
+ "art": "1.425",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera os casos em que a dívida se considera vencida; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor; devedor",
+     "what": "A dívida vence antecipadamente se a deterioração ou depreciação do bem dado em segurança desfalcar a garantia e o devedor, intimado, não a reforçar ou substituir.",
+     "cond": [
+      "deterioração ou depreciação do bem dado em segurança",
+      "devedor intimado não reforça ou substitui a garantia"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "se, deteriorando-se, ou depreciando-se o bem dado em segurança, desfalcar a garantia, e o devedor, intimado, não a reforçar ou substituir;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "devedor",
+     "what": "A dívida vence antecipadamente se o devedor cair em insolvência ou falir.",
+     "cond": [
+      "insolvência ou falência do devedor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "se o devedor cair em insolvência ou falir;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "devedor; credor",
+     "what": "A dívida vence antecipadamente se as prestações não forem pontualmente pagas, quando assim estipulado.",
+     "cond": [
+      "prestações não pagas pontualmente",
+      "pagamento assim estipulado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "se as prestações não forem pontualmente pagas, toda vez que deste modo se achar estipulado o pagamento."
+    },
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "O recebimento posterior da prestação atrasada importa renúncia do credor ao direito de execução imediata.",
+     "cond": [
+      "recebimento posterior da prestação atrasada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Neste caso, o recebimento posterior da prestação atrasada importa renúncia do credor ao seu direito de execução imediata;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "devedor; credor",
+     "what": "A dívida vence antecipadamente se perecer o bem dado em garantia e ele não for substituído.",
+     "cond": [
+      "perecimento do bem dado em garantia",
+      "bem não substituído"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "se perecer o bem dado em garantia, e não for substituído;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor; devedor",
+     "what": "A dívida vence antecipadamente se o bem dado em garantia for desapropriado, depositando-se a parte do preço necessária ao pagamento integral do credor.",
+     "cond": [
+      "desapropriação do bem dado em garantia"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "parte do preço necessária ao pagamento integral do credor",
+     "scope": "",
+     "refs": [],
+     "quote": "se se desapropriar o bem dado em garantia, hipótese na qual se depositará a parte do preço que for necessária para o pagamento integral do credor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "Havendo perecimento da coisa dada em garantia, ela se sub-roga na indenização do seguro ou no ressarcimento do dano, em benefício do credor, que tem preferência sobre ela até seu completo reembolso.",
+     "cond": [
+      "perecimento da coisa dada em garantia"
+     ],
+     "exc": [],
+     "when": "até seu completo reembolso",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos casos de perecimento da coisa dada em garantia, esta se sub-rogará na indenização do seguro, ou no ressarcimento do dano, em benefício do credor, a quem assistirá sobre ela preferência até seu completo reembolso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor; devedor",
+     "what": "Nos casos dos incisos IV e V, a hipoteca só vence antes do prazo quando o perecimento ou a desapropriação recair sobre o único bem dado em garantia; em caso contrário, a dívida subsiste reduzida, com a garantia sobre os demais bens.",
+     "cond": [
+      "perecimento ou desapropriação recai sobre o bem dado em garantia",
+      "garantia não abrange outros bens"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.425",
+       "path": "IV"
+      },
+      {
+       "art": "1.425",
+       "path": "V"
+      }
+     ],
+     "quote": "Nos casos dos incisos IV e V, só se vencerá a hipoteca antes do prazo estipulado, se o perecimento, ou a desapropriação recair sobre o bem dado em garantia, e esta não abranger outras; subsistindo, no caso contrário, a dívida reduzida, com a respectiva garantia sobre os demais bens, não desapropriados ou destruídos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

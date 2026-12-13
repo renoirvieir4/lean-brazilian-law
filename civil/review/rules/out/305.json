@@ -1,0 +1,61 @@
+{
+  "art": "305",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "terceiro não interessado",
+          "what": "O terceiro não interessado que paga a dívida em seu próprio nome tem direito a reembolsar-se do que pagou.",
+          "cond": [
+            "pagamento em nome próprio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar; mas não se sub-roga nos direitos do credor."
+        },
+        {
+          "kind": "effect",
+          "who": "terceiro não interessado",
+          "what": "O terceiro não interessado que paga em nome próprio não se sub-roga nos direitos do credor.",
+          "cond": [
+            "pagamento em nome próprio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar; mas não se sub-roga nos direitos do credor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "terceiro não interessado",
+          "what": "Se pagar antes de vencida a dívida, o terceiro só tem direito ao reembolso no vencimento.",
+          "cond": [
+            "pagamento antes do vencimento"
+          ],
+          "exc": [],
+          "when": "no vencimento da dívida",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

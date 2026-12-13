@@ -1,0 +1,125 @@
+{
+  "art": "1.358-E",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Cada fração de tempo é indivisível.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cada fração de tempo é indivisível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "frações de tempo",
+          "what": "O período de cada fração de tempo tem no mínimo 7 dias, seguidos ou intercalados, e pode ser fixo, flutuante ou misto.",
+          "cond": [],
+          "exc": [],
+          "when": "no mínimo 7 (sete) dias, seguidos ou intercalados",
+          "amt": "no mínimo 7 (sete) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "O período correspondente a cada fração de tempo será de, no mínimo, 7 (sete) dias, seguidos ou intercalados, e poderá ser:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "frações de tempo",
+          "what": "O período de cada fração pode ser fixo e determinado, no mesmo período de cada ano.",
+          "cond": [
+            "sistema fixo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fixo e determinado, no mesmo período de cada ano"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "administração e multiproprietários",
+          "what": "O período pode ser flutuante: sua determinação é periódica, por procedimento objetivo que respeite a isonomia entre os multiproprietários e seja previamente divulgado.",
+          "cond": [
+            "sistema flutuante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "flutuante, caso em que a determinação do período será realizada de forma periódica, mediante procedimento objetivo que respeite, em relação a todos os multiproprietários, o princípio da isonomia, devendo ser previamente divulgado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "frações de tempo",
+          "what": "O período pode ser misto, combinando os sistemas fixo e flutuante.",
+          "cond": [
+            "sistema misto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "misto, combinando os sistemas fixo e flutuante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "multiproprietários",
+          "what": "Todos os multiproprietários têm direito à mesma quantidade mínima de dias seguidos durante o ano, podendo adquirir frações maiores, com direito a períodos maiores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todos os multiproprietários terão direito a uma mesma quantidade mínima de dias seguidos durante o ano, podendo haver a aquisição de frações maiores que a mínima, com o correspondente direito ao uso por períodos também maiores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "art": "606",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "prestador sem habilitação",
+          "what": "Quem presta serviço sem título de habilitação, ou sem outro requisito legal, não pode cobrar a retribuição normalmente correspondente ao trabalho executado.",
+          "cond": [
+            "serviço prestado por quem não possui título de habilitação ou não satisfaz requisito legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderá quem os prestou cobrar a retribuição normalmente correspondente ao trabalho executado."
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Havendo benefício para a outra parte, o juiz atribui a quem prestou o serviço uma compensação razoável, se este agiu com boa-fé.",
+          "cond": [
+            "benefício para a outra parte",
+            "prestador agiu com boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "compensação razoável",
+          "scope": "",
+          "refs": [],
+          "quote": "o juiz atribuirá a quem o prestou uma compensação razoável, desde que tenha agido com boa-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "juiz",
+          "what": "Não se aplica a compensação do caput quando a proibição da prestação de serviço resultar de lei de ordem pública.",
+          "cond": [
+            "proibição da prestação de serviço resultante de lei de ordem pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "606",
+              "path": ""
+            }
+          ],
+          "quote": "Não se aplica a segunda parte deste artigo, quando a proibição da prestação de serviço resultar de lei de ordem pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "art": "401",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Purga-se a mora:' antecede os incisos I e II; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Purga-se a mora por parte do devedor quando ele oferece a prestação mais a importância dos prejuízos decorrentes do dia da oferta.",
+          "cond": [
+            "oferta da prestação pelo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por parte do devedor, oferecendo este a prestação mais a importância dos prejuízos decorrentes do dia da oferta;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor",
+          "what": "Purga-se a mora por parte do credor quando ele se oferece a receber o pagamento e se sujeita aos efeitos da mora até a mesma data.",
+          "cond": [
+            "oferta do credor de receber o pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por parte do credor, oferecendo-se este a receber o pagamento e sujeitando-se aos efeitos da mora até a mesma data."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

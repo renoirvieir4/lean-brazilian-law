@@ -1,0 +1,85 @@
+{
+  "art": "1.639",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "nubentes",
+          "what": "Antes de celebrado o casamento, é lícito aos nubentes estipular, quanto aos seus bens, o que lhes aprouver.",
+          "cond": [
+            "antes de celebrado o casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É lícito aos nubentes, antes de celebrado o casamento, estipular, quanto aos seus bens, o que lhes aprouver."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "O regime de bens entre os cônjuges começa a vigorar na data do casamento.",
+          "cond": [
+            "casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O regime de bens entre os cônjuges começa a vigorar desde a data do casamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ambos os cônjuges",
+          "what": "É admissível a alteração do regime de bens, desde que apurada a procedência das razões invocadas.",
+          "cond": [
+            "pedido motivado de ambos os cônjuges",
+            "procedência das razões invocadas apurada"
+          ],
+          "exc": [
+            "ressalvados os direitos de terceiros"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É admissível alteração do regime de bens, mediante autorização judicial em pedido motivado de ambos os cônjuges, apurada a procedência das razões invocadas e ressalvados os direitos de terceiros."
+        },
+        {
+          "kind": "procedure",
+          "who": "ambos os cônjuges; juiz",
+          "what": "A alteração do regime de bens depende de autorização judicial, em pedido motivado de ambos os cônjuges.",
+          "cond": [
+            "pedido motivado de ambos os cônjuges"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante autorização judicial em pedido motivado de ambos os cônjuges"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

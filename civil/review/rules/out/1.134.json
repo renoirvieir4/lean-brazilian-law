@@ -1,0 +1,182 @@
+{
+  "art": "1.134",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sociedade estrangeira",
+          "what": "A sociedade estrangeira, qualquer que seja o seu objeto, não pode funcionar no País, ainda que por estabelecimentos subordinados, sem autorização do Poder Executivo.",
+          "cond": [
+            "funcionamento no País, inclusive por estabelecimentos subordinados",
+            "ausência de autorização do Poder Executivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não pode, sem autorização do Poder Executivo, funcionar no País, ainda que por estabelecimentos subordinados"
+        },
+        {
+          "kind": "permission",
+          "who": "sociedade estrangeira",
+          "what": "A sociedade estrangeira pode ser acionista de sociedade anônima brasileira, salvo nos casos expressos em lei.",
+          "cond": [],
+          "exc": [
+            "casos expressos em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo, todavia, ressalvados os casos expressos em lei, ser acionista de sociedade anônima brasileira"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz a lista de documentos que instruem o requerimento de autorização (incisos I a VI)."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Ao requerimento de autorização deve juntar-se prova de que a sociedade está constituída conforme a lei de seu país.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prova de se achar a sociedade constituída conforme a lei de seu país;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Ao requerimento de autorização deve juntar-se o inteiro teor do contrato ou do estatuto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "inteiro teor do contrato ou do estatuto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Ao requerimento de autorização deve juntar-se a relação dos membros de todos os órgãos da administração, com nome, nacionalidade, profissão, domicílio e, salvo quanto a ações ao portador, o valor da participação de cada um no capital.",
+          "cond": [],
+          "exc": [
+            "valor da participação no capital, quanto a ações ao portador"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "relação dos membros de todos os órgãos da administração da sociedade, com nome, nacionalidade, profissão, domicílio e, salvo quanto a ações ao portador, o valor da participação de cada um no capital da sociedade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Ao requerimento de autorização deve juntar-se cópia do ato que autorizou o funcionamento no Brasil e fixou o capital destinado às operações no território nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cópia do ato que autorizou o funcionamento no Brasil e fixou o capital destinado às operações no território nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Ao requerimento de autorização deve juntar-se prova de nomeação do representante no Brasil, com poderes expressos para aceitar as condições exigidas para a autorização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prova de nomeação do representante no Brasil, com poderes expressos para aceitar as condições exigidas para a autorização;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VI",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Ao requerimento de autorização deve juntar-se o último balanço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "último balanço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira requerente",
+          "what": "Os documentos são autenticados segundo a lei nacional da sociedade requerente, legalizados no consulado brasileiro da respectiva sede e acompanhados de tradução em vernáculo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os documentos serão autenticados, de conformidade com a lei nacional da sociedade requerente, legalizados no consulado brasileiro da respectiva sede e acompanhados de tradução em vernáculo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

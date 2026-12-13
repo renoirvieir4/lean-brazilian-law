@@ -1,0 +1,195 @@
+{
+  "art": "1.584",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a guarda, unilateral ou compartilhada, pode ser requerida ou decretada nas hipóteses dos incisos I e II."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pai e mãe; qualquer deles",
+          "what": "A guarda, unilateral ou compartilhada, pode ser requerida por consenso pelo pai e pela mãe, ou por qualquer deles, em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar.",
+          "cond": [
+            "pedido em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "requerida, por consenso, pelo pai e pela mãe, ou por qualquer deles, em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "A guarda, unilateral ou compartilhada, pode ser decretada pelo juiz, em atenção a necessidades específicas do filho ou em razão da distribuição de tempo necessário ao convívio com o pai e com a mãe.",
+          "cond": [
+            "necessidades específicas do filho ou distribuição de tempo necessário ao convívio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "decretada pelo juiz, em atenção a necessidades específicas do filho, ou em razão da distribuição de tempo necessário ao convívio deste com o pai e com a mãe."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "Na audiência de conciliação, o juiz informa ao pai e à mãe o significado da guarda compartilhada, sua importância, a similitude de deveres e direitos dos genitores e as sanções pelo descumprimento de suas cláusulas.",
+          "cond": [
+            "audiência de conciliação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na audiência de conciliação, o juiz informará ao pai e à mãe o significado da guarda compartilhada, a sua importância, a similitude de deveres e direitos atribuídos aos genitores e as sanções pelo descumprimento de suas cláusulas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "Não havendo acordo entre os genitores quanto à guarda, e estando ambos aptos a exercer o poder familiar, o juiz aplica a guarda compartilhada.",
+          "cond": [
+            "ausência de acordo entre os genitores quanto à guarda",
+            "ambos os genitores aptos a exercer o poder familiar"
+          ],
+          "exc": [
+            "um dos genitores declara ao magistrado que não deseja a guarda",
+            "elementos que evidenciem probabilidade de risco de violência doméstica ou familiar"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será aplicada a guarda compartilhada, salvo se um dos genitores declarar ao magistrado que não deseja a guarda da criança ou do adolescente ou quando houver elementos que evidenciem a probabilidade de risco de violência doméstica ou familiar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "juiz",
+          "what": "Para fixar as atribuições do pai e da mãe e os períodos de convivência sob guarda compartilhada, o juiz, de ofício ou a requerimento do Ministério Público, pode basear-se em orientação técnico-profissional ou de equipe interdisciplinar.",
+          "cond": [
+            "fixação de atribuições e de períodos de convivência sob guarda compartilhada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá basear-se em orientação técnico-profissional ou de equipe interdisciplinar"
+        },
+        {
+          "kind": "duty",
+          "who": "equipe técnica ou interdisciplinar",
+          "what": "A orientação técnica deve visar à divisão equilibrada do tempo com o pai e com a mãe.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que deverá visar à divisão equilibrada do tempo com o pai e com a mãe"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "detentor de guarda unilateral ou compartilhada",
+          "what": "A alteração não autorizada ou o descumprimento imotivado de cláusula de guarda pode implicar a redução das prerrogativas do seu detentor.",
+          "cond": [
+            "alteração não autorizada ou descumprimento imotivado de cláusula de guarda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A alteração não autorizada ou o descumprimento imotivado de cláusula de guarda unilateral ou compartilhada poderá implicar a redução de prerrogativas atribuídas ao seu detentor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Se o juiz verificar que o filho não deve permanecer sob a guarda do pai ou da mãe, defere a guarda a pessoa compatível com a natureza da medida, considerados, de preferência, o grau de parentesco e as relações de afinidade e afetividade.",
+          "cond": [
+            "filho não deve permanecer sob a guarda do pai ou da mãe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o juiz verificar que o filho não deve permanecer sob a guarda do pai ou da mãe, deferirá a guarda a pessoa que revele compatibilidade com a natureza da medida, considerados, de preferência, o grau de parentesco e as relações de afinidade e afetividade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "estabelecimento público ou privado",
+          "what": "Qualquer estabelecimento público ou privado deve prestar informações a qualquer dos genitores sobre os filhos destes.",
+          "cond": [
+            "solicitação de qualquer dos genitores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "multa de R$ 200,00 (duzentos reais) a R$ 500,00 (quinhentos reais) por dia pelo não atendimento da solicitação",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer estabelecimento público ou privado é obrigado a prestar informações a qualquer dos genitores sobre os filhos destes, sob pena de multa de R$ 200,00 (duzentos reais) a R$ 500,00 (quinhentos reais) por dia pelo não atendimento da solicitação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

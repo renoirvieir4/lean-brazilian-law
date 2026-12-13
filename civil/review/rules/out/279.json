@@ -1,0 +1,40 @@
+{
+  "art": "279",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "todos os devedores solidários",
+          "what": "Impossibilitada a prestação por culpa de um devedor solidário, subsiste para todos o encargo de pagar o equivalente.",
+          "cond": [
+            "impossibilidade da prestação por culpa de um devedor solidário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Impossibilitando-se a prestação por culpa de um dos devedores solidários, subsiste para todos o encargo de pagar o equivalente; mas pelas perdas e danos só responde o culpado."
+        },
+        {
+          "kind": "exemption",
+          "who": "devedores não culpados",
+          "what": "Pelas perdas e danos só responde o devedor culpado.",
+          "cond": [
+            "impossibilidade por culpa de um devedor solidário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Impossibilitando-se a prestação por culpa de um dos devedores solidários, subsiste para todos o encargo de pagar o equivalente; mas pelas perdas e danos só responde o culpado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

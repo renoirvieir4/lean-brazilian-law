@@ -1,0 +1,45 @@
+{
+ "art": "1.522",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "qualquer pessoa capaz",
+     "what": "Os impedimentos podem ser opostos, até o momento da celebração, por qualquer pessoa capaz.",
+     "cond": [],
+     "exc": [],
+     "when": "até o momento da celebração do casamento",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os impedimentos podem ser opostos, até o momento da celebração do casamento, por qualquer pessoa capaz."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "juiz; oficial de registro",
+     "what": "Se o juiz ou o oficial de registro tiver conhecimento de impedimento, deve declará-lo.",
+     "cond": [
+      "conhecimento de impedimento pelo juiz ou oficial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o juiz, ou o oficial de registro, tiver conhecimento da existência de algum impedimento, será obrigado a declará-lo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

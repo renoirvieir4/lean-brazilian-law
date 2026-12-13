@@ -1,0 +1,47 @@
+{
+  "art": "1.952",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "A substituição fideicomissária só se permite em favor dos não concebidos ao tempo da morte do testador.",
+          "cond": [
+            "beneficiário não concebido ao tempo da morte do testador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A substituição fideicomissária somente se permite em favor dos não concebidos ao tempo da morte do testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fideicomissário; fiduciário",
+          "what": "Se o fideicomissário já tiver nascido ao tempo da morte do testador, adquire a propriedade dos bens fideicometidos, e o direito do fiduciário converte-se em usufruto.",
+          "cond": [
+            "fideicomissário já nascido ao tempo da morte do testador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, ao tempo da morte do testador, já houver nascido o fideicomissário, adquirirá este a propriedade dos bens fideicometidos, convertendo-se em usufruto o direito do fiduciário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

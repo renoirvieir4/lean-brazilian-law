@@ -1,0 +1,57 @@
+{
+  "art": "2.031",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "associações, sociedades e fundações constituídas segundo leis anteriores; empresários",
+          "what": "Associações, sociedades e fundações constituídas segundo leis anteriores, bem como empresários, devem adaptar-se às disposições deste Código até 11 de janeiro de 2007.",
+          "cond": [
+            "entidade constituída segundo leis anteriores, ou empresário"
+          ],
+          "exc": [
+            "organizações religiosas e partidos políticos (parágrafo único)"
+          ],
+          "when": "até 11 de janeiro de 2007",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deverão se adaptar às disposições deste Código até 11 de janeiro de 2007"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "expired",
+          "quote": "deverão se adaptar às disposições deste Código até 11 de janeiro de 2007",
+          "why": "The adaptation deadline \"até 11 de janeiro de 2007\" (wording of Lei 11.127/2005) passed long ago, yet the caput still states it as a live duty (\"deverão se adaptar ... até\").",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "organizações religiosas; partidos políticos",
+          "what": "As organizações religiosas e os partidos políticos ficam excluídos do dever de adaptação previsto no caput.",
+          "cond": [
+            "organização religiosa ou partido político"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O disposto neste artigo não se aplica às organizações religiosas nem aos partidos políticos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "art": "1.668",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera os bens excluídos da comunhão universal; cada inciso é uma exclusão."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Excluem-se da comunhão universal os bens doados ou herdados com cláusula de incomunicabilidade e os sub-rogados em seu lugar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens doados ou herdados com a cláusula de incomunicabilidade e os sub-rogados em seu lugar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges; herdeiro fideicomissário",
+          "what": "Excluem-se da comunhão universal os bens gravados de fideicomisso e o direito do herdeiro fideicomissário, antes de realizada a condição suspensiva.",
+          "cond": [
+            "antes de realizada a condição suspensiva"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens gravados de fideicomisso e o direito do herdeiro fideicomissário, antes de realizada a condição suspensiva;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Excluem-se da comunhão universal as dívidas anteriores ao casamento.",
+          "cond": [],
+          "exc": [
+            "dívidas provenientes de despesas com aprestos do casamento",
+            "dívidas que revertam em proveito comum"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as dívidas anteriores ao casamento, salvo se provierem de despesas com seus aprestos, ou reverterem em proveito comum;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Excluem-se da comunhão universal as doações antenupciais feitas por um cônjuge ao outro com cláusula de incomunicabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as doações antenupciais feitas por um dos cônjuges ao outro com a cláusula de incomunicabilidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Excluem-se da comunhão universal os bens referidos nos incisos V a VII do art. 1.659.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.659",
+              "path": "V"
+            },
+            {
+              "art": "1.659",
+              "path": "VI"
+            },
+            {
+              "art": "1.659",
+              "path": "VII"
+            }
+          ],
+          "quote": "Os bens referidos nos incisos V a VII do art. 1.659."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

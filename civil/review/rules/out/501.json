@@ -1,0 +1,52 @@
+{
+  "art": "501",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "vendedor ou comprador",
+          "what": "Decai do direito de propor as ações do art. 500 o vendedor ou o comprador que não as propuser no prazo de um ano.",
+          "cond": [
+            "não propositura das ações do art. 500"
+          ],
+          "exc": [],
+          "when": "no prazo de um ano, a contar do registro do título",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "500",
+              "path": ""
+            }
+          ],
+          "quote": "Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o comprador que não o fizer no prazo de um ano, a contar do registro do título."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, o prazo de decadência flui a partir da imissão de posse.",
+          "cond": [
+            "atraso na imissão de posse atribuível ao alienante"
+          ],
+          "exc": [],
+          "when": "a partir da imissão de posse",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

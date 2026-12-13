@@ -1,0 +1,29 @@
+{
+  "art": "LVI.84",
+  "faults": [
+    {
+      "path": "pu",
+      "kind": "conflictingDefinition",
+      "quote": "autorização da Corregedoria Nacional de Justiça - CNJ",
+      "other": [
+        {
+          "art": "LVI.58",
+          "path": ""
+        }
+      ],
+      "why": "LVI.58 caput defines CNJ as the Conselho Nacional de Justiça; this unit uses the same acronym for the Corregedoria Nacional de Justiça and, in the same sentence, for the Conselho ('Conselho Nacional de Justiça (CNJ)')."
+    },
+    {
+      "path": "pu",
+      "kind": "wrongWord",
+      "quote": "objeto desta Seção do Código",
+      "other": [
+        {
+          "art": "LVI.51",
+          "path": ""
+        }
+      ],
+      "why": "The chapter is a 'Capítulo' (LVI.51), not a 'Seção'; the reference should be 'deste Capítulo'."
+    }
+  ]
+}

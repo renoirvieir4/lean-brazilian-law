@@ -1,0 +1,42 @@
+{
+  "art": "552",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "doador",
+          "what": "O doador não é obrigado a pagar juros moratórios nem se sujeita às consequências da evicção ou do vício redibitório.",
+          "cond": [],
+          "exc": [
+            "doações para casamento com certa e determinada pessoa, quanto à evicção"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O doador não é obrigado a pagar juros moratórios, nem é sujeito às conseqüências da evicção ou do vício redibitório."
+        },
+        {
+          "kind": "duty",
+          "who": "doador",
+          "what": "Nas doações para casamento com certa e determinada pessoa, o doador fica sujeito à evicção, salvo convenção em contrário.",
+          "cond": [
+            "doação para casamento com certa e determinada pessoa"
+          ],
+          "exc": [
+            "convenção em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o doador ficará sujeito à evicção, salvo convenção em contrário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

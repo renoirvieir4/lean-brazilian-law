@@ -1,0 +1,89 @@
+{
+  "art": "1.552",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera quem requer a anulação do casamento de menor de dezesseis anos; cada inciso é um legitimado."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuge menor",
+          "what": "A anulação do casamento de menor de dezesseis anos é requerida pelo próprio cônjuge menor, um dos legitimados do caput.",
+          "cond": [
+            "casamento de menor de dezesseis anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "I"
+            }
+          ],
+          "quote": "pelo próprio cônjuge menor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "representantes legais do menor",
+          "what": "A anulação do casamento de menor de dezesseis anos é requerida pelos representantes legais do menor, um dos legitimados do caput.",
+          "cond": [
+            "casamento de menor de dezesseis anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "I"
+            }
+          ],
+          "quote": "por seus representantes legais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ascendentes do menor",
+          "what": "A anulação do casamento de menor de dezesseis anos é requerida pelos ascendentes do menor, um dos legitimados do caput.",
+          "cond": [
+            "casamento de menor de dezesseis anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "I"
+            }
+          ],
+          "quote": "por seus ascendentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

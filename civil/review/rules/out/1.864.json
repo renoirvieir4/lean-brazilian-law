@@ -1,0 +1,89 @@
+{
+  "art": "1.864",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera os requisitos essenciais do testamento público; cada inciso traz a regra completa"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tabelião; testador",
+          "what": "Requisito essencial do testamento público: ser escrito por tabelião ou seu substituto legal em livro de notas, conforme as declarações do testador, que pode servir-se de minuta, notas ou apontamentos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ser escrito por tabelião ou por seu substituto legal em seu livro de notas, de acordo com as declarações do testador, podendo este servir-se de minuta, notas ou apontamentos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tabelião; testador; testemunhas",
+          "what": "Requisito essencial do testamento público: lavrado o instrumento, ser lido em voz alta pelo tabelião ao testador e a duas testemunhas, a um só tempo, ou pelo testador, se o quiser, na presença destas e do oficial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "lavrado o instrumento, ser lido em voz alta pelo tabelião ao testador e a duas testemunhas, a um só tempo; ou pelo testador, se o quiser, na presença destas e do oficial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "testador; testemunhas; tabelião",
+          "what": "Requisito essencial do testamento público: o instrumento, após a leitura, ser assinado pelo testador, pelas testemunhas e pelo tabelião.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ser o instrumento, em seguida à leitura, assinado pelo testador, pelas testemunhas e pelo tabelião."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "O testamento público pode ser escrito manualmente ou mecanicamente, ou feito pela inserção da declaração de vontade em partes impressas de livro de notas.",
+          "cond": [
+            "rubrica de todas as páginas pelo testador, se mais de uma"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O testamento público pode ser escrito manualmente ou mecanicamente, bem como ser feito pela inserção da declaração de vontade em partes impressas de livro de notas, desde que rubricadas todas as páginas pelo testador, se mais de uma"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

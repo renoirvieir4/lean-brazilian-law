@@ -1,0 +1,45 @@
+{
+  "art": "342",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "credor",
+          "what": "Se a escolha da coisa indeterminada competir ao credor, ele é citado para escolher, sob pena de perder o direito e de ser depositada a coisa que o devedor escolher.",
+          "cond": [
+            "escolha da coisa indeterminada cabe ao credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a escolha da coisa indeterminada competir ao credor, será ele citado para esse fim, sob cominação de perder o direito e de ser depositada a coisa que o devedor escolher; feita a escolha pelo devedor, proceder-se-á como no artigo antecedente."
+        },
+        {
+          "kind": "procedure",
+          "who": "devedor",
+          "what": "Feita a escolha pelo devedor, procede-se como no artigo antecedente.",
+          "cond": [
+            "escolha feita pelo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "341",
+              "path": ""
+            }
+          ],
+          "quote": "Se a escolha da coisa indeterminada competir ao credor, será ele citado para esse fim, sob cominação de perder o direito e de ser depositada a coisa que o devedor escolher; feita a escolha pelo devedor, proceder-se-á como no artigo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

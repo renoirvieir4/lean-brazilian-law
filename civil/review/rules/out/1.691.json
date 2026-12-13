@@ -1,0 +1,113 @@
+{
+  "art": "1.691",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pais",
+          "what": "Os pais não podem alienar nem gravar de ônus real os imóveis dos filhos, nem contrair em nome deles obrigações que ultrapassem a simples administração.",
+          "cond": [
+            "imóveis dos filhos",
+            "obrigações que ultrapassem a simples administração"
+          ],
+          "exc": [
+            "necessidade ou evidente interesse da prole, com prévia autorização do juiz"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não podem os pais alienar, ou gravar de ônus real os imóveis dos filhos, nem contrair, em nome deles, obrigações que ultrapassem os limites da simples administração, salvo por necessidade ou evidente interesse da prole, mediante prévia autorização do juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera quem pode pleitear a declaração de nulidade dos atos do caput; cada inciso é um legitimado."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "filhos",
+          "what": "Os filhos podem pleitear a declaração de nulidade dos atos do caput.",
+          "cond": [
+            "atos do caput praticados pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.691",
+              "path": ""
+            }
+          ],
+          "quote": "os filhos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiros",
+          "what": "Os herdeiros podem pleitear a declaração de nulidade dos atos do caput.",
+          "cond": [
+            "atos do caput praticados pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.691",
+              "path": ""
+            }
+          ],
+          "quote": "os herdeiros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "representante legal",
+          "what": "O representante legal pode pleitear a declaração de nulidade dos atos do caput.",
+          "cond": [
+            "atos do caput praticados pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.691",
+              "path": ""
+            }
+          ],
+          "quote": "o representante legal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

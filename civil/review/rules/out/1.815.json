@@ -1,0 +1,71 @@
+{
+  "art": "1.815",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiro ou legatário indigno",
+          "what": "A exclusão do herdeiro ou legatário, em qualquer caso de indignidade, é declarada por sentença.",
+          "cond": [
+            "casos de indignidade do art. 1.814"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A exclusão do herdeiro ou legatário, em qualquer desses casos de indignidade, será declarada por sentença."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "interessados na exclusão",
+          "what": "O direito de demandar a exclusão do herdeiro ou legatário extingue-se em quatro anos, contados da abertura da sucessão.",
+          "cond": [],
+          "exc": [],
+          "when": "em quatro anos, contados da abertura da sucessão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de demandar a exclusão do herdeiro ou legatário extingue-se em quatro anos, contados da abertura da sucessão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério Público",
+          "what": "Na hipótese do inciso I do art. 1.814, o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário.",
+          "cond": [
+            "hipótese do inciso I do art. 1.814"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": "I"
+            }
+          ],
+          "quote": "Na hipótese do inciso I do art. 1.814, o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

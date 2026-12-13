@@ -1,0 +1,120 @@
+{
+  "art": "1.800",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; curador; bens da herança",
+          "what": "No caso do inciso I do art. 1.799, os bens da herança são confiados, após a liquidação ou partilha, a curador nomeado pelo juiz.",
+          "cond": [
+            "caso do inciso I do art. 1.799"
+          ],
+          "exc": [],
+          "when": "após a liquidação ou partilha",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.799",
+              "path": "I"
+            }
+          ],
+          "quote": "No caso do inciso I do artigo antecedente, os bens da herança serão confiados, após a liquidação ou partilha, a curador nomeado pelo juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa cujo filho o testador esperava ter por herdeiro; pessoas do art. 1.775",
+          "what": "A curatela dos bens reservados cabe, salvo disposição testamentária em contrário, à pessoa cujo filho o testador esperava ter por herdeiro e, sucessivamente, às pessoas indicadas no art. 1.775.",
+          "cond": [],
+          "exc": [
+            "disposição testamentária em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.775",
+              "path": ""
+            }
+          ],
+          "quote": "Salvo disposição testamentária em contrário, a curatela caberá à pessoa cujo filho o testador esperava ter por herdeiro, e, sucessivamente, às pessoas indicadas no art. 1.775."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "curador nomeado; herdeiro esperado",
+          "what": "Os poderes, deveres e responsabilidades do curador assim nomeado regem-se pelas disposições da curatela dos incapazes, no que couber; é remissão a outro regime.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os poderes, deveres e responsabilidades do curador, assim nomeado, regem-se pelas disposições concernentes à curatela dos incapazes, no que couber."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiro esperado nascido com vida",
+          "what": "Nascendo com vida o herdeiro esperado, a sucessão lhe é deferida, com os frutos e rendimentos relativos à deixa.",
+          "cond": [
+            "nascimento com vida do herdeiro esperado"
+          ],
+          "exc": [],
+          "when": "a partir da morte do testador",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nascendo com vida o herdeiro esperado, ser-lhe-á deferida a sucessão, com os frutos e rendimentos relativos à deixa, a partir da morte do testador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros legítimos",
+          "what": "Se o herdeiro esperado não for concebido no prazo de dois anos após a abertura da sucessão, os bens reservados caem para os herdeiros legítimos, salvo disposição em contrário do testador.",
+          "cond": [
+            "herdeiro esperado não concebido"
+          ],
+          "exc": [
+            "disposição em contrário do testador"
+          ],
+          "when": "decorridos dois anos após a abertura da sucessão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, decorridos dois anos após a abertura da sucessão, não for concebido o herdeiro esperado, os bens reservados, salvo disposição em contrário do testador, caberão aos herdeiros legítimos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

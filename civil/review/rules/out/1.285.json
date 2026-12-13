@@ -1,0 +1,105 @@
+{
+  "art": "1.285",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "dono de prédio sem acesso a via pública, nascente ou porto",
+          "what": "Pode, mediante indenização cabal, constranger o vizinho a dar passagem, com rumo judicialmente fixado se necessário.",
+          "cond": [
+            "prédio sem acesso a via pública, nascente ou porto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "indenização cabal",
+          "scope": "",
+          "refs": [],
+          "quote": "pode, mediante pagamento de indenização cabal, constranger o vizinho a lhe dar passagem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "vizinho cujo imóvel mais facilmente se presta à passagem",
+          "what": "Deve suportar a passagem o vizinho cujo imóvel mais natural e facilmente se preste a isso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sofrerá o constrangimento o vizinho cujo imóvel mais natural e facilmente se prestar à passagem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proprietário da outra parte do imóvel alienado",
+          "what": "Após alienação parcial que deixe uma das partes sem acesso, o proprietário da outra deve tolerar a passagem.",
+          "cond": [
+            "alienação parcial do prédio",
+            "uma das partes perde acesso a via pública, nascente ou porto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o proprietário da outra deve tolerar a passagem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proprietário da outra parte do imóvel alienado",
+          "what": "Mesmo que, antes da alienação parcial, existisse passagem através de imóvel vizinho, o proprietário da outra parte do prédio deve tolerar a passagem da parte que perdeu o acesso (art. 1.285, § 2º).",
+          "cond": [
+            "existia passagem anterior por imóvel vizinho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.285",
+              "path": "p2"
+            }
+          ],
+          "quote": "Aplica-se o disposto no parágrafo antecedente ainda quando, antes da alienação, existia passagem através de imóvel vizinho"
+        },
+        {
+          "kind": "exemption",
+          "who": "proprietário do imóvel vizinho que antes dava passagem",
+          "what": "Esse proprietário não fica constrangido a dar outra passagem depois.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não estando o proprietário deste constrangido, depois, a dar uma outra"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

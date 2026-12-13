@@ -1,0 +1,81 @@
+{
+  "art": "1.733",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz (nomeação); irmãos órfãos",
+          "what": "Aos irmãos órfãos deve ser dado um só tutor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aos irmãos órfãos dar-se-á um só tutor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "tutor nomeado em primeiro lugar no testamento",
+          "what": "Quando o testamento nomeia mais de um tutor sem indicar precedência, presume-se que a tutela foi confiada ao primeiro.",
+          "cond": [
+            "mais de um tutor nomeado por disposição testamentária",
+            "sem indicação de precedência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entende-se que a tutela foi cometida ao primeiro"
+        },
+        {
+          "kind": "effect",
+          "who": "tutores nomeados em segundo e seguintes lugares",
+          "what": "Os demais tutores nomeados no testamento sucedem ao primeiro pela ordem de nomeação se ele morrer, for incapaz, escusar-se ou tiver outro impedimento.",
+          "cond": [
+            "morte, incapacidade, escusa ou outro impedimento do primeiro tutor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os outros lhe sucederão pela ordem de nomeação, se ocorrer morte, incapacidade, escusa ou qualquer outro impedimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "quem institui menor herdeiro ou legatário",
+          "what": "Quem institui um menor herdeiro ou legatário pode nomear-lhe curador especial para os bens deixados, mesmo que ele esteja sob poder familiar ou tutela.",
+          "cond": [
+            "menor instituído herdeiro ou legatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quem institui um menor herdeiro, ou legatário seu, poderá nomear-lhe curador especial para os bens deixados, ainda que o beneficiário se encontre sob o poder familiar, ou tutela."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "art": "1.836",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ascendentes; cônjuge sobrevivente",
+          "what": "Na falta de descendentes, são chamados à sucessão os ascendentes, em concorrência com o cônjuge sobrevivente.",
+          "cond": [
+            "falta de descendentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na falta de descendentes, são chamados à sucessão os ascendentes, em concorrência com o cônjuge sobrevivente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ascendentes",
+          "what": "Na classe dos ascendentes, o grau mais próximo exclui o mais remoto, sem distinção de linhas.",
+          "cond": [
+            "concorrência de ascendentes na mesma classe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na classe dos ascendentes, o grau mais próximo exclui o mais remoto, sem distinção de linhas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ascendentes da linha paterna; ascendentes da linha materna",
+          "what": "Havendo igualdade em grau e diversidade em linha, os ascendentes da linha paterna herdam a metade, cabendo a outra metade aos da linha materna.",
+          "cond": [
+            "igualdade em grau",
+            "diversidade em linha"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "metade para cada linha",
+          "scope": "",
+          "refs": [],
+          "quote": "Havendo igualdade em grau e diversidade em linha, os ascendentes da linha paterna herdam a metade, cabendo a outra aos da linha materna."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

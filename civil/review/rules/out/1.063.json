@@ -1,0 +1,101 @@
+{
+  "art": "1.063",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administrador",
+          "what": "O exercício do cargo de administrador cessa pela destituição, em qualquer tempo, do titular, ou pelo término do prazo, se fixado e não houver recondução.",
+          "cond": [
+            "destituição do titular, em qualquer tempo, ou término do prazo fixado no contrato ou em ato separado sem recondução"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O exercício do cargo de administrador cessa pela destituição, em qualquer tempo, do titular, ou pelo término do prazo se, fixado no contrato ou em ato separado, não houver recondução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócio nomeado administrador no contrato",
+          "what": "A destituição de sócio nomeado administrador no contrato somente se opera pela aprovação de titulares de quotas que representem mais da metade do capital social.",
+          "cond": [
+            "sócio nomeado administrador no contrato"
+          ],
+          "exc": [
+            "disposição contratual diversa"
+          ],
+          "when": "",
+          "amt": "mais da metade do capital social",
+          "scope": "",
+          "refs": [],
+          "quote": "sua destituição somente se opera pela aprovação de titulares de quotas correspondentes a mais da metade do capital social, salvo disposição contratual diversa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "administrador",
+          "what": "A cessação do exercício do cargo deve ser averbada no registro competente, mediante requerimento apresentado nos dez dias seguintes ao da ocorrência.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez dias seguintes ao da ocorrência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cessação do exercício do cargo de administrador deve ser averbada no registro competente, mediante requerimento apresentado nos dez dias seguintes ao da ocorrência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administrador renunciante; sociedade",
+          "what": "A renúncia de administrador torna-se eficaz, em relação à sociedade, desde o momento em que esta toma conhecimento da comunicação escrita do renunciante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A renúncia de administrador torna-se eficaz, em relação à sociedade, desde o momento em que esta toma conhecimento da comunicação escrita do renunciante"
+        },
+        {
+          "kind": "effect",
+          "who": "administrador renunciante; terceiros",
+          "what": "Em relação a terceiros, a renúncia de administrador torna-se eficaz após a averbação e publicação.",
+          "cond": [
+            "averbação e publicação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em relação a terceiros, após a averbação e publicação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

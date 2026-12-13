@@ -1,0 +1,98 @@
+{
+  "art": "1.801",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as pessoas que não podem ser nomeadas herdeiros nem legatários; cada inciso traz a regra completa"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "quem escreveu o testamento a rogo do testador; cônjuge, companheiro, ascendentes e irmãos dessa pessoa",
+          "what": "Não podem ser nomeados herdeiros nem legatários a pessoa que, a rogo, escreveu o testamento, nem o seu cônjuge ou companheiro, ou os seus ascendentes e irmãos.",
+          "cond": [
+            "escrita do testamento a rogo do testador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pessoa que, a rogo, escreveu o testamento, nem o seu cônjuge ou companheiro, ou os seus ascendentes e irmãos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testemunhas do testamento",
+          "what": "Não podem ser nomeadas herdeiros nem legatários as testemunhas do testamento.",
+          "cond": [
+            "testemunha do testamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as testemunhas do testamento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "concubino do testador casado",
+          "what": "Não pode ser nomeado herdeiro nem legatário o concubino do testador casado, salvo se este, sem culpa sua, estiver separado de fato do cônjuge há mais de cinco anos.",
+          "cond": [
+            "testador casado"
+          ],
+          "exc": [
+            "testador separado de fato do cônjuge há mais de cinco anos, sem culpa sua"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o concubino do testador casado, salvo se este, sem culpa sua, estiver separado de fato do cônjuge há mais de cinco anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "tabelião, comandante ou escrivão perante quem se fizer o testamento; quem o fizer ou aprovar",
+          "what": "Não podem ser nomeados herdeiros nem legatários o tabelião, civil ou militar, o comandante ou escrivão perante quem se fizer o testamento, nem quem o fizer ou aprovar.",
+          "cond": [
+            "perante quem se fizer o testamento",
+            "quem fizer ou aprovar o testamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o tabelião, civil ou militar, ou o comandante ou escrivão, perante quem se fizer, assim como o que fizer ou aprovar o testamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

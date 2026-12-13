@@ -1,0 +1,67 @@
+{
+  "art": "1.813",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credores do herdeiro renunciante",
+          "what": "Quando o herdeiro renuncia à herança prejudicando os seus credores, estes podem, com autorização do juiz, aceitá-la em nome do renunciante.",
+          "cond": [
+            "renúncia do herdeiro que prejudica os credores",
+            "autorização do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "credores",
+          "what": "A habilitação dos credores faz-se no prazo de trinta dias seguintes ao conhecimento do fato.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo de trinta dias seguintes ao conhecimento do fato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "demais herdeiros",
+          "what": "Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que é devolvido aos demais herdeiros.",
+          "cond": [
+            "dívidas do renunciante pagas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

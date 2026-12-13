@@ -1,0 +1,47 @@
+{
+  "art": "911",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "portador do título à ordem",
+          "what": "Considera-se legítimo possuidor o portador do título à ordem com série regular e ininterrupta de endossos, ainda que o último seja em branco.",
+          "cond": [
+            "título à ordem com série regular e ininterrupta de endossos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se legítimo possuidor o portador do título à ordem com série regular e ininterrupta de endossos, ainda que o último seja em branco."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pagador do título",
+          "what": "Quem paga o título deve verificar a regularidade da série de endossos, mas não a autenticidade das assinaturas.",
+          "cond": [
+            "pagamento do título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que paga o título está obrigado a verificar a regularidade da série de endossos, mas não a autenticidade das assinaturas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "1.705",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "filho havido fora do casamento",
+          "what": "Para obter alimentos, o filho havido fora do casamento pode acionar o genitor.",
+          "cond": [
+            "pedido de alimentos pelo filho havido fora do casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode acionar o genitor"
+        },
+        {
+          "kind": "permission",
+          "who": "juiz; partes",
+          "what": "O juiz pode determinar, a pedido de qualquer das partes, que a ação de alimentos se processe em segredo de justiça.",
+          "cond": [
+            "pedido de qualquer das partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo facultado ao juiz determinar, a pedido de qualquer das partes, que a ação se processe em segredo de justiça"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "art": "918",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "endossatário",
+          "what": "A cláusula constitutiva de penhor lançada no endosso confere ao endossatário o exercício dos direitos inerentes ao título.",
+          "cond": [
+            "cláusula constitutiva de penhor lançada no endosso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cláusula constitutiva de penhor, lançada no endosso, confere ao endossatário o exercício dos direitos inerentes ao título."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "endossatário de endosso-penhor",
+          "what": "O endossatário de endosso-penhor só pode endossar novamente o título como procurador.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O endossatário de endosso-penhor só pode endossar novamente o título na qualidade de procurador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "devedor",
+          "what": "O devedor não pode opor ao endossatário de endosso-penhor as exceções que tinha contra o endossante.",
+          "cond": [],
+          "exc": [
+            "endossatário agiu de má-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não pode o devedor opor ao endossatário de endosso-penhor as exceções que tinha contra o endossante, salvo se aquele tiver agido de má-fé"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

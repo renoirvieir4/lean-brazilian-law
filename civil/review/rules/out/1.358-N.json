@@ -1,0 +1,104 @@
+{
+  "art": "1.358-N",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "instituidor",
+          "what": "O instrumento de instituição pode prever fração de tempo para reparos indispensáveis ao exercício normal da multipropriedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O instrumento de instituição poderá prever fração de tempo destinada à realização, no imóvel e em suas instalações, em seus equipamentos e em seu mobiliário, de reparos indispensáveis ao exercício normal do direito de multipropriedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a fração de tempo para reparos de que trata o caput pode ser atribuída às pessoas dos incisos I e II; cada inciso carrega a regra completa."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "instituidor",
+          "what": "A fração de tempo para reparos pode ser atribuída ao instituidor da multipropriedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-N",
+              "path": ""
+            }
+          ],
+          "quote": "ao instituidor da multipropriedade; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "multiproprietários",
+          "what": "A fração de tempo para reparos pode ser atribuída aos multiproprietários, proporcionalmente às respectivas frações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-N",
+              "path": ""
+            }
+          ],
+          "quote": "aos multiproprietários, proporcionalmente às respectivas frações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "multiproprietários",
+          "what": "Em caso de emergência, os reparos podem ser feitos durante a fração de tempo de um dos multiproprietários.",
+          "cond": [
+            "emergência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-N",
+              "path": ""
+            }
+          ],
+          "quote": "Em caso de emergência, os reparos de que trata o caput deste artigo poderão ser feitos durante o período correspondente à fração de tempo de um dos multiproprietários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

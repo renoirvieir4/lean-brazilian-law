@@ -1,0 +1,117 @@
+{
+  "art": "1.358-S",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condomínio edilício",
+          "what": "No inadimplemento do custeio pelo multiproprietário, é cabível a adjudicação ao condomínio edilício da fração de tempo correspondente, na forma da lei processual civil.",
+          "cond": [
+            "inadimplemento do custeio das despesas ordinárias ou extraordinárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é cabível, na forma da lei processual civil, a adjudicação ao condomínio edilício da fração de tempo correspondente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: em empreendimento com sistema de locação das frações de tempo por administração única, a convenção do condomínio edilício pode prever, para a inadimplência, as medidas dos incisos I a III; cada inciso carrega a regra completa."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "multiproprietário inadimplente",
+          "what": "Em empreendimento com sistema de locação das frações de tempo por administração única, com receitas repartidas independentemente da ocupação, a convenção do condomínio edilício pode estabelecer que, em caso de inadimplência, o inadimplente fique proibido de utilizar o imóvel até a integral quitação da dívida.",
+          "cond": [
+            "imóvel integrante de empreendimento com sistema de locação das frações de tempo exclusivamente por administração única, com receitas repartidas independentemente da ocupação",
+            "previsão na convenção do condomínio edilício",
+            "inadimplência do multiproprietário"
+          ],
+          "exc": [],
+          "when": "até a integral quitação da dívida",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o inadimplente fique proibido de utilizar o imóvel até a integral quitação da dívida"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "multiproprietário inadimplente; administradora",
+          "what": "Em empreendimento com sistema de locação das frações de tempo por administração única, com receitas repartidas independentemente da ocupação, a convenção do condomínio edilício pode estabelecer que, em caso de inadimplência, a fração de tempo do inadimplente passe a integrar o pool da administradora.",
+          "cond": [
+            "imóvel integrante de empreendimento com sistema de locação das frações de tempo exclusivamente por administração única, com receitas repartidas independentemente da ocupação",
+            "previsão na convenção do condomínio edilício",
+            "inadimplência do multiproprietário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a fração de tempo do inadimplente passe a integrar o pool da administradora"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administradora do sistema de locação",
+          "what": "Em empreendimento com sistema de locação das frações de tempo por administração única, com receitas repartidas independentemente da ocupação, a convenção do condomínio edilício pode estabelecer que, em caso de inadimplência, a administradora do sistema de locação fique automaticamente munida de poderes para, por conta e ordem do inadimplente, usar os valores líquidos a que ele tiver direito.",
+          "cond": [
+            "imóvel integrante de empreendimento com sistema de locação das frações de tempo exclusivamente por administração única, com receitas repartidas independentemente da ocupação",
+            "previsão na convenção do condomínio edilício",
+            "inadimplência do multiproprietário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a administradora do sistema de locação fique automaticamente munida de poderes"
+        },
+        {
+          "kind": "duty",
+          "who": "administradora do sistema de locação",
+          "what": "Em empreendimento com sistema de locação das frações de tempo por administração única, com receitas repartidas independentemente da ocupação, a convenção do condomínio edilício pode estabelecer que, em caso de inadimplência, a administradora fique obrigada a utilizar a integralidade dos valores líquidos a que o inadimplente tiver direito para amortizar suas dívidas condominiais, do condomínio edilício ou do condomínio em multipropriedade, até a integral quitação, repassando imediatamente eventual saldo ao multiproprietário.",
+          "cond": [
+            "imóvel integrante de empreendimento com sistema de locação das frações de tempo exclusivamente por administração única, com receitas repartidas independentemente da ocupação",
+            "previsão na convenção do condomínio edilício",
+            "inadimplência do multiproprietário"
+          ],
+          "exc": [],
+          "when": "até a integral quitação; saldo repassado imediatamente",
+          "amt": "integralidade dos valores líquidos",
+          "scope": "",
+          "refs": [],
+          "quote": "obrigada a, por conta e ordem do inadimplente, utilizar a integralidade dos valores líquidos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

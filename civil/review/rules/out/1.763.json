@@ -1,0 +1,54 @@
+{
+  "art": "1.763",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as hipóteses em que cessa a condição de tutelado"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "menor tutelado",
+          "what": "A condição de tutelado cessa com a maioridade ou a emancipação do menor.",
+          "cond": [
+            "maioridade",
+            "emancipação do menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "com a maioridade ou a emancipação do menor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "menor tutelado",
+          "what": "A condição de tutelado cessa quando o menor cai sob o poder familiar, no caso de reconhecimento ou adoção.",
+          "cond": [
+            "reconhecimento ou adoção do menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao cair o menor sob o poder familiar, no caso de reconhecimento ou adoção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

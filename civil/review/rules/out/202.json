@@ -1,0 +1,175 @@
+{
+  "art": "202",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "A interrupção da prescrição não pode ocorrer mais de uma vez; dá-se nos casos dos incisos I a VI.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A interrupção da prescrição, que somente poderá ocorrer uma vez, dar-se-á:"
+        }
+      ],
+      "faults": [],
+      "note": "lead-in: 'dar-se-á:' antecede os incisos I a VI, que enumeram os modos de interrupção."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "interessado que promove a citação",
+          "what": "Interrompe-se a prescrição, uma só vez, por despacho do juiz, mesmo incompetente, que ordenar a citação, se o interessado a promover no prazo e na forma da lei processual.",
+          "cond": [
+            "despacho que ordena a citação, mesmo de juiz incompetente",
+            "interessado promove a citação no prazo e na forma da lei processual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por despacho do juiz, mesmo incompetente, que ordenar a citação, se o interessado a promover no prazo e na forma da lei processual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Interrompe-se a prescrição, uma só vez, por protesto, nas condições do inciso I.",
+          "cond": [
+            "protesto nas condições do inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "202",
+              "path": "I"
+            }
+          ],
+          "quote": "por protesto, nas condições do inciso antecedente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Interrompe-se a prescrição, uma só vez, por protesto cambial.",
+          "cond": [
+            "protesto cambial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por protesto cambial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Interrompe-se a prescrição, uma só vez, pela apresentação do título de crédito em juízo de inventário ou em concurso de credores.",
+          "cond": [
+            "título de crédito apresentado em juízo de inventário ou em concurso de credores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela apresentação do título de crédito em juízo de inventário ou em concurso de credores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Interrompe-se a prescrição, uma só vez, por qualquer ato judicial que constitua o devedor em mora.",
+          "cond": [
+            "ato judicial que constitua o devedor em mora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por qualquer ato judicial que constitua em mora o devedor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Interrompe-se a prescrição, uma só vez, por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor.",
+          "cond": [
+            "ato inequívoco que importe reconhecimento do direito pelo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.",
+          "cond": [],
+          "exc": [],
+          "when": "da data do ato interruptivo ou do último ato do processo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "art": "1.638",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o pai ou a mãe perde por ato judicial o poder familiar nas condutas dos incisos I a V; o parágrafo único acrescenta outras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar o pai ou a mãe que castigar imoderadamente o filho.",
+          "cond": [
+            "castigo imoderado do filho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "castigar imoderadamente o filho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar o pai ou a mãe que deixar o filho em abandono.",
+          "cond": [
+            "abandono do filho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deixar o filho em abandono;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar o pai ou a mãe que praticar atos contrários à moral e aos bons costumes.",
+          "cond": [
+            "atos contrários à moral e aos bons costumes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "praticar atos contrários à moral e aos bons costumes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar o pai ou a mãe que incidir, reiteradamente, nas faltas previstas no art. 1.637.",
+          "cond": [
+            "reiteração das faltas previstas no art. 1.637"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.637",
+              "path": ""
+            }
+          ],
+          "quote": "incidir, reiteradamente, nas faltas previstas no artigo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar o pai ou a mãe que entregar de forma irregular o filho a terceiros para fins de adoção.",
+          "cond": [
+            "entrega irregular do filho a terceiros para fins de adoção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entregar de forma irregular o filho a terceiros para fins de adoção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: perde também por ato judicial o poder familiar aquele que pratica os atos dos incisos I e II do parágrafo único; cada um é encodado nos respectivos incisos e alíneas."
+    },
+    {
+      "path": "pu/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz as alíneas a e b (crime contra outro titular do mesmo poder familiar); cada alínea tem a regra completa."
+    },
+    {
+      "path": "pu/I/a",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular do poder familiar que pratica o crime",
+          "what": "Perde por ato judicial o poder familiar quem pratica, contra outro titular do mesmo poder familiar, homicídio, feminicídio ou lesão corporal grave ou seguida de morte, em crime doloso envolvendo violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
+          "cond": [
+            "crime contra outro titular do mesmo poder familiar",
+            "crime doloso envolvendo violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "homicídio, feminicídio ou lesão corporal de natureza grave ou seguida de morte, quando se tratar de crime doloso envolvendo violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I/b",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular do poder familiar que pratica o crime",
+          "what": "Perde por ato judicial o poder familiar quem pratica, contra outro titular do mesmo poder familiar, estupro ou outro crime contra a dignidade sexual sujeito à pena de reclusão.",
+          "cond": [
+            "crime contra outro titular do mesmo poder familiar",
+            "estupro ou outro crime contra a dignidade sexual sujeito à pena de reclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estupro ou outro crime contra a dignidade sexual sujeito à pena de reclusão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz as alíneas a e b (crime contra filho, filha ou outro descendente); cada alínea tem a regra completa."
+    },
+    {
+      "path": "pu/II/a",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar quem pratica contra filho, filha ou outro descendente homicídio, feminicídio ou lesão corporal grave ou seguida de morte, em crime doloso envolvendo violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
+          "cond": [
+            "crime contra filho, filha ou outro descendente",
+            "crime doloso envolvendo violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "homicídio, feminicídio ou lesão corporal de natureza grave ou seguida de morte, quando se tratar de crime doloso envolvendo violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II/b",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Perde por ato judicial o poder familiar quem pratica contra filho, filha ou outro descendente estupro, estupro de vulnerável ou outro crime contra a dignidade sexual sujeito à pena de reclusão.",
+          "cond": [
+            "crime contra filho, filha ou outro descendente",
+            "estupro, estupro de vulnerável ou outro crime contra a dignidade sexual sujeito à pena de reclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estupro, estupro de vulnerável ou outro crime contra a dignidade sexual sujeito à pena de reclusão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

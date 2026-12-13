@@ -1,0 +1,94 @@
+{
+  "art": "954",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "ofensor",
+          "what": "A indenização por ofensa à liberdade pessoal consiste no pagamento das perdas e danos sofridos pelo ofendido; se ele não puder provar prejuízo, aplica-se o parágrafo único do art. 953.",
+          "cond": [
+            "ofensa à liberdade pessoal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "953",
+              "path": "pu"
+            }
+          ],
+          "quote": "A indenização por ofensa à liberdade pessoal consistirá no pagamento das perdas e danos que sobrevierem ao ofendido, e se este não puder provar prejuízo, tem aplicação o disposto no parágrafo único do artigo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: consideram-se ofensivos da liberdade pessoal os atos dos incisos I a III"
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Considera-se ofensivo da liberdade pessoal o cárcere privado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o cárcere privado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Considera-se ofensivo da liberdade pessoal a prisão por queixa ou denúncia falsa e de má-fé.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a prisão por queixa ou denúncia falsa e de má-fé;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Considera-se ofensivo da liberdade pessoal a prisão ilegal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a prisão ilegal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

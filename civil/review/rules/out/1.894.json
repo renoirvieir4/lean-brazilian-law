@@ -1,0 +1,59 @@
+{
+  "art": "1.894",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador que sabe escrever",
+          "what": "Se o testador souber escrever, pode fazer o testamento de próprio punho.",
+          "cond": [
+            "testador sabe escrever"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá fazer o testamento de seu punho"
+        },
+        {
+          "kind": "procedure",
+          "who": "testador; auditor ou oficial de patente; testemunhas",
+          "what": "O testamento de próprio punho deve ser datado e assinado por extenso pelo testador e apresentado, aberto ou cerrado, na presença de duas testemunhas, ao auditor ou ao oficial de patente que lhe faça as vezes.",
+          "cond": [
+            "testamento de próprio punho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contanto que o date e assine por extenso, e o apresente aberto ou cerrado, na presença de duas testemunhas ao auditor, ou ao oficial de patente, que lhe faça as vezes neste mister"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "auditor ou oficial de patente",
+          "what": "O auditor, ou o oficial a quem o testamento se apresente, anota em qualquer parte dele o lugar, dia, mês e ano da apresentação, e a nota é assinada por ele e pelas testemunhas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O auditor, ou o oficial a quem o testamento se apresente notará, em qualquer parte dele, lugar, dia, mês e ano, em que lhe for apresentado, nota esta que será assinada por ele e pelas testemunhas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "art": "234",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor e credor",
+          "what": "Na obrigação de dar coisa certa, se a coisa se perder sem culpa do devedor, antes da tradição ou pendente a condição suspensiva, fica resolvida a obrigação para ambas as partes.",
+          "cond": [
+            "perda da coisa sem culpa do devedor",
+            "antes da tradição ou pendente a condição suspensiva"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "233",
+              "path": ""
+            }
+          ],
+          "quote": "Se, no caso do artigo antecedente, a coisa se perder, sem culpa do devedor, antes da tradição, ou pendente a condição suspensiva, fica resolvida a obrigação para ambas as partes; se a perda resultar de culpa do devedor, responderá este pelo equivalente e mais perdas e danos."
+        },
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "Se a perda resultar de culpa do devedor, ele responde pelo equivalente e mais perdas e danos.",
+          "cond": [
+            "perda da coisa por culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "233",
+              "path": ""
+            }
+          ],
+          "quote": "Se, no caso do artigo antecedente, a coisa se perder, sem culpa do devedor, antes da tradição, ou pendente a condição suspensiva, fica resolvida a obrigação para ambas as partes; se a perda resultar de culpa do devedor, responderá este pelo equivalente e mais perdas e danos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

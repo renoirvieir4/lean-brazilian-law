@@ -1,0 +1,47 @@
+{
+  "art": "547",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "doador",
+          "what": "O doador pode estipular que os bens doados voltem ao seu patrimônio, se sobreviver ao donatário.",
+          "cond": [
+            "doador sobrevive ao donatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O doador pode estipular que os bens doados voltem ao seu patrimônio, se sobreviver ao donatário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "-",
+          "what": "A cláusula de reversão em favor de terceiro não prevalece.",
+          "cond": [
+            "cláusula de reversão em favor de terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não prevalece cláusula de reversão em favor de terceiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

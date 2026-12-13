@@ -1,0 +1,64 @@
+{
+  "art": "661",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "mandante; mandatário",
+          "what": "O mandato em termos gerais compreende apenas poderes de administração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O mandato em termos gerais só confere poderes de administração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "mandante; mandatário",
+          "what": "Para alienar, hipotecar, transigir ou praticar atos que exorbitem da administração ordinária, a procuração deve conter poderes especiais e expressos.",
+          "cond": [
+            "atos que exorbitem da administração ordinária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração ordinária, depende a procuração de poderes especiais e expressos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "mandatário",
+          "what": "O poder de transigir não abrange o de firmar compromisso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O poder de transigir não importa o de firmar compromisso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

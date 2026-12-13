@@ -1,0 +1,91 @@
+{
+  "art": "373",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A diferença de causa nas dívidas não impede a compensação.",
+          "cond": [],
+          "exc": [
+            "se provier de esbulho, furto ou roubo",
+            "se uma se originar de comodato, depósito ou alimentos",
+            "se uma for de coisa não suscetível de penhora"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A diferença de causa nas dívidas não impede a compensação, exceto:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "Não se compensa a dívida que provier de esbulho, furto ou roubo.",
+          "cond": [
+            "dívida proveniente de esbulho, furto ou roubo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se provier de esbulho, furto ou roubo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "Não se compensa a dívida que se origine de comodato, depósito ou alimentos.",
+          "cond": [
+            "dívida originada de comodato, depósito ou alimentos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se uma se originar de comodato, depósito ou alimentos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "Não se compensa dívida de coisa não suscetível de penhora.",
+          "cond": [
+            "coisa não suscetível de penhora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se uma for de coisa não suscetível de penhora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

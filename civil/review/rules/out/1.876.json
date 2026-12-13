@@ -1,0 +1,80 @@
+{
+  "art": "1.876",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "O testamento particular pode ser escrito de próprio punho ou mediante processo mecânico.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O testamento particular pode ser escrito de próprio punho ou mediante processo mecânico."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "testador; testemunhas",
+          "what": "Se escrito de próprio punho, o testamento particular deve ser lido e assinado por quem o escreveu, na presença de pelo menos três testemunhas, que o devem subscrever, sob pena de invalidade.",
+          "cond": [
+            "testamento de próprio punho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "são requisitos essenciais à sua validade seja lido e assinado por quem o escreveu, na presença de pelo menos três testemunhas, que o devem subscrever"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testador",
+          "what": "O testamento particular elaborado por processo mecânico não pode conter rasuras ou espaços em branco.",
+          "cond": [
+            "processo mecânico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não pode conter rasuras ou espaços em branco"
+        },
+        {
+          "kind": "procedure",
+          "who": "testador; testemunhas",
+          "what": "O testamento mecânico deve ser assinado pelo testador, depois de lido na presença de pelo menos três testemunhas, que o subscrevem.",
+          "cond": [
+            "processo mecânico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo ser assinado pelo testador, depois de o ter lido na presença de pelo menos três testemunhas, que o subscreverão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

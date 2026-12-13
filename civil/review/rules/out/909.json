@@ -1,0 +1,54 @@
+{
+  "art": "909",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário do título",
+          "what": "O proprietário que perde ou extravia título, ou é injustamente desapossado dele, pode obter novo título em juízo e impedir o pagamento a outrem de capital e rendimentos.",
+          "cond": [
+            "perda, extravio ou desapossamento injusto do título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proprietário, que perder ou extraviar título, ou for injustamente desapossado dele, poderá obter novo título em juízo, bem como impedir sejam pagos a outrem capital e rendimentos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "O pagamento feito antes de o devedor ter ciência da ação do art. 909 o exonera.",
+          "cond": [
+            "pagamento feito antes de o devedor ter ciência da ação"
+          ],
+          "exc": [
+            "prova de que o devedor tinha conhecimento do fato"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "909",
+              "path": ""
+            }
+          ],
+          "quote": "O pagamento, feito antes de ter ciência da ação referida neste artigo, exonera o devedor, salvo se se provar que ele tinha conhecimento do fato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

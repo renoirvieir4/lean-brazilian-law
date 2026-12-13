@@ -1,0 +1,52 @@
+{
+  "art": "824",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "credor; fiador",
+          "what": "Obrigação nula não pode ser garantida por fiança.",
+          "cond": [],
+          "exc": [
+            "nulidade resultante apenas de incapacidade pessoal do devedor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As obrigações nulas não são suscetíveis de fiança, exceto se a nulidade resultar apenas de incapacidade pessoal do devedor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "credor; fiador",
+          "what": "Não se admite fiança de mútuo feito a menor, pois a exceção do caput não a abrange.",
+          "cond": [
+            "mútuo feito a menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "824",
+              "path": ""
+            }
+          ],
+          "quote": "A exceção estabelecida neste artigo não abrange o caso de mútuo feito a menor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "art": "702",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comitente",
+          "what": "Se o comissário morrer, ou não puder concluir o negócio por força maior, o comitente deve pagar remuneração proporcional aos trabalhos realizados.",
+          "cond": [
+            "morte do comissário",
+            "força maior impedindo a conclusão do negócio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de morte do comissário, ou, quando, por motivo de força maior, não puder concluir o negócio, será devida pelo comitente uma remuneração proporcional aos trabalhos realizados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

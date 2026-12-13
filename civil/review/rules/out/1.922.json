@@ -1,0 +1,54 @@
+{
+  "art": "1.922",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "legatário de imóvel",
+          "what": "No legado de imóvel não se compreendem as novas aquisições que o testador lhe ajuntar depois, ainda que contíguas.",
+          "cond": [
+            "testador legou imóvel e depois lhe ajuntou novas aquisições"
+          ],
+          "exc": [
+            "expressa declaração em contrário do testador"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "legado de imóvel",
+          "refs": [],
+          "quote": "Se aquele que legar um imóvel lhe ajuntar depois novas aquisições, estas, ainda que contíguas, não se compreendem no legado, salvo expressa declaração em contrário do testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "legatário de imóvel",
+          "what": "A regra do caput não se aplica às benfeitorias necessárias, úteis ou voluptuárias feitas no prédio legado, que não ficam excluídas do legado.",
+          "cond": [
+            "benfeitorias feitas no prédio legado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "legado de imóvel",
+          "refs": [
+            {
+              "art": "1.922",
+              "path": ""
+            }
+          ],
+          "quote": "Não se aplica o disposto neste artigo às benfeitorias necessárias, úteis ou voluptuárias feitas no prédio legado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

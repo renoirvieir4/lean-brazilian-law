@@ -1,0 +1,43 @@
+{
+  "art": "1.986",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testamenteiros que aceitaram o cargo",
+          "what": "Havendo mais de um testamenteiro que aceitou o cargo, cada qual pode exercê-lo na falta dos outros.",
+          "cond": [
+            "mais de um testamenteiro aceitou o cargo",
+            "falta dos outros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá cada qual exercê-lo, em falta dos outros"
+        },
+        {
+          "kind": "duty",
+          "who": "testamenteiros",
+          "what": "Os testamenteiros ficam solidariamente obrigados a dar conta dos bens que lhes forem confiados.",
+          "cond": [
+            "mais de um testamenteiro aceitou o cargo"
+          ],
+          "exc": [
+            "cada um tem, pelo testamento, funções distintas e a elas se limita"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "todos ficam solidariamente obrigados a dar conta dos bens que lhes forem confiados, salvo se cada um tiver, pelo testamento, funções distintas, e a elas se limitar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

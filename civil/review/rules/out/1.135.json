@@ -1,0 +1,66 @@
+{
+  "art": "1.135",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Executivo",
+          "what": "Para conceder a autorização, o Poder Executivo pode estabelecer condições convenientes à defesa dos interesses nacionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultado ao Poder Executivo, para conceder a autorização, estabelecer condições convenientes à defesa dos interesses nacionais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Executivo",
+          "what": "Aceitas as condições, o Poder Executivo expede decreto de autorização, do qual constará o montante de capital destinado às operações no País.",
+          "cond": [
+            "condições aceitas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aceitas as condições, expedirá o Poder Executivo decreto de autorização, do qual constará o montante de capital destinado às operações no País"
+        },
+        {
+          "kind": "duty",
+          "who": "sociedade autorizada",
+          "what": "Cabe à sociedade promover a publicação dos atos referidos no art. 1.131 e no § 1 o do art. 1.134.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.131",
+              "path": ""
+            },
+            {
+              "art": "1.134",
+              "path": "p1"
+            }
+          ],
+          "quote": "cabendo à sociedade promover a publicação dos atos referidos no art. 1.131 e no § 1 o do art. 1.134"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

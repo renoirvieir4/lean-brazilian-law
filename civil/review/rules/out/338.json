@@ -1,0 +1,40 @@
+{
+  "art": "338",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Enquanto o credor não declarar que aceita o depósito, ou não o impugnar, o devedor pode requerer o levantamento, pagando as respectivas despesas.",
+          "cond": [
+            "credor não declarou aceitação nem impugnou o depósito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Enquanto o credor não declarar que aceita o depósito, ou não o impugnar, poderá o devedor requerer o levantamento, pagando as respectivas despesas, e subsistindo a obrigação para todas as conseqüências de direito."
+        },
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Com o levantamento, subsiste a obrigação para todas as conseqüências de direito.",
+          "cond": [
+            "levantamento requerido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Enquanto o credor não declarar que aceita o depósito, ou não o impugnar, poderá o devedor requerer o levantamento, pagando as respectivas despesas, e subsistindo a obrigação para todas as conseqüências de direito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

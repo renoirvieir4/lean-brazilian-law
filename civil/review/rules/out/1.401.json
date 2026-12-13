@@ -1,0 +1,40 @@
+{
+ "art": "1.401",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "usufrutuário",
+     "what": "O usufrutuário que não quiser ou não puder dar caução suficiente perde o direito de administrar o usufruto.",
+     "cond": [
+      "recusa ou impossibilidade de dar caução suficiente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O usufrutuário que não quiser ou não puder dar caução suficiente perderá o direito de administrar o usufruto;"
+    },
+    {
+     "kind": "duty",
+     "who": "proprietário",
+     "what": "Nesse caso, o proprietário administra os bens e deve, mediante caução, entregar ao usufrutuário o rendimento deles, deduzidas as despesas de administração, inclusive a remuneração do administrador fixada pelo juiz.",
+     "cond": [
+      "usufrutuário perdeu o direito de administrar"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "rendimento dos bens, deduzidas as despesas de administração",
+     "scope": "",
+     "refs": [],
+     "quote": "os bens serão administrados pelo proprietário, que ficará obrigado, mediante caução, a entregar ao usufrutuário o rendimento deles, deduzidas as despesas de administração, entre as quais se incluirá a quantia fixada pelo juiz como remuneração do administrador."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

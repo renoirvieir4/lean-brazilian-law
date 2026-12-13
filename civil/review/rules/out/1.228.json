@@ -1,0 +1,170 @@
+{
+  "art": "1.228",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário",
+          "what": "O proprietário tem a faculdade de usar, gozar e dispor da coisa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proprietário tem a faculdade de usar, gozar e dispor da coisa"
+        },
+        {
+          "kind": "right",
+          "who": "proprietário",
+          "what": "O proprietário tem o direito de reaver a coisa do poder de quem a possua ou detenha injustamente.",
+          "cond": [
+            "posse ou detenção injusta por terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e o direito de reavê-la do poder de quem quer que injustamente a possua ou detenha"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proprietário",
+          "what": "O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais, preservando-se, conforme lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, e evitando-se a poluição do ar e das águas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "proprietário",
+          "what": "São defesos os atos que não trazem ao proprietário qualquer comodidade ou utilidade e são animados pela intenção de prejudicar outrem.",
+          "cond": [
+            "ato sem comodidade ou utilidade ao proprietário",
+            "intenção de prejudicar outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São defesos os atos que não trazem ao proprietário qualquer comodidade, ou utilidade, e sejam animados pela intenção de prejudicar outrem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário",
+          "what": "O proprietário pode ser privado da coisa, nos casos de desapropriação por necessidade ou utilidade pública ou interesse social, e de requisição em caso de perigo público iminente.",
+          "cond": [
+            "desapropriação por necessidade ou utilidade pública ou interesse social",
+            "requisição em caso de perigo público iminente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proprietário pode ser privado da coisa, nos casos de desapropriação, por necessidade ou utilidade pública ou interesse social, bem como no de requisição, em caso de perigo público iminente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário do imóvel reivindicado; possuidores de extensa área",
+          "what": "O proprietário também pode ser privado do imóvel reivindicado, se for extensa área possuída de boa-fé, sem interrupção, por mais de cinco anos, por considerável número de pessoas que nela realizaram obras ou serviços considerados pelo juiz de interesse social e econômico relevante.",
+          "cond": [
+            "extensa área",
+            "posse ininterrupta e de boa-fé",
+            "considerável número de pessoas",
+            "obras ou serviços de interesse social e econômico relevante considerados pelo juiz"
+          ],
+          "exc": [],
+          "when": "mais de cinco anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proprietário também pode ser privado da coisa se o imóvel reivindicado consistir em extensa área"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "No caso do § 4 o, o juiz fixa a justa indenização devida ao proprietário.",
+          "cond": [
+            "caso do § 4 o"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.228",
+              "path": "p4"
+            }
+          ],
+          "quote": "o juiz fixará a justa indenização devida ao proprietário"
+        },
+        {
+          "kind": "effect",
+          "who": "possuidores",
+          "what": "Pago o preço, a sentença vale como título para o registro do imóvel em nome dos possuidores.",
+          "cond": [
+            "preço pago"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.228",
+              "path": "p4"
+            }
+          ],
+          "quote": "pago o preço, valerá a sentença como título para o registro do imóvel em nome dos possuidores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

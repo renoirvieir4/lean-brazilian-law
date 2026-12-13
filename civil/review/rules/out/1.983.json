@@ -1,0 +1,52 @@
+{
+  "art": "1.983",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "testamenteiro",
+          "what": "Não concedendo o testador prazo maior, o testamenteiro cumpre o testamento e presta contas no prazo de cento e oitenta dias.",
+          "cond": [
+            "testador não concedeu prazo maior"
+          ],
+          "exc": [],
+          "when": "cento e oitenta dias, contados da aceitação da testamentaria",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não concedendo o testador prazo maior, cumprirá o testamenteiro o testamento e prestará contas em cento e oitenta dias, contados da aceitação da testamentaria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testamenteiro",
+          "what": "O prazo de cento e oitenta dias pode ser prorrogado se houver motivo suficiente.",
+          "cond": [
+            "motivo suficiente"
+          ],
+          "exc": [],
+          "when": "prorrogação do prazo de cento e oitenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.983",
+              "path": ""
+            }
+          ],
+          "quote": "Pode esse prazo ser prorrogado se houver motivo suficiente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

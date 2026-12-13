@@ -1,0 +1,40 @@
+{
+  "art": "380",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "Não se admite a compensação em prejuízo de direito de terceiro.",
+          "cond": [
+            "compensação prejudicaria direito de terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se admite a compensação em prejuízo de direito de terceiro. O devedor que se torne credor do seu credor, depois de penhorado o crédito deste, não pode opor ao exeqüente a compensação, de que contra o próprio credor disporia."
+        },
+        {
+          "kind": "prohibition",
+          "who": "devedor que se torna credor do seu credor",
+          "what": "Depois de penhorado o crédito do credor, o devedor que se torne credor dele não pode opor ao exequente a compensação de que disporia contra o próprio credor.",
+          "cond": [
+            "devedor tornou-se credor do seu credor depois de penhorado o crédito deste"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se admite a compensação em prejuízo de direito de terceiro. O devedor que se torne credor do seu credor, depois de penhorado o crédito deste, não pode opor ao exeqüente a compensação, de que contra o próprio credor disporia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

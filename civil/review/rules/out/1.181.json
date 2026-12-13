@@ -1,0 +1,59 @@
+{
+  "art": "1.181",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário; sociedade empresária",
+          "what": "Salvo disposição especial de lei, os livros obrigatórios e, se for o caso, as fichas devem ser autenticados no Registro Público de Empresas Mercantis antes de postos em uso.",
+          "cond": [],
+          "exc": [
+            "disposição especial de lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo disposição especial de lei, os livros obrigatórios e, se for o caso, as fichas, antes de postos em uso, devem ser autenticados no Registro Público de Empresas Mercantis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Registro Público de Empresas Mercantis",
+          "what": "A autenticação não se faz sem que esteja inscrito o empresário ou a sociedade empresária.",
+          "cond": [
+            "empresário ou sociedade empresária não inscrito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A autenticação não se fará sem que esteja inscrito o empresário, ou a sociedade empresária"
+        },
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade empresária",
+          "what": "O empresário ou a sociedade empresária pode fazer autenticar livros não obrigatórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que poderá fazer autenticar livros não obrigatórios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

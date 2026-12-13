@@ -1,0 +1,40 @@
+{
+  "art": "835",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "fiador",
+          "what": "O fiador pode exonerar-se da fiança assinada sem limitação de tempo, sempre que lhe convier.",
+          "cond": [
+            "fiança assinada sem limitação de tempo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O fiador poderá exonerar-se da fiança que tiver assinado sem limitação de tempo, sempre que lhe convier"
+        },
+        {
+          "kind": "duty",
+          "who": "fiador",
+          "what": "Exonerado o fiador, permanece obrigado por todos os efeitos da fiança durante sessenta dias após a notificação do credor.",
+          "cond": [
+            "exoneração do fiador"
+          ],
+          "exc": [],
+          "when": "sessenta dias após a notificação do credor",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficando obrigado por todos os efeitos da fiança, durante sessenta dias após a notificação do credor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

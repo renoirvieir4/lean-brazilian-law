@@ -1,0 +1,53 @@
+{
+  "art": "1.240-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ex-cônjuge ou ex-companheiro que permanece no imóvel",
+          "what": "Quem exerce, por dois anos ininterruptamente e sem oposição, posse direta, com exclusividade, sobre imóvel urbano de até 250 m² cuja propriedade divida com ex-cônjuge ou ex-companheiro que abandonou o lar, utilizando-o para sua moradia ou de sua família, adquire-lhe o domínio integral, desde que não seja proprietário de outro imóvel urbano ou rural.",
+          "cond": [
+            "posse direta e exclusiva",
+            "propriedade dividida com ex-cônjuge ou ex-companheiro que abandonou o lar",
+            "moradia própria ou de família",
+            "não ser proprietário de outro imóvel urbano ou rural"
+          ],
+          "exc": [],
+          "when": "dois anos ininterruptos",
+          "amt": "imóvel urbano de até 250 m² (duzentos e cinquenta metros quadrados)",
+          "scope": "",
+          "refs": [],
+          "quote": "adquirir-lhe-á o domínio integral, desde que não seja proprietário de outro imóvel urbano ou rural"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "possuidor; juízo",
+          "what": "O direito previsto no caput não é reconhecido ao mesmo possuidor mais de uma vez.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.240-A",
+              "path": ""
+            }
+          ],
+          "quote": "O direito previsto no caput não será reconhecido ao mesmo possuidor mais de uma vez."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

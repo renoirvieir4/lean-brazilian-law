@@ -1,0 +1,47 @@
+{
+  "art": "541",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "doador",
+          "what": "A doação deve ser feita por escritura pública ou por instrumento particular.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A doação far-se-á por escritura pública ou instrumento particular."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "doador e donatário",
+          "what": "A doação verbal é válida se versar sobre bens móveis e de pequeno valor e se lhe seguir incontinenti a tradição.",
+          "cond": [
+            "doação verbal",
+            "bens móveis de pequeno valor",
+            "tradição imediatamente seguinte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A doação verbal será válida, se, versando sobre bens móveis e de pequeno valor, se lhe seguir incontinenti a tradição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

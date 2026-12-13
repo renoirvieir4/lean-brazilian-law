@@ -1,0 +1,50 @@
+{
+ "art": "1.462",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "devedor; credor",
+     "what": "O penhor de veículo constitui-se mediante instrumento público ou particular, registrado no Cartório de Títulos e Documentos do domicílio do devedor e anotado no certificado de propriedade.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.461",
+       "path": ""
+      }
+     ],
+     "quote": "Constitui-se o penhor, a que se refere o artigo antecedente, mediante instrumento público ou particular, registrado no Cartório de Títulos e Documentos do domicílio do devedor, e anotado no certificado de propriedade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor",
+     "what": "Prometendo pagar em dinheiro a dívida garantida com o penhor de veículo, o devedor pode emitir cédula de crédito, na forma da lei especial.",
+     "cond": [
+      "promessa de pagar em dinheiro a dívida garantida com penhor de veículo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Prometendo pagar em dinheiro a dívida garantida com o penhor, poderá o devedor emitir cédula de crédito, na forma e para os fins que a lei especial determinar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

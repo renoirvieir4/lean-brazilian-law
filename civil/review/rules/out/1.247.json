@@ -1,0 +1,47 @@
+{
+  "art": "1.247",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "interessado",
+          "what": "Se o teor do registro não exprimir a verdade, o interessado pode reclamar sua retificação ou anulação.",
+          "cond": [
+            "teor do registro não exprime a verdade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o teor do registro não exprimir a verdade, poderá o interessado reclamar que se retifique ou anule."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário",
+          "what": "Cancelado o registro, o proprietário pode reivindicar o imóvel, independentemente da boa-fé ou do título do terceiro adquirente.",
+          "cond": [
+            "registro cancelado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cancelado o registro, poderá o proprietário reivindicar o imóvel, independentemente da boa-fé ou do título do terceiro adquirente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

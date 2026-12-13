@@ -1,0 +1,235 @@
+{
+  "art": "1.358-M",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa indicada no instrumento ou na convenção; ou pessoa escolhida em assembleia",
+          "what": "A administração do imóvel e de suas instalações, equipamentos e mobiliário cabe à pessoa indicada no instrumento de instituição ou na convenção, ou, na falta de indicação, à pessoa escolhida em assembleia geral.",
+          "cond": [
+            "na falta de indicação no instrumento ou na convenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será de responsabilidade da pessoa indicada no instrumento de instituição ou na convenção de condomínio em multipropriedade, ou, na falta de indicação, de pessoa escolhida em assembleia geral dos condôminos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera as atribuições do administrador, além das previstas no instrumento e na convenção (incisos I a VII)."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Deve coordenar a utilização do imóvel pelos multiproprietários durante o período de suas respectivas frações de tempo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "coordenação da utilização do imóvel pelos multiproprietários durante o período correspondente a suas respectivas frações de tempo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "administrador",
+          "what": "Nos sistemas flutuante ou misto, determina os períodos concretos de uso e gozo exclusivos de cada multiproprietário em cada ano.",
+          "cond": [
+            "sistema flutuante ou misto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "determinação, no caso dos sistemas flutuante ou misto, dos períodos concretos de uso e gozo exclusivos de cada multiproprietário em cada ano"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Deve providenciar a manutenção, a conservação e a limpeza do imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manutenção, conservação e limpeza do imóvel"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: troca ou substituição de instalações, equipamentos ou mobiliário, inclusive nas hipóteses das alíneas a a c."
+    },
+    {
+      "path": "p1/IV/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "administrador",
+          "what": "Determina a necessidade da troca ou substituição de instalações, equipamentos ou mobiliário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "determinar a necessidade da troca ou substituição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV/b",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Providencia os orçamentos necessários para a troca ou substituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "providenciar os orçamentos necessários para a troca ou substituição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV/c",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Submete os orçamentos à aprovação da maioria simples dos condôminos em assembleia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria simples dos condôminos",
+          "scope": "",
+          "refs": [],
+          "quote": "submeter os orçamentos à aprovação pela maioria simples dos condôminos em assembleia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Elabora o orçamento anual, com previsão das receitas e despesas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "elaboração do orçamento anual, com previsão das receitas e despesas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Cobra as quotas de custeio de responsabilidade dos multiproprietários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cobrança das quotas de custeio de responsabilidade dos multiproprietários"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Paga, por conta do condomínio, com os fundos comuns arrecadados, todas as despesas comuns.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pagamento, por conta do condomínio edilício ou voluntário, com os fundos comuns arrecadados, de todas as despesas comuns"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "convenção de multipropriedade",
+          "what": "A convenção de multipropriedade pode regrar de forma diversa a atribuição do inciso IV do § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-M",
+              "path": "p1/IV"
+            }
+          ],
+          "quote": "A convenção de condomínio em multipropriedade poderá regrar de forma diversa a atribuição prevista no inciso IV do § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

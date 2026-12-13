@@ -1,0 +1,104 @@
+{
+  "art": "1.893",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "militares e pessoas a serviço das Forças Armadas",
+          "what": "Os militares e demais pessoas a serviço das Forças Armadas em campanha, dentro do País ou fora dele, ou em praça sitiada, ou em lugar de comunicações interrompidas, podem fazer testamento, não havendo tabelião ou seu substituto legal, ante duas testemunhas, ou três se o testador não puder ou não souber assinar.",
+          "cond": [
+            "serviço em campanha, dentro ou fora do País, em praça sitiada ou com comunicações interrompidas",
+            "não havendo tabelião ou seu substituto legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá fazer-se, não havendo tabelião ou seu substituto legal, ante duas, ou três testemunhas"
+        },
+        {
+          "kind": "procedure",
+          "who": "testador que não pode ou não sabe assinar; testemunhas",
+          "what": "Se o testador não puder ou não souber assinar, o testamento é feito ante três testemunhas, e uma delas assina por ele.",
+          "cond": [
+            "testador não pode ou não sabe assinar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o testador não puder, ou não souber assinar, caso em que assinará por ele uma delas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "comandante do corpo ou seção destacada",
+          "what": "Se o testador pertencer a corpo ou seção de corpo destacado, o testamento é escrito pelo respectivo comandante, ainda que de graduação ou posto inferior.",
+          "cond": [
+            "testador pertence a corpo ou seção de corpo destacado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o testador pertencer a corpo ou seção de corpo destacado, o testamento será escrito pelo respectivo comandante, ainda que de graduação ou posto inferior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "oficial de saúde ou diretor do hospital",
+          "what": "Se o testador estiver em tratamento em hospital, o testamento é escrito pelo respectivo oficial de saúde ou pelo diretor do estabelecimento.",
+          "cond": [
+            "testador em tratamento em hospital"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o testador estiver em tratamento em hospital, o testamento será escrito pelo respectivo oficial de saúde, ou pelo diretor do estabelecimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "oficial que substitui o mais graduado",
+          "what": "Se o testador for o oficial mais graduado, o testamento é escrito por aquele que o substituir.",
+          "cond": [
+            "testador é o oficial mais graduado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o testador for o oficial mais graduado, o testamento será escrito por aquele que o substituir."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

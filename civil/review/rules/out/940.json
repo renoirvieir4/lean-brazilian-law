@@ -1,0 +1,44 @@
+{
+  "art": "940",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "credor que demanda",
+          "what": "Quem demanda dívida já paga, no todo ou em parte, sem ressalvar as quantias recebidas, deve pagar ao devedor o dobro do que houver cobrado.",
+          "cond": [
+            "demanda por dívida já paga, no todo ou em parte, sem ressalvar as quantias recebidas"
+          ],
+          "exc": [
+            "se houver prescrição"
+          ],
+          "when": "",
+          "amt": "o dobro do que houver cobrado",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará obrigado a pagar ao devedor, no primeiro caso, o dobro do que houver cobrado"
+        },
+        {
+          "kind": "duty",
+          "who": "credor que demanda",
+          "what": "Quem pede mais do que for devido deve pagar ao devedor o equivalente do que dele exigir.",
+          "cond": [
+            "pedido de quantia maior do que a devida"
+          ],
+          "exc": [
+            "se houver prescrição"
+          ],
+          "when": "",
+          "amt": "o equivalente do que dele exigir",
+          "scope": "",
+          "refs": [],
+          "quote": "no segundo, o equivalente do que dele exigir"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

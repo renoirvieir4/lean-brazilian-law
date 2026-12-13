@@ -1,0 +1,46 @@
+{
+  "art": "1.958",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fideicomissário; fiduciário",
+          "what": "O fideicomisso caduca se o fideicomissário morrer antes do fiduciário, ou antes de realizada a condição resolutória do direito deste.",
+          "cond": [
+            "fideicomissário morre antes do fiduciário",
+            "morte antes de realizada a condição resolutória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Caduca o fideicomisso se o fideicomissário morrer antes do fiduciário, ou antes de realizar-se a condição resolutória do direito deste último"
+        },
+        {
+          "kind": "effect",
+          "who": "fiduciário",
+          "what": "Nesse caso, a propriedade consolida-se no fiduciário, nos termos do art. 1.955.",
+          "cond": [
+            "caducidade do fideicomisso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.955",
+              "path": ""
+            }
+          ],
+          "quote": "a propriedade consolida-se no fiduciário, nos termos do art. 1.955"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

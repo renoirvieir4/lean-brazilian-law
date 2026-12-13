@@ -1,0 +1,41 @@
+{
+  "art": "1.360",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor que adquiriu por título anterior à resolução",
+          "what": "Se a propriedade se resolver por outra causa superveniente, o possuidor que a adquiriu por título anterior é considerado proprietário perfeito.",
+          "cond": [
+            "resolução por outra causa superveniente",
+            "aquisição por título anterior à resolução"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será considerado proprietário perfeito"
+        },
+        {
+          "kind": "right",
+          "who": "pessoa em cujo benefício houve a resolução",
+          "what": "Tem ação contra quem teve a propriedade resolvida para haver a coisa ou o seu valor.",
+          "cond": [
+            "resolução por outra causa superveniente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ação contra aquele cuja propriedade se resolveu para haver a própria coisa ou o seu valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

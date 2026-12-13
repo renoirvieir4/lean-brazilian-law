@@ -1,0 +1,112 @@
+{
+  "art": "1.797",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: ordem sucessiva de quem administra a herança até o compromisso do inventariante"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge ou companheiro sobrevivente",
+          "what": "Até o compromisso do inventariante, a administração da herança cabe, em primeiro lugar, ao cônjuge ou companheiro que convivia com o falecido ao tempo da abertura da sucessão.",
+          "cond": [
+            "até o compromisso do inventariante",
+            "convivência com o falecido ao tempo da abertura da sucessão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao cônjuge ou companheiro, se com o outro convivia ao tempo da abertura da sucessão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiro na posse e administração dos bens",
+          "what": "Até o compromisso do inventariante, a administração da herança cabe, na falta da pessoa do inciso I, ao herdeiro que estiver na posse e administração dos bens, e, havendo mais de um nessas condições, ao mais velho.",
+          "cond": [
+            "até o compromisso do inventariante",
+            "herdeiro na posse e administração dos bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao herdeiro que estiver na posse e administração dos bens, e, se houver mais de um nessas condições, ao mais velho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "testamenteiro",
+          "what": "Até o compromisso do inventariante, a administração da herança cabe ao testamenteiro, na falta das pessoas dos incisos anteriores.",
+          "cond": [
+            "até o compromisso do inventariante",
+            "falta das pessoas dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao testamenteiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa de confiança do juiz",
+          "what": "Até o compromisso do inventariante, a administração da herança cabe a pessoa de confiança do juiz, na falta ou escusa das indicadas nos incisos antecedentes, ou quando estas tiverem de ser afastadas por motivo grave levado ao conhecimento do juiz.",
+          "cond": [
+            "falta ou escusa das indicadas nos incisos I a III",
+            "afastamento por motivo grave levado ao conhecimento do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.797",
+              "path": "I"
+            },
+            {
+              "art": "1.797",
+              "path": "II"
+            },
+            {
+              "art": "1.797",
+              "path": "III"
+            }
+          ],
+          "quote": "a pessoa de confiança do juiz, na falta ou escusa das indicadas nos incisos antecedentes, ou quando tiverem de ser afastadas por motivo grave levado ao conhecimento do juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

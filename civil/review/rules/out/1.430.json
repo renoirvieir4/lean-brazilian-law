@@ -1,0 +1,26 @@
+{
+ "art": "1.430",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "devedor",
+     "what": "Se o produto da execução não bastar para pagar a dívida e as despesas judiciais, o devedor continua obrigado pessoalmente pelo restante.",
+     "cond": [
+      "produto da execução insuficiente para a dívida e as despesas judiciais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando, excutido o penhor, ou executada a hipoteca, o produto não bastar para pagamento da dívida e despesas judiciais, continuará o devedor obrigado pessoalmente pelo restante."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

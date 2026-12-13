@@ -1,0 +1,45 @@
+{
+  "art": "849",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "transigentes",
+          "what": "A transação só se anula por dolo, coação ou erro essencial quanto à pessoa ou à coisa controversa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transação só se anula por dolo, coação, ou erro essencial quanto à pessoa ou coisa controversa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "transigentes",
+          "what": "A transação não se anula por erro de direito sobre as questões que foram objeto de controvérsia entre as partes.",
+          "cond": [
+            "erro de direito sobre questões objeto de controvérsia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transação não se anula por erro de direito a respeito das questões que foram objeto de controvérsia entre as partes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

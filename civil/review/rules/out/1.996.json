@@ -1,0 +1,41 @@
+{
+  "art": "1.996",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "interessados que arguem a sonegação; inventariante arguido",
+          "what": "O inventariante só pode ser arguido de sonegação depois de encerrada a descrição dos bens, com a declaração, por ele feita, de não existirem outros por inventariar e partir.",
+          "cond": [
+            "descrição dos bens encerrada",
+            "declaração do inventariante de não existirem outros bens por inventariar e partir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Só se pode argüir de sonegação o inventariante depois de encerrada a descrição dos bens, com a declaração, por ele feita, de não existirem outros por inventariar e partir"
+        },
+        {
+          "kind": "permission",
+          "who": "interessados que arguem a sonegação; herdeiro arguido",
+          "what": "O herdeiro só pode ser arguido de sonegação depois de declarar no inventário que não possui os bens.",
+          "cond": [
+            "declaração do herdeiro, no inventário, de que não possui os bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assim como argüir o herdeiro, depois de declarar-se no inventário que não os possui"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

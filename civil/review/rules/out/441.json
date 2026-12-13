@@ -1,0 +1,53 @@
+{
+  "art": "441",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "adquirente",
+          "what": "O adquirente pode enjeitar a coisa recebida em contrato comutativo por vícios ou defeitos ocultos que a tornem imprópria ao uso a que se destina ou lhe diminuam o valor.",
+          "cond": [
+            "contrato comutativo",
+            "vícios ou defeitos ocultos que tornem a coisa imprópria ao uso ou lhe diminuam o valor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou defeitos ocultos, que a tornem imprópria ao uso a que é destinada, ou lhe diminuam o valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "doações onerosas",
+          "what": "A disposição do art. 441, caput, aplica-se às doações onerosas.",
+          "cond": [
+            "doação onerosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "441",
+              "path": ""
+            }
+          ],
+          "quote": "É aplicável a disposição deste artigo às doações onerosas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

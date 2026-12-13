@@ -1,0 +1,31 @@
+{
+  "art": "1.582-A",
+  "faults": [
+    {
+      "path": "",
+      "kind": "wrongWord",
+      "quote": "O cônjuge ou o convivente, poderão requerer",
+      "other": [],
+      "why": "The comma separates the subject from the verb, and 'poderão' does not agree with the singular subject 'O cônjuge ou o convivente' (should be 'poderá')."
+    },
+    {
+      "path": "",
+      "kind": "gap",
+      "quote": "onde foi registrada a união",
+      "other": [
+        {
+          "art": "1.564-A",
+          "path": "p3"
+        }
+      ],
+      "why": "The rule covers any cônjuge or convivente, but its venue is only the cartório 'onde foi registrada a união'. Under 1.564-A § 3 registration of a union is optional, so for an unregistered union there is no cartório, and no assento for the § 4º averbação."
+    },
+    {
+      "path": "p1",
+      "kind": "wrongWord",
+      "quote": "O pedido de divórcio ou de dissolução da união estável serão subscritos",
+      "other": [],
+      "why": "The singular subject 'O pedido' takes 'será subscrito', not 'serão'."
+    }
+  ]
+}

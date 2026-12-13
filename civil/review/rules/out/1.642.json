@@ -1,0 +1,155 @@
+{
+  "art": "1.642",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: qualquer que seja o regime de bens, marido e mulher podem livremente praticar os atos dos incisos I a VI; cada inciso é um ato."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "marido e mulher",
+          "what": "Qualquer que seja o regime de bens, marido e mulher podem praticar os atos de disposição e de administração necessários ao desempenho de sua profissão, observadas as limitações do inciso I do art. 1.647.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.647",
+              "path": "I"
+            }
+          ],
+          "quote": "praticar todos os atos de disposição e de administração necessários ao desempenho de sua profissão, com as limitações estabelecida no inciso I do art. 1.647;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "com as limitações estabelecida no inciso I do art. 1.647",
+          "why": "\"estabelecida\" does not agree with the plural \"limitações\"; it should read \"estabelecidas\". The meaning is clear.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "marido e mulher",
+          "what": "Qualquer que seja o regime de bens, marido e mulher podem administrar os bens próprios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "administrar os bens próprios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "marido e mulher",
+          "what": "Qualquer que seja o regime de bens, marido e mulher têm direito a desobrigar ou reivindicar os imóveis gravados ou alienados sem o seu consentimento ou sem suprimento judicial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.647",
+              "path": "I"
+            }
+          ],
+          "quote": "desobrigar ou reivindicar os imóveis que tenham sido gravados ou alienados sem o seu consentimento ou sem suprimento judicial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "marido e mulher",
+          "what": "Qualquer que seja o regime de bens, cada cônjuge tem direito a demandar a rescisão de fiança e doação, ou a invalidação de aval, feitos pelo outro com infração dos incisos III e IV do art. 1.647.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.647",
+              "path": "III"
+            },
+            {
+              "art": "1.647",
+              "path": "IV"
+            }
+          ],
+          "quote": "demandar a rescisão dos contratos de fiança e doação, ou a invalidação do aval, realizados pelo outro cônjuge com infração do disposto nos incisos III e IV do art. 1.647;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "marido e mulher",
+          "what": "Qualquer que seja o regime de bens, cada cônjuge tem direito a reivindicar bens comuns doados ou transferidos pelo outro ao concubino, se provado que não foram adquiridos pelo esforço comum e se o casal estiver separado de fato por mais de cinco anos.",
+          "cond": [
+            "bens comuns doados ou transferidos ao concubino",
+            "prova de que não foram adquiridos pelo esforço comum"
+          ],
+          "exc": [],
+          "when": "separado de fato por mais de cinco anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reivindicar os bens comuns, móveis ou imóveis, doados ou transferidos pelo outro cônjuge ao concubino, desde que provado que os bens não foram adquiridos pelo esforço comum destes, se o casal estiver separado de fato por mais de cinco anos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "marido e mulher",
+          "what": "Qualquer que seja o regime de bens, marido e mulher podem praticar todos os atos que não lhes sejam expressamente vedados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "praticar todos os atos que não lhes forem vedados expressamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

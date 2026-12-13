@@ -1,0 +1,102 @@
+{
+  "art": "333",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Ao credor assistirá o direito de cobrar a dívida antes de vencido o prazo' antecede os incisos I a III; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Ao credor assiste o direito de cobrar a dívida antes de vencido o prazo no caso de falência do devedor ou de concurso de credores.",
+          "cond": [
+            "falência do devedor ou concurso de credores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no caso de falência do devedor, ou de concurso de credores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Ao credor assiste o direito de cobrar a dívida antes de vencido o prazo se os bens hipotecados ou empenhados forem penhorados em execução por outro credor.",
+          "cond": [
+            "bens hipotecados ou empenhados penhorados em execução por outro credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se os bens, hipotecados ou empenhados, forem penhorados em execução por outro credor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Ao credor assiste o direito de cobrar a dívida antes de vencido o prazo se cessarem, ou se tornarem insuficientes, as garantias do débito, fidejussórias ou reais, e o devedor, intimado, se negar a reforçá-las.",
+          "cond": [
+            "garantias cessaram ou tornaram-se insuficientes",
+            "devedor intimado se nega a reforçá-las"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se cessarem, ou se se tornarem insuficientes, as garantias do débito, fidejussórias, ou reais, e o devedor, intimado, se negar a reforçá-las."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedores solventes solidários",
+          "what": "Nos casos deste artigo, havendo solidariedade passiva no débito, este não se reputa vencido quanto aos outros devedores solventes.",
+          "cond": [
+            "solidariedade passiva no débito",
+            "casos dos incisos do artigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "333",
+              "path": ""
+            }
+          ],
+          "quote": "Nos casos deste artigo, se houver, no débito, solidariedade passiva, não se reputará vencido quanto aos outros devedores solventes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

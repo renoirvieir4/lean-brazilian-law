@@ -1,0 +1,78 @@
+{
+  "art": "2.004",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "O valor de colação dos bens doados é o valor, certo ou estimativo, que lhes atribuir o ato de liberalidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "valor de colação dos bens doados",
+          "refs": [],
+          "quote": "O valor de colação dos bens doados será aquele, certo ou estimativo, que lhes atribuir o ato de liberalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiros",
+          "what": "Se o ato de doação não indicar valor certo nem houver estimação da época, os bens são conferidos na partilha pelo valor que então se calcular ao tempo da liberalidade.",
+          "cond": [
+            "ato de doação sem valor certo e sem estimação da época"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens serão conferidos na partilha pelo que então se calcular valessem ao tempo da liberalidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Só o valor dos bens doados entra em colação, e não o das benfeitorias acrescidas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "colação",
+          "refs": [],
+          "quote": "Só o valor dos bens doados entrará em colação; não assim o das benfeitorias acrescidas"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiro donatário",
+          "what": "As benfeitorias acrescidas pertencem ao herdeiro donatário, que também suporta os rendimentos ou lucros e os danos e perdas dos bens doados.",
+          "cond": [
+            "bens doados colacionados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as quais pertencerão ao herdeiro donatário, correndo também à conta deste os rendimentos ou lucros, assim como os danos e perdas que eles sofrerem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "art": "391-A",
+  "faults": [
+    {
+      "path": "p2",
+      "kind": "wrongWord",
+      "quote": "nas alíneas do parágrafo anterior",
+      "other": [
+        {
+          "art": "391-A",
+          "path": "p1"
+        }
+      ],
+      "why": "The preceding paragraph 1 is divided into incisos (I to III), not alíneas; the term should be 'incisos'."
+    },
+    {
+      "path": "p3",
+      "kind": "contradiction",
+      "quote": "A casa de morada de alto padrão pode vir a ser excutida pelo credor, até a metade de seu valor",
+      "other": [
+        {
+          "art": "391-A",
+          "path": "p1/I"
+        },
+        {
+          "art": "391-A",
+          "path": ""
+        }
+      ],
+      "why": "Paragraph 1 I makes the family's only house impenhorável with no value ceiling, and the caput makes the minimum patrimony intangible except for alimony. Paragraph 3 lets a high-standard house be executed up to half its value, so a single such residence is both impenhorável and partly executable."
+    }
+  ]
+}

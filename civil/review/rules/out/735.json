@@ -1,0 +1,40 @@
+{
+  "art": "735",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "A responsabilidade contratual do transportador por acidente com o passageiro não é afastada pela culpa de terceiro.",
+          "cond": [
+            "acidente com o passageiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A responsabilidade contratual do transportador por acidente com o passageiro não é elidida por culpa de terceiro"
+        },
+        {
+          "kind": "right",
+          "who": "transportador",
+          "what": "O transportador tem ação regressiva contra o terceiro culpado pelo acidente.",
+          "cond": [
+            "acidente com passageiro causado por culpa de terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contra o qual tem ação regressiva"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "art": "695",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "O comissário deve agir de conformidade com as ordens e instruções do comitente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O comissário é obrigado a agir de conformidade com as ordens e instruções do comitente"
+        },
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "Na falta de ordens e instruções, sem possibilidade de pedi-las a tempo, o comissário deve proceder segundo os usos em casos semelhantes.",
+          "cond": [
+            "falta de ordens e instruções",
+            "impossibilidade de pedi-las a tempo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo, na falta destas, não podendo pedi-las a tempo, proceder segundo os usos em casos semelhantes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "comissário; comitente",
+          "what": "Reputam-se justificados os atos do comissário que trouxeram vantagem ao comitente, e os praticados segundo os usos quando a demora não era admissível.",
+          "cond": [
+            "atos que trouxeram vantagem ao comitente",
+            "negócio que não admitia demora e foi feito segundo os usos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ter-se-ão por justificados os atos do comissário, se deles houver resultado vantagem para o comitente, e ainda no caso em que, não admitindo demora a realização do negócio, o comissário agiu de acordo com os usos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

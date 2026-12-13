@@ -1,0 +1,38 @@
+{
+  "art": "214",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "confitente",
+          "what": "A confissão é irrevogável.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação."
+        },
+        {
+          "kind": "invalidity",
+          "who": "confitente",
+          "what": "A confissão pode ser anulada se decorreu de erro de fato ou de coação.",
+          "cond": [
+            "erro de fato ou coação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

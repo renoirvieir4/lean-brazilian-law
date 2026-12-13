@@ -1,0 +1,50 @@
+{
+  "art": "191",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "interessado na prescrição",
+          "what": "A renúncia da prescrição pode ser expressa ou tácita.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição."
+        },
+        {
+          "kind": "invalidity",
+          "who": "interessado na renúncia; terceiros",
+          "what": "A renúncia da prescrição não vale se feita antes de consumada a prescrição ou com prejuízo de terceiro.",
+          "cond": [
+            "renúncia feita antes de consumada a prescrição, ou com prejuízo de terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição."
+        },
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A renúncia tácita é a que se presume de fatos do interessado incompatíveis com a prescrição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "art": "307",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "quem paga",
+          "what": "O pagamento que importe transmissão da propriedade só tem eficácia quando feito por quem possa alienar o objeto.",
+          "cond": [
+            "pagamento que transmite a propriedade",
+            "feito por quem não pode alienar o objeto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Só terá eficácia o pagamento que importar transmissão da propriedade, quando feito por quem possa alienar o objeto em que ele consistiu."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "credor de boa-fé",
+          "what": "Não se pode reclamar do credor que, de boa-fé, recebeu e consumiu coisa fungível dada em pagamento, ainda que o solvente não pudesse aliená-la.",
+          "cond": [
+            "coisa fungível dada em pagamento",
+            "credor recebeu de boa-fé e consumiu"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se se der em pagamento coisa fungível, não se poderá mais reclamar do credor que, de boa-fé, a recebeu e consumiu, ainda que o solvente não tivesse o direito de aliená-la."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

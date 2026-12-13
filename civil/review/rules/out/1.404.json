@@ -1,0 +1,90 @@
+{
+ "art": "1.404",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "dono",
+     "what": "Incumbe ao dono fazer as reparações extraordinárias e as que não forem de custo módico.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Incumbem ao dono as reparações extraordinárias e as que não forem de custo módico;"
+    },
+    {
+     "kind": "duty",
+     "who": "usufrutuário",
+     "what": "O usufrutuário deve pagar ao dono os juros do capital despendido com as reparações necessárias à conservação ou que aumentem o rendimento da coisa usufruída.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas o usufrutuário lhe pagará os juros do capital despendido com as que forem necessárias à conservação, ou aumentarem o rendimento da coisa usufruída."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Consideram-se não módicas as despesas superiores a dois terços do líquido rendimento em um ano.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "dois terços do líquido rendimento em um ano",
+     "scope": "reparações de custo módico (art. 1.404, caput)",
+     "refs": [],
+     "quote": "Não se consideram módicas as despesas superiores a dois terços do líquido rendimento em um ano."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "usufrutuário",
+     "what": "Se o dono não fizer as reparações indispensáveis à conservação da coisa, a que está obrigado, o usufrutuário pode realizá-las.",
+     "cond": [
+      "dono não fez reparações indispensáveis à conservação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o dono não fizer as reparações a que está obrigado, e que são indispensáveis à conservação da coisa, o usufrutuário pode realizá-las,"
+    },
+    {
+     "kind": "right",
+     "who": "usufrutuário",
+     "what": "O usufrutuário tem direito de cobrar do dono a importância despendida nas reparações que realizou.",
+     "cond": [
+      "usufrutuário realizou as reparações"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cobrando daquele a importância despendida."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

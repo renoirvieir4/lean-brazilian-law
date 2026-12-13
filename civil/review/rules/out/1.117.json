@@ -1,0 +1,81 @@
+{
+  "art": "1.117",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios da sociedade incorporada",
+          "what": "A deliberação dos sócios da sociedade incorporada deve aprovar as bases da operação e o projeto de reforma do ato constitutivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A deliberação dos sócios da sociedade incorporada deverá aprovar as bases da operação e o projeto de reforma do ato constitutivo."
+        }
+      ],
+      "faults": [
+        {
+          "quote": "A deliberação dos sócios da sociedade incorporada deverá aprovar as bases da operação e o projeto de reforma do ato constitutivo.",
+          "other": [
+            {
+              "art": "1.117",
+              "path": "p1"
+            },
+            {
+              "art": "1.117",
+              "path": "p2"
+            }
+          ],
+          "why": "The caput says the partners of the sociedade incorporada approve the bases and the reform of the ato constitutivo, but § 1 then has the incorporada take notice of and approve that act, and the ato constitutivo reformed is the incorporadora's (the incorporada is extinguished, art. 1.118); \"incorporada\" stands for \"incorporadora\".",
+          "kind": "wrongWord",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "sociedade incorporada; administradores",
+          "what": "Tomando conhecimento da incorporação e aprovando-a, a sociedade incorporada autoriza seus administradores a praticar o necessário à incorporação, inclusive a subscrição em bens pelo valor da diferença entre o ativo e o passivo.",
+          "cond": [
+            "sociedade incorporada aprova a incorporação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade que houver de ser incorporada tomará conhecimento desse ato, e, se o aprovar, autorizará os administradores a praticar o necessário à incorporação, inclusive a subscrição em bens pelo valor da diferença que se verificar entre o ativo e o passivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios da sociedade incorporadora",
+          "what": "A deliberação dos sócios da sociedade incorporadora compreende a nomeação dos peritos para avaliar o patrimônio líquido da sociedade a ser incorporada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A deliberação dos sócios da sociedade incorporadora compreenderá a nomeação dos peritos para a avaliação do patrimônio líquido da sociedade, que tenha de ser incorporada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

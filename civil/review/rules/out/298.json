@@ -1,0 +1,41 @@
+{
+  "art": "298",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "credor penhorado",
+          "what": "O crédito, uma vez penhorado, não pode ser transferido pelo credor que tenha conhecimento da penhora.",
+          "cond": [
+            "crédito penhorado",
+            "credor tem conhecimento da penhora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O crédito, uma vez penhorado, não pode mais ser transferido pelo credor que tiver conhecimento da penhora; mas o devedor que o pagar, não tendo notificação dela, fica exonerado, subsistindo somente contra o credor os direitos de terceiro."
+        },
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "O devedor que paga o crédito penhorado, sem ter notificação da penhora, fica exonerado, subsistindo somente contra o credor os direitos de terceiro.",
+          "cond": [
+            "pagamento sem notificação da penhora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O crédito, uma vez penhorado, não pode mais ser transferido pelo credor que tiver conhecimento da penhora; mas o devedor que o pagar, não tendo notificação dela, fica exonerado, subsistindo somente contra o credor os direitos de terceiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

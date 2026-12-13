@@ -1,0 +1,40 @@
+{
+  "art": "679",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "mandante",
+          "what": "Mesmo que o mandatário contrarie as instruções sem exceder os limites do mandato, o mandante fica obrigado para com os terceiros com quem ele contratou.",
+          "cond": [
+            "mandatário contraria as instruções sem exceder os limites do mandato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará o mandante obrigado para com aqueles com quem o seu procurador contratou"
+        },
+        {
+          "kind": "right",
+          "who": "mandante",
+          "what": "O mandante tem ação de perdas e danos contra o mandatário pela inobservância das instruções.",
+          "cond": [
+            "inobservância das instruções pelo mandatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá contra este ação pelas perdas e danos resultantes da inobservância das instruções"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

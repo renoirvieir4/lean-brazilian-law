@@ -1,0 +1,61 @@
+{
+  "art": "223",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A cópia fotográfica de documento, conferida por tabelião de notas, vale como prova de declaração da vontade.",
+          "cond": [
+            "cópia conferida por tabelião de notas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cópia fotográfica de documento, conferida por tabelião de notas, valerá como prova de declaração da vontade, mas, impugnada sua autenticidade, deverá ser exibido o original."
+        },
+        {
+          "kind": "duty",
+          "who": "parte que apresenta a cópia",
+          "what": "Impugnada a autenticidade da cópia, deve ser exibido o original.",
+          "cond": [
+            "autenticidade impugnada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cópia fotográfica de documento, conferida por tabelião de notas, valerá como prova de declaração da vontade, mas, impugnada sua autenticidade, deverá ser exibido o original."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A prova não supre a ausência do título de crédito, ou do original, nos casos em que a lei ou as circunstâncias condicionarem o exercício do direito à sua exibição.",
+          "cond": [
+            "lei ou circunstâncias condicionam o exercício do direito à exibição do título ou do original"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A prova não supre a ausência do título de crédito, ou do original, nos casos em que a lei ou as circunstâncias condicionarem o exercício do direito à sua exibição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

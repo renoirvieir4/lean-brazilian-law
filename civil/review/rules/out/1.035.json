@@ -1,0 +1,38 @@
+{
+  "art": "1.035",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contrato social",
+          "what": "O contrato pode prever outras causas de dissolução da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O contrato pode prever outras causas de dissolução"
+        },
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "As outras causas de dissolução previstas no contrato são verificadas judicialmente quando contestadas.",
+          "cond": [
+            "causa de dissolução contestada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a serem verificadas judicialmente quando contestadas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

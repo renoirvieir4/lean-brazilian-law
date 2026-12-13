@@ -1,0 +1,81 @@
+{
+  "art": "1.848",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testador",
+          "what": "O testador não pode estabelecer cláusula de inalienabilidade, impenhorabilidade ou incomunicabilidade sobre os bens da legítima.",
+          "cond": [],
+          "exc": [
+            "justa causa declarada no testamento"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo se houver justa causa, declarada no testamento, não pode o testador estabelecer cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da legítima"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testador",
+          "what": "O testador não pode estabelecer a conversão dos bens da legítima em outros de espécie diversa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não é permitido ao testador estabelecer a conversão dos bens da legítima em outros de espécie diversa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiros necessários; juiz",
+          "what": "Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados da legítima, convertendo-se o produto em outros bens.",
+          "cond": [
+            "autorização judicial",
+            "justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, convertendo-se o produto em outros bens"
+        },
+        {
+          "kind": "effect",
+          "who": "bens sub-rogados",
+          "what": "Os outros bens que substituem os alienados ficam sub-rogados nos ônus dos primeiros.",
+          "cond": [
+            "alienação de bens gravados com autorização judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que ficarão sub-rogados nos ônus dos primeiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

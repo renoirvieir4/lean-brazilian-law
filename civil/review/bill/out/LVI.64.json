@@ -1,0 +1,29 @@
+{
+  "art": "LVI.64",
+  "faults": [
+    {
+      "path": "",
+      "kind": "contradiction",
+      "quote": "http://www.e-notariado.org.br/consulta",
+      "other": [
+        {
+          "art": "LVI.64",
+          "path": "p3"
+        }
+      ],
+      "why": "The prescribed consultation link uses plain HTTP, while §3 requires that the e-Notariado site be accessible 'somente por meio de conexão segura HTTPS'; the link cannot be followed as written under §3."
+    },
+    {
+      "path": "p1",
+      "kind": "contradiction",
+      "quote": "http://www.e-notariado.org.br/cadastro",
+      "other": [
+        {
+          "art": "LVI.64",
+          "path": "p3"
+        }
+      ],
+      "why": "The prescribed registration link uses plain HTTP, which §3 excludes for the e-Notariado site (accessible only over HTTPS)."
+    }
+  ]
+}

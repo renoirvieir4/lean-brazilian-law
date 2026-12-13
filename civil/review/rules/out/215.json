@@ -1,0 +1,277 @@
+{
+  "art": "215",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "tabelião; partes",
+          "what": "A escritura pública, lavrada em notas de tabelião, é documento dotado de fé pública e faz prova plena.",
+          "cond": [
+            "lavrada em notas de tabelião"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A escritura pública, lavrada em notas de tabelião, é documento dotado de fé pública, fazendo prova plena."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "Salvo quando a lei exigir outros requisitos, a escritura pública deve conter os elementos dos incisos I a VII.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo quando exigidos por lei outros requisitos, a escritura pública deve conter:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "A escritura pública deve conter a data e o local de sua realização.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "data e local de sua realização;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "A escritura pública deve conter o reconhecimento da identidade e capacidade das partes e de quantos hajam comparecido ao ato, por si, como representantes, intervenientes ou testemunhas.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reconhecimento da identidade e capacidade das partes e de quantos hajam comparecido ao ato, por si, como representantes, intervenientes ou testemunhas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "A escritura pública deve conter o nome, nacionalidade, estado civil, profissão, domicílio e residência das partes e demais comparecentes, com o regime de bens do casamento, nome do outro cônjuge e filiação quando necessário.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nome, nacionalidade, estado civil, profissão, domicílio e residência das partes e demais comparecentes, com a indicação, quando necessário, do regime de bens do casamento, nome do outro cônjuge e filiação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "A escritura pública deve conter a manifestação clara da vontade das partes e dos intervenientes.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manifestação clara da vontade das partes e dos intervenientes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "A escritura pública deve conter referência ao cumprimento das exigências legais e fiscais inerentes à legitimidade do ato.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "referência ao cumprimento das exigências legais e fiscais inerentes à legitimidade do ato;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "A escritura pública deve conter a declaração de ter sido lida na presença das partes e demais comparecentes, ou de que todos a leram.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "declaração de ter sido lida na presença das partes e demais comparecentes, ou de que todos a leram;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião; partes e comparecentes",
+          "what": "A escritura pública deve conter a assinatura das partes e dos demais comparecentes, bem como a do tabelião ou seu substituto legal, encerrando o ato.",
+          "cond": [],
+          "exc": [
+            "quando a lei exigir outros requisitos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assinatura das partes e dos demais comparecentes, bem como a do tabelião ou seu substituto legal, encerrando o ato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "comparecente que não pode ou não sabe escrever",
+          "what": "Se o comparecente não puder ou não souber escrever, outra pessoa capaz assina por ele, a seu rogo.",
+          "cond": [
+            "comparecente não pode ou não sabe escrever"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se algum comparecente não puder ou não souber escrever, outra pessoa capaz assinará por ele, a seu rogo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "A escritura será redigida na língua nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A escritura será redigida na língua nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comparecente que não sabe a língua nacional",
+          "what": "Se o comparecente não souber a língua nacional e o tabelião não entender o seu idioma, deve comparecer tradutor público como intérprete ou, não havendo na localidade, outra pessoa capaz que o tabelião considere idônea e com conhecimento bastante.",
+          "cond": [
+            "comparecente não sabe a língua nacional",
+            "tabelião não entende o idioma"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se qualquer dos comparecentes não souber a língua nacional e o tabelião não entender o idioma em que se expressa, deverá comparecer tradutor público para servir de intérprete, ou, não o havendo na localidade, outra pessoa capaz que, a juízo do tabelião, tenha idoneidade e conhecimento bastantes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comparecente não conhecido do tabelião e sem documento de identificação",
+          "what": "Se um comparecente não for conhecido do tabelião nem puder identificar-se por documento, devem participar do ato pelo menos duas testemunhas que o conheçam e atestem sua identidade.",
+          "cond": [
+            "comparecente não conhecido do tabelião e sem documento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "pelo menos duas testemunhas",
+          "scope": "",
+          "refs": [],
+          "quote": "Se algum dos comparecentes não for conhecido do tabelião, nem puder identificar-se por documento, deverão participar do ato pelo menos duas testemunhas que o conheçam e atestem sua identidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "art": "1.713",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "instituidor; administrador",
+          "what": "Os valores mobiliários destinados aos fins do bem de família não podem exceder o valor do prédio instituído, à época da instituição.",
+          "cond": [
+            "valores mobiliários destinados aos fins do bem de família"
+          ],
+          "exc": [],
+          "when": "à época da instituição",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.712",
+              "path": ""
+            }
+          ],
+          "quote": "Os valores mobiliários, destinados aos fins previstos no artigo antecedente, não poderão exceder o valor do prédio instituído em bem de família, à época de sua instituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "instituidor",
+          "what": "Os valores mobiliários devem ser individualizados no instrumento de instituição do bem de família.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Deverão os valores mobiliários ser devidamente individualizados no instrumento de instituição do bem de família."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "instituidor",
+          "what": "Se se tratar de títulos nominativos, a instituição como bem de família deve constar dos respectivos livros de registro.",
+          "cond": [
+            "títulos nominativos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se se tratar de títulos nominativos, a sua instituição como bem de família deverá constar dos respectivos livros de registro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "instituidor",
+          "what": "O instituidor pode determinar que a administração dos valores mobiliários seja confiada a instituição financeira e disciplinar a forma de pagamento da renda aos beneficiários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O instituidor poderá determinar que a administração dos valores mobiliários seja confiada a instituição financeira, bem como disciplinar a forma de pagamento da respectiva renda aos beneficiários"
+        },
+        {
+          "kind": "effect",
+          "who": "administradores; instituição financeira",
+          "what": "Se a administração for confiada a instituição financeira, a responsabilidade dos administradores obedece às regras do contrato de depósito.",
+          "cond": [
+            "administração confiada a instituição financeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "627",
+              "path": ""
+            }
+          ],
+          "quote": "caso em que a responsabilidade dos administradores obedecerá às regras do contrato de depósito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

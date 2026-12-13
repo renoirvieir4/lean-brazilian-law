@@ -1,0 +1,41 @@
+{
+  "art": "508",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "comprador",
+          "what": "Se a mais de uma pessoa couber o direito de retrato sobre o mesmo imóvel e só uma o exercer, o comprador pode intimar as outras para acordarem nele.",
+          "cond": [
+            "direito de retrato sobre o mesmo imóvel cabe a duas ou mais pessoas",
+            "só uma delas exerceu o direito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá o comprador intimar as outras para nele acordarem,"
+        },
+        {
+          "kind": "effect",
+          "who": "quem efetuou o depósito integral",
+          "what": "Prevalece o pacto em favor de quem tiver efetuado o depósito, desde que este seja integral.",
+          "cond": [
+            "depósito integral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prevalecendo o pacto em favor de quem haja efetuado o depósito, contanto que seja integral."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

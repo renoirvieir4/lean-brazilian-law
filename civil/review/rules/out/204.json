@@ -1,0 +1,89 @@
+{
+  "art": "204",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credores; co-devedores e seus herdeiros",
+          "what": "A interrupção da prescrição por um credor não aproveita aos outros credores; a interrupção operada contra o co-devedor ou seu herdeiro não prejudica os demais coobrigados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A interrupção da prescrição por um credor não aproveita aos outros; semelhantemente, a interrupção operada contra o co-devedor, ou seu herdeiro, não prejudica aos demais coobrigados."
+        }
+      ],
+      "faults": [],
+      "note": "Leitura: o caput vale para coobrigados não solidários; para devedores solidários prevalece o § 1º, que faz a interrupção envolver os demais."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credores solidários; devedores solidários e seus herdeiros",
+          "what": "A interrupção por um dos credores solidários aproveita aos outros; a interrupção contra o devedor solidário envolve os demais e seus herdeiros.",
+          "cond": [
+            "credores ou devedores solidários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A interrupção por um dos credores solidários aproveita aos outros; assim como a interrupção efetuada contra o devedor solidário envolve os demais e seus herdeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "outros herdeiros ou devedores",
+          "what": "A interrupção contra um dos herdeiros do devedor solidário não prejudica os outros herdeiros ou devedores.",
+          "cond": [
+            "interrupção contra herdeiro do devedor solidário"
+          ],
+          "exc": [
+            "obrigações e direitos indivisíveis"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A interrupção operada contra um dos herdeiros do devedor solidário não prejudica os outros herdeiros ou devedores, senão quando se trate de obrigações e direitos indivisíveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fiador",
+          "what": "A interrupção produzida contra o principal devedor prejudica o fiador.",
+          "cond": [
+            "interrupção contra o principal devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A interrupção produzida contra o principal devedor prejudica o fiador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

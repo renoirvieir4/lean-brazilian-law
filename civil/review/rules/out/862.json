@@ -1,0 +1,36 @@
+{
+  "art": "862",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "gestor",
+          "what": "Se a gestão foi iniciada contra a vontade manifesta ou presumível do interessado, o gestor responde até pelos casos fortuitos.",
+          "cond": [
+            "gestão iniciada contra a vontade manifesta ou presumível do interessado"
+          ],
+          "exc": [
+            "prova de que os casos fortuitos teriam sobrevindo ainda que o gestor se tivesse abstido da gestão"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "responderá o gestor até pelos casos fortuitos"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "ainda quando se houvesse abatido",
+          "other": [],
+          "why": "\"Abater-se\" (to fall, to lose heart, to be deducted) gives no sense here; the clause lets the gestor escape liability for fortuitous events by proving they would have happened even if he had not intervened, i.e. \"se houvesse abstido\" (cf. art. 667, § 1º, \"ainda que não tivesse havido substabelecimento\"). \"Abatido\" stands for \"abstido\".",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

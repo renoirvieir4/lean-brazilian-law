@@ -1,0 +1,68 @@
+{
+  "art": "1.731",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: fixa a ordem dos parentes consanguíneos chamados à tutela na falta de tutor nomeado pelos pais"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ascendentes do menor",
+          "what": "Na falta de tutor nomeado pelos pais, a tutela cabe aos ascendentes do menor, preferindo o de grau mais próximo ao mais remoto.",
+          "cond": [
+            "falta de tutor nomeado pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos ascendentes, preferindo o de grau mais próximo ao mais remoto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "colaterais do menor até o terceiro grau",
+          "what": "Na falta de tutor nomeado pelos pais e na ordem legal posterior aos ascendentes, a tutela cabe aos colaterais do menor até o terceiro grau, preferindo os mais próximos aos mais remotos e, no mesmo grau, os mais velhos aos mais moços.",
+          "cond": [
+            "falta de tutor nomeado pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos colaterais até o terceiro grau, preferindo os mais próximos aos mais remotos, e, no mesmo grau, os mais velhos aos mais moços"
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Em qualquer dos casos de tutela dos parentes consanguíneos (ascendentes ou colaterais), o juiz escolhe entre eles o mais apto a exercer a tutela em benefício do menor.",
+          "cond": [
+            "falta de tutor nomeado pelos pais",
+            "parentes consanguíneos chamados à tutela na ordem dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em qualquer dos casos, o juiz escolherá entre eles o mais apto a exercer a tutela em benefício do menor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

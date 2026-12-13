@@ -1,0 +1,45 @@
+{
+  "art": "1.138",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade estrangeira autorizada",
+          "what": "A sociedade estrangeira autorizada deve manter, permanentemente, representante no Brasil, com poderes para resolver quaisquer questões e receber citação judicial pela sociedade.",
+          "cond": [
+            "sociedade estrangeira autorizada a funcionar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade estrangeira autorizada a funcionar é obrigada a ter, permanentemente, representante no Brasil, com poderes para resolver quaisquer questões e receber citação judicial pela sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "representante da sociedade estrangeira",
+          "what": "O representante não pode agir perante terceiros antes de arquivado e averbado o instrumento de sua nomeação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O representante somente pode agir perante terceiros depois de arquivado e averbado o instrumento de sua nomeação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

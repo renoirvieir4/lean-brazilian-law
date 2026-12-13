@@ -1,0 +1,26 @@
+{
+  "art": "947",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Quando o devedor não pode cumprir a prestação na espécie ajustada, a prestação se converte no seu valor em moeda corrente.",
+          "cond": [
+            "devedor não pode cumprir a prestação na espécie ajustada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o devedor não puder cumprir a prestação na espécie ajustada, substituir-se-á pelo seu valor, em moeda corrente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

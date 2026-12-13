@@ -1,0 +1,40 @@
+{
+  "art": "892",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "signatário sem poderes",
+          "what": "Quem, sem poderes ou excedendo os que tem, assina título de crédito como mandatário ou representante de outrem fica pessoalmente obrigado.",
+          "cond": [
+            "assinatura sem poderes ou excedendo os poderes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fica pessoalmente obrigado"
+        },
+        {
+          "kind": "right",
+          "who": "signatário sem poderes",
+          "what": "Ao pagar o título, o signatário tem os mesmos direitos que teria o suposto mandante ou representado.",
+          "cond": [
+            "pagamento do título pelo signatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem ele os mesmos direitos que teria o suposto mandante ou representado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

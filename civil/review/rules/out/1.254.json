@@ -1,0 +1,41 @@
+{
+  "art": "1.254",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "quem semeia, planta ou edifica em terreno próprio com materiais alheios",
+          "what": "Quem semeia, planta ou edifica em terreno próprio com sementes, plantas ou materiais alheios adquire a propriedade destes.",
+          "cond": [
+            "terreno próprio",
+            "sementes, plantas ou materiais alheios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que semeia, planta ou edifica em terreno próprio com sementes, plantas ou materiais alheios, adquire a propriedade destes"
+        },
+        {
+          "kind": "duty",
+          "who": "quem semeia, planta ou edifica em terreno próprio com materiais alheios",
+          "what": "Deve pagar o valor dos materiais alheios e, se agiu de má-fé, responder também por perdas e danos.",
+          "cond": [
+            "terreno próprio com materiais alheios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas fica obrigado a pagar-lhes o valor, além de responder por perdas e danos, se agiu de má-fé"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

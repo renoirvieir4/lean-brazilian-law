@@ -1,0 +1,49 @@
+{
+  "art": "1.606",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "filho; herdeiros",
+          "what": "A ação de prova de filiação compete ao filho enquanto viver e, se ele morrer menor ou incapaz, passa aos herdeiros.",
+          "cond": [
+            "morte do filho menor ou incapaz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação de prova de filiação compete ao filho, enquanto viver, passando aos herdeiros, se ele morrer menor ou incapaz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiros do filho",
+          "what": "Se a ação foi iniciada pelo filho, os herdeiros podem continuá-la.",
+          "cond": [
+            "ação iniciada pelo filho"
+          ],
+          "exc": [
+            "processo julgado extinto"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se iniciada a ação pelo filho, os herdeiros poderão continuá-la, salvo se julgado extinto o processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

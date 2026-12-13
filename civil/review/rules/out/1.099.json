@@ -1,0 +1,37 @@
+{
+  "art": "1.099",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Diz-se coligada ou filiada a sociedade de cujo capital outra sociedade participa com dez por cento ou mais do capital da outra, sem controlá-la.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dez por cento ou mais",
+          "scope": "",
+          "refs": [],
+          "quote": "Diz-se coligada ou filiada a sociedade de cujo capital outra sociedade participa com dez por cento ou mais, do capital da outra, sem controlá-la."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "conflictingDefinition",
+          "quote": "Diz-se coligada ou filiada a sociedade de cujo capital outra sociedade participa com dez por cento ou mais, do capital da outra, sem controlá-la.",
+          "other": [
+            {
+              "art": "1.097",
+              "path": ""
+            }
+          ],
+          "why": "Art. 1.097 defines 'coligadas' as the genus (controladas, filiadas or de simples participação); art. 1.099 defines 'coligada' as a synonym of 'filiada' (10% or more, without control). In the same chapter a controlled company, or one held below 10%, is 'coligada' under 1.097 but not under 1.099.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

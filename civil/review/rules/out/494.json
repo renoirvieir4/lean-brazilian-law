@@ -1,0 +1,29 @@
+{
+  "art": "494",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "comprador",
+          "what": "Se a coisa for expedida para lugar diverso por ordem do comprador, os riscos correm por conta dele desde a entrega a quem vá transportá-la.",
+          "cond": [
+            "coisa expedida para lugar diverso por ordem do comprador",
+            "entrega a quem vá transportá-la"
+          ],
+          "exc": [
+            "vendedor se afasta das instruções do comprador"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a coisa for expedida para lugar diverso, por ordem do comprador, por sua conta correrão os riscos, uma vez entregue a quem haja de transportá-la, salvo se das instruções dele se afastar o vendedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

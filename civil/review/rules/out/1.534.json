@@ -1,0 +1,85 @@
+{
+ "art": "1.534",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "celebrante; contraentes",
+     "what": "A solenidade realiza-se na sede do cartório, com toda publicidade e portas abertas, com pelo menos duas testemunhas, parentes ou não dos contraentes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A solenidade realizar-se-á na sede do cartório, com toda publicidade, a portas abertas, presentes pelo menos duas testemunhas, parentes ou não dos contraentes,"
+    },
+    {
+     "kind": "permission",
+     "who": "contraentes; autoridade celebrante",
+     "what": "A solenidade pode realizar-se em outro edifício público ou particular, se as partes o quiserem e a autoridade celebrante consentir.",
+     "cond": [
+      "partes querem e autoridade celebrante consente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ou, querendo as partes e consentindo a autoridade celebrante, noutro edifício público ou particular."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "celebrante",
+     "what": "Quando o casamento for em edifício particular, o edifício fica de portas abertas durante o ato.",
+     "cond": [
+      "casamento em edifício particular"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando o casamento for em edifício particular, ficará este de portas abertas durante o ato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "celebrante",
+     "what": "São quatro as testemunhas quando o casamento se realizar em edifício particular (§ 1º) e quando algum dos contraentes não souber ou não puder escrever.",
+     "cond": [
+      "casamento em edifício particular (§ 1º) ou contraente que não sabe ou não pode escrever"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "quatro testemunhas",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.534",
+       "path": "p1"
+      }
+     ],
+     "quote": "Serão quatro as testemunhas na hipótese do parágrafo anterior e se algum dos contraentes não souber ou não puder escrever."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

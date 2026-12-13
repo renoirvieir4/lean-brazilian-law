@@ -1,0 +1,45 @@
+{
+  "art": "1.977",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "O testador pode conceder ao testamenteiro a posse e a administração da herança, ou de parte dela.",
+          "cond": [
+            "não há cônjuge nem herdeiros necessários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O testador pode conceder ao testamenteiro a posse e a administração da herança, ou de parte dela, não havendo cônjuge ou herdeiros necessários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiro",
+          "what": "Qualquer herdeiro pode requerer partilha imediata ou devolução da herança, habilitando o testamenteiro com os meios para os legados ou dando caução de prestá-los.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer herdeiro pode requerer partilha imediata, ou devolução da herança, habilitando o testamenteiro com os meios necessários para o cumprimento dos legados, ou dando caução de prestá-los."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

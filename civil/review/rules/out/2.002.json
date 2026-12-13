@@ -1,0 +1,62 @@
+{
+  "art": "2.002",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "descendentes que concorrem à sucessão do ascendente comum",
+          "what": "Os descendentes que concorrem à sucessão do ascendente comum devem conferir, para igualar as legítimas, o valor das doações que dele receberam em vida.",
+          "cond": [
+            "concorrência à sucessão do ascendente comum",
+            "doações recebidas do ascendente em vida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "são obrigados, para igualar as legítimas, a conferir o valor das doações que dele em vida receberam"
+        },
+        {
+          "kind": "effect",
+          "who": "descendentes que não conferem",
+          "what": "O descumprimento da colação sujeita o descendente à pena de sonegação.",
+          "cond": [
+            "não conferência das doações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de sonegação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Para o cálculo da legítima, o valor dos bens conferidos é computado na parte indisponível, sem aumentar a disponível.",
+          "cond": [
+            "cálculo da legítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o valor dos bens conferidos será computado na parte indisponível, sem aumentar a disponível"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

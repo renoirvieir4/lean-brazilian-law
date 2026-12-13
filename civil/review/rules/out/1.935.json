@@ -1,0 +1,49 @@
+{
+  "art": "1.935",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "herdeiro ou legatário dono da coisa legada",
+          "what": "Se o legado consistir em coisa pertencente a herdeiro ou legatário (art. 1.913), só a ele incumbe cumpri-lo.",
+          "cond": [
+            "legado de coisa pertencente a herdeiro ou legatário"
+          ],
+          "exc": [
+            "testador dispôs expressamente o contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.913",
+              "path": ""
+            }
+          ],
+          "quote": "só a ele incumbirá cumpri-lo"
+        },
+        {
+          "kind": "right",
+          "who": "herdeiro ou legatário que cumpriu o legado",
+          "what": "Quem cumpre tal legado tem regresso contra os co-herdeiros, pela quota de cada um.",
+          "cond": [
+            "cumprimento de legado de coisa própria"
+          ],
+          "exc": [
+            "testador dispôs expressamente o contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "com regresso contra os co-herdeiros, pela quota de cada um"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

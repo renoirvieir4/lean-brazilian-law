@@ -1,0 +1,62 @@
+{
+  "art": "1.070",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sociedade; outros órgãos",
+          "what": "As atribuições e poderes conferidos pela lei ao conselho fiscal não podem ser outorgados a outro órgão da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As atribuições e poderes conferidos pela lei ao conselho fiscal não podem ser outorgados a outro órgão da sociedade"
+        },
+        {
+          "kind": "effect",
+          "who": "membros do conselho fiscal",
+          "what": "A responsabilidade dos membros do conselho fiscal obedece à regra que define a dos administradores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.016",
+              "path": ""
+            }
+          ],
+          "quote": "a responsabilidade de seus membros obedece à regra que define a dos administradores (art. 1.016)."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "conselho fiscal",
+          "what": "O conselho fiscal pode escolher contabilista legalmente habilitado para assisti-lo no exame dos livros, balanços e contas, mediante remuneração aprovada pela assembleia dos sócios.",
+          "cond": [
+            "remuneração aprovada pela assembleia dos sócios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O conselho fiscal poderá escolher para assisti-lo no exame dos livros, dos balanços e das contas, contabilista legalmente habilitado, mediante remuneração aprovada pela assembléia dos sócios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

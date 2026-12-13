@@ -1,0 +1,47 @@
+{
+  "art": "484",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "vendedor",
+          "what": "Na venda à vista de amostras, protótipos ou modelos, presume-se que o vendedor assegura que a coisa tem as qualidades que a eles correspondem.",
+          "cond": [
+            "venda à vista de amostras, protótipos ou modelos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a venda se realizar à vista de amostras, protótipos ou modelos, entender-se-á que o vendedor assegura ter a coisa as qualidades que a elas correspondem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prevalece a amostra, o protótipo ou o modelo sobre a descrição da coisa no contrato, se houver contradição ou diferença entre eles.",
+          "cond": [
+            "contradição ou diferença entre a amostra, o protótipo ou o modelo e a descrição da coisa no contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Prevalece a amostra, o protótipo ou o modelo, se houver contradição ou diferença com a maneira pela qual se descreveu a coisa no contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "art": "199",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Não corre igualmente a prescrição:' antecede os incisos I a III; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Não corre a prescrição enquanto pender condição suspensiva.",
+          "cond": [
+            "condição suspensiva pendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pendendo condição suspensiva;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Não corre a prescrição enquanto não estiver vencido o prazo.",
+          "cond": [
+            "prazo não vencido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não estando vencido o prazo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Não corre a prescrição enquanto pender ação de evicção.",
+          "cond": [
+            "ação de evicção pendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pendendo ação de evicção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

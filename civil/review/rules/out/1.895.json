@@ -1,0 +1,33 @@
+{
+  "art": "1.895",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "testador que se encontra em lugar onde pode testar na forma ordinária",
+          "what": "Caduca o testamento militar se, depois dele, o testador permanecer noventa dias seguidos em lugar onde possa testar na forma ordinária.",
+          "cond": [
+            "testador permanece noventa dias seguidos em lugar onde pode testar na forma ordinária"
+          ],
+          "exc": [
+            "testamento com as solenidades do parágrafo único do art. 1.894"
+          ],
+          "when": "noventa dias seguidos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.894",
+              "path": "pu"
+            }
+          ],
+          "quote": "Caduca o testamento militar, desde que, depois dele, o testador esteja, noventa dias seguidos, em lugar onde possa testar na forma ordinária, salvo se esse testamento apresentar as solenidades prescritas no parágrafo único do artigo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

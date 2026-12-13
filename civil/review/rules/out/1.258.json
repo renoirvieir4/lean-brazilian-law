@@ -1,0 +1,66 @@
+{
+  "art": "1.258",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "construtor de boa-fé",
+          "what": "O construtor de boa-fé adquire a propriedade da parte do solo invadido, se o valor da construção exceder o dessa parte, quando a construção feita em parte em solo próprio invade solo alheio em proporção não superior à vigésima parte deste.",
+          "cond": [
+            "construção feita em parte em solo próprio",
+            "invasão não superior à vigésima parte do solo",
+            "valor da construção excede o da parte invadida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vigésima parte do solo",
+          "scope": "",
+          "refs": [],
+          "quote": "adquire o construtor de boa-fé a propriedade da parte do solo invadido, se o valor da construção exceder o dessa parte"
+        },
+        {
+          "kind": "duty",
+          "who": "construtor de boa-fé",
+          "what": "O construtor de boa-fé responde por indenização que represente o valor da área perdida e a desvalorização da área remanescente.",
+          "cond": [
+            "invasão não superior à vigésima parte do solo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e responde por indenização que represente, também, o valor da área perdida e a desvalorização da área remanescente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "construtor de má-fé",
+          "what": "Pagando em décuplo as perdas e danos previstos no artigo, o construtor de má-fé adquire a propriedade da parte do solo que invadiu, se a invasão não exceder a vigésima parte, se o valor da construção exceder consideravelmente o dessa parte e não se puder demolir a porção invasora sem grave prejuízo para a construção.",
+          "cond": [
+            "pagamento em décuplo das perdas e danos",
+            "invasão não superior à vigésima parte do solo",
+            "valor da construção excede consideravelmente o da parte invadida",
+            "impossibilidade de demolição sem grave prejuízo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "décuplo das perdas e danos",
+          "scope": "",
+          "refs": [],
+          "quote": "o construtor de má-fé adquire a propriedade da parte do solo que invadiu"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "art": "1.256",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário do solo",
+          "what": "Se ambas as partes agiram de má-fé, o proprietário adquire as sementes, plantas e construções.",
+          "cond": [
+            "má-fé de ambas as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "adquirirá o proprietário as sementes, plantas e construções"
+        },
+        {
+          "kind": "duty",
+          "who": "proprietário do solo",
+          "what": "O proprietário deve ressarcir o valor das acessões.",
+          "cond": [
+            "má-fé de ambas as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo ressarcir o valor das acessões"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "proprietário do solo",
+          "what": "Presume-se a má-fé do proprietário quando a construção ou lavoura se fez em sua presença e sem impugnação sua.",
+          "cond": [
+            "construção ou lavoura feita em presença do proprietário",
+            "ausência de impugnação do proprietário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Presume-se má-fé no proprietário, quando o trabalho de construção, ou lavoura, se fez em sua presença e sem impugnação sua."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

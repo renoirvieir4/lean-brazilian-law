@@ -1,0 +1,40 @@
+{
+  "art": "388",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "co-devedor remitido",
+          "what": "A remissão concedida a um dos co-devedores extingue a dívida na parte que lhe corresponde.",
+          "cond": [
+            "remissão concedida a um co-devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A remissão concedida a um dos co-devedores extingue a dívida na parte a ele correspondente; de modo que, ainda reservando o credor a solidariedade contra os outros, já lhes não pode cobrar o débito sem dedução da parte remitida."
+        },
+        {
+          "kind": "prohibition",
+          "who": "credor",
+          "what": "Mesmo reservando a solidariedade contra os outros, o credor não pode cobrar deles o débito sem dedução da parte remitida.",
+          "cond": [
+            "solidariedade reservada contra os outros co-devedores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A remissão concedida a um dos co-devedores extingue a dívida na parte a ele correspondente; de modo que, ainda reservando o credor a solidariedade contra os outros, já lhes não pode cobrar o débito sem dedução da parte remitida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

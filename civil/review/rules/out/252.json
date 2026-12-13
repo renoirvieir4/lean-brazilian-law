@@ -1,0 +1,111 @@
+{
+  "art": "252",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Nas obrigações alternativas, a escolha cabe ao devedor.",
+          "cond": [],
+          "exc": [
+            "outra coisa não se estipulou"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas obrigações alternativas, a escolha cabe ao devedor, se outra coisa não se estipulou."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "devedor",
+          "what": "O devedor não pode obrigar o credor a receber parte em uma prestação e parte em outra.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não pode o devedor obrigar o credor a receber parte em uma prestação e parte em outra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "optante",
+          "what": "Em obrigação de prestações periódicas, a faculdade de opção pode ser exercida em cada período.",
+          "cond": [
+            "prestações periódicas"
+          ],
+          "exc": [],
+          "when": "em cada período",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada período."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Havendo pluralidade de optantes sem acordo unânime, o juiz decide, findo o prazo que assinou para a deliberação.",
+          "cond": [
+            "pluralidade de optantes",
+            "ausência de acordo unânime"
+          ],
+          "exc": [],
+          "when": "findo o prazo assinado pelo juiz para a deliberação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de pluralidade de optantes, não havendo acordo unânime entre eles, decidirá o juiz, findo o prazo por este assinado para a deliberação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; terceiro optante",
+          "what": "Se o título deferir a opção a terceiro que não queira ou não possa exercê-la, cabe ao juiz a escolha, se não houver acordo entre as partes.",
+          "cond": [
+            "título defere a opção a terceiro",
+            "terceiro não quer ou não pode exercê-la",
+            "ausência de acordo entre as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o título deferir a opção a terceiro, e este não quiser, ou não puder exercê-la, caberá ao juiz a escolha se não houver acordo entre as partes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+[
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "1.341",
+   "path": "II"
+  },
+  "quote": "se úteis, de voto da maioria dos condôminos",
+  "other": [
+   {
+    "art": "1.342",
+    "path": "",
+    "quote": "depende da aprovação de dois terços dos votos dos condôminos"
+   }
+  ],
+  "shape": "two quorums",
+  "severity": "medium",
+  "explanation": "Art. 1.341, II lets a useful work in the condominium pass by a majority of the owners. Art. 1.342 requires two-thirds for additions to the common parts that facilitate or increase their use, which is a useful work of that kind. Neither text says which quorum governs, so an owner cannot tell whether a majority is enough.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "206",
+   "path": "p3/I"
+  },
+  "quote": "a pretensão relativa a aluguéis de prédios urbanos ou rústicos",
+  "other": [
+   {
+    "art": "206",
+    "path": "p5/I",
+    "quote": "a pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular"
+   }
+  ],
+  "shape": "two periods",
+  "severity": "medium",
+  "explanation": "A rent claim under a written lease is a claim for rent, which is three years under art. 206, §3, I, and also a claim to collect a liquid debt in a private instrument, which is five years under §5, I. Neither paragraph says which applies. The same overlap arises for periodic income payments (§3, II) and for títulos de crédito (§3, VIII).",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "999",
+   "path": ""
+  },
+  "quote": "dependem do consentimento de todos os sócios",
+  "other": [
+   {
+    "art": "1.076",
+    "path": "II",
+    "quote": "pelos votos correspondentes a mais da metade do capital social"
+   }
+  ],
+  "shape": "two quorums",
+  "severity": "medium",
+  "explanation": "Art. 999 requires the consent of every partner to change the matters listed in art. 997 (name, object, seat, term). Art. 1.076, II requires more than half the capital for any change under art. 1.071, V, and its only carve-out is art. 1.061, so a change of object carried by more than half the capital is valid under one rule and void under the other. Nothing in the text says which governs.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "1.336",
+   "path": "p2"
+  },
+  "quote": "por dois terços no mínimo dos condôminos restantes",
+  "other": [
+   {
+    "art": "1.337",
+    "path": "",
+    "quote": "por deliberação de três quartos dos condôminos restantes"
+   }
+  ],
+  "shape": "two quorums",
+  "severity": "medium",
+  "explanation": "For an owner who repeatedly fails to meet the duties in art. 1.336, II to IV, art. 1.336, §2 requires two-thirds of the remaining owners to order the fine where the convention is silent, while art. 1.337 requires three-quarters of the remaining owners for the same reiterated failure. Both allow the same five-times cap. Neither text says which quorum governs.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "1.909",
+   "path": "pu"
+  },
+  "quote": "Extingue-se em quatro anos o direito de anular a disposição",
+  "other": [
+   {
+    "art": "1.859",
+    "path": "",
+    "quote": "Extingue-se em cinco anos o direito de impugnar a validade do testamento"
+   }
+  ],
+  "shape": "two periods",
+  "severity": "medium",
+  "explanation": "Art. 1.909 makes testamentary dispositions tainted by erro, dolo or coação annullable and gives four years from knowledge of the vice to annul one. Art. 1.859 gives five years from registration to impugn the validity of the testament. A challenge to a will for dolo falls under both, and the text does not say which period governs.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "2.027",
+   "path": "pu"
+  },
+  "quote": "Extingue-se em um ano o direito de anular a partilha",
+  "other": [
+   {
+    "art": "2.027",
+    "path": "",
+    "quote": "A partilha é anulável pelos vícios e defeitos que invalidam, em geral, os negócios jurídicos"
+   },
+   {
+    "art": "178",
+    "path": "II",
+    "quote": "no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico"
+   }
+  ],
+  "shape": "two periods",
+  "severity": "medium",
+  "explanation": "Art. 2.027, caput makes a partilha annullable for the vices that invalidate negócios jurídicos in general, and art. 178, II gives four years to annul a negócio for erro or dolo. Art. 2.027, parágrafo único gives one year to annul the partilha. The text does not say whether the one-year period displaces the four-year one for a partilha annulled for dolo or erro.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "39",
+   "path": "pu"
+  },
+  "quote": "nos dez anos a que se refere este artigo",
+  "other": [
+   {
+    "art": "1.822",
+    "path": "",
+    "quote": "decorridos cinco anos da abertura da sucessão, os bens arrecadados passarão ao domínio do Município"
+   }
+  ],
+  "shape": "two periods",
+  "severity": "medium",
+  "explanation": "If an absent person is declared dead and no heir takes up the estate, art. 39, parágrafo único passes the arrecadated goods to the Município after ten years from the opening of the definitive succession. Art. 1.822 passes bens arrecadados from a vacant inheritance to the Município after five years from the opening of the succession, and the five years can run out before the ten years start. The text does not say which clock governs.",
+  "candidate": "pair (similarity 0.92): 39 pu and 1.822 caput"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "1.560",
+   "path": "III"
+  },
+  "quote": "nos casos dos incisos I a IV do art. 1.557",
+  "other": [
+   {
+    "art": "1.557",
+    "path": "",
+    "quote": "Considera-se erro essencial sobre a pessoa do outro cônjuge:"
+   }
+  ],
+  "shape": "range",
+  "severity": "low",
+  "explanation": "Art. 1.557 has four incisos, but inciso IV was revoked by Lei 13.146/2015, so art. 1.560, III cites the range 'I a IV' for a revoked item; the operative cases are I to III. Art. 1.559 repeats the slip with 'incisos III e IV'. The meaning is clear, so this is a low-severity figure slip.",
+  "candidate": "own"
+ }
+]

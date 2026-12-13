@@ -1,0 +1,89 @@
+{
+  "art": "1.036",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administradores",
+          "what": "Ocorrida a dissolução, os administradores devem providenciar imediatamente a investidura do liquidante.",
+          "cond": [
+            "dissolução ocorrida"
+          ],
+          "exc": [],
+          "when": "imediatamente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cumpre aos administradores providenciar imediatamente a investidura do liquidante"
+        },
+        {
+          "kind": "duty",
+          "who": "administradores",
+          "what": "Ocorrida a dissolução, os administradores devem restringir a gestão própria aos negócios inadiáveis.",
+          "cond": [
+            "dissolução ocorrida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "restringir a gestão própria aos negócios inadiáveis"
+        },
+        {
+          "kind": "prohibition",
+          "who": "administradores",
+          "what": "Após a dissolução, os administradores não podem realizar novas operações.",
+          "cond": [
+            "dissolução ocorrida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedadas novas operações"
+        },
+        {
+          "kind": "duty",
+          "who": "administradores",
+          "what": "Pelas novas operações, os administradores respondem solidária e ilimitadamente.",
+          "cond": [
+            "novas operações realizadas após a dissolução"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelas quais responderão solidária e ilimitadamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sócio",
+          "what": "Dissolvida de pleno direito a sociedade, o sócio pode requerer desde logo a liquidação judicial.",
+          "cond": [
+            "dissolução de pleno direito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Dissolvida de pleno direito a sociedade, pode o sócio requerer, desde logo, a liquidação judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

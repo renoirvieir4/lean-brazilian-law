@@ -1,0 +1,82 @@
+{
+  "art": "1.357",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condôminos",
+          "what": "Se a edificação for total ou consideravelmente destruída, ou ameaçar ruína, os condôminos deliberam sobre reconstrução ou venda por votos que representem metade mais uma das frações ideais.",
+          "cond": [
+            "edificação total ou consideravelmente destruída, ou ameaça de ruína"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "metade mais uma das frações ideais",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a edificação for total ou consideravelmente destruída, ou ameace ruína, os condôminos deliberarão em assembléia sobre a reconstrução, ou venda, por votos que representem metade mais uma das frações ideais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "condômino",
+          "what": "Deliberada a reconstrução, o condômino pode eximir-se do pagamento das despesas, alienando seus direitos a outros condôminos mediante avaliação judicial.",
+          "cond": [
+            "reconstrução deliberada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá o condômino eximir-se do pagamento das despesas respectivas, alienando os seus direitos a outros condôminos, mediante avaliação judicial"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condômino",
+          "what": "Na venda realizada, o condômino tem preferência sobre o estranho, em igualdade de oferta.",
+          "cond": [
+            "venda realizada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em que se preferirá, em condições iguais de oferta, o condômino ao estranho"
+        },
+        {
+          "kind": "procedure",
+          "who": "condôminos",
+          "what": "Realizada a venda, o apurado é repartido entre os condôminos proporcionalmente ao valor das suas unidades imobiliárias.",
+          "cond": [
+            "venda realizada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será repartido o apurado entre os condôminos, proporcionalmente ao valor das suas unidades imobiliárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

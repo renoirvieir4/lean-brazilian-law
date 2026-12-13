@@ -1,0 +1,28 @@
+{
+  "art": "2.001",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiro devedor do espólio; co-herdeiros",
+          "what": "A dívida do herdeiro para com o espólio é partilhada igualmente entre todos os herdeiros.",
+          "cond": [
+            "herdeiro é devedor do espólio"
+          ],
+          "exc": [
+            "maioria consente que o débito seja imputado inteiramente no quinhão do devedor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o herdeiro for devedor ao espólio, sua dívida será partilhada igualmente entre todos, salvo se a maioria consentir que o débito seja imputado inteiramente no quinhão do devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

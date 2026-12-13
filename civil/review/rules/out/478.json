@@ -1,0 +1,41 @@
+{
+  "art": "478",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor de prestação excessivamente onerosa",
+          "what": "Nos contratos de execução continuada ou diferida, o devedor cuja prestação se tornou excessivamente onerosa, com extrema vantagem para a outra parte, em virtude de acontecimentos extraordinários e imprevisíveis, pode pedir a resolução do contrato.",
+          "cond": [
+            "contrato de execução continuada ou diferida",
+            "prestação excessivamente onerosa",
+            "extrema vantagem para a outra parte",
+            "acontecimentos extraordinários e imprevisíveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato."
+        },
+        {
+          "kind": "effect",
+          "who": "parte contratante",
+          "what": "Os efeitos da sentença que decretar a resolução retroagem à data da citação.",
+          "cond": [],
+          "exc": [],
+          "when": "à data da citação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os efeitos da sentença que a decretar retroagirão à data da citação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "art": "913",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "endossatário de endosso em branco",
+          "what": "O endossatário de endosso em branco pode mudá-lo para endosso em preto, completando-o com o seu nome ou de terceiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O endossatário de endosso em branco pode mudá-lo para endosso em preto, completando-o com o seu nome ou de terceiro"
+        },
+        {
+          "kind": "permission",
+          "who": "endossatário",
+          "what": "O endossatário pode endossar novamente o título, em branco ou em preto, ou transferi-lo sem novo endosso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode endossar novamente o título, em branco ou em preto; ou pode transferi-lo sem novo endosso"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

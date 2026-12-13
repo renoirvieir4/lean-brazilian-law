@@ -1,0 +1,123 @@
+{
+  "art": "2.007",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "donatário",
+          "what": "As doações em que se apure excesso sobre o que o doador poderia dispor no momento da liberalidade estão sujeitas à redução.",
+          "cond": [
+            "excesso sobre o que o doador poderia dispor no momento da liberalidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São sujeitas à redução as doações em que se apurar excesso quanto ao que o doador poderia dispor, no momento da liberalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "O excesso é apurado com base no valor que os bens doados tinham no momento da liberalidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O excesso será apurado com base no valor que os bens doados tinham, no momento da liberalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "donatário",
+          "what": "A redução faz-se pela restituição ao monte do excesso apurado, em espécie ou, se o bem já não estiver com o donatário, em dinheiro pelo valor ao tempo da abertura da sucessão, observadas as regras de redução das disposições testamentárias.",
+          "cond": [
+            "bem já não existe em poder do donatário (restituição em dinheiro)"
+          ],
+          "exc": [],
+          "when": "valor ao tempo da abertura da sucessão",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.967",
+              "path": ""
+            },
+            {
+              "art": "1.968",
+              "path": ""
+            }
+          ],
+          "quote": "a restituição será em espécie, ou, se não mais existir o bem em poder do donatário, em dinheiro, segundo o seu valor ao tempo da abertura da sucessão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "donatário herdeiro necessário",
+          "what": "Sujeita-se à redução, nos termos do parágrafo antecedente, a parte da doação feita a herdeiro necessário que exceder a legítima mais a quota disponível.",
+          "cond": [
+            "doação feita a herdeiro necessário",
+            "parte que excede a legítima mais a quota disponível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "2.007",
+              "path": "p2"
+            }
+          ],
+          "quote": "Sujeita-se a redução, nos termos do parágrafo antecedente, a parte da doação feita a herdeiros necessários que exceder a legítima e mais a quota disponível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "donatários herdeiros necessários",
+          "what": "Havendo várias doações a herdeiros necessários feitas em datas diferentes, a redução começa pela última, até eliminar o excesso.",
+          "cond": [
+            "várias doações a herdeiros necessários em datas diferentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo várias as doações a herdeiros necessários, feitas em diferentes datas, serão elas reduzidas a partir da última, até a eliminação do excesso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

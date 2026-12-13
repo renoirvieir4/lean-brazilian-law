@@ -1,0 +1,222 @@
+{
+  "art": "1.187",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz os critérios de avaliação dos incisos I a IV, observados na coleta dos elementos para o inventário."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, os bens destinados à exploração da atividade são avaliados pelo custo de aquisição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens destinados à exploração da atividade serão avaliados pelo custo de aquisição"
+        },
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, os bens que se desgastam ou depreciam com o uso, pela ação do tempo ou outros fatores, sofrem a desvalorização respectiva, criando-se fundos de amortização para assegurar-lhes a substituição ou a conservação do valor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo, na avaliação dos que se desgastam ou depreciam com o uso, pela ação do tempo ou outros fatores, atender-se à desvalorização respectiva, criando-se fundos de amortização para assegurar-lhes a substituição ou a conservação do valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, valores mobiliários, matérias-primas, bens destinados à alienação e produtos da indústria ou do comércio podem ser estimados pelo custo de aquisição ou de fabricação, ou pelo preço corrente, sempre que este for inferior ao preço de custo.",
+          "cond": [
+            "estimativa pelo preço corrente: sempre que este for inferior ao preço de custo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os valores mobiliários, matéria-prima, bens destinados à alienação, ou que constituem produtos ou artigos da indústria ou comércio da empresa, podem ser estimados pelo custo de aquisição ou de fabricação, ou pelo preço corrente, sempre que este for inferior ao preço de custo"
+        },
+        {
+          "kind": "prohibition",
+          "who": "empresário; sociedade empresária",
+          "what": "Quando os bens forem avaliados pelo preço corrente acima do custo, a diferença entre este e o preço de custo não é levada em conta para a distribuição de lucros nem para as percentagens dos fundos de reserva.",
+          "cond": [
+            "bens avaliados pelo preço corrente acima do custo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a diferença entre este e o preço de custo não será levada em conta para a distribuição de lucros, nem para as percentagens referentes a fundos de reserva"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, o valor das ações e dos títulos de renda fixa pode ser determinado pela cotação na Bolsa de Valores.",
+          "cond": [
+            "ações e títulos de renda fixa cotados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o valor das ações e dos títulos de renda fixa pode ser determinado com base na respectiva cotação da Bolsa de Valores"
+        },
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, os títulos não cotados e as participações não acionárias são considerados pelo valor de aquisição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os não cotados e as participações não acionárias serão considerados pelo seu valor de aquisição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, os créditos são considerados de conformidade com o presumível valor de realização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os créditos serão considerados de conformidade com o presumível valor de realização"
+        },
+        {
+          "kind": "prohibition",
+          "who": "empresário; sociedade empresária",
+          "what": "Para o inventário, não se levam em conta os créditos prescritos ou de difícil liquidação, salvo se houver previsão equivalente para estes últimos.",
+          "cond": [],
+          "exc": [
+            "previsão equivalente para os de difícil liquidação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não se levando em conta os prescritos ou de difícil liqüidação, salvo se houver, quanto aos últimos, previsão equivalente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "desde que se preceda, anualmente, à sua amortização",
+          "other": [],
+          "why": "« preceda » should read « proceda » (proceder à amortização): the sense intended is that amortization is carried out each year; the meaning is still clear.",
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": "Lead-in: admite-se figurar no ativo, desde que se proceda anualmente à amortização, o que enumeram os incisos I a III."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade",
+          "what": "Entre os valores do ativo, desde que se proceda anualmente à amortização, podem figurar as despesas de instalação da sociedade, até dez por cento do capital social.",
+          "cond": [
+            "amortização anual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dez por cento do capital social",
+          "scope": "",
+          "refs": [],
+          "quote": "as despesas de instalação da sociedade, até o limite correspondente a dez por cento do capital social;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade anônima",
+          "what": "Entre os valores do ativo, desde que se proceda anualmente à amortização, podem figurar os juros pagos aos acionistas no período antecedente ao início das operações sociais, à taxa não superior a doze por cento ao ano fixada no estatuto.",
+          "cond": [
+            "amortização anual",
+            "período antecedente ao início das operações sociais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "doze por cento ao ano",
+          "scope": "",
+          "refs": [],
+          "quote": "os juros pagos aos acionistas da sociedade anônima, no período antecedente ao início das operações sociais, à taxa não superior a doze por cento ao ano, fixada no estatuto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade",
+          "what": "Entre os valores do ativo, desde que se proceda anualmente à amortização, pode figurar a quantia efetivamente paga a título de aviamento de estabelecimento adquirido.",
+          "cond": [
+            "amortização anual",
+            "aviamento de estabelecimento adquirido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a quantia efetivamente paga a título de aviamento de estabelecimento adquirido pelo empresário ou sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

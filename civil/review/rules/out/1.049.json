@@ -1,0 +1,45 @@
+{
+  "art": "1.049",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "sócio comanditário",
+          "what": "O sócio comanditário não é obrigado à reposição de lucros recebidos de boa-fé e de acordo com o balanço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O sócio comanditário não é obrigado à reposição de lucros recebidos de boa-fé e de acordo com o balanço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sócio comanditário",
+          "what": "Diminuído o capital social por perdas supervenientes, o comanditário não pode receber quaisquer lucros antes de reintegrado o capital.",
+          "cond": [
+            "capital social diminuído por perdas supervenientes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Diminuído o capital social por perdas supervenientes, não pode o comanditário receber quaisquer lucros, antes de reintegrado aquele."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

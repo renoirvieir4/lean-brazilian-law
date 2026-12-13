@@ -1,0 +1,62 @@
+{
+  "art": "1.911",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "bens clausulados por liberalidade",
+          "what": "A cláusula de inalienabilidade imposta aos bens por ato de liberalidade implica impenhorabilidade e incomunicabilidade.",
+          "cond": [
+            "cláusula de inalienabilidade imposta por ato de liberalidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cláusula de inalienabilidade, imposta aos bens por ato de liberalidade, implica impenhorabilidade e incomunicabilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "donatário ou herdeiro",
+          "what": "Os bens clausulados podem ser alienados por conveniência econômica do donatário ou do herdeiro, mediante autorização judicial.",
+          "cond": [
+            "conveniência econômica do donatário ou do herdeiro",
+            "autorização judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ou de sua alienação, por conveniência econômica do donatário ou do herdeiro, mediante autorização judicial"
+        },
+        {
+          "kind": "effect",
+          "who": "bens sub-rogados",
+          "what": "O produto da desapropriação ou da venda dos bens clausulados converte-se em outros bens, sobre os quais incidem as restrições dos primeiros.",
+          "cond": [
+            "desapropriação de bens clausulados, ou alienação autorizada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o produto da venda converter-se-á em outros bens, sobre os quais incidirão as restrições apostas aos primeiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

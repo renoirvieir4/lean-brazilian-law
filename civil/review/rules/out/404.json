@@ -1,0 +1,50 @@
+{
+  "art": "404",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor de obrigação de pagamento em dinheiro",
+          "what": "As perdas e danos, nas obrigações de pagamento em dinheiro, são pagas com atualização monetária, juros, custas e honorários de advogado.",
+          "cond": [
+            "obrigação de pagamento em dinheiro"
+          ],
+          "exc": [
+            "sem prejuízo da pena convencional"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As perdas e danos, nas obrigações de pagamento em dinheiro, serão pagas com atualização monetária, juros, custas e honorários de advogado, sem prejuízo da pena convencional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Provado que os juros da mora não cobrem o prejuízo, e não havendo pena convencional, o juiz pode conceder ao credor indenização suplementar.",
+          "cond": [
+            "juros da mora não cobrem o prejuízo",
+            "não há pena convencional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Provado que os juros da mora não cobrem o prejuízo, e não havendo pena convencional, pode o juiz conceder ao credor indenização suplementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

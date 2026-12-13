@@ -1,0 +1,224 @@
+{
+  "art": "1.348",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera as competências do síndico (incisos I a IX)."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "síndico",
+          "what": "Compete ao síndico convocar a assembleia dos condôminos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "convocar a assembléia dos condôminos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "síndico",
+          "what": "Compete ao síndico representar o condomínio, ativa e passivamente, em juízo ou fora dele, praticando os atos necessários à defesa dos interesses comuns.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "representar, ativa e passivamente, o condomínio, praticando, em juízo ou fora dele, os atos necessários à defesa dos interesses comuns"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve dar imediato conhecimento à assembleia da existência de procedimento judicial ou administrativo de interesse do condomínio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dar imediato conhecimento à assembléia da existência de procedimento judicial ou administrativo, de interesse do condomínio"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve cumprir e fazer cumprir a convenção, o regimento interno e as determinações da assembleia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cumprir e fazer cumprir a convenção, o regimento interno e as determinações da assembléia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve diligenciar a conservação e a guarda das partes comuns e zelar pelos serviços que interessem aos possuidores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "diligenciar a conservação e a guarda das partes comuns e zelar pela prestação dos serviços que interessem aos possuidores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve elaborar o orçamento anual da receita e da despesa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "elaborar o orçamento da receita e da despesa relativa a cada ano"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve cobrar dos condôminos as suas contribuições e impor e cobrar as multas devidas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cobrar dos condôminos as suas contribuições, bem como impor e cobrar as multas devidas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve prestar contas à assembleia anualmente e sempre que exigidas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prestar contas à assembléia, anualmente e quando exigidas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve realizar o seguro da edificação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "realizar o seguro da edificação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "assembleia",
+          "what": "A assembleia pode investir outra pessoa, em lugar do síndico, em poderes de representação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderá a assembléia investir outra pessoa, em lugar do síndico, em poderes de representação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "síndico",
+          "what": "O síndico pode transferir a outrem, total ou parcialmente, os poderes de representação ou as funções administrativas, com aprovação da assembleia.",
+          "cond": [
+            "aprovação da assembleia"
+          ],
+          "exc": [
+            "disposição em contrário da convenção"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O síndico pode transferir a outrem, total ou parcialmente, os poderes de representação ou as funções administrativas, mediante aprovação da assembléia, salvo disposição em contrário da convenção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "art": "577",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros",
+          "what": "Morrendo o locador ou o locatário, a locação por tempo determinado transfere-se aos seus herdeiros.",
+          "cond": [
+            "morte do locador ou do locatário",
+            "locação por tempo determinado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Morrendo o locador ou o locatário, transfere-se aos seus herdeiros a locação por tempo determinado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "art": "1.572",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer dos cônjuges",
+          "what": "Qualquer dos cônjuges pode propor ação de separação judicial imputando ao outro ato que importe grave violação dos deveres do casamento e torne insuportável a vida em comum.",
+          "cond": [
+            "ato que importe grave violação dos deveres do casamento",
+            "torne insuportável a vida em comum"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.566",
+              "path": ""
+            }
+          ],
+          "quote": "Qualquer dos cônjuges poderá propor a ação de separação judicial, imputando ao outro qualquer ato que importe grave violação dos deveres do casamento e torne insuportável a vida em comum."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuges",
+          "what": "A separação judicial também pode ser pedida se um dos cônjuges provar ruptura da vida em comum e a impossibilidade de sua reconstituição.",
+          "cond": [
+            "impossibilidade de reconstituição da vida em comum"
+          ],
+          "exc": [],
+          "when": "ruptura da vida em comum há mais de um ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A separação judicial pode também ser pedida se um dos cônjuges provar ruptura da vida em comum há mais de um ano e a impossibilidade de sua reconstituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuge",
+          "what": "O cônjuge pode pedir a separação judicial quando o outro estiver acometido de doença mental grave, manifestada após o casamento, que torne impossível a continuação da vida em comum.",
+          "cond": [
+            "doença mental grave manifestada após o casamento",
+            "doença que torne impossível a continuação da vida em comum",
+            "enfermidade reconhecida de cura improvável"
+          ],
+          "exc": [],
+          "when": "após uma duração de dois anos, reconhecida a enfermidade como de cura improvável",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O cônjuge pode ainda pedir a separação judicial quando o outro estiver acometido de doença mental grave, manifestada após o casamento, que torne impossível a continuação da vida em comum, desde que, após uma duração de dois anos, a enfermidade tenha sido reconhecida de cura improvável."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge enfermo que não pediu a separação",
+          "what": "No caso do § 2º, revertem ao cônjuge enfermo que não pediu a separação os remanescentes dos bens que levou para o casamento e, se o regime de bens o permitir, a meação dos bens adquiridos na constância da sociedade conjugal.",
+          "cond": [
+            "caso do § 2º do art. 1.572",
+            "cônjuge enfermo não pediu a separação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.572",
+              "path": "p2"
+            }
+          ],
+          "quote": "No caso do parágrafo 2 o, reverterão ao cônjuge enfermo, que não houver pedido a separação judicial, os remanescentes dos bens que levou para o casamento, e se o regime dos bens adotado o permitir, a meação dos adquiridos na constância da sociedade conjugal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

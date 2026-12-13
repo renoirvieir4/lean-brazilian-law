@@ -1,0 +1,74 @@
+{
+  "art": "1.179",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "O empresário e a sociedade empresária devem seguir um sistema de contabilidade, mecanizado ou não, com escrituração uniforme de seus livros em correspondência com a documentação respectiva, e levantar anualmente o balanço patrimonial e o de resultado econômico.",
+          "cond": [],
+          "exc": [],
+          "when": "anualmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O empresário e a sociedade empresária são obrigados a seguir um sistema de contabilidade, mecanizado ou não, com base na escrituração uniforme de seus livros, em correspondência com a documentação respectiva, e a levantar anualmente o balanço patrimonial e o de resultado econômico"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade empresária",
+          "what": "Ressalvado o disposto no art. 1.180, o número e a espécie de livros ficam a critério do empresário ou da sociedade.",
+          "cond": [],
+          "exc": [
+            "disposto no art. 1.180"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.180",
+              "path": ""
+            }
+          ],
+          "quote": "Salvo o disposto no art. 1.180, o número e a espécie de livros ficam a critério dos interessados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "pequeno empresário a que se refere o art. 970",
+          "what": "O pequeno empresário a que se refere o art. 970 é dispensado das exigências deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "970",
+              "path": ""
+            }
+          ],
+          "quote": "É dispensado das exigências deste artigo o pequeno empresário a que se refere o art. 970."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

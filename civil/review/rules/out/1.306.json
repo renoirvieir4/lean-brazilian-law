@@ -1,0 +1,54 @@
+{
+  "art": "1.306",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condômino da parede-meia",
+          "what": "Pode utilizar a parede-meia até o meio da espessura, sem pôr em risco a segurança ou a separação dos dois prédios.",
+          "cond": [
+            "não pôr em risco a segurança ou a separação dos prédios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o meio da espessura",
+          "scope": "",
+          "refs": [],
+          "quote": "pode utilizá-la até ao meio da espessura, não pondo em risco a segurança ou a separação dos dois prédios"
+        },
+        {
+          "kind": "duty",
+          "who": "condômino da parede-meia",
+          "what": "Deve avisar previamente o outro condômino das obras que pretende fazer na parede.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "avisando previamente o outro condômino das obras que ali tenciona fazer"
+        },
+        {
+          "kind": "prohibition",
+          "who": "condômino da parede-meia",
+          "what": "Não pode, sem consentimento do outro, fazer armários ou obras semelhantes na parede-meia quando correspondam a outras da mesma natureza já feitas do lado oposto.",
+          "cond": [
+            "obras correspondentes a outras da mesma natureza já feitas do lado oposto"
+          ],
+          "exc": [
+            "consentimento do outro condômino"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não pode sem consentimento do outro, fazer, na parede-meia, armários, ou obras semelhantes, correspondendo a outras, da mesma natureza, já feitas do lado oposto"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

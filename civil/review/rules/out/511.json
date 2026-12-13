@@ -1,0 +1,37 @@
+{
+  "art": "511",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "comprador",
+          "what": "Nas vendas a contento e sujeitas a prova, o comprador que recebeu a coisa sob condição suspensiva tem as obrigações de mero comodatário enquanto não manifestar aceitá-la.",
+          "cond": [
+            "venda a contento ou sujeita a prova",
+            "comprador recebeu a coisa sob condição suspensiva",
+            "comprador não manifestou aceitá-la"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "509",
+              "path": ""
+            },
+            {
+              "art": "510",
+              "path": ""
+            }
+          ],
+          "quote": "Em ambos os casos, as obrigações do comprador, que recebeu, sob condição suspensiva, a coisa comprada, são as de mero comodatário, enquanto não manifeste aceitá-la."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

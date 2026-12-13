@@ -1,0 +1,40 @@
+{
+  "art": "1.867",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testador cego",
+          "what": "Ao cego só se permite o testamento público.",
+          "cond": [
+            "testador cego"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao cego só se permite o testamento público, que lhe será lido, em voz alta, duas vezes, uma pelo tabelião ou por seu substituto legal, e a outra por uma das testemunhas, designada pelo testador, fazendo-se de tudo circunstanciada menção no testamento."
+        },
+        {
+          "kind": "procedure",
+          "who": "tabelião; testemunha designada pelo testador",
+          "what": "O testamento do cego é lido em voz alta duas vezes, uma pelo tabelião ou seu substituto legal e outra por uma das testemunhas designada pelo testador, com circunstanciada menção disso no testamento.",
+          "cond": [
+            "testamento público do cego"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que lhe será lido, em voz alta, duas vezes, uma pelo tabelião ou por seu substituto legal, e a outra por uma das testemunhas, designada pelo testador, fazendo-se de tudo circunstanciada menção no testamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

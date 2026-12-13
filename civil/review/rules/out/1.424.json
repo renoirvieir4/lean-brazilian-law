@@ -1,0 +1,89 @@
+{
+ "art": "1.424",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: exige que os contratos declarem os elementos abaixo, sob pena de não terem eficácia; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partes do contrato de penhor, anticrese ou hipoteca",
+     "what": "Os contratos de penhor, anticrese ou hipoteca devem declarar, sob pena de não terem eficácia, o valor do crédito, sua estimação ou valor máximo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o valor do crédito, sua estimação, ou valor máximo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partes do contrato de penhor, anticrese ou hipoteca",
+     "what": "Os contratos de penhor, anticrese ou hipoteca devem declarar, sob pena de não terem eficácia, o prazo fixado para pagamento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o prazo fixado para pagamento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partes do contrato de penhor, anticrese ou hipoteca",
+     "what": "Os contratos de penhor, anticrese ou hipoteca devem declarar, sob pena de não terem eficácia, a taxa dos juros, se houver.",
+     "cond": [
+      "houver juros"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a taxa dos juros, se houver;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partes do contrato de penhor, anticrese ou hipoteca",
+     "what": "Os contratos de penhor, anticrese ou hipoteca devem declarar, sob pena de não terem eficácia, o bem dado em garantia com as suas especificações.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o bem dado em garantia com as suas especificações."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

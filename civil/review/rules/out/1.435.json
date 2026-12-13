@@ -1,0 +1,137 @@
+{
+ "art": "1.435",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera as obrigações do credor pignoratício; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício é obrigado à custódia da coisa empenhada, como depositário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à custódia da coisa, como depositário,"
+    },
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício é obrigado a ressarcir ao dono a perda ou deterioração de que for culpado, podendo a importância da responsabilidade ser compensada na dívida, até a concorrente quantia.",
+     "cond": [
+      "perda ou deterioração da coisa por culpa do credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a ressarcir ao dono a perda ou deterioração de que for culpado, podendo ser compensada na dívida, até a concorrente quantia, a importância da responsabilidade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor deve defender a posse da coisa empenhada e dar ciência ao dono das circunstâncias que tornem necessário o exercício de ação possessória.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à defesa da posse da coisa empenhada e a dar ciência, ao dono dela, das circunstâncias que tornarem necessário o exercício de ação possessória;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor deve imputar o valor dos frutos de que se apropriar, sucessivamente, nas despesas de guarda e conservação, nos juros e no capital da obrigação garantida.",
+     "cond": [
+      "frutos apropriados pelo credor (art. 1.433, V)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.433",
+       "path": "V"
+      }
+     ],
+     "quote": "a imputar o valor dos frutos, de que se apropriar (art. 1.433, inciso V) nas despesas de guarda e conservação, nos juros e no capital da obrigação garantida, sucessivamente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor deve restituir a coisa, com os respectivos frutos e acessões, uma vez paga a dívida.",
+     "cond": [
+      "dívida paga"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a restituí-la, com os respectivos frutos e acessões, uma vez paga a dívida;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor deve entregar o que sobeje do preço, quando a dívida for paga, no caso de venda prevista no inciso IV do art. 1.433.",
+     "cond": [
+      "dívida paga",
+      "venda prevista no inciso IV do art. 1.433"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.433",
+       "path": "IV"
+      }
+     ],
+     "quote": "a entregar o que sobeje do preço, quando a dívida for paga, no caso do inciso IV do art. 1.433."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

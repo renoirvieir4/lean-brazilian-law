@@ -1,0 +1,90 @@
+{
+  "art": "1.389",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "dono do prédio serviente",
+          "what": "Extinta a servidão por uma das causas dos incisos I a III, o dono do prédio serviente pode fazer cancelar o seu registro mediante a prova da extinção.",
+          "cond": [
+            "servidão extinta por uma das causas dos incisos I a III",
+            "prova da extinção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficando ao dono do prédio serviente a faculdade de fazê-la cancelar, mediante a prova da extinção"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A servidão se extingue pela reunião dos dois prédios no domínio da mesma pessoa.",
+          "cond": [
+            "reunião dos dois prédios no domínio da mesma pessoa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela reunião dos dois prédios no domínio da mesma pessoa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A servidão se extingue pela supressão das respectivas obras por efeito de contrato ou outro título expresso.",
+          "cond": [
+            "supressão das obras por contrato ou título expresso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela supressão das respectivas obras por efeito de contrato, ou de outro título expresso"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A servidão se extingue pelo não uso durante dez anos contínuos.",
+          "cond": [
+            "não uso"
+          ],
+          "exc": [],
+          "when": "durante dez anos contínuos",
+          "amt": "dez anos contínuos",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo não uso, durante dez anos contínuos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

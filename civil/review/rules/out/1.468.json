@@ -1,0 +1,48 @@
+{
+ "art": "1.468",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "hospedeiros; fornecedores de pousada ou alimento",
+     "what": "A conta das dívidas do inciso I do art. 1.467 deve ser extraída conforme a tabela impressa, prévia e ostensivamente exposta na casa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.467",
+       "path": "I"
+      }
+     ],
+     "quote": "A conta das dívidas enumeradas no inciso I do artigo antecedente será extraída conforme a tabela impressa, prévia e ostensivamente exposta na casa, dos preços de hospedagem, da pensão ou dos gêneros fornecidos,"
+    },
+    {
+     "kind": "invalidity",
+     "who": "-",
+     "what": "A conta não extraída conforme a tabela exposta torna nulo o penhor.",
+     "cond": [
+      "conta não extraída conforme a tabela impressa e exposta"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.467",
+       "path": "I"
+      }
+     ],
+     "quote": "sob pena de nulidade do penhor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

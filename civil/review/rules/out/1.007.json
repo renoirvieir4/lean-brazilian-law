@@ -1,0 +1,40 @@
+{
+  "art": "1.007",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócios",
+          "what": "Os sócios participam dos lucros e das perdas na proporção das respectivas quotas.",
+          "cond": [],
+          "exc": [
+            "estipulação em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o sócio participa dos lucros e das perdas, na proporção das respectivas quotas"
+        },
+        {
+          "kind": "effect",
+          "who": "sócio cuja contribuição consiste em serviços",
+          "what": "O sócio cuja contribuição consiste em serviços participa somente dos lucros, na proporção da média do valor das quotas.",
+          "cond": [],
+          "exc": [
+            "estipulação em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aquele, cuja contribuição consiste em serviços, somente participa dos lucros na proporção da média do valor das quotas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

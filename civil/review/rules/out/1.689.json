@@ -1,0 +1,54 @@
+{
+  "art": "1.689",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enquanto no exercício do poder familiar, o pai e a mãe têm os direitos dos incisos I e II sobre os bens dos filhos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "pai e mãe",
+          "what": "Enquanto no exercício do poder familiar, o pai e a mãe são usufrutuários dos bens dos filhos.",
+          "cond": [
+            "exercício do poder familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "são usufrutuários dos bens dos filhos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "pai e mãe",
+          "what": "Enquanto no exercício do poder familiar, o pai e a mãe têm a administração dos bens dos filhos menores sob sua autoridade.",
+          "cond": [
+            "exercício do poder familiar",
+            "filhos menores sob sua autoridade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "têm a administração dos bens dos filhos menores sob sua autoridade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

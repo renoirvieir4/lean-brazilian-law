@@ -1,0 +1,101 @@
+{
+  "art": "1.752",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor; tutelado",
+          "what": "O tutor responde pelos prejuízos que causar ao tutelado por culpa ou dolo.",
+          "cond": [
+            "prejuízo causado por culpa ou dolo do tutor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O tutor responde pelos prejuízos que, por culpa, ou dolo, causar ao tutelado"
+        },
+        {
+          "kind": "right",
+          "who": "tutor",
+          "what": "O tutor tem direito a ser pago pelo que realmente despender no exercício da tutela.",
+          "cond": [],
+          "exc": [
+            "caso do art. 1.734"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.734",
+              "path": ""
+            }
+          ],
+          "quote": "tem direito a ser pago pelo que realmente despender no exercício da tutela, salvo no caso do art. 1.734"
+        },
+        {
+          "kind": "right",
+          "who": "tutor",
+          "what": "O tutor tem direito a perceber remuneração proporcional à importância dos bens administrados.",
+          "cond": [
+            "administração de bens do tutelado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "proporcional à importância dos bens administrados",
+          "scope": "",
+          "refs": [],
+          "quote": "a perceber remuneração proporcional à importância dos bens administrados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "protutor",
+          "what": "O protutor tem direito a uma gratificação módica pela fiscalização efetuada.",
+          "cond": [
+            "fiscalização efetuada pelo protutor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "gratificação módica",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao protutor será arbitrada uma gratificação módica pela fiscalização efetuada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoas que deviam fiscalizar o tutor; pessoas que concorreram para o dano",
+          "what": "As pessoas às quais competia fiscalizar a atividade do tutor, e as que concorreram para o dano, respondem solidariamente pelos prejuízos.",
+          "cond": [
+            "prejuízos causados pela atuação do tutor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São solidariamente responsáveis pelos prejuízos as pessoas às quais competia fiscalizar a atividade do tutor, e as que concorreram para o dano."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

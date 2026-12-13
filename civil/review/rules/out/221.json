@@ -1,0 +1,59 @@
+{
+  "art": "221",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "partes",
+          "what": "O instrumento particular, feito e assinado, ou somente assinado por quem tem livre disposição e administração de seus bens, prova as obrigações convencionais de qualquer valor.",
+          "cond": [
+            "feito e assinado, ou somente assinado, por quem tem livre disposição e administração de seus bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prova as obrigações convencionais de qualquer valor"
+        },
+        {
+          "kind": "invalidity",
+          "who": "terceiros",
+          "what": "Os efeitos do instrumento particular, bem como os da cessão, não se operam a respeito de terceiros antes de registrados no registro público.",
+          "cond": [
+            "antes de registrado no registro público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas os seus efeitos, bem como os da cessão, não se operam, a respeito de terceiros, antes de registrado no registro público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "partes",
+          "what": "A prova do instrumento particular pode suprir-se pelas outras de caráter legal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A prova do instrumento particular pode suprir-se pelas outras de caráter legal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

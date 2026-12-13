@@ -1,0 +1,38 @@
+{
+  "art": "524",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "comprador",
+          "what": "A propriedade transfere-se ao comprador no momento em que o preço esteja integralmente pago.",
+          "cond": [
+            "preço integralmente pago"
+          ],
+          "exc": [],
+          "when": "no momento em que o preço estiver integralmente pago",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transferência de propriedade ao comprador dá-se no momento em que o preço esteja integralmente pago."
+        },
+        {
+          "kind": "duty",
+          "who": "comprador",
+          "what": "Pelos riscos da coisa responde o comprador a partir da entrega.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir da entrega da coisa",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelos riscos da coisa responde o comprador, a partir de quando lhe foi entregue."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "art": "1.184",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "No Diário são lançadas, com individuação, clareza e caracterização do documento respectivo, dia a dia, por escrita direta ou reprodução, todas as operações relativas ao exercício da empresa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No Diário serão lançadas, com individuação, clareza e caracterização do documento respectivo, dia a dia, por escrita direta ou reprodução, todas as operações relativas ao exercício da empresa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade empresária",
+          "what": "Admite-se a escrituração resumida do Diário, com totais que não excedam trinta dias, para contas com operações numerosas ou realizadas fora da sede, desde que se utilizem livros auxiliares regularmente autenticados e se conservem os documentos que permitam sua perfeita verificação.",
+          "cond": [
+            "contas cujas operações sejam numerosas ou realizadas fora da sede do estabelecimento",
+            "utilização de livros auxiliares regularmente autenticados, para registro individualizado",
+            "conservação dos documentos que permitam a perfeita verificação"
+          ],
+          "exc": [],
+          "when": "totais que não excedam trinta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Admite-se a escrituração resumida do Diário, com totais que não excedam o período de trinta dias, relativamente a contas cujas operações sejam numerosas ou realizadas fora da sede do estabelecimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária; técnico em Ciências Contábeis",
+          "what": "O balanço patrimonial e o de resultado econômico são lançados no Diário e assinados por técnico em Ciências Contábeis legalmente habilitado e pelo empresário ou sociedade empresária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Serão lançados no Diário o balanço patrimonial e o de resultado econômico, devendo ambos ser assinados por técnico em Ciências Contábeis legalmente habilitado e pelo empresário ou sociedade empresária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

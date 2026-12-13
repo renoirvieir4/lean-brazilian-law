@@ -1,0 +1,48 @@
+{
+  "art": "720",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer das partes",
+          "what": "Em contrato por tempo indeterminado, qualquer das partes pode resolvê-lo mediante aviso prévio de noventa dias.",
+          "cond": [
+            "contrato por tempo indeterminado",
+            "transcorrido prazo compatível com a natureza e o vulto do investimento exigido do agente"
+          ],
+          "exc": [],
+          "when": "aviso prévio de noventa dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "qualquer das partes poderá resolvê-lo, mediante aviso prévio de noventa dias, desde que transcorrido prazo compatível com a natureza e o vulto do investimento exigido do agente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; partes",
+          "what": "Havendo divergência entre as partes, cabe ao juiz decidir sobre a razoabilidade do prazo e o valor devido.",
+          "cond": [
+            "divergência entre as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de divergência entre as partes, o juiz decidirá da razoabilidade do prazo e do valor devido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

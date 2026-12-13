@@ -1,0 +1,179 @@
+{
+  "art": "1.560",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz os prazos da ação de anulação, contados da celebração; cada inciso fixa um prazo e os parágrafos fixam outros."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular da ação de anulação",
+          "what": "No caso do inciso IV do art. 1.550, a ação de anulação deve ser proposta em cento e oitenta dias, contados da data da celebração.",
+          "cond": [
+            "hipótese do inciso IV do art. 1.550"
+          ],
+          "exc": [],
+          "when": "cento e oitenta dias, contados da data da celebração",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "IV"
+            }
+          ],
+          "quote": "cento e oitenta dias, no caso do inciso IV do art. 1.550;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular da ação de anulação",
+          "what": "Se a autoridade celebrante for incompetente, a ação de anulação deve ser proposta em dois anos, contados da data da celebração.",
+          "cond": [
+            "autoridade celebrante incompetente"
+          ],
+          "exc": [],
+          "when": "dois anos, contados da data da celebração",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "VI"
+            }
+          ],
+          "quote": "dois anos, se incompetente a autoridade celebrante;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular da ação de anulação",
+          "what": "Nos casos dos incisos I a IV do art. 1.557, a ação de anulação deve ser proposta em três anos, contados da data da celebração.",
+          "cond": [
+            "erro essencial (art. 1.557)"
+          ],
+          "exc": [],
+          "when": "três anos, contados da data da celebração",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.557",
+              "path": "I"
+            },
+            {
+              "art": "1.557",
+              "path": "II"
+            },
+            {
+              "art": "1.557",
+              "path": "III"
+            },
+            {
+              "art": "1.557",
+              "path": "IV"
+            }
+          ],
+          "quote": "três anos, nos casos dos incisos I a IV do art. 1.557;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular da ação de anulação",
+          "what": "Havendo coação, a ação de anulação deve ser proposta em quatro anos, contados da data da celebração.",
+          "cond": [
+            "houve coação"
+          ],
+          "exc": [],
+          "when": "quatro anos, contados da data da celebração",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.558",
+              "path": ""
+            }
+          ],
+          "quote": "quatro anos, se houver coação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "menor de dezesseis anos; representantes legais; ascendentes",
+          "what": "Extingue-se em cento e oitenta dias o direito de anular o casamento de menor de dezesseis anos: para o menor, contado do dia em que completou essa idade; para os representantes legais ou ascendentes, contado da data do casamento.",
+          "cond": [
+            "casamento de menor de dezesseis anos"
+          ],
+          "exc": [],
+          "when": "cento e oitenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.552",
+              "path": ""
+            }
+          ],
+          "quote": "Extingue-se, em cento e oitenta dias, o direito de anular o casamento dos menores de dezesseis anos, contado o prazo para o menor do dia em que perfez essa idade; e da data do casamento, para seus representantes legais ou ascendentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mandante",
+          "what": "Na hipótese do inciso V do art. 1.550, o prazo para anular o casamento é de cento e oitenta dias, contado da data em que o mandante teve conhecimento da celebração.",
+          "cond": [
+            "hipótese do inciso V do art. 1.550"
+          ],
+          "exc": [],
+          "when": "cento e oitenta dias, a partir da data em que o mandante tiver conhecimento da celebração",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "V"
+            }
+          ],
+          "quote": "Na hipótese do inciso V do art. 1.550, o prazo para anulação do casamento é de cento e oitenta dias, a partir da data em que o mandante tiver conhecimento da celebração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

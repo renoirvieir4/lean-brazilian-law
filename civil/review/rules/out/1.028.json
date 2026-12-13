@@ -1,0 +1,80 @@
+{
+  "art": "1.028",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: no caso de morte de sócio, sua quota é liquidada, salvo nas hipóteses dos incisos I a III"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio falecido; sócios",
+          "what": "No caso de morte de sócio, sua quota é liquidada, salvo se o contrato dispuser diferentemente.",
+          "cond": [
+            "morte de sócio"
+          ],
+          "exc": [
+            "contrato que disponha diferentemente"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o contrato dispuser diferentemente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio falecido; sócios remanescentes",
+          "what": "No caso de morte de sócio, sua quota é liquidada, salvo se os sócios remanescentes optarem pela dissolução da sociedade.",
+          "cond": [
+            "morte de sócio"
+          ],
+          "exc": [
+            "opção dos sócios remanescentes pela dissolução da sociedade"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se os sócios remanescentes optarem pela dissolução da sociedade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio falecido; herdeiros",
+          "what": "No caso de morte de sócio, sua quota é liquidada, salvo se, por acordo com os herdeiros, for regulada a substituição do sócio falecido.",
+          "cond": [
+            "morte de sócio"
+          ],
+          "exc": [
+            "acordo com os herdeiros que regule a substituição do sócio falecido"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se, por acordo com os herdeiros, regular-se a substituição do sócio falecido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

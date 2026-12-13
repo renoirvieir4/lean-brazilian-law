@@ -1,0 +1,68 @@
+{
+  "art": "733",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador cumulativo",
+          "what": "No transporte cumulativo, cada transportador cumpre o contrato no respectivo percurso e responde pelos danos nele causados a pessoas e coisas.",
+          "cond": [
+            "transporte cumulativo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos contratos de transporte cumulativo, cada transportador se obriga a cumprir o contrato relativamente ao respectivo percurso, respondendo pelos danos nele causados a pessoas e coisas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "transportadores",
+          "what": "O dano resultante do atraso ou da interrupção da viagem é determinado em razão da totalidade do percurso.",
+          "cond": [
+            "atraso ou interrupção da viagem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O dano, resultante do atraso ou da interrupção da viagem, será determinado em razão da totalidade do percurso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "transportador substituto",
+          "what": "Havendo substituição de transportador no decorrer do percurso, a responsabilidade solidária se estende ao substituto.",
+          "cond": [
+            "substituição de transportador no decorrer do percurso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se houver substituição de algum dos transportadores no decorrer do percurso, a responsabilidade solidária estender-se-á ao substituto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

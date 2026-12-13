@@ -1,0 +1,143 @@
+{
+  "art": "1.341",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a realização de obras no condomínio depende de quórum conforme a espécie da obra (incisos I e II)."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condôminos",
+          "what": "Obra voluptuária no condomínio depende de voto de dois terços dos condôminos.",
+          "cond": [
+            "obra voluptuária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços dos condôminos",
+          "scope": "",
+          "refs": [],
+          "quote": "se voluptuárias, de voto de dois terços dos condôminos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condôminos",
+          "what": "Obra útil no condomínio depende de voto da maioria dos condôminos.",
+          "cond": [
+            "obra útil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria dos condôminos",
+          "scope": "",
+          "refs": [],
+          "quote": "se úteis, de voto da maioria dos condôminos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "síndico; ou, em omissão ou impedimento deste, qualquer condômino",
+          "what": "As obras ou reparações necessárias podem ser feitas sem autorização pelo síndico ou, na sua omissão ou impedimento, por qualquer condômino.",
+          "cond": [
+            "obras ou reparações necessárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As obras ou reparações necessárias podem ser realizadas, independentemente de autorização, pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer condômino."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico ou condômino que tomou a iniciativa",
+          "what": "Se as obras necessárias forem urgentes e de despesas excessivas, quem as determinou deve dar ciência à assembleia, que deve ser convocada imediatamente.",
+          "cond": [
+            "obras ou reparos necessários urgentes",
+            "despesas excessivas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dará ciência à assembléia, que deverá ser convocada imediatamente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "síndico ou condômino",
+          "what": "Obras necessárias, não urgentes e de despesas excessivas, só podem ser feitas após autorização da assembleia especialmente convocada.",
+          "cond": [
+            "obras ou reparos necessários não urgentes",
+            "despesas excessivas"
+          ],
+          "exc": [
+            "autorização da assembleia especialmente convocada"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "somente poderão ser efetuadas após autorização da assembléia, especialmente convocada pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer dos condôminos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condômino que realizou obras necessárias",
+          "what": "Tem direito a reembolso das despesas com obras ou reparos necessários, mas não à restituição das que fizer com obras de outra natureza, ainda que de interesse comum.",
+          "cond": [
+            "obras ou reparos necessários"
+          ],
+          "exc": [
+            "obras ou reparos de outra natureza, ainda que de interesse comum"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será reembolsado das despesas que efetuar, não tendo direito à restituição das que fizer com obras ou reparos de outra natureza, embora de interesse comum"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

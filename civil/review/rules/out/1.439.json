@@ -1,0 +1,66 @@
+{
+ "art": "1.439",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "devedor; credor",
+     "what": "O penhor agrícola e o penhor pecuário não podem ser convencionados por prazos superiores aos das obrigações garantidas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O penhor agrícola e o penhor pecuário não podem ser convencionados por prazos superiores aos das obrigações garantidas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "Mesmo vencidos os prazos, a garantia permanece enquanto subsistirem os bens que a constituem.",
+     "cond": [
+      "bens que constituem a garantia subsistem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Embora vencidos os prazos, permanece a garantia, enquanto subsistirem os bens que a constituem."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "credor; devedor",
+     "what": "A prorrogação do penhor agrícola ou pecuário deve ser averbada à margem do registro respectivo, mediante requerimento do credor e do devedor.",
+     "cond": [
+      "prorrogação do penhor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A prorrogação deve ser averbada à margem do registro respectivo, mediante requerimento do credor e do devedor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "art": "1.311",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "quem executa a obra",
+          "what": "Não pode executar obra suscetível de causar desmoronamento ou deslocação de terra, ou de comprometer o prédio vizinho, antes de feitas as obras acautelatórias.",
+          "cond": [
+            "obra suscetível de causar desmoronamento ou deslocação de terra, ou de comprometer o prédio vizinho"
+          ],
+          "exc": [
+            "após feitas as obras acautelatórias"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não é permitida a execução de qualquer obra ou serviço suscetível de provocar desmoronamento ou deslocação de terra, ou que comprometa a segurança do prédio vizinho, senão após haverem sido feitas as obras acautelatórias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário do prédio vizinho",
+          "what": "Tem direito a ressarcimento dos prejuízos sofridos, mesmo que as obras acautelatórias tenham sido feitas.",
+          "cond": [
+            "obras acautelatórias realizadas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem direito a ressarcimento pelos prejuízos que sofrer, não obstante haverem sido realizadas as obras acautelatórias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

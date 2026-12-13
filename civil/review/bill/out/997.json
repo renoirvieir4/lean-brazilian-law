@@ -1,0 +1,38 @@
+{
+ "art": "997",
+ "faults": [
+  {
+   "path": "I",
+   "kind": "extraWord",
+   "quote": "se pessoas naturais ou jurídicas",
+   "other": [],
+   "why": "'ou jurídicas' is extra: estado civil, profissão e residência in the first clause fit only natural persons, and the next clause already covers legal persons ('se jurídicas')."
+  },
+  {
+   "path": "I",
+   "kind": "wrongWord",
+   "quote": "o prazo se demais condições de pagamento dos haveres",
+   "other": [],
+   "why": "'se' should be 'e': 'o prazo e demais condições de pagamento' is an enumerated item and 'se' breaks it."
+  },
+  {
+   "path": "IX",
+   "kind": "punctuation",
+   "quote": "se as disputas entre sócios e entre sócios e a sociedade serão decididas por arbitragem",
+   "other": [],
+   "why": "Inciso IX has no closing ';' before inciso X, so the list item is not closed."
+  },
+  {
+   "path": "XI",
+   "kind": "wrongWord",
+   "quote": "na forma do disposto no Art. 1.152 deste Código",
+   "other": [
+    {
+     "art": "1.152",
+     "path": ""
+    }
+   ],
+   "why": "'Art.' is capitalised inside the sentence; the bill cites provisions as 'art.' elsewhere (e.g. 'art. 186 deste Código')."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+  "art": "1.081",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade",
+          "what": "Integralizadas as quotas, pode ser aumentado o capital, com a correspondente modificação do contrato.",
+          "cond": [
+            "quotas integralizadas"
+          ],
+          "exc": [
+            "lei especial"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ressalvado o disposto em lei especial, integralizadas as quotas, pode ser o capital aumentado, com a correspondente modificação do contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "sócios",
+          "what": "Os sócios têm preferência para participar do aumento, na proporção das quotas de que sejam titulares, até trinta dias após a deliberação.",
+          "cond": [],
+          "exc": [],
+          "when": "até trinta dias após a deliberação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até trinta dias após a deliberação, terão os sócios preferência para participar do aumento, na proporção das quotas de que sejam titulares."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio cedente do direito de preferência",
+          "what": "À cessão do direito de preferência aplica-se o caput do art. 1.057.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.057",
+              "path": ""
+            }
+          ],
+          "quote": "À cessão do direito de preferência, aplica-se o disposto no caput do art. 1.057."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Decorrido o prazo da preferência e assumida a totalidade do aumento, haverá reunião ou assembleia dos sócios para aprovar a modificação do contrato.",
+          "cond": [
+            "prazo da preferência decorrido",
+            "totalidade do aumento assumida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Decorrido o prazo da preferência, e assumida pelos sócios, ou por terceiros, a totalidade do aumento, haverá reunião ou assembléia dos sócios, para que seja aprovada a modificação do contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

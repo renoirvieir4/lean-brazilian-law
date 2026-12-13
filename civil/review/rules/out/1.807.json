@@ -1,0 +1,40 @@
+{
+  "art": "1.807",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "interessado na declaração do herdeiro",
+          "what": "O interessado em que o herdeiro declare se aceita ou não a herança pode, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável para o herdeiro se pronunciar.",
+          "cond": [
+            "herdeiro ainda não declarou se aceita a herança"
+          ],
+          "exc": [],
+          "when": "vinte dias após aberta a sucessão; prazo razoável fixado pelo juiz, não maior de trinta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para, nele, se pronunciar o herdeiro"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiro",
+          "what": "Se o herdeiro não se pronunciar no prazo judicial, a herança se tem por aceita.",
+          "cond": [
+            "não pronunciamento do herdeiro no prazo fixado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de se haver a herança por aceita"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

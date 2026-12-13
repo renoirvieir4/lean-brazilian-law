@@ -1,0 +1,75 @@
+{
+  "art": "1.043",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "credor particular de sócio",
+          "what": "Antes de dissolver-se a sociedade, o credor particular de sócio não pode pretender a liquidação da quota do devedor.",
+          "cond": [
+            "sociedade ainda não dissolvida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor particular de sócio não pode, antes de dissolver-se a sociedade, pretender a liquidação da quota do devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: o credor particular de sócio pode pretender a liquidação da quota nos casos dos incisos I e II"
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor particular de sócio",
+          "what": "O credor particular de sócio pode pretender a liquidação da quota do devedor quando a sociedade houver sido prorrogada tacitamente.",
+          "cond": [
+            "sociedade prorrogada tacitamente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a sociedade houver sido prorrogada tacitamente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor particular de sócio",
+          "what": "O credor particular de sócio pode pretender a liquidação da quota do devedor quando, havendo prorrogação contratual, for acolhida judicialmente sua oposição.",
+          "cond": [
+            "prorrogação contratual",
+            "oposição do credor acolhida judicialmente"
+          ],
+          "exc": [],
+          "when": "oposição levantada no prazo de noventa dias, contado da publicação do ato dilatório",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tendo ocorrido prorrogação contratual, for acolhida judicialmente oposição do credor, levantada no prazo de noventa dias, contado da publicação do ato dilatório."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

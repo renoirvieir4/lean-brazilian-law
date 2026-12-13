@@ -1,0 +1,36 @@
+{
+  "art": "301",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor",
+          "what": "Se a substituição do devedor for anulada, restaura-se o débito com todas as suas garantias.",
+          "cond": [
+            "substituição do devedor anulada"
+          ],
+          "exc": [
+            "garantias prestadas por terceiros, salvo se o terceiro conhecia o vício que inquinava a obrigação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a substituição do devedor vier a ser anulada, restaura-se o débito, com todas as suas garantias, salvo as garantias prestadas por terceiros, exceto se este conhecia o vício que inquinava a obrigação."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "salvo as garantias prestadas por terceiros, exceto se este conhecia o vício",
+          "other": [],
+          "why": "Number agreement slip: the singular pronoun \"este\" refers back to the plural \"terceiros\" (the third-party guarantors); the meaning (unless the third-party guarantor knew of the defect) is still clear.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

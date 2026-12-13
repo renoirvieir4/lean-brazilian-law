@@ -1,0 +1,54 @@
+{
+  "art": "891",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "emitente; portador",
+          "what": "O título de crédito incompleto ao tempo da emissão deve ser preenchido de conformidade com os ajustes realizados.",
+          "cond": [
+            "título incompleto ao tempo da emissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O título de crédito, incompleto ao tempo da emissão, deve ser preenchido de conformidade com os ajustes realizados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "terceiro portador de boa-fé",
+          "what": "O descumprimento dos ajustes de preenchimento por quem deles participou não é motivo de oposição ao terceiro portador, salvo se este agiu de má-fé ao adquirir o título.",
+          "cond": [
+            "terceiro portador"
+          ],
+          "exc": [
+            "terceiro portador agiu de má-fé ao adquirir o título"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "891",
+              "path": ""
+            }
+          ],
+          "quote": "O descumprimento dos ajustes previstos neste artigo pelos que deles participaram, não constitui motivo de oposição ao terceiro portador, salvo se este, ao adquirir o título, tiver agido de má-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

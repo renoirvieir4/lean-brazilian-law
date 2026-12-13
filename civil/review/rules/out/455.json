@@ -1,0 +1,40 @@
+{
+  "art": "455",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "evicto",
+          "what": "Se a evicção for parcial mas considerável, o evicto pode optar entre a rescisão do contrato e a restituição da parte do preço correspondente ao desfalque sofrido.",
+          "cond": [
+            "evicção parcial considerável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se parcial, mas considerável, for a evicção, poderá o evicto optar entre a rescisão do contrato e a restituição da parte do preço correspondente ao desfalque sofrido."
+        },
+        {
+          "kind": "right",
+          "who": "evicto",
+          "what": "Se a evicção parcial não for considerável, cabe ao evicto somente o direito a indenização.",
+          "cond": [
+            "evicção parcial não considerável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não for considerável, caberá somente direito a indenização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

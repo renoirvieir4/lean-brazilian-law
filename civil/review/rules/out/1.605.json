@@ -1,0 +1,55 @@
+{
+  "art": "1.605",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: na falta ou defeito do termo de nascimento, a filiação pode ser provada por qualquer modo admissível; os incisos I e II dão as hipóteses."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "filho",
+          "what": "Na falta ou defeito do termo de nascimento, a filiação pode ser provada por começo de prova por escrito proveniente dos pais, conjunta ou separadamente.",
+          "cond": [
+            "falta ou defeito do termo de nascimento",
+            "começo de prova por escrito proveniente dos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando houver começo de prova por escrito, proveniente dos pais, conjunta ou separadamente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "filho",
+          "what": "Na falta ou defeito do termo de nascimento, a filiação pode ser provada por veementes presunções resultantes de fatos já certos.",
+          "cond": [
+            "falta ou defeito do termo de nascimento",
+            "veementes presunções resultantes de fatos já certos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando existirem veementes presunções resultantes de fatos já certos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

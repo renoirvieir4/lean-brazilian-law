@@ -1,0 +1,66 @@
+{
+  "art": "1.131",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade autorizada",
+          "what": "Expedido o decreto de autorização, a sociedade deve publicar, em trinta dias, no órgão oficial da União, os atos dos arts. 1.128 e 1.129.",
+          "cond": [
+            "decreto de autorização expedido"
+          ],
+          "exc": [],
+          "when": "trinta dias após a expedição do decreto",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.128",
+              "path": ""
+            },
+            {
+              "art": "1.129",
+              "path": ""
+            }
+          ],
+          "quote": "cumprirá à sociedade publicar os atos referidos nos arts. 1.128 e 1.129, em trinta dias, no órgão oficial da União"
+        },
+        {
+          "kind": "procedure",
+          "who": "registro próprio; sociedade",
+          "what": "O exemplar da publicação prova, para inscrição no registro próprio, os atos constitutivos da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cujo exemplar representará prova para inscrição, no registro próprio, dos atos constitutivos da sociedade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade autorizada",
+          "what": "A sociedade deve também publicar, no órgão oficial da União e em trinta dias, o termo de inscrição.",
+          "cond": [],
+          "exc": [],
+          "when": "trinta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade promoverá, também no órgão oficial da União e no prazo de trinta dias, a publicação do termo de inscrição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

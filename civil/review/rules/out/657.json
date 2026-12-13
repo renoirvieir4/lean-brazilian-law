@@ -1,0 +1,38 @@
+{
+  "art": "657",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "mandante",
+          "what": "A outorga do mandato deve observar a forma que a lei exige para o ato a ser praticado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado."
+        },
+        {
+          "kind": "invalidity",
+          "who": "mandante; mandatário",
+          "what": "O mandato verbal não é admitido quando o ato deva ser celebrado por escrito.",
+          "cond": [
+            "ato que deva ser celebrado por escrito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se admite mandato verbal quando o ato deva ser celebrado por escrito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

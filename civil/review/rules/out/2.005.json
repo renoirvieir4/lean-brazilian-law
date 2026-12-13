@@ -1,0 +1,48 @@
+{
+  "art": "2.005",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "donatário",
+          "what": "As doações que o doador determinar saiam da parte disponível ficam dispensadas da colação, desde que não excedam essa parte, computado seu valor ao tempo da doação.",
+          "cond": [
+            "doador determina que a doação saia da parte disponível",
+            "doação não excede a parte disponível, computada ao tempo da doação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São dispensadas da colação as doações que o doador determinar saiam da parte disponível, contanto que não a excedam, computado o seu valor ao tempo da doação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "donatário descendente",
+          "what": "Presume-se imputada na parte disponível a liberalidade feita a descendente que, ao tempo do ato, não seria chamado à sucessão como herdeiro necessário.",
+          "cond": [
+            "liberalidade a descendente que não seria herdeiro necessário ao tempo do ato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Presume-se imputada na parte disponível a liberalidade feita a descendente que, ao tempo do ato, não seria chamado à sucessão na qualidade de herdeiro necessário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

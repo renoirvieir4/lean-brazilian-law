@@ -1,0 +1,47 @@
+{
+ "art": "1.395",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "usufrutuário",
+     "what": "Quando o usufruto recai em títulos de crédito, o usufrutuário tem direito a perceber os frutos e a cobrar as respectivas dívidas.",
+     "cond": [
+      "usufruto de títulos de crédito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando o usufruto recai em títulos de crédito, o usufrutuário tem direito a perceber os frutos e a cobrar as respectivas dívidas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "usufrutuário",
+     "what": "Cobradas as dívidas, o usufrutuário deve aplicar de imediato a importância em títulos da mesma natureza ou em títulos da dívida pública federal, com cláusula de atualização monetária segundo índices oficiais regularmente estabelecidos.",
+     "cond": [
+      "dívidas cobradas do usufruto de títulos de crédito"
+     ],
+     "exc": [],
+     "when": "de imediato",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Cobradas as dívidas, o usufrutuário aplicará, de imediato, a importância em títulos da mesma natureza, ou em títulos da dívida pública federal, com cláusula de atualização monetária segundo índices oficiais regularmente estabelecidos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "art": "1.715",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "credores do bem de família",
+          "what": "O bem de família é isento de execução por dívidas posteriores à sua instituição.",
+          "cond": [
+            "dívidas posteriores à instituição"
+          ],
+          "exc": [
+            "dívidas provenientes de tributos relativos ao prédio",
+            "dívidas de despesas de condomínio"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O bem de família é isento de execução por dívidas posteriores à sua instituição, salvo as que provierem de tributos relativos ao prédio, ou de despesas de condomínio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; credores",
+          "what": "Na execução das dívidas do caput, o saldo existente é aplicado em outro prédio como bem de família ou em títulos da dívida pública, para sustento familiar.",
+          "cond": [
+            "execução pelas dívidas referidas no caput"
+          ],
+          "exc": [
+            "motivos relevantes que aconselhem outra solução, a critério do juiz"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.715",
+              "path": ""
+            }
+          ],
+          "quote": "No caso de execução pelas dívidas referidas neste artigo, o saldo existente será aplicado em outro prédio, como bem de família, ou em títulos da dívida pública, para sustento familiar, salvo se motivos relevantes aconselharem outra solução, a critério do juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

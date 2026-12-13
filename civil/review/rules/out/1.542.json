@@ -1,0 +1,118 @@
+{
+ "art": "1.542",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "nubentes",
+     "what": "O casamento pode ser celebrado mediante procuração, por instrumento público, com poderes especiais.",
+     "cond": [
+      "procuração por instrumento público com poderes especiais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O casamento pode celebrar-se mediante procuração, por instrumento público, com poderes especiais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "mandante",
+     "what": "A revogação do mandato não precisa chegar ao conhecimento do mandatário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A revogação do mandato não necessita chegar ao conhecimento do mandatário;"
+    },
+    {
+     "kind": "duty",
+     "who": "mandante",
+     "what": "Se o casamento for celebrado sem que o mandatário ou o outro contraente tenham ciência da revogação, o mandante responde por perdas e danos.",
+     "cond": [
+      "casamento celebrado sem ciência da revogação pelo mandatário ou pelo outro contraente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "responderá o mandante por perdas e danos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "nubente",
+     "what": "O nubente que não está em iminente risco de vida pode fazer-se representar no casamento nuncupativo.",
+     "cond": [
+      "nubente não está em iminente risco de vida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O nubente que não estiver em iminente risco de vida poderá fazer-se representar no casamento nuncupativo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "mandato",
+     "what": "A eficácia do mandato não ultrapassa noventa dias.",
+     "cond": [],
+     "exc": [],
+     "when": "noventa dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A eficácia do mandato não ultrapassará noventa dias."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "mandante",
+     "what": "Só por instrumento público se pode revogar o mandato.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Só por instrumento público se poderá revogar o mandato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "art": "500",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "comprador",
+          "what": "Se a área do imóvel não corresponder às dimensões dadas, o comprador tem direito a exigir o complemento da área.",
+          "cond": [
+            "venda de imóvel com preço por medida de extensão ou com área determinada",
+            "área não corresponde às dimensões dadas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o comprador terá o direito de exigir o complemento da área"
+        },
+        {
+          "kind": "right",
+          "who": "comprador",
+          "what": "Se não for possível o complemento da área, o comprador pode reclamar a resolução do contrato ou abatimento proporcional ao preço.",
+          "cond": [
+            "venda de imóvel com preço por medida de extensão ou com área determinada",
+            "área não corresponde às dimensões dadas",
+            "complemento da área não possível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não sendo isso possível, o de reclamar a resolução do contrato ou abatimento proporcional ao preço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "comprador e vendedor",
+          "what": "Presume-se que a referência às dimensões foi simplesmente enunciativa quando a diferença encontrada não exceder um vigésimo da área total enunciada.",
+          "cond": [
+            "diferença não excede um vigésimo da área total enunciada"
+          ],
+          "exc": [
+            "comprador prova que, nessas circunstâncias, não teria realizado o negócio"
+          ],
+          "when": "",
+          "amt": "um vigésimo da área total enunciada",
+          "scope": "",
+          "refs": [],
+          "quote": "Presume-se que a referência às dimensões foi simplesmente enunciativa, quando a diferença encontrada não exceder de um vigésimo da área total enunciada, ressalvado ao comprador o direito de provar que, em tais circunstâncias, não teria realizado o negócio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "comprador",
+          "what": "Se houver excesso de área, e não falta, e o vendedor provar que tinha motivos para ignorar a medida exata da área vendida, cabe ao comprador, à sua escolha, completar o valor correspondente ao preço ou devolver o excesso.",
+          "cond": [
+            "excesso de área em vez de falta",
+            "vendedor prova que tinha motivos para ignorar a medida exata da área"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se em vez de falta houver excesso, e o vendedor provar que tinha motivos para ignorar a medida exata da área vendida, caberá ao comprador, à sua escolha, completar o valor correspondente ao preço ou devolver o excesso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "comprador e vendedor",
+          "what": "Não há complemento de área nem devolução de excesso se o imóvel for vendido como coisa certa e discriminada e a referência às suas dimensões for apenas enunciativa, ainda que a venda não conste expressamente como ad corpus.",
+          "cond": [
+            "imóvel vendido como coisa certa e discriminada",
+            "referência às dimensões apenas enunciativa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não haverá complemento de área, nem devolução de excesso, se o imóvel for vendido como coisa certa e discriminada, tendo sido apenas enunciativa a referência às suas dimensões, ainda que não conste, de modo expresso, ter sido a venda ad corpus."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "art": "1.067",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "membro ou suplente eleito",
+          "what": "O membro ou suplente eleito investe-se nas funções mediante termo de posse lavrado no livro de atas e pareceres do conselho fiscal, com seus dados e a data da escolha.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assinando termo de posse lavrado no livro de atas e pareceres do conselho fiscal, em que se mencione o seu nome, nacionalidade, estado civil, residência e a data da escolha"
+        },
+        {
+          "kind": "effect",
+          "who": "membro ou suplente eleito",
+          "what": "Investido nas funções, o membro ou suplente as exerce até a subsequente assembleia anual, salvo cessação anterior.",
+          "cond": [],
+          "exc": [
+            "cessação anterior"
+          ],
+          "when": "até a subseqüente assembléia anual",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará investido nas suas funções, que exercerá, salvo cessação anterior, até a subseqüente assembléia anual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "eleição",
+          "what": "Se o termo de posse não for assinado nos trinta dias seguintes à eleição, esta se torna sem efeito.",
+          "cond": [
+            "termo de posse não assinado"
+          ],
+          "exc": [],
+          "when": "nos trinta dias seguintes ao da eleição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o termo não for assinado nos trinta dias seguintes ao da eleição, esta se tornará sem efeito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

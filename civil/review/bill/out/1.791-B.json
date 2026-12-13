@@ -1,0 +1,24 @@
+{
+ "art": "1.791-B",
+ "faults": [
+  {
+   "path": "p1",
+   "kind": "wrongWord",
+   "quote": "serão equiparados a disposições negociais ou de última vontade",
+   "other": [],
+   "why": "The subject 'O compartilhamento ... ou de outras formas' is singular at its head ('O compartilhamento'); the verb should be 'será', not 'serão'."
+  },
+  {
+   "path": "p2",
+   "kind": "contradiction",
+   "quote": "Por autorização judicial, o herdeiro poderá ter acesso às mensagens privadas do autor da herança",
+   "other": [
+    {
+     "art": "1.791-B",
+     "path": ""
+    }
+   ],
+   "why": "The caput bars heirs from private messages except by express testamentary disposition, and does not mention judicial authorization; § 2º adds that exception without reconciling it, so both cannot be followed."
+  }
+ ]
+}

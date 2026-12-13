@@ -1,0 +1,47 @@
+{
+  "art": "1.106",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Respeitados os direitos dos credores preferenciais, o liquidante deve pagar as dívidas sociais proporcionalmente, sem distinção entre vencidas e vincendas, descontadas as vincendas.",
+          "cond": [
+            "respeitados os direitos dos credores preferenciais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "pagamento proporcional; dívidas vincendas com desconto",
+          "scope": "",
+          "refs": [],
+          "quote": "Respeitados os direitos dos credores preferenciais, pagará o liquidante as dívidas sociais proporcionalmente, sem distinção entre vencidas e vincendas, mas, em relação a estas, com desconto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "liquidante",
+          "what": "Se o ativo for superior ao passivo, o liquidante pode, sob sua responsabilidade pessoal, pagar integralmente as dívidas vencidas.",
+          "cond": [
+            "ativo superior ao passivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o ativo for superior ao passivo, pode o liquidante, sob sua responsabilidade pessoal, pagar integralmente as dívidas vencidas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

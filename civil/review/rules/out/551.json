@@ -1,0 +1,49 @@
+{
+  "art": "551",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "donatários",
+          "what": "A doação em comum a mais de uma pessoa presume-se distribuída entre elas por igual.",
+          "cond": [
+            "doação em comum a mais de uma pessoa"
+          ],
+          "exc": [
+            "declaração em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo declaração em contrário, a doação em comum a mais de uma pessoa entende-se distribuída entre elas por igual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivo",
+          "what": "Se os donatários forem marido e mulher, a doação subsiste na totalidade para o cônjuge sobrevivo.",
+          "cond": [
+            "donatários são marido e mulher"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se os donatários, em tal caso, forem marido e mulher, subsistirá na totalidade a doação para o cônjuge sobrevivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

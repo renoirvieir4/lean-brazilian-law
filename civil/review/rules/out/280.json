@@ -1,0 +1,40 @@
+{
+  "art": "280",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "todos os devedores solidários",
+          "what": "Todos os devedores respondem pelos juros da mora, ainda que a ação tenha sido proposta somente contra um deles.",
+          "cond": [
+            "ação proposta somente contra um devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todos os devedores respondem pelos juros da mora, ainda que a ação tenha sido proposta somente contra um; mas o culpado responde aos outros pela obrigação acrescida."
+        },
+        {
+          "kind": "duty",
+          "who": "devedor culpado",
+          "what": "O devedor culpado responde aos outros pela obrigação acrescida.",
+          "cond": [
+            "devedor culpado pela obrigação acrescida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todos os devedores respondem pelos juros da mora, ainda que a ação tenha sido proposta somente contra um; mas o culpado responde aos outros pela obrigação acrescida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

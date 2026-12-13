@@ -1,0 +1,47 @@
+{
+  "art": "1.365",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "credor fiduciário",
+          "what": "É nula a cláusula que autoriza o credor fiduciário a ficar com a coisa alienada em garantia se a dívida não for paga no vencimento.",
+          "cond": [
+            "dívida não paga no vencimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É nula a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia, se a dívida não for paga no vencimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedor",
+          "what": "Com anuência do credor, o devedor pode dar seu direito eventual à coisa em pagamento da dívida, após o vencimento.",
+          "cond": [
+            "anuência do credor"
+          ],
+          "exc": [],
+          "when": "após o vencimento da dívida",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor pode, com a anuência do credor, dar seu direito eventual à coisa em pagamento da dívida, após o vencimento desta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

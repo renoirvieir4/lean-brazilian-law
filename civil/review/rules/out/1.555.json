@@ -1,0 +1,81 @@
+{
+  "art": "1.555",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "menor em idade núbil; representantes legais; herdeiros necessários",
+          "what": "O casamento de menor em idade núbil, não autorizado por seu representante legal, só pode ser anulado se a ação for proposta em cento e oitenta dias, por iniciativa do incapaz, ao deixar de sê-lo, de seus representantes legais ou de seus herdeiros necessários.",
+          "cond": [
+            "menor em idade núbil sem autorização do representante legal"
+          ],
+          "exc": [],
+          "when": "cento e oitenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.550",
+              "path": "II"
+            }
+          ],
+          "quote": "O casamento do menor em idade núbil, quando não autorizado por seu representante legal, só poderá ser anulado se a ação for proposta em cento e oitenta dias, por iniciativa do incapaz, ao deixar de sê-lo, de seus representantes legais ou de seus herdeiros necessários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "incapaz; representantes legais; herdeiros necessários",
+          "what": "O prazo do art. 1.555 conta-se, para o incapaz, do dia em que cessou a incapacidade; para os representantes legais, da data do casamento; e para os herdeiros necessários, da morte do incapaz.",
+          "cond": [],
+          "exc": [],
+          "when": "do dia em que cessou a incapacidade (incapaz); da data do casamento (representantes legais); da morte do incapaz (herdeiros necessários)",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.555",
+              "path": ""
+            }
+          ],
+          "quote": "O prazo estabelecido neste artigo será contado do dia em que cessou a incapacidade, no primeiro caso; a partir do casamento, no segundo; e, no terceiro, da morte do incapaz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "representantes legais do incapaz",
+          "what": "Não se anula o casamento de menor em idade núbil se os representantes legais assistiram à celebração ou aprovaram o casamento por qualquer modo.",
+          "cond": [
+            "representantes legais assistiram à celebração ou manifestaram aprovação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.555",
+              "path": ""
+            }
+          ],
+          "quote": "Não se anulará o casamento quando à sua celebração houverem assistido os representantes legais do incapaz, ou tiverem, por qualquer modo, manifestado sua aprovação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

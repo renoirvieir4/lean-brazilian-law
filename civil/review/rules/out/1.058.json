@@ -1,0 +1,51 @@
+{
+  "art": "1.058",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "outros sócios",
+          "what": "Não integralizada a quota do sócio remisso, os outros sócios podem tomá-la para si ou transferi-la a terceiros, excluindo o primitivo titular.",
+          "cond": [
+            "quota de sócio remisso não integralizada"
+          ],
+          "exc": [
+            "sem prejuízo do disposto no art. 1.004 e seu parágrafo único"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.004",
+              "path": ""
+            },
+            {
+              "art": "1.004",
+              "path": "pu"
+            }
+          ],
+          "quote": "os outros sócios podem, sem prejuízo do disposto no art. 1.004 e seu parágrafo único, tomá-la para si ou transferi-la a terceiros, excluindo o primitivo titular"
+        },
+        {
+          "kind": "duty",
+          "who": "outros sócios",
+          "what": "Os outros sócios devolvem ao primitivo titular o que houver pago, deduzidos os juros da mora, as prestações estabelecidas no contrato e as despesas.",
+          "cond": [
+            "quota tomada ou transferida nos termos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devolvendo-lhe o que houver pago, deduzidos os juros da mora, as prestações estabelecidas no contrato mais as despesas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "art": "1.963",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: the caput (\"Além das causas enumeradas no art. 1.814, autorizam a deserdação dos ascendentes pelos descendentes:\") introduces incisos I a IV"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "descendente",
+          "what": "Além das causas do art. 1.814, a ofensa física do ascendente contra o descendente autoriza a deserdação do ascendente.",
+          "cond": [
+            "ofensa física do ascendente contra o descendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "ofensa física;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "descendente",
+          "what": "Além das causas do art. 1.814, a injúria grave do ascendente contra o descendente autoriza a deserdação do ascendente.",
+          "cond": [
+            "injúria grave do ascendente contra o descendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "injúria grave;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "descendente",
+          "what": "Além das causas do art. 1.814, as relações ilícitas do ascendente com a mulher ou companheira do filho ou do neto, ou com o marido ou companheiro da filha ou da neta, autorizam a deserdação do ascendente.",
+          "cond": [
+            "relações ilícitas do ascendente com o cônjuge ou companheiro de descendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "relações ilícitas com a mulher ou companheira do filho ou a do neto, ou com o marido ou companheiro da filha ou o da neta;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "descendente",
+          "what": "Além das causas do art. 1.814, o desamparo do filho ou neto com deficiência mental ou grave enfermidade autoriza a deserdação do ascendente que o desampara.",
+          "cond": [
+            "desamparo de filho ou neto com deficiência mental ou grave enfermidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "desamparo do filho ou neto com deficiência mental ou grave enfermidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

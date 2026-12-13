@@ -1,0 +1,105 @@
+{
+  "art": "2.038",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "Fica proibida a constituição de enfiteuses e subenfiteuses.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica proibida a constituição de enfiteuses e subenfiteuses"
+        },
+        {
+          "kind": "other",
+          "who": "enfiteutas e subenfiteutas",
+          "what": "Regra transitória: as enfiteuses e subenfiteuses existentes subordinam-se, até sua extinção, ao Código Civil anterior e às leis posteriores.",
+          "cond": [
+            "enfiteuses e subenfiteuses existentes"
+          ],
+          "exc": [],
+          "when": "até sua extinção",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "subordinando-se as existentes, até sua extinção, às disposições do Código Civil anterior, Lei n o 3.071, de 1 o de janeiro de 1916, e leis posteriores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: the paragraph (\"Nos aforamentos a que se refere este artigo é defeso:\") introduces incisos I and II"
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "senhorio",
+          "what": "Nos aforamentos a que se refere este artigo é defeso cobrar laudêmio ou prestação análoga nas transmissões de bem aforado, sobre o valor das construções ou plantações.",
+          "cond": [
+            "transmissão de bem aforado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cobrar laudêmio ou prestação análoga nas transmissões de bem aforado, sobre o valor das construções ou plantações;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "enfiteuta",
+          "what": "Nos aforamentos a que se refere este artigo é defeso constituir subenfiteuse.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "constituir subenfiteuse."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "enfiteutas de terrenos de marinha e acrescidos",
+          "what": "Regra remissiva: a enfiteuse dos terrenos de marinha e acrescidos regula-se por lei especial.",
+          "cond": [
+            "enfiteuse de terrenos de marinha e acrescidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A enfiteuse dos terrenos de marinha e acrescidos regula-se por lei especial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "art": "251",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Praticado pelo devedor o ato de cuja abstenção se obrigara, o credor pode exigir dele que o desfaça.",
+          "cond": [
+            "devedor praticou o ato de que se abstinha"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Praticado pelo devedor o ato, a cuja abstenção se obrigara, o credor pode exigir dele que o desfaça, sob pena de se desfazer à sua custa, ressarcindo o culpado perdas e danos."
+        },
+        {
+          "kind": "effect",
+          "who": "devedor culpado",
+          "what": "Se o ato não for desfeito, o credor o desfaz à custa do culpado, que ressarce perdas e danos.",
+          "cond": [
+            "devedor não desfaz o ato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Praticado pelo devedor o ato, a cuja abstenção se obrigara, o credor pode exigir dele que o desfaça, sob pena de se desfazer à sua custa, ressarcindo o culpado perdas e danos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor",
+          "what": "Em caso de urgência, o credor pode desfazer ou mandar desfazer o ato, independentemente de autorização judicial, sem prejuízo do ressarcimento devido.",
+          "cond": [
+            "caso de urgência"
+          ],
+          "exc": [
+            "sem prejuízo do ressarcimento devido"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em caso de urgência, poderá o credor desfazer ou mandar desfazer, independentemente de autorização judicial, sem prejuízo do ressarcimento devido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "art": "492",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "vendedor; comprador",
+          "what": "Até a tradição, os riscos da coisa correm por conta do vendedor e os riscos do preço por conta do comprador.",
+          "cond": [],
+          "exc": [],
+          "when": "até o momento da tradição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até o momento da tradição, os riscos da coisa correm por conta do vendedor, e os do preço por conta do comprador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "comprador",
+          "what": "Os casos fortuitos ocorridos no ato de contar, marcar ou assinalar coisas que comumente se recebem contando, pesando, medindo ou assinalando correm por conta do comprador, se essas coisas já tiverem sido postas à sua disposição.",
+          "cond": [
+            "caso fortuito no ato de contar, marcar ou assinalar coisas que comumente se recebem contando, pesando, medindo ou assinalando",
+            "coisas já postas à disposição do comprador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todavia, os casos fortuitos, ocorrentes no ato de contar, marcar ou assinalar coisas, que comumente se recebem, contando, pesando, medindo ou assinalando, e que já tiverem sido postas à disposição do comprador, correrão por conta deste."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "comprador",
+          "what": "Os riscos das coisas referidas no § 1º correm também por conta do comprador se ele estiver em mora de as receber, quando postas à sua disposição no tempo, lugar e modo ajustados.",
+          "cond": [
+            "comprador em mora de receber as coisas",
+            "coisas postas à sua disposição no tempo, lugar e modo ajustados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "492",
+              "path": "p1"
+            }
+          ],
+          "quote": "Correrão também por conta do comprador os riscos das referidas coisas, se estiver em mora de as receber, quando postas à sua disposição no tempo, lugar e pelo modo ajustados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

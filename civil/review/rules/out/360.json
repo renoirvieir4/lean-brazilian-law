@@ -1,0 +1,75 @@
+{
+  "art": "360",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Dá-se a novação:' antecede os incisos I a III; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor e credor",
+          "what": "Dá-se a novação quando o devedor contrai com o credor nova dívida para extinguir e substituir a anterior.",
+          "cond": [
+            "nova dívida contraída com o credor para extinguir e substituir a anterior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando o devedor contrai com o credor nova dívida para extinguir e substituir a anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "novo devedor; devedor antigo",
+          "what": "Dá-se a novação quando novo devedor sucede ao antigo, ficando este quite com o credor.",
+          "cond": [
+            "novo devedor sucede ao antigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando novo devedor sucede ao antigo, ficando este quite com o credor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor; credor substituído",
+          "what": "Dá-se a novação quando, em virtude de obrigação nova, outro credor é substituído ao antigo, ficando o devedor quite com este.",
+          "cond": [
+            "obrigação nova",
+            "substituição do credor antigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando, em virtude de obrigação nova, outro credor é substituído ao antigo, ficando o devedor quite com este."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

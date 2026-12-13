@@ -1,0 +1,40 @@
+{
+  "art": "337",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "devedor",
+          "what": "O depósito deve ser requerido no lugar do pagamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O depósito requerer-se-á no lugar do pagamento, cessando, tanto que se efetue, para o depositante, os juros da dívida e os riscos, salvo se for julgado improcedente."
+        },
+        {
+          "kind": "effect",
+          "who": "depositante",
+          "what": "Efetuado o depósito, cessam para o depositante os juros da dívida e os riscos.",
+          "cond": [
+            "depósito efetuado"
+          ],
+          "exc": [
+            "depósito julgado improcedente"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O depósito requerer-se-á no lugar do pagamento, cessando, tanto que se efetue, para o depositante, os juros da dívida e os riscos, salvo se for julgado improcedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

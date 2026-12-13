@@ -1,0 +1,40 @@
+{
+  "art": "377",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "devedor notificado",
+          "what": "O devedor que, notificado, nada opõe à cessão feita pelo credor a terceiros não pode opor ao cessionário a compensação que antes podia opor ao cedente.",
+          "cond": [
+            "devedor notificado da cessão e nada opõe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor que, notificado, nada opõe à cessão que o credor faz a terceiros dos seus direitos, não pode opor ao cessionário a compensação"
+        },
+        {
+          "kind": "permission",
+          "who": "devedor não notificado",
+          "what": "Se a cessão não lhe tiver sido notificada, o devedor pode opor ao cessionário a compensação do crédito que tinha contra o cedente.",
+          "cond": [
+            "cessão não notificada ao devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, porém, a cessão lhe não tiver sido notificada, poderá opor ao cessionário compensação do crédito que antes tinha contra o cedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

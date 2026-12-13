@@ -1,0 +1,53 @@
+{
+  "art": "1.034",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: a sociedade pode ser dissolvida judicialmente, a requerimento de qualquer dos sócios, nos casos dos incisos I e II"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "A sociedade pode ser dissolvida judicialmente, a requerimento de qualquer dos sócios, quando anulada a sua constituição.",
+          "cond": [
+            "constituição anulada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "anulada a sua constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "A sociedade pode ser dissolvida judicialmente, a requerimento de qualquer dos sócios, quando exaurido o fim social ou verificada a sua inexequibilidade.",
+          "cond": [
+            "fim social exaurido ou inexequível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exaurido o fim social, ou verificada a sua inexeqüibilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

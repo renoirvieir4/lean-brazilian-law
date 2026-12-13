@@ -1,0 +1,66 @@
+{
+  "art": "610",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empreiteiro",
+          "what": "O empreiteiro pode contribuir para a obra só com seu trabalho ou com seu trabalho e os materiais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O empreiteiro de uma obra pode contribuir para ela só com seu trabalho ou com ele e os materiais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empreiteiro",
+          "what": "A obrigação de fornecer os materiais não se presume; resulta da lei ou da vontade das partes.",
+          "cond": [
+            "ausência de lei ou de vontade das partes que imponha o fornecimento de materiais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A obrigação de fornecer os materiais não se presume; resulta da lei ou da vontade das partes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "contratado para elaborar projeto",
+          "what": "Quem é contratado para elaborar um projeto não fica, por esse contrato, obrigado a executá-lo nem a fiscalizar-lhe a execução.",
+          "cond": [
+            "contrato para elaboração de projeto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

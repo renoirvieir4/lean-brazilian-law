@@ -1,0 +1,68 @@
+{
+  "art": "1.316",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "condômino",
+          "what": "Pode eximir-se do pagamento de despesas e dívidas renunciando à sua parte ideal.",
+          "cond": [
+            "renúncia à parte ideal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pode o condômino eximir-se do pagamento das despesas e dívidas, renunciando à parte ideal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "demais condôminos que assumem as despesas e dívidas",
+          "what": "Se os demais condôminos assumem despesas e dívidas, a renúncia lhes aproveita, adquirindo a parte ideal de quem renunciou, na proporção dos pagamentos feitos.",
+          "cond": [
+            "demais condôminos assumem as despesas e dívidas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a renúncia lhes aproveita, adquirindo a parte ideal de quem renunciou, na proporção dos pagamentos que fizerem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condôminos",
+          "what": "Se nenhum condômino faz os pagamentos, a coisa comum será dividida.",
+          "cond": [
+            "nenhum condômino faz os pagamentos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não há condômino que faça os pagamentos, a coisa comum será dividida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "art": "1.783-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa com deficiência; pessoas apoiadoras",
+          "what": "A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos duas pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-lhe apoio na tomada de decisão sobre atos da vida civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "pelo menos duas pessoas apoiadoras",
+          "scope": "",
+          "refs": [],
+          "quote": "A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos 2 (duas) pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-lhe apoio na tomada de decisão sobre atos da vida civil"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pessoa com deficiência; apoiadores",
+          "what": "Para pedir a tomada de decisão apoiada, a pessoa com deficiência e os apoiadores apresentam termo com os limites do apoio e os compromissos dos apoiadores, incluídos o prazo de vigência do acordo e o respeito à vontade, aos direitos e aos interesses da pessoa apoiada.",
+          "cond": [
+            "pedido de tomada de decisão apoiada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para formular pedido de tomada de decisão apoiada, a pessoa com deficiência e os apoiadores devem apresentar termo em que constem os limites do apoio a ser oferecido e os compromissos dos apoiadores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pessoa a ser apoiada",
+          "what": "O pedido de tomada de decisão apoiada é requerido pela própria pessoa a ser apoiada, com indicação expressa das pessoas aptas a prestar o apoio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.783-A",
+              "path": ""
+            }
+          ],
+          "quote": "O pedido de tomada de decisão apoiada será requerido pela pessoa a ser apoiada, com indicação expressa das pessoas aptas a prestarem o apoio previsto no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; requerente; apoiadores",
+          "what": "Antes de decidir o pedido de tomada de decisão apoiada, o juiz, assistido por equipe multidisciplinar e após ouvir o Ministério Público, ouve pessoalmente o requerente e as pessoas que lhe prestarão apoio.",
+          "cond": [],
+          "exc": [],
+          "when": "antes de se pronunciar sobre o pedido",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Antes de se pronunciar sobre o pedido de tomada de decisão apoiada, o juiz, assistido por equipe multidisciplinar, após oitiva do Ministério Público, ouvirá pessoalmente o requerente e as pessoas que lhe prestarão apoio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "terceiros",
+          "what": "A decisão tomada pela pessoa apoiada tem validade e efeitos sobre terceiros, sem restrições, desde que esteja inserida nos limites do apoio acordado.",
+          "cond": [
+            "decisão inserida nos limites do apoio acordado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A decisão tomada por pessoa apoiada terá validade e efeitos sobre terceiros, sem restrições, desde que esteja inserida nos limites do apoio acordado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "terceiro com relação negocial com a pessoa apoiada",
+          "what": "O terceiro com quem a pessoa apoiada mantém relação negocial pode pedir que os apoiadores contra-assinem o contrato ou acordo, especificando por escrito a sua função em relação ao apoiado.",
+          "cond": [
+            "relação negocial com a pessoa apoiada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Terceiro com quem a pessoa apoiada mantenha relação negocial pode solicitar que os apoiadores contra-assinem o contrato ou acordo, especificando, por escrito, sua função em relação ao apoiado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; pessoa apoiada; apoiador",
+          "what": "Em negócio jurídico que possa trazer risco ou prejuízo relevante, havendo divergência entre a pessoa apoiada e um dos apoiadores, o juiz, ouvido o Ministério Público, decide a questão.",
+          "cond": [
+            "negócio jurídico com risco ou prejuízo relevante",
+            "divergência entre a pessoa apoiada e um dos apoiadores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em caso de negócio jurídico que possa trazer risco ou prejuízo relevante, havendo divergência de opiniões entre a pessoa apoiada e um dos apoiadores, deverá o juiz, ouvido o Ministério Público, decidir sobre a questão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa apoiada; qualquer pessoa",
+          "what": "Quando o apoiador agir com negligência, exercer pressão indevida ou não cumprir as obrigações assumidas, a pessoa apoiada ou qualquer pessoa pode apresentar denúncia ao Ministério Público ou ao juiz.",
+          "cond": [
+            "negligência, pressão indevida ou inadimplemento do apoiador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o apoiador agir com negligência, exercer pressão indevida ou não adimplir as obrigações assumidas, poderá a pessoa apoiada ou qualquer pessoa apresentar denúncia ao Ministério Público ou ao juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; apoiador; pessoa apoiada",
+          "what": "Procedente a denúncia, o juiz destitui o apoiador e nomeia, ouvida a pessoa apoiada e se for de seu interesse, outra pessoa para prestar apoio.",
+          "cond": [
+            "denúncia procedente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se procedente a denúncia, o juiz destituirá o apoiador e nomeará, ouvida a pessoa apoiada e se for de seu interesse, outra pessoa para prestação de apoio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa apoiada",
+          "what": "A pessoa apoiada pode, a qualquer tempo, solicitar o término do acordo firmado em processo de tomada de decisão apoiada.",
+          "cond": [],
+          "exc": [],
+          "when": "a qualquer tempo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa apoiada pode, a qualquer tempo, solicitar o término de acordo firmado em processo de tomada de decisão apoiada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "apoiador",
+          "what": "O apoiador pode pedir ao juiz a exclusão de sua participação no processo de tomada de decisão apoiada, e o seu desligamento fica condicionado à manifestação do juiz sobre a matéria.",
+          "cond": [
+            "desligamento condicionado à manifestação do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O apoiador pode solicitar ao juiz a exclusão de sua participação do processo de tomada de decisão apoiada, sendo seu desligamento condicionado à manifestação do juiz sobre a matéria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "pessoa apoiada; apoiadores",
+          "what": "Aplicam-se à tomada de decisão apoiada, no que couber, as disposições sobre prestação de contas na curatela.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplicam-se à tomada de decisão apoiada, no que couber, as disposições referentes à prestação de contas na curatela."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "art": "1.152",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "órgão incumbido do registro",
+          "what": "Cabe ao órgão do registro verificar a regularidade das publicações determinadas em lei, nos termos dos parágrafos deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cabe ao órgão incumbido do registro verificar a regularidade das publicações determinadas em lei, de acordo com o disposto nos parágrafos deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário; sociedade",
+          "what": "Salvo exceção expressa, as publicações ordenadas neste Livro são feitas no órgão oficial da União ou do Estado, conforme a sede do empresário ou da sociedade, e em jornal de grande circulação.",
+          "cond": [],
+          "exc": [
+            "exceção expressa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo exceção expressa, as publicações ordenadas neste Livro serão feitas no órgão oficial da União ou do Estado, conforme o local da sede do empresário ou da sociedade, e em jornal de grande circulação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedades estrangeiras",
+          "what": "As publicações das sociedades estrangeiras são feitas nos órgãos oficiais da União e do Estado onde tiverem sucursais, filiais ou agências.",
+          "cond": [
+            "sucursais, filiais ou agências no País"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As publicações das sociedades estrangeiras serão feitas nos órgãos oficiais da União e do Estado onde tiverem sucursais, filiais ou agências."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade; administradores",
+          "what": "O anúncio de convocação da assembleia de sócios é publicado por três vezes, ao menos, devendo mediar oito dias, no mínimo, entre a primeira inserção e a assembleia na primeira convocação, e cinco dias nas convocações posteriores.",
+          "cond": [],
+          "exc": [],
+          "when": "oito dias (primeira convocação); cinco dias (convocações posteriores)",
+          "amt": "três vezes, ao menos",
+          "scope": "",
+          "refs": [],
+          "quote": "O anúncio de convocação da assembléia de sócios será publicado por três vezes, ao menos, devendo mediar, entre a data da primeira inserção e a da realização da assembléia, o prazo mínimo de oito dias, para a primeira convocação, e de cinco dias, para as posteriores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

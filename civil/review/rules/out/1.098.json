@@ -1,0 +1,62 @@
+{
+  "art": "1.098",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: é controlada a sociedade nas hipóteses dos incisos I e II"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "É controlada a sociedade de cujo capital outra sociedade possua a maioria dos votos nas deliberações dos quotistas ou da assembleia geral e o poder de eleger a maioria dos administradores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria dos votos; maioria dos administradores",
+          "scope": "",
+          "refs": [],
+          "quote": "a sociedade de cujo capital outra sociedade possua a maioria dos votos nas deliberações dos quotistas ou da assembléia geral e o poder de eleger a maioria dos administradores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "É controlada a sociedade cujo controle, referido no inciso antecedente, esteja em poder de outra, mediante ações ou quotas possuídas por sociedades ou sociedades por esta já controladas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.098",
+              "path": "I"
+            }
+          ],
+          "quote": "a sociedade cujo controle, referido no inciso antecedente, esteja em poder de outra, mediante ações ou quotas possuídas por sociedades ou sociedades por esta já controladas."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "possuídas por sociedades ou sociedades por esta já controladas",
+          "other": [],
+          "why": "The same word is doubled ('por sociedades ou sociedades por esta já controladas'); the sense is 'por sociedade ou sociedades por esta já controladas', i.e. shares or quotas held by one or more companies the controlling company already controls.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

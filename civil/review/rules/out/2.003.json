@@ -1,0 +1,60 @@
+{
+  "art": "2.003",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A colação tem por fim igualar as legítimas dos descendentes e do cônjuge sobrevivente, na proporção estabelecida neste Código.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "colação",
+          "refs": [],
+          "quote": "A colação tem por fim igualar, na proporção estabelecida neste Código, as legítimas dos descendentes e do cônjuge sobrevivente"
+        },
+        {
+          "kind": "duty",
+          "who": "donatários",
+          "what": "Os donatários que, ao tempo do falecimento do doador, já não possuírem os bens doados também ficam obrigados à colação.",
+          "cond": [
+            "donatário já não possui os bens doados ao tempo do falecimento do doador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obrigando também os donatários que, ao tempo do falecimento do doador, já não possuírem os bens doados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "donatário",
+          "what": "Se não houver bens suficientes no acervo para igualar as legítimas, os bens doados em adiantamento são conferidos em espécie ou, se o donatário já não os tem, pelo valor ao tempo da liberalidade.",
+          "cond": [
+            "acervo insuficiente para igualar as legítimas",
+            "doações feitas em adiantamento de legítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens assim doados serão conferidos em espécie, ou, quando deles já não disponha o donatário, pelo seu valor ao tempo da liberalidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "art": "468",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "parte que faz a indicação",
+          "what": "A indicação deve ser comunicada à outra parte no prazo de cinco dias da conclusão do contrato.",
+          "cond": [],
+          "exc": [
+            "outro prazo tiver sido estipulado"
+          ],
+          "when": "no prazo de cinco dias da conclusão do contrato",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "467",
+              "path": ""
+            }
+          ],
+          "quote": "Essa indicação deve ser comunicada à outra parte no prazo de cinco dias da conclusão do contrato, se outro não tiver sido estipulado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "pessoa nomeada",
+          "what": "A aceitação da pessoa nomeada não é eficaz se não se revestir da mesma forma que as partes usaram para o contrato.",
+          "cond": [
+            "aceitação da pessoa nomeada sem a forma usada no contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aceitação da pessoa nomeada não será eficaz se não se revestir da mesma forma que as partes usaram para o contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

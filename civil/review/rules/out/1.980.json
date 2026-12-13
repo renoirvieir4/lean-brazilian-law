@@ -1,0 +1,38 @@
+{
+  "art": "1.980",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "testamenteiro",
+          "what": "O testamenteiro deve cumprir as disposições testamentárias no prazo marcado pelo testador e dar contas do que recebeu e despendeu.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo marcado pelo testador",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O testamenteiro é obrigado a cumprir as disposições testamentárias, no prazo marcado pelo testador, e a dar contas do que recebeu e despendeu"
+        },
+        {
+          "kind": "effect",
+          "who": "testamenteiro",
+          "what": "A responsabilidade do testamenteiro subsiste enquanto durar a execução do testamento.",
+          "cond": [
+            "execução do testamento em curso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "subsistindo sua responsabilidade enquanto durar a execução do testamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

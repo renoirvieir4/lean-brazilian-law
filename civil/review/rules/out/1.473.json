@@ -1,0 +1,276 @@
+{
+ "art": "1.473",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera os bens que podem ser objeto de hipoteca; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "Imóveis e os seus acessórios, conjuntamente com eles, podem ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os imóveis e os acessórios dos imóveis conjuntamente com eles;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "O domínio direto pode ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o domínio direto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "O domínio útil pode ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o domínio útil;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "As estradas de ferro podem ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as estradas de ferro;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "Os recursos naturais referidos no art. 1.230 podem ser objeto de hipoteca, independentemente do solo onde se acham.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.230",
+       "path": ""
+      }
+     ],
+     "quote": "os recursos naturais a que se refere o art. 1.230, independentemente do solo onde se acham;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "Os navios podem ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os navios;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "As aeronaves podem ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as aeronaves."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VIII",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "O direito de uso especial para fins de moradia pode ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o direito de uso especial para fins de moradia;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IX",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "O direito real de uso pode ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o direito real de uso;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "X",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "A propriedade superficiária pode ser objeto de hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a propriedade superficiária;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "XI",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "Os direitos oriundos da imissão provisória na posse concedida a entes públicos, e a respectiva cessão e promessa de cessão, podem ser objeto de hipoteca.",
+     "cond": [
+      "imissão provisória na posse concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "A hipoteca de navios e de aeronaves rege-se por lei especial.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A hipoteca dos navios e das aeronaves reger-se-á pelo disposto em lei especial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "titular da garantia",
+     "what": "Os direitos de garantia instituídos nos incisos IX e X ficam limitados à duração da concessão ou do direito de superfície, quando transferidos por período determinado.",
+     "cond": [
+      "transferidos por período determinado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.473",
+       "path": "IX"
+      },
+      {
+       "art": "1.473",
+       "path": "X"
+      }
+     ],
+     "quote": "Os direitos de garantia instituídos nas hipóteses dos incisos IX e X do caput deste artigo ficam limitados à duração da concessão ou direito de superfície, caso tenham sido transferidos por período determinado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

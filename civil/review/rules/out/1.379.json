@@ -1,0 +1,54 @@
+{
+  "art": "1.379",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "interessado (dono do prédio dominante)",
+          "what": "O exercício incontestado e contínuo de servidão aparente por dez anos autoriza o interessado a registrá-la em seu nome no Registro de Imóveis, valendo a sentença de usucapião como título.",
+          "cond": [
+            "exercício incontestado e contínuo",
+            "servidão aparente",
+            "dez anos"
+          ],
+          "exc": [],
+          "when": "por dez anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.242",
+              "path": ""
+            }
+          ],
+          "quote": "autoriza o interessado a registrá-la em seu nome no Registro de Imóveis"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor sem título",
+          "what": "Sem título, o prazo da usucapião da servidão é de vinte anos.",
+          "cond": [
+            "possuidor sem título"
+          ],
+          "exc": [],
+          "when": "vinte anos",
+          "amt": "vinte anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o possuidor não tiver título, o prazo da usucapião será de vinte anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "art": "1.830",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivente",
+          "what": "Só é reconhecido direito sucessório ao cônjuge sobrevivente se, ao tempo da morte do outro, não estavam separados judicialmente nem separados de fato há mais de dois anos.",
+          "cond": [
+            "não separados judicialmente ao tempo da morte",
+            "não separados de fato há mais de dois anos ao tempo da morte"
+          ],
+          "exc": [
+            "prova de que a convivência se tornara impossível sem culpa do sobrevivente"
+          ],
+          "when": "separação de fato há mais de dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Somente é reconhecido direito sucessório ao cônjuge sobrevivente se, ao tempo da morte do outro, não estavam separados judicialmente, nem separados de fato há mais de dois anos, salvo prova, neste caso, de que essa convivência se tornara impossível sem culpa do sobrevivente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "340",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor",
+          "what": "O credor que, depois de contestar a lide ou aceitar o depósito, aquiescer no levantamento, perde a preferência e a garantia que tinha sobre a coisa consignada.",
+          "cond": [
+            "credor contestou a lide ou aceitou o depósito e aquiesceu no levantamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor que, depois de contestar a lide ou aceitar o depósito, aquiescer no levantamento, perderá a preferência e a garantia que lhe competiam com respeito à coisa consignada, ficando para logo desobrigados os co-devedores e fiadores que não tenham anuído."
+        },
+        {
+          "kind": "exemption",
+          "who": "co-devedores e fiadores que não anuíram",
+          "what": "Ficam desobrigados os co-devedores e fiadores que não tenham anuído ao levantamento.",
+          "cond": [
+            "não anuíram ao levantamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor que, depois de contestar a lide ou aceitar o depósito, aquiescer no levantamento, perderá a preferência e a garantia que lhe competiam com respeito à coisa consignada, ficando para logo desobrigados os co-devedores e fiadores que não tenham anuído."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

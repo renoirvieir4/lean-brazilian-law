@@ -1,0 +1,40 @@
+{
+  "art": "1.222",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "reivindicante",
+          "what": "O reivindicante, obrigado a indenizar as benfeitorias ao possuidor de má-fé, tem o direito de optar entre o seu valor atual e o seu custo.",
+          "cond": [
+            "possuidor de má-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem o direito de optar entre o seu valor atual e o seu custo"
+        },
+        {
+          "kind": "duty",
+          "who": "reivindicante",
+          "what": "Ao possuidor de boa-fé, o reivindicante indeniza as benfeitorias pelo valor atual.",
+          "cond": [
+            "possuidor de boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "valor atual",
+          "scope": "",
+          "refs": [],
+          "quote": "ao possuidor de boa-fé indenizará pelo valor atual"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

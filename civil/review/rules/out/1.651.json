@@ -1,0 +1,75 @@
+{
+  "art": "1.651",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: quando um cônjuge não puder administrar os bens que lhe cabem pelo regime, cabe ao outro os atos dos incisos I a III."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "cônjuge que administra",
+          "what": "Quando um cônjuge não puder administrar os bens que lhe cabem pelo regime, cabe ao outro gerir os bens comuns e os do consorte.",
+          "cond": [
+            "cônjuge não pode administrar os bens que lhe cabem pelo regime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "gerir os bens comuns e os do consorte;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "cônjuge que administra",
+          "what": "Quando um cônjuge não puder administrar os bens que lhe cabem pelo regime, cabe ao outro alienar os bens móveis comuns.",
+          "cond": [
+            "cônjuge não pode administrar os bens que lhe cabem pelo regime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "alienar os bens móveis comuns;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "cônjuge que administra",
+          "what": "Quando um cônjuge não puder administrar os bens que lhe cabem pelo regime, cabe ao outro alienar os imóveis comuns e os móveis ou imóveis do consorte, com autorização judicial.",
+          "cond": [
+            "cônjuge não pode administrar os bens que lhe cabem pelo regime",
+            "autorização judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "alienar os imóveis comuns e os móveis ou imóveis do consorte, mediante autorização judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

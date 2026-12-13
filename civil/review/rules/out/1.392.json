@@ -1,0 +1,94 @@
+{
+ "art": "1.392",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "usufrutuário",
+     "what": "Salvo disposição em contrário, o usufruto estende-se aos acessórios da coisa e aos seus acrescidos.",
+     "cond": [],
+     "exc": [
+      "disposição em contrário"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Salvo disposição em contrário, o usufruto estende-se aos acessórios da coisa e seus acrescidos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "usufrutuário",
+     "what": "Se houver, entre os acessórios e os acrescidos, coisas consumíveis, o usufrutuário deve restituir, findo o usufruto, as que ainda houver e, das outras, o equivalente em gênero, qualidade e quantidade, ou, não sendo possível, o seu valor estimado ao tempo da restituição.",
+     "cond": [
+      "coisas consumíveis entre acessórios e acrescidos"
+     ],
+     "exc": [],
+     "when": "findo o usufruto",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se, entre os acessórios e os acrescidos, houver coisas consumíveis, terá o usufrutuário o dever de restituir, findo o usufruto, as que ainda houver e, das outras, o equivalente em gênero, qualidade e quantidade, ou, não sendo possível, o seu valor, estimado ao tempo da restituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "dono; usufrutuário",
+     "what": "Havendo no prédio usufruído florestas ou recursos minerais referidos no art. 1.230, dono e usufrutuário devem fixar previamente a extensão do gozo e a maneira de exploração.",
+     "cond": [
+      "florestas ou recursos minerais do art. 1.230 no prédio usufruído"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.230",
+       "path": ""
+      }
+     ],
+     "quote": "Se há no prédio em que recai o usufruto florestas ou os recursos minerais a que se refere o art. 1.230, devem o dono e o usufrutuário prefixar-lhe a extensão do gozo e a maneira de exploração."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "usufrutuário",
+     "what": "Havendo usufruto sobre universalidade ou quota-parte de bens, o usufrutuário tem direito à parte do tesouro achado por outrem e ao preço pago pelo vizinho do prédio usufruído para obter meação em parede, cerca, muro, vala ou valado.",
+     "cond": [
+      "usufruto sobre universalidade ou quota-parte de bens"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o usufruto recai sobre universalidade ou quota-parte de bens, o usufrutuário tem direito à parte do tesouro achado por outrem, e ao preço pago pelo vizinho do prédio usufruído, para obter meação em parede, cerca, muro, vala ou valado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

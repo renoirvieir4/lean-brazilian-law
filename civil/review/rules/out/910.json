@@ -1,0 +1,93 @@
+{
+  "art": "910",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "endossante",
+          "what": "O endosso deve ser lançado pelo endossante no verso ou no anverso do próprio título.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O endosso deve ser lançado pelo endossante no verso ou anverso do próprio título."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "endossante",
+          "what": "O endossante pode designar o endossatário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pode o endossante designar o endossatário"
+        },
+        {
+          "kind": "procedure",
+          "who": "endossante",
+          "what": "Para a validade do endosso dado no verso do título, basta a simples assinatura do endossante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para validade do endosso, dado no verso do título, é suficiente a simples assinatura do endossante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "endossante; endossatário",
+          "what": "A transferência por endosso completa-se com a tradição do título.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transferência por endosso completa-se com a tradição do título."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "endossante",
+          "what": "O endosso cancelado, total ou parcialmente, considera-se não escrito.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se não escrito o endosso cancelado, total ou parcialmente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

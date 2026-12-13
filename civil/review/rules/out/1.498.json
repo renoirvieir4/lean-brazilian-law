@@ -1,0 +1,38 @@
+{
+ "art": "1.498",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor hipotecário",
+     "what": "O registro da hipoteca vale enquanto a obrigação perdurar.",
+     "cond": [
+      "obrigação perdurando"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Vale o registro da hipoteca, enquanto a obrigação perdurar;"
+    },
+    {
+     "kind": "procedure",
+     "who": "interessados",
+     "what": "A especialização da hipoteca deve ser renovada ao completar vinte anos.",
+     "cond": [],
+     "exc": [],
+     "when": "ao completar vinte anos",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas a especialização, em completando vinte anos, deve ser renovada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

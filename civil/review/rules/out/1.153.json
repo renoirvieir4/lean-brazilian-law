@@ -1,0 +1,59 @@
+{
+  "art": "1.153",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autoridade competente do registro",
+          "what": "Antes de efetivar o registro, a autoridade competente deve verificar a autenticidade e a legitimidade do signatário do requerimento e fiscalizar a observância das prescrições legais concernentes ao ato ou aos documentos apresentados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cumpre à autoridade competente, antes de efetivar o registro, verificar a autenticidade e a legitimidade do signatário do requerimento, bem como fiscalizar a observância das prescrições legais concernentes ao ato ou aos documentos apresentados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autoridade competente do registro",
+          "what": "Das irregularidades encontradas deve ser notificado o requerente.",
+          "cond": [
+            "irregularidades encontradas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Das irregularidades encontradas deve ser notificado o requerente"
+        },
+        {
+          "kind": "permission",
+          "who": "requerente notificado",
+          "what": "O requerente notificado pode sanar as irregularidades, observadas as formalidades da lei.",
+          "cond": [
+            "notificação de irregularidades"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que, se for o caso, poderá saná-las, obedecendo às formalidades da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "art": "930",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "autor do dano",
+          "what": "No caso do art. 188, II, se o perigo decorrer de culpa de terceiro, o autor do dano tem ação regressiva contra este para haver o que ressarciu ao lesado.",
+          "cond": [
+            "caso do art. 188, II",
+            "perigo decorrente de culpa de terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "188",
+              "path": "II"
+            }
+          ],
+          "quote": "contra este terá o autor do dano ação regressiva para haver a importância que tiver ressarcido ao lesado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "autor do dano",
+          "what": "A mesma ação regressiva compete contra aquele em defesa de quem se causou o dano (art. 188, I).",
+          "cond": [
+            "dano causado em defesa de outrem (art. 188, I)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "188",
+              "path": "I"
+            }
+          ],
+          "quote": "A mesma ação competirá contra aquele em defesa de quem se causou o dano (art. 188, inciso I)"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

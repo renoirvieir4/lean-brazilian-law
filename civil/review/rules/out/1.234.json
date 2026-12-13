@@ -1,0 +1,53 @@
+{
+  "art": "1.234",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "quem restitui a coisa achada",
+          "what": "Quem restitui a coisa achada, nos termos do art. 1.233, tem direito a recompensa não inferior a cinco por cento do valor da coisa e à indenização das despesas de conservação e transporte, se o dono não preferir abandoná-la.",
+          "cond": [
+            "restituição nos termos do art. 1.233",
+            "dono não prefere abandonar a coisa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "não inferior a cinco por cento do valor da coisa",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.233",
+              "path": ""
+            }
+          ],
+          "quote": "terá direito a uma recompensa não inferior a cinco por cento do seu valor, e à indenização pelas despesas que houver feito com a conservação e transporte da coisa, se o dono não preferir abandoná-la"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "quem fixa a recompensa",
+          "what": "Na fixação da recompensa considera-se o esforço do descobridor para achar o dono, as possibilidades deste de encontrar a coisa e a situação econômica de ambos.",
+          "cond": [
+            "fixação do montante da recompensa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na determinação do montante da recompensa, considerar-se-á o esforço desenvolvido pelo descobridor para encontrar o dono, ou o legítimo possuidor, as possibilidades que teria este de encontrar a coisa e a situação econômica de ambos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

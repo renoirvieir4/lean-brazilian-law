@@ -1,0 +1,41 @@
+{
+  "art": "1.916",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "legatário",
+          "what": "O legado de coisa do testador singularizada só tem eficácia se, ao tempo da morte, a coisa se achava entre os bens da herança.",
+          "cond": [
+            "testador legou coisa sua, singularizando-a",
+            "coisa não estava entre os bens da herança ao tempo da morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "só terá eficácia o legado se, ao tempo do seu falecimento, ela se achava entre os bens da herança"
+        },
+        {
+          "kind": "invalidity",
+          "who": "legatário",
+          "what": "Se a coisa legada existe entre os bens do testador em quantidade inferior à do legado, o legado é eficaz apenas quanto à quantidade existente.",
+          "cond": [
+            "quantidade da coisa existente inferior à legada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "este será eficaz apenas quanto à existente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

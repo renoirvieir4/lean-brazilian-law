@@ -1,0 +1,95 @@
+{
+  "art": "576",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "adquirente",
+          "what": "O adquirente de coisa alienada durante a locação não fica obrigado a respeitar o contrato se nele não consta a cláusula de vigência em caso de alienação e o contrato não consta de registro.",
+          "cond": [
+            "coisa alienada durante a locação",
+            "cláusula de vigência no caso de alienação não consignada no contrato",
+            "contrato não consta de registro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o adquirente não ficará obrigado a respeitar o contrato, se nele não for consignada a cláusula da sua vigência no caso de alienação, e não constar de registro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "locador; locatário",
+          "what": "O registro da locação a que se refere o art. 576, quando a coisa for móvel, é o de Títulos e Documentos do domicílio do locador.",
+          "cond": [
+            "coisa locada móvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "576",
+              "path": ""
+            }
+          ],
+          "quote": "O registro a que se refere este artigo será o de Títulos e Documentos do domicílio do locador, quando a coisa for móvel;"
+        },
+        {
+          "kind": "procedure",
+          "who": "locador; locatário",
+          "what": "O registro da locação a que se refere o art. 576, quando a coisa for imóvel, é o Registro de Imóveis da respectiva circunscrição.",
+          "cond": [
+            "coisa locada imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "576",
+              "path": ""
+            }
+          ],
+          "quote": "e será o Registro de Imóveis da respectiva circunscrição, quando imóvel."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "locador",
+          "what": "Em imóvel, mesmo quando o locador não esteja obrigado a respeitar o contrato, ele não pode despedir o locatário senão observado o prazo de noventa dias após a notificação.",
+          "cond": [
+            "imóvel",
+            "locador não obrigado a respeitar o contrato"
+          ],
+          "exc": [],
+          "when": "noventa dias após a notificação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em se tratando de imóvel, e ainda no caso em que o locador não esteja obrigado a respeitar o contrato, não poderá ele despedir o locatário, senão observado o prazo de noventa dias após a notificação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

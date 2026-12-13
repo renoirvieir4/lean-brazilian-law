@@ -1,0 +1,52 @@
+{
+  "art": "244",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Nas coisas determinadas pelo gênero e pela quantidade, a escolha pertence ao devedor, se o contrário não resultar do título da obrigação.",
+          "cond": [
+            "coisa determinada pelo gênero e pela quantidade"
+          ],
+          "exc": [
+            "contrário resultar do título da obrigação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas coisas determinadas pelo gênero e pela quantidade, a escolha pertence ao devedor, se o contrário não resultar do título da obrigação; mas não poderá dar a coisa pior, nem será obrigado a prestar a melhor."
+        },
+        {
+          "kind": "prohibition",
+          "who": "devedor",
+          "what": "Na escolha, o devedor não pode dar a coisa pior.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas coisas determinadas pelo gênero e pela quantidade, a escolha pertence ao devedor, se o contrário não resultar do título da obrigação; mas não poderá dar a coisa pior, nem será obrigado a prestar a melhor."
+        },
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "Na escolha, o devedor não é obrigado a prestar a melhor coisa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas coisas determinadas pelo gênero e pela quantidade, a escolha pertence ao devedor, se o contrário não resultar do título da obrigação; mas não poderá dar a coisa pior, nem será obrigado a prestar a melhor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

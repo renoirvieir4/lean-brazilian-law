@@ -1,0 +1,40 @@
+{
+  "art": "1.220",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "possuidor de má-fé",
+          "what": "Ao possuidor de má-fé são ressarcidas somente as benfeitorias necessárias.",
+          "cond": [
+            "má-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao possuidor de má-fé serão ressarcidas somente as benfeitorias necessárias"
+        },
+        {
+          "kind": "effect",
+          "who": "possuidor de má-fé",
+          "what": "O possuidor de má-fé não tem direito de retenção pelas benfeitorias necessárias nem de levantar as voluptuárias.",
+          "cond": [
+            "má-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não lhe assiste o direito de retenção pela importância destas, nem o de levantar as voluptuárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

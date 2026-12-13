@@ -1,0 +1,41 @@
+{
+  "art": "880",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "recebedor do pagamento indevido",
+          "what": "Fica isento de restituir o pagamento indevido quem, recebendo-o como parte de dívida verdadeira, inutilizou o título, deixou prescrever a pretensão ou abriu mão das garantias que asseguravam seu direito.",
+          "cond": [
+            "recebimento como parte de dívida verdadeira",
+            "inutilização do título, prescrição da pretensão ou renúncia às garantias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica isento de restituir pagamento indevido aquele que, recebendo-o como parte de dívida verdadeira, inutilizou o título, deixou prescrever a pretensão ou abriu mão das garantias que asseguravam seu direito"
+        },
+        {
+          "kind": "right",
+          "who": "quem pagou",
+          "what": "Quem pagou o indevido tem ação regressiva contra o verdadeiro devedor e seu fiador.",
+          "cond": [
+            "recebedor isento de restituir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas aquele que pagou dispõe de ação regressiva contra o verdadeiro devedor e seu fiador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

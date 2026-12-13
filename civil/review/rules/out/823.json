@@ -1,0 +1,38 @@
+{
+  "art": "823",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "fiador",
+          "what": "A fiança pode ser de valor inferior ao da obrigação principal e contraída em condições menos onerosas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A fiança pode ser de valor inferior ao da obrigação principal e contraída em condições menos onerosas"
+        },
+        {
+          "kind": "invalidity",
+          "who": "fiador",
+          "what": "A fiança que exceda o valor da dívida, ou seja mais onerosa que ela, não vale senão até o limite da obrigação afiançada.",
+          "cond": [
+            "fiança excede o valor da dívida ou é mais onerosa que ela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "limite da obrigação afiançada",
+          "scope": "",
+          "refs": [],
+          "quote": "quando exceder o valor da dívida, ou for mais onerosa que ela, não valerá senão até ao limite da obrigação afiançada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

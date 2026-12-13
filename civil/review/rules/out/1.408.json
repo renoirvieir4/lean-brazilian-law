@@ -1,0 +1,54 @@
+{
+ "art": "1.408",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "proprietário",
+     "what": "Se o edifício sujeito a usufruto for destruído sem culpa do proprietário, este não é obrigado a reconstruí-lo.",
+     "cond": [
+      "edifício sujeito a usufruto destruído sem culpa do proprietário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se um edifício sujeito a usufruto for destruído sem culpa do proprietário, não será este obrigado a reconstruí-lo,"
+    },
+    {
+     "kind": "effect",
+     "who": "usufrutuário; proprietário",
+     "what": "O usufruto não se restabelece se o proprietário reconstruir o prédio à sua custa.",
+     "cond": [
+      "proprietário reconstrói o prédio à sua custa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "nem o usufruto se restabelecerá, se o proprietário reconstruir à sua custa o prédio;"
+    },
+    {
+     "kind": "effect",
+     "who": "usufrutuário",
+     "what": "O usufruto se restabelece se a indenização do seguro for aplicada à reconstrução do prédio.",
+     "cond": [
+      "indenização do seguro aplicada à reconstrução"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas se a indenização do seguro for aplicada à reconstrução do prédio, restabelecer-se-á o usufruto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

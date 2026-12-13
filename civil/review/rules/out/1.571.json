@@ -1,0 +1,144 @@
+{
+  "art": "1.571",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera as causas de término da sociedade conjugal; cada inciso é uma causa."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "A sociedade conjugal termina pela morte de um dos cônjuges.",
+          "cond": [
+            "morte de um dos cônjuges"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela morte de um dos cônjuges;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "A sociedade conjugal termina pela nulidade ou anulação do casamento.",
+          "cond": [
+            "nulidade ou anulação do casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela nulidade ou anulação do casamento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "A sociedade conjugal termina pela separação judicial.",
+          "cond": [
+            "separação judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela separação judicial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "A sociedade conjugal termina pelo divórcio.",
+          "cond": [
+            "divórcio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo divórcio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges; ausente",
+          "what": "O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio, aplicando-se, quanto ao ausente, a presunção estabelecida neste Código.",
+          "cond": [
+            "casamento válido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "6",
+              "path": ""
+            }
+          ],
+          "quote": "O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio, aplicando-se a presunção estabelecida neste Código quanto ao ausente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuge",
+          "what": "Dissolvido o casamento pelo divórcio direto ou por conversão, o cônjuge pode manter o nome de casado.",
+          "cond": [
+            "divórcio direto ou por conversão"
+          ],
+          "exc": [
+            "no caso de conversão, sentença de separação judicial que disponha em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o cônjuge poderá manter o nome de casado; salvo, no segundo caso, dispondo em contrário a sentença de separação judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "art": "445",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente",
+          "what": "O adquirente decai do direito de redibição ou de abatimento no preço se não o exercer no prazo: trinta dias para coisa móvel e um ano para imóvel, contados da entrega efetiva; se já estava na posse, o prazo conta-se da alienação e fica reduzido à metade.",
+          "cond": [
+            "direito de redibição ou de abatimento no preço"
+          ],
+          "exc": [],
+          "when": "trinta dias para coisa móvel e um ano para imóvel, contados da entrega efetiva; se já estava na posse, contados da alienação",
+          "amt": "prazo reduzido à metade se o adquirente já estava na posse",
+          "scope": "",
+          "refs": [],
+          "quote": "O adquirente decai do direito de obter a redibição ou abatimento no preço no prazo de trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva; se já estava na posse, o prazo conta-se da alienação, reduzido à metade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente",
+          "what": "Se o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo conta-se da ciência do vício, até o máximo de cento e oitenta dias para bens móveis e de um ano para imóveis.",
+          "cond": [
+            "vício que só pode ser conhecido mais tarde, por sua natureza"
+          ],
+          "exc": [],
+          "when": "da ciência do vício, até cento e oitenta dias (móveis) ou um ano (imóveis)",
+          "amt": "cento e oitenta dias (móveis); um ano (imóveis)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "445",
+              "path": ""
+            }
+          ],
+          "quote": "Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis; e de um ano, para os imóveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Norma de remissão para a venda de animais: os prazos de garantia por vícios ocultos são os fixados em lei especial ou, na falta, pelos usos locais, aplicando-se o § 1º se não houver regras sobre a matéria. Não cria efeito próprio; indica a fonte dos prazos.",
+          "cond": [
+            "venda de animais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "445",
+              "path": "p1"
+            }
+          ],
+          "quote": "Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no parágrafo antecedente se não houver regras disciplinando a matéria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

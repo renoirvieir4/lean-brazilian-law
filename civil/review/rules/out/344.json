@@ -1,0 +1,41 @@
+{
+  "art": "344",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor de obrigação litigiosa",
+          "what": "O devedor de obrigação litigiosa exonera-se mediante consignação.",
+          "cond": [
+            "obrigação litigiosa",
+            "consignação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor de obrigação litigiosa exonerar-se-á mediante consignação, mas, se pagar a qualquer dos pretendidos credores, tendo conhecimento do litígio, assumirá o risco do pagamento."
+        },
+        {
+          "kind": "effect",
+          "who": "devedor de obrigação litigiosa",
+          "what": "Se pagar a qualquer dos pretendidos credores, ciente do litígio, o devedor assume o risco do pagamento.",
+          "cond": [
+            "pagamento a um dos pretendidos credores com conhecimento do litígio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor de obrigação litigiosa exonerar-se-á mediante consignação, mas, se pagar a qualquer dos pretendidos credores, tendo conhecimento do litígio, assumirá o risco do pagamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

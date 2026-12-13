@@ -1,0 +1,41 @@
+{
+  "art": "821",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor; fiador",
+          "what": "Dívidas futuras podem ser objeto de fiança.",
+          "cond": [
+            "dívida futura"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As dívidas futuras podem ser objeto de fiança"
+        },
+        {
+          "kind": "exemption",
+          "who": "fiador",
+          "what": "Na fiança de dívida futura, o fiador não é demandado antes que a obrigação do devedor principal se torne certa e líquida.",
+          "cond": [
+            "fiança de dívida futura",
+            "obrigação do devedor principal ainda não certa e líquida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas o fiador, neste caso, não será demandado senão depois que se fizer certa e líquida a obrigação do principal devedor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "art": "1.358-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Em terrenos podem existir partes de lotes de propriedade exclusiva e partes de propriedade comum dos condôminos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pode haver, em terrenos, partes designadas de lotes que são propriedade exclusiva e partes que são propriedade comum dos condôminos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condôminos de lotes",
+          "what": "A fração ideal de cada condômino pode ser proporcional à área do solo de sua unidade, ao potencial construtivo ou a outros critérios do ato de instituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A fração ideal de cada condômino poderá ser proporcional à área do solo de cada unidade autônoma, ao respectivo potencial construtivo ou a outros critérios indicados no ato de instituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: aplica ao condomínio de lotes, no que couber, as regras indicadas nos incisos I e II."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condomínio de lotes",
+          "what": "Aplica-se ao condomínio de lotes, no que couber, o disposto sobre condomínio edilício neste Capítulo, respeitada a legislação urbanística.",
+          "cond": [
+            "respeitada a legislação urbanística"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o disposto sobre condomínio edilício neste Capítulo, respeitada a legislação urbanística"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empreendedor do condomínio de lotes",
+          "what": "Aplica-se ao condomínio de lotes o regime das incorporações imobiliárias, equiparando-se o empreendedor ao incorporador quanto aos aspectos civis e registrários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o regime jurídico das incorporações imobiliárias de que trata o Capítulo I do Título II da Lei nº 4.591, de 16 de dezembro de 1964, equiparando-se o empreendedor ao incorporador quanto aos aspectos civis e registrários"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empreendedor",
+          "what": "Para fins de incorporação imobiliária, a implantação de toda a infraestrutura fica a cargo do empreendedor.",
+          "cond": [
+            "fins de incorporação imobiliária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para fins de incorporação imobiliária, a implantação de toda a infraestrutura ficará a cargo do empreendedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

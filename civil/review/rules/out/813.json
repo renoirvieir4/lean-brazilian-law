@@ -1,0 +1,51 @@
+{
+  "art": "813",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "renda; credores",
+          "what": "A renda constituída por título gratuito pode, por ato do instituidor, ficar isenta de todas as execuções pendentes e futuras.",
+          "cond": [
+            "renda constituída por título gratuito",
+            "ato do instituidor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A renda constituída por título gratuito pode, por ato do instituidor, ficar isenta de todas as execuções pendentes e futuras."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "montepios; pensões alimentícias",
+          "what": "A isenção do caput prevalece de pleno direito em favor dos montepios e das pensões alimentícias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "813",
+              "path": ""
+            }
+          ],
+          "quote": "A isenção prevista neste artigo prevalece de pleno direito em favor dos montepios e pensões alimentícias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

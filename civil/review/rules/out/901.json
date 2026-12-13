@@ -1,0 +1,50 @@
+{
+  "art": "901",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "Fica validamente desonerado o devedor que paga título de crédito ao legítimo portador, no vencimento e sem oposição.",
+          "cond": [
+            "pagamento ao legítimo portador no vencimento",
+            "pagamento sem oposição"
+          ],
+          "exc": [
+            "devedor agiu de má-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica validamente desonerado o devedor que paga título de crédito ao legítimo portador, no vencimento, sem oposição, salvo se agiu de má-fé"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Ao pagar, o devedor pode exigir do credor, além da entrega do título, quitação regular.",
+          "cond": [
+            "pagamento do título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pagando, pode o devedor exigir do credor, além da entrega do título, quitação regular."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

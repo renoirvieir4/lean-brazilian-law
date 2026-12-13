@@ -1,0 +1,50 @@
+{
+  "art": "1.878",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "testamento particular; testemunhas",
+          "what": "Se as testemunhas forem contestes sobre a disposição, ou ao menos sobre a sua leitura perante elas, e reconhecerem as próprias assinaturas e a do testador, o testamento é confirmado.",
+          "cond": [
+            "testemunhas contestes sobre a disposição ou sua leitura",
+            "reconhecimento das assinaturas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se reconhecerem as próprias assinaturas, assim como a do testador, o testamento será confirmado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Faltando testemunhas por morte ou ausência, e se pelo menos uma delas reconhecer o testamento, o juiz pode confirmá-lo se houver prova suficiente de sua veracidade.",
+          "cond": [
+            "falta de testemunhas por morte ou ausência",
+            "pelo menos uma testemunha reconhece o testamento",
+            "prova suficiente de veracidade a critério do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se faltarem testemunhas, por morte ou ausência, e se pelo menos uma delas o reconhecer, o testamento poderá ser confirmado, se, a critério do juiz, houver prova suficiente de sua veracidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

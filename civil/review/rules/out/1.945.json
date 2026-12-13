@@ -1,0 +1,40 @@
+{
+  "art": "1.945",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "beneficiário do acréscimo",
+          "what": "O beneficiário do acréscimo não pode repudiá-lo separadamente da herança ou do legado que lhe caiba.",
+          "cond": [],
+          "exc": [
+            "acréscimo que comporte encargos especiais impostos pelo testador"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não pode o beneficiário do acréscimo repudiá-lo separadamente da herança ou legado que lhe caiba, salvo se o acréscimo comportar encargos especiais impostos pelo testador"
+        },
+        {
+          "kind": "effect",
+          "who": "pessoa a favor de quem foram instituídos os encargos",
+          "what": "Se o acréscimo com encargos especiais for repudiado, ele reverte para a pessoa a favor de quem os encargos foram instituídos.",
+          "cond": [
+            "acréscimo com encargos especiais repudiado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nesse caso, uma vez repudiado, reverte o acréscimo para a pessoa a favor de quem os encargos foram instituídos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

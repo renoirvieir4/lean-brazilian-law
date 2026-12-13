@@ -1,0 +1,118 @@
+{
+  "art": "1.597",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera os filhos presumidos concebidos na constância do casamento; cada inciso é uma hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "filhos",
+          "what": "Presumem-se concebidos na constância do casamento os filhos nascidos ao menos cento e oitenta dias depois de estabelecida a convivência conjugal.",
+          "cond": [
+            "nascimento ao menos cento e oitenta dias depois de estabelecida a convivência conjugal"
+          ],
+          "exc": [],
+          "when": "cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nascidos cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "filhos",
+          "what": "Presumem-se concebidos na constância do casamento os filhos nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal por morte, separação judicial, nulidade ou anulação do casamento.",
+          "cond": [
+            "dissolução da sociedade conjugal por morte, separação judicial, nulidade ou anulação do casamento"
+          ],
+          "exc": [],
+          "when": "nos trezentos dias subsequentes à dissolução da sociedade conjugal",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal, por morte, separação judicial, nulidade e anulação do casamento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "filhos; marido",
+          "what": "Presumem-se concebidos na constância do casamento os filhos havidos por fecundação artificial homóloga, ainda que falecido o marido.",
+          "cond": [
+            "fecundação artificial homóloga",
+            "ainda que falecido o marido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "havidos por fecundação artificial homóloga, mesmo que falecido o marido;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "filhos; marido",
+          "what": "Presumem-se concebidos na constância do casamento, a qualquer tempo, os filhos havidos de embriões excedentários decorrentes de concepção artificial homóloga.",
+          "cond": [
+            "embriões excedentários decorrentes de concepção artificial homóloga"
+          ],
+          "exc": [],
+          "when": "a qualquer tempo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "havidos, a qualquer tempo, quando se tratar de embriões excedentários, decorrentes de concepção artificial homóloga;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "filhos; marido",
+          "what": "Presumem-se concebidos na constância do casamento os filhos havidos por inseminação artificial heteróloga, desde que o marido tenha dado prévia autorização.",
+          "cond": [
+            "inseminação artificial heteróloga",
+            "prévia autorização do marido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "havidos por inseminação artificial heteróloga, desde que tenha prévia autorização do marido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

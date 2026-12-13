@@ -1,0 +1,71 @@
+{
+  "art": "1.268",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente; alienante não proprietário",
+          "what": "A tradição feita por quem não seja proprietário não aliena a propriedade, exceto se a coisa, oferecida ao público em leilão ou estabelecimento comercial, for transferida em circunstâncias que façam o alienante parecer dono ao adquirente de boa-fé.",
+          "cond": [
+            "tradição feita por quem não seja proprietário"
+          ],
+          "exc": [
+            "coisa oferecida ao público, em leilão ou estabelecimento comercial, transferida em circunstâncias tais que, ao adquirente de boa-fé, como a qualquer pessoa, o alienante se afigure dono"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Feita por quem não seja proprietário, a tradição não aliena a propriedade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente de boa-fé",
+          "what": "Se o adquirente está de boa-fé e o alienante adquire depois a propriedade, considera-se realizada a transferência desde o momento da tradição.",
+          "cond": [
+            "adquirente de boa-fé",
+            "alienante adquire a propriedade depois"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o adquirente estiver de boa-fé e o alienante adquirir depois a propriedade, considera-se realizada a transferência desde o momento em que ocorreu a tradição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "tradição",
+          "what": "A tradição não transfere a propriedade quando tiver por título um negócio jurídico nulo.",
+          "cond": [
+            "título é negócio jurídico nulo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não transfere a propriedade a tradição, quando tiver por título um negócio jurídico nulo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

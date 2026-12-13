@@ -1,0 +1,82 @@
+{
+  "art": "1.051",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: a sociedade em comandita simples dissolve-se de pleno direito nos casos dos incisos I e II"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade",
+          "what": "A sociedade se dissolve de pleno direito por qualquer das causas do art. 1.044.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.044",
+              "path": ""
+            }
+          ],
+          "quote": "por qualquer das causas previstas no art. 1.044;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade",
+          "what": "A sociedade se dissolve de pleno direito quando, por mais de cento e oitenta dias, perdurar a falta de uma das categorias de sócio.",
+          "cond": [
+            "falta de uma das categorias de sócio"
+          ],
+          "exc": [],
+          "when": "por mais de cento e oitenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando por mais de cento e oitenta dias perdurar a falta de uma das categorias de sócio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "comanditários",
+          "what": "Na falta de sócio comanditado, os comanditários nomeiam administrador provisório para praticar os atos de administração, sem assumir a condição de sócio.",
+          "cond": [
+            "falta de sócio comanditado"
+          ],
+          "exc": [],
+          "when": "durante o período referido no inciso II",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.051",
+              "path": "II"
+            }
+          ],
+          "quote": "Na falta de sócio comanditado, os comanditários nomearão administrador provisório para praticar, durante o período referido no inciso II e sem assumir a condição de sócio, os atos de administração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

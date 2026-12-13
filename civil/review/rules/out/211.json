@@ -1,0 +1,40 @@
+{
+  "art": "211",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "parte a quem a decadência aproveita",
+          "what": "Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição.",
+          "cond": [
+            "decadência convencional"
+          ],
+          "exc": [],
+          "when": "em qualquer grau de jurisdição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação."
+        },
+        {
+          "kind": "prohibition",
+          "who": "juiz",
+          "what": "Se a decadência for convencional, o juiz não pode suprir a alegação da parte.",
+          "cond": [
+            "decadência convencional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

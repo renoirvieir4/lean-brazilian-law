@@ -1,0 +1,122 @@
+{
+  "art": "1.754",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: introduz as hipóteses em que os valores do tutelado podem ser retirados do banco oficial, mediante ordem do juiz"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "tutor",
+          "what": "Os valores em estabelecimento bancário oficial só podem ser retirados, mediante ordem do juiz, para as despesas com o sustento e a educação do tutelado, ou para a administração de seus bens.",
+          "cond": [
+            "ordem do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.753",
+              "path": ""
+            }
+          ],
+          "quote": "para as despesas com o sustento e educação do tutelado, ou a administração de seus bens;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "tutor",
+          "what": "Os valores em estabelecimento bancário oficial só podem ser retirados, mediante ordem do juiz, para se comprarem bens imóveis e títulos, obrigações ou letras, nas condições previstas no § 1º do artigo antecedente.",
+          "cond": [
+            "ordem do juiz",
+            "aquisição nas condições do § 1º do art. 1.753"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.753",
+              "path": ""
+            },
+            {
+              "art": "1.753",
+              "path": "p1"
+            }
+          ],
+          "quote": "para se comprarem bens imóveis e títulos, obrigações ou letras, nas condições previstas no § 1 o do artigo antecedente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "tutor",
+          "what": "Os valores em estabelecimento bancário oficial só podem ser retirados, mediante ordem do juiz, para se empregarem em conformidade com o disposto por quem os houver doado ou deixado.",
+          "cond": [
+            "ordem do juiz",
+            "valores doados ou deixados com destinação determinada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.753",
+              "path": ""
+            }
+          ],
+          "quote": "para se empregarem em conformidade com o disposto por quem os houver doado, ou deixado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "tutor; órfãos; herdeiros",
+          "what": "Os valores em estabelecimento bancário oficial só podem ser retirados, mediante ordem do juiz, para se entregarem aos órfãos, quando emancipados ou maiores, ou, mortos eles, aos seus herdeiros.",
+          "cond": [
+            "ordem do juiz",
+            "órfãos emancipados ou maiores, ou mortos (então aos herdeiros)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.753",
+              "path": ""
+            }
+          ],
+          "quote": "para se entregarem aos órfãos, quando emancipados, ou maiores, ou, mortos eles, aos seus herdeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

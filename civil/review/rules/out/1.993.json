@@ -1,0 +1,32 @@
+{
+  "art": "1.993",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "inventariante sonegador",
+          "what": "Além da pena do artigo antecedente, o inventariante sonegador é removido se a sonegação for provada ou se negar a existência dos bens indicados.",
+          "cond": [
+            "sonegador é o próprio inventariante",
+            "sonegação provada, ou negação da existência de bens indicados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.992",
+              "path": ""
+            }
+          ],
+          "quote": "Além da pena cominada no artigo antecedente, se o sonegador for o próprio inventariante, remover-se-á, em se provando a sonegação, ou negando ele a existência dos bens, quando indicados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

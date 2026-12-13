@@ -1,0 +1,40 @@
+{
+  "art": "371",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedor",
+          "what": "O devedor só pode compensar com o credor o que este lhe dever.",
+          "cond": [
+            "compensação limitada ao que o credor deve ao devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor somente pode compensar com o credor o que este lhe dever; mas o fiador pode compensar sua dívida com a de seu credor ao afiançado."
+        },
+        {
+          "kind": "permission",
+          "who": "fiador",
+          "what": "O fiador pode compensar sua dívida com a que o credor tem para com o afiançado.",
+          "cond": [
+            "dívida do credor para com o afiançado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor somente pode compensar com o credor o que este lhe dever; mas o fiador pode compensar sua dívida com a de seu credor ao afiançado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "art": "876",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "quem recebeu o indevido",
+          "what": "Quem recebeu o que não lhe era devido fica obrigado a restituir.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todo aquele que recebeu o que lhe não era devido fica obrigado a restituir"
+        },
+        {
+          "kind": "duty",
+          "who": "quem recebe dívida condicional",
+          "what": "Incumbe também a obrigação de restituir a quem recebe dívida condicional antes de cumprida a condição.",
+          "cond": [
+            "dívida condicional recebida antes de cumprida a condição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obrigação que incumbe àquele que recebe dívida condicional antes de cumprida a condição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

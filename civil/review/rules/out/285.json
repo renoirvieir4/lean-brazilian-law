@@ -1,0 +1,26 @@
+{
+  "art": "285",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor a quem a dívida interessa exclusivamente",
+          "what": "Se a dívida solidária interessar exclusivamente a um dos devedores, este responde por toda ela perante quem pagar.",
+          "cond": [
+            "dívida solidária interessa exclusivamente a um devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a dívida solidária interessar exclusivamente a um dos devedores, responderá este por toda ela para com aquele que pagar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

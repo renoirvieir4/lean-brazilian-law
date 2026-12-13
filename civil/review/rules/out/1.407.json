@@ -1,0 +1,66 @@
+{
+ "art": "1.407",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "usufrutuário",
+     "what": "Se a coisa estiver segurada, o usufrutuário deve pagar, durante o usufruto, as contribuições do seguro.",
+     "cond": [
+      "coisa segurada"
+     ],
+     "exc": [],
+     "when": "durante o usufruto",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se a coisa estiver segurada, incumbe ao usufrutuário pagar, durante o usufruto, as contribuições do seguro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "proprietário",
+     "what": "Se o usufrutuário fizer o seguro, o proprietário tem o direito dele resultante contra o segurador.",
+     "cond": [
+      "seguro feito pelo usufrutuário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o usufrutuário fizer o seguro, ao proprietário caberá o direito dele resultante contra o segurador."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "usufrutuário",
+     "what": "Em qualquer hipótese, o direito do usufrutuário fica sub-rogado no valor da indenização do seguro.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Em qualquer hipótese, o direito do usufrutuário fica sub-rogado no valor da indenização do seguro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

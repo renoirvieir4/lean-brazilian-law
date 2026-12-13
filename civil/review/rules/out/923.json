@@ -1,0 +1,100 @@
+{
+  "art": "923",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "proprietário",
+          "what": "O título nominativo também pode ser transferido por endosso que contenha o nome do endossatário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O título nominativo também pode ser transferido por endosso que contenha o nome do endossatário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "endossatário; emitente",
+          "what": "A transferência por endosso só tem eficácia perante o emitente após a averbação em seu registro.",
+          "cond": [
+            "averbação no registro do emitente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transferência mediante endosso só tem eficácia perante o emitente, uma vez feita a competente averbação em seu registro"
+        },
+        {
+          "kind": "permission",
+          "who": "emitente",
+          "what": "O emitente pode exigir do endossatário que comprove a autenticidade da assinatura do endossante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo o emitente exigir do endossatário que comprove a autenticidade da assinatura do endossante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "endossatário",
+          "what": "O endossatário legitimado por série regular e ininterrupta de endossos tem direito a obter a averbação no registro do emitente, comprovada a autenticidade das assinaturas de todos os endossantes.",
+          "cond": [
+            "série regular e ininterrupta de endossos",
+            "autenticidade das assinaturas de todos os endossantes comprovada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O endossatário, legitimado por série regular e ininterrupta de endossos, tem o direito de obter a averbação no registro do emitente, comprovada a autenticidade das assinaturas de todos os endossantes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "adquirente",
+          "what": "Se o título original contém o nome do primitivo proprietário, o adquirente tem direito a obter do emitente novo título em seu nome, devendo a emissão constar do registro do emitente.",
+          "cond": [
+            "título original com o nome do primitivo proprietário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem direito o adquirente a obter do emitente novo título, em seu nome, devendo a emissão do novo título constar no registro do emitente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

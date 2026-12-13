@@ -1,0 +1,51 @@
+{
+  "art": "1.832",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivente; descendentes",
+          "what": "Em concorrência com os descendentes, o cônjuge tem quinhão igual ao dos que sucederem por cabeça.",
+          "cond": [
+            "concorrência com descendentes (art. 1.829, I)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.829",
+              "path": "I"
+            }
+          ],
+          "quote": "Em concorrência com os descendentes (art. 1.829, inciso I) caberá ao cônjuge quinhão igual ao dos que sucederem por cabeça, não podendo a sua quota ser inferior à quarta parte da herança, se for ascendente dos herdeiros com que concorrer."
+        },
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivente ascendente dos herdeiros",
+          "what": "Em concorrência com os descendentes, a quota do cônjuge não pode ser inferior à quarta parte da herança, se ele for ascendente dos herdeiros com que concorrer.",
+          "cond": [
+            "concorrência com descendentes (art. 1.829, I)",
+            "cônjuge ascendente dos herdeiros com que concorre"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "não inferior à quarta parte da herança",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.829",
+              "path": "I"
+            }
+          ],
+          "quote": "não podendo a sua quota ser inferior à quarta parte da herança, se for ascendente dos herdeiros com que concorrer"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "art": "539",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "doador",
+          "what": "O doador pode fixar prazo ao donatário para declarar se aceita ou não a liberalidade.",
+          "cond": [
+            "doador fixa prazo para a declaração de aceitação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade."
+        },
+        {
+          "kind": "presumption",
+          "who": "donatário",
+          "what": "Se o donatário, ciente do prazo, não declarar dentro dele se aceita, presume-se que aceitou, quando a doação não for sujeita a encargo.",
+          "cond": [
+            "donatário ciente do prazo não faz a declaração dentro dele",
+            "doação não sujeita a encargo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entender-se-á que aceitou, se a doação não for sujeita a encargo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

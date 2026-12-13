@@ -1,0 +1,50 @@
+{
+  "art": "1.241",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "possuidor",
+          "what": "O possuidor pode requerer ao juiz que se declare adquirida, por usucapião, a propriedade imóvel.",
+          "cond": [
+            "usucapião de imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderá o possuidor requerer ao juiz seja declarada adquirida, mediante usucapião, a propriedade imóvel."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor",
+          "what": "A declaração obtida na forma deste artigo constitui título hábil para o registro no Cartório de Registro de Imóveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.241",
+              "path": ""
+            }
+          ],
+          "quote": "A declaração obtida na forma deste artigo constituirá título hábil para o registro no Cartório de Registro de Imóveis"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

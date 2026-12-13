@@ -1,0 +1,200 @@
+{
+ "art": "1.410",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: introduz os incisos I a VIII; cada inciso traz a regra completa com o cancelamento do registro"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "usufrutuário",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pela renúncia ou morte do usufrutuário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pela renúncia ou morte do usufrutuário;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pelo termo de sua duração.",
+     "cond": [
+      "termo de duração do usufruto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pelo termo de sua duração;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "pessoa jurídica",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pela extinção da pessoa jurídica em favor de quem foi constituído ou, se ela perdurar, pelo decurso de trinta anos da data em que se começou a exercer.",
+     "cond": [
+      "usufruto constituído em favor de pessoa jurídica"
+     ],
+     "exc": [],
+     "when": "trinta anos da data em que se começou a exercer",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pela extinção da pessoa jurídica, em favor de quem o usufruto foi constituído, ou, se ela perdurar, pelo decurso de trinta anos da data em que se começou a exercer;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pela cessação do motivo de que se origina.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pela cessação do motivo de que se origina;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pela destruição da coisa, guardadas as disposições dos arts. 1.407, 1.408, 2ª parte, e 1.409.",
+     "cond": [],
+     "exc": [
+      "disposições dos arts. 1.407, 1.408, 2ª parte, e 1.409"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.407",
+       "path": ""
+      },
+      {
+       "art": "1.408",
+       "path": ""
+      },
+      {
+       "art": "1.409",
+       "path": ""
+      }
+     ],
+     "quote": "pela destruição da coisa, guardadas as disposições dos arts. 1.407, 1.408, 2ª parte, e 1.409;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pela consolidação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pela consolidação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "usufrutuário",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, por culpa do usufrutuário que aliena, deteriora ou deixa arruinar os bens sem os reparos de conservação, ou que, no usufruto de títulos de crédito, não dá às importâncias recebidas a aplicação prevista no parágrafo único do art. 1.395.",
+     "cond": [
+      "culpa do usufrutuário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.395",
+       "path": "pu"
+      }
+     ],
+     "quote": "por culpa do usufrutuário, quando aliena, deteriora, ou deixa arruinar os bens, não lhes acudindo com os reparos de conservação, ou quando, no usufruto de títulos de crédito, não dá às importâncias recebidas a aplicação prevista no parágrafo único do art. 1.395;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VIII",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O usufruto extingue-se, com o cancelamento do registro, pelo não uso ou não fruição da coisa em que recai.",
+     "cond": [
+      "não uso ou não fruição da coisa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.390",
+       "path": ""
+      },
+      {
+       "art": "1.399",
+       "path": ""
+      }
+     ],
+     "quote": "Pelo não uso, ou não fruição, da coisa em que o usufruto recai (arts. 1.390 e 1.399)."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "art": "562",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "doador",
+          "what": "A doação onerosa pode ser revogada por inexecução do encargo quando o donatário estiver em mora.",
+          "cond": [
+            "doação onerosa",
+            "inexecução do encargo",
+            "donatário em mora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A doação onerosa pode ser revogada por inexecução do encargo, se o donatário incorrer em mora."
+        },
+        {
+          "kind": "right",
+          "who": "doador",
+          "what": "Não havendo prazo para o cumprimento, o doador pode notificar judicialmente o donatário, assinando-lhe prazo razoável para cumprir a obrigação assumida.",
+          "cond": [
+            "não há prazo para o cumprimento"
+          ],
+          "exc": [],
+          "when": "prazo razoável assinado na notificação judicial",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não havendo prazo para o cumprimento, o doador poderá notificar judicialmente o donatário, assinando-lhe prazo razoável para que cumpra a obrigação assumida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

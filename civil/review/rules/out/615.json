@@ -1,0 +1,40 @@
+{
+  "art": "615",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono da obra",
+          "what": "Concluída a obra de acordo com o ajuste ou o costume do lugar, o dono é obrigado a recebê-la.",
+          "cond": [
+            "obra concluída de acordo com o ajuste ou o costume do lugar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Concluída a obra de acordo com o ajuste, ou o costume do lugar, o dono é obrigado a recebê-la."
+        },
+        {
+          "kind": "right",
+          "who": "dono da obra",
+          "what": "O dono pode rejeitar a obra se o empreiteiro se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza.",
+          "cond": [
+            "empreiteiro se afastou das instruções recebidas, dos planos dados ou das regras técnicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderá, porém, rejeitá-la, se o empreiteiro se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+ "art": "1.455",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício deve cobrar o crédito empenhado assim que ele se torne exigível.",
+     "cond": [],
+     "exc": [],
+     "when": "assim que o crédito se torne exigível",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Deverá o credor pignoratício cobrar o crédito empenhado, assim que se torne exigível."
+    },
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "Se o crédito consistir em prestação pecuniária, o credor deve depositar a importância recebida, de acordo com o devedor pignoratício, ou onde o juiz determinar.",
+     "cond": [
+      "crédito consiste em prestação pecuniária"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se este consistir numa prestação pecuniária, depositará a importância recebida, de acordo com o devedor pignoratício, ou onde o juiz determinar;"
+    },
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "Se o crédito consistir na entrega de coisa, o penhor se sub-roga nela.",
+     "cond": [
+      "crédito consiste na entrega da coisa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "se consistir na entrega da coisa, nesta se sub-rogará o penhor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "Vencido o crédito pignoratício, o credor tem direito a reter, da quantia recebida, o que lhe é devido, restituindo o restante ao devedor, ou a excutir a coisa a ele entregue.",
+     "cond": [
+      "crédito pignoratício vencido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Estando vencido o crédito pignoratício, tem o credor direito a reter, da quantia recebida, o que lhe é devido, restituindo o restante ao devedor; ou a excutir a coisa a ele entregue."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

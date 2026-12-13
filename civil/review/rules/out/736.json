@@ -1,0 +1,48 @@
+{
+  "art": "736",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "transportador",
+          "what": "O transporte feito gratuitamente, por amizade ou cortesia, não se subordina às normas do contrato de transporte.",
+          "cond": [
+            "transporte gratuito, por amizade ou cortesia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se subordina às normas do contrato de transporte o feito gratuitamente, por amizade ou cortesia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "transportador",
+          "what": "Transporte sem remuneração não se considera gratuito quando o transportador aufere vantagens indiretas.",
+          "cond": [
+            "transporte sem remuneração",
+            "transportador aufere vantagens indiretas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se considera gratuito o transporte quando, embora feito sem remuneração, o transportador auferir vantagens indiretas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

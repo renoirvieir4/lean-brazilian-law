@@ -1,0 +1,26 @@
+{
+  "art": "521",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "vendedor",
+          "what": "Na venda de coisa móvel, o vendedor pode reservar para si a propriedade até que o preço esteja integralmente pago.",
+          "cond": [
+            "venda de coisa móvel"
+          ],
+          "exc": [],
+          "when": "até que o preço esteja integralmente pago",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na venda de coisa móvel, pode o vendedor reservar para si a propriedade, até que o preço esteja integralmente pago."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

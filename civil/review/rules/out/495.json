@@ -1,0 +1,26 @@
+{
+  "art": "495",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "vendedor",
+          "what": "Mesmo antes do vencimento do pagamento, se o comprador cair em insolvência antes da tradição, o vendedor pode sobrestar na entrega da coisa.",
+          "cond": [
+            "comprador cai em insolvência antes da tradição"
+          ],
+          "exc": [],
+          "when": "até que o comprador dê caução de pagar no tempo ajustado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

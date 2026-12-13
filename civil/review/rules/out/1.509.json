@@ -1,0 +1,68 @@
+{
+ "art": "1.509",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor anticrético",
+     "what": "O credor anticrético pode vindicar seus direitos contra o adquirente dos bens, os credores quirografários e os hipotecários posteriores ao registro da anticrese.",
+     "cond": [
+      "hipotecários posteriores ao registro da anticrese"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O credor anticrético pode vindicar os seus direitos contra o adquirente dos bens, os credores quirografários e os hipotecários posteriores ao registro da anticrese."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor anticrético",
+     "what": "O credor anticrético que executa os bens, ou permite que outro credor os execute sem opor o seu direito de retenção, não tem preferência sobre o preço.",
+     "cond": [
+      "execução sem oposição do direito de retenção ao exequente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se executar os bens por falta de pagamento da dívida, ou permitir que outro credor o execute, sem opor o seu direito de retenção ao exeqüente, não terá preferência sobre o preço."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor anticrético",
+     "what": "O credor anticrético não tem preferência sobre a indenização do seguro quando o prédio é destruído, nem sobre a indenização da desapropriação dos bens.",
+     "cond": [
+      "prédio destruído ou bens desapropriados"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O credor anticrético não terá preferência sobre a indenização do seguro, quando o prédio seja destruído, nem, se forem desapropriados os bens, com relação à desapropriação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

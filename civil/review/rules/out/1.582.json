@@ -1,0 +1,45 @@
+{
+  "art": "1.582",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuges",
+          "what": "O pedido de divórcio compete somente aos cônjuges.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O pedido de divórcio somente competirá aos cônjuges."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "curador; ascendente; irmão",
+          "what": "Se o cônjuge for incapaz para propor a ação ou defender-se, o curador, o ascendente ou o irmão pode fazê-lo.",
+          "cond": [
+            "cônjuge incapaz para propor a ação ou defender-se"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o cônjuge for incapaz para propor a ação ou defender-se, poderá fazê-lo o curador, o ascendente ou o irmão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

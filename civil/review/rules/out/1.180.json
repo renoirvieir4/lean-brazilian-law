@@ -1,0 +1,59 @@
+{
+  "art": "1.180",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "Além dos demais livros exigidos por lei, é indispensável o Diário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é indispensável o Diário"
+        },
+        {
+          "kind": "permission",
+          "who": "empresário com escrituração mecanizada ou eletrônica",
+          "what": "O Diário pode ser substituído por fichas na escrituração mecanizada ou eletrônica.",
+          "cond": [
+            "escrituração mecanizada ou eletrônica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que pode ser substituído por fichas no caso de escrituração mecanizada ou eletrônica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "A adoção de fichas não dispensa o uso de livro apropriado para o lançamento do balanço patrimonial e do de resultado econômico.",
+          "cond": [
+            "adoção de fichas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A adoção de fichas não dispensa o uso de livro apropriado para o lançamento do balanço patrimonial e do de resultado econômico."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

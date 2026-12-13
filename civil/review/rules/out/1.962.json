@@ -1,0 +1,115 @@
+{
+  "art": "1.962",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: the caput (\"Além das causas mencionadas no art. 1.814, autorizam a deserdação dos descendentes por seus ascendentes:\") introduces incisos I a IV"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ascendente",
+          "what": "Além das causas do art. 1.814, a ofensa física do descendente contra o ascendente autoriza a deserdação do descendente.",
+          "cond": [
+            "ofensa física do descendente contra o ascendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "ofensa física;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ascendente",
+          "what": "Além das causas do art. 1.814, a injúria grave do descendente contra o ascendente autoriza a deserdação do descendente.",
+          "cond": [
+            "injúria grave do descendente contra o ascendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "injúria grave;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ascendente",
+          "what": "Além das causas do art. 1.814, as relações ilícitas do descendente com a madrasta ou com o padrasto autorizam a deserdação do descendente.",
+          "cond": [
+            "relações ilícitas do descendente com a madrasta ou com o padrasto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "relações ilícitas com a madrasta ou com o padrasto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ascendente",
+          "what": "Além das causas do art. 1.814, o desamparo do ascendente em alienação mental ou grave enfermidade autoriza a deserdação do descendente que o desamparou.",
+          "cond": [
+            "desamparo do ascendente em alienação mental ou grave enfermidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.814",
+              "path": ""
+            }
+          ],
+          "quote": "desamparo do ascendente em alienação mental ou grave enfermidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

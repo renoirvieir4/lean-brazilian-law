@@ -1,0 +1,61 @@
+{
+  "art": "1.701",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa obrigada a suprir alimentos",
+          "what": "A pessoa obrigada a suprir alimentos pode pensionar o alimentando ou dar-lhe hospedagem e sustento.",
+          "cond": [
+            "pessoa obrigada a suprir alimentos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá pensionar o alimentando, ou dar-lhe hospedagem e sustento"
+        },
+        {
+          "kind": "duty",
+          "who": "pessoa obrigada a suprir alimentos",
+          "what": "Essa pessoa deve prestar ao alimentando menor o necessário à sua educação, sem prejuízo da forma escolhida.",
+          "cond": [
+            "alimentando menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem prejuízo do dever de prestar o necessário à sua educação, quando menor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Se as circunstâncias o exigirem, compete ao juiz fixar a forma do cumprimento da prestação alimentar.",
+          "cond": [
+            "circunstâncias que o exijam"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete ao juiz, se as circunstâncias o exigirem, fixar a forma do cumprimento da prestação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

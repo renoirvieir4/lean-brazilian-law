@@ -1,0 +1,73 @@
+{
+  "art": "1.711",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuges; entidade familiar",
+          "what": "Os cônjuges, ou a entidade familiar, podem destinar parte de seu patrimônio para instituir bem de família, por escritura pública ou testamento.",
+          "cond": [
+            "escritura pública ou testamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até um terço do patrimônio líquido existente ao tempo da instituição",
+          "scope": "",
+          "refs": [],
+          "quote": "Podem os cônjuges, ou a entidade familiar, mediante escritura pública ou testamento, destinar parte de seu patrimônio para instituir bem de família, desde que não ultrapasse um terço do patrimônio líquido existente ao tempo da instituição"
+        },
+        {
+          "kind": "effect",
+          "who": "imóvel residencial",
+          "what": "Mantêm-se as regras de impenhorabilidade do imóvel residencial estabelecidas em lei especial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mantidas as regras sobre a impenhorabilidade do imóvel residencial estabelecida em lei especial"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "terceiro",
+          "what": "O terceiro pode instituir bem de família por testamento ou doação.",
+          "cond": [
+            "instituição por testamento ou doação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O terceiro poderá igualmente instituir bem de família por testamento ou doação"
+        },
+        {
+          "kind": "procedure",
+          "who": "cônjuges ou entidade familiar beneficiados",
+          "what": "A eficácia do ato do terceiro depende da aceitação expressa de ambos os cônjuges beneficiados ou da entidade familiar beneficiada.",
+          "cond": [
+            "ato de instituição por terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dependendo a eficácia do ato da aceitação expressa de ambos os cônjuges beneficiados ou da entidade familiar beneficiada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

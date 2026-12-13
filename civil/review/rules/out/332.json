@@ -1,0 +1,40 @@
+{
+  "art": "332",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "As obrigações condicionais cumprem-se na data do implemento da condição.",
+          "cond": [
+            "obrigação condicional"
+          ],
+          "exc": [],
+          "when": "na data do implemento da condição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor."
+        },
+        {
+          "kind": "procedure",
+          "who": "credor",
+          "what": "Cabe ao credor provar que o devedor teve ciência do implemento da condição.",
+          "cond": [
+            "obrigação condicional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

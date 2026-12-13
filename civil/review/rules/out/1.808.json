@@ -1,0 +1,70 @@
+{
+  "art": "1.808",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "herdeiro",
+          "what": "Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo.",
+          "cond": [
+            "aceitação ou renúncia parcial",
+            "aceitação ou renúncia sob condição ou a termo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiro a quem se testarem legados",
+          "what": "O herdeiro a quem se testarem legados pode aceitá-los, renunciando à herança, ou, aceitando-a, repudiá-los.",
+          "cond": [
+            "legados testados ao herdeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiro chamado a mais de um quinhão",
+          "what": "O herdeiro chamado, na mesma sucessão, a mais de um quinhão hereditário sob títulos sucessórios diversos pode deliberar livremente sobre os quinhões que aceita e os que renuncia.",
+          "cond": [
+            "chamado a mais de um quinhão na mesma sucessão",
+            "títulos sucessórios diversos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

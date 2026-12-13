@@ -1,0 +1,40 @@
+{
+  "art": "587",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário",
+          "what": "O mútuo transfere ao mutuário o domínio da coisa emprestada.",
+          "cond": [
+            "mútuo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Este empréstimo transfere o domínio da coisa emprestada ao mutuário,"
+        },
+        {
+          "kind": "effect",
+          "who": "mutuário",
+          "what": "Todos os riscos da coisa emprestada correm por conta do mutuário desde a tradição.",
+          "cond": [
+            "mútuo"
+          ],
+          "exc": [],
+          "when": "desde a tradição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por cuja conta correm todos os riscos dela desde a tradição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

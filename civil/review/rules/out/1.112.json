@@ -1,0 +1,48 @@
+{
+  "art": "1.112",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Na liquidação judicial, o juiz convoca, se necessário, reunião ou assembleia para deliberar sobre os interesses da liquidação, preside-a e resolve sumariamente as questões suscitadas.",
+          "cond": [
+            "liquidação judicial em curso",
+            "necessidade de reunião ou assembleia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No curso de liquidação judicial, o juiz convocará, se necessário, reunião ou assembléia para deliberar sobre os interesses da liquidação, e as presidirá, resolvendo sumariamente as questões suscitadas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "liquidante; juízo",
+          "what": "As atas das assembleias são apensadas ao processo judicial em cópia autêntica.",
+          "cond": [
+            "liquidação judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As atas das assembléias serão, em cópia autêntica, apensadas ao processo judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

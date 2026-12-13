@@ -1,0 +1,97 @@
+{
+  "art": "1.033",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: a sociedade se dissolve nas hipóteses dos incisos I, II, III e V (IV e parágrafo único revogados)"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade",
+          "what": "A sociedade se dissolve pelo vencimento do prazo de duração, salvo se, vencido este e sem oposição de sócio, não entrar em liquidação, caso em que se prorroga por tempo indeterminado.",
+          "cond": [
+            "vencimento do prazo de duração"
+          ],
+          "exc": [
+            "vencido o prazo, sem oposição de sócio e sem entrar em liquidação, prorroga-se por tempo indeterminado"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o vencimento do prazo de duração, salvo se, vencido este e sem oposição de sócio, não entrar a sociedade em liquidação, caso em que se prorrogará por tempo indeterminado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade; sócios",
+          "what": "A sociedade se dissolve pelo consenso unânime dos sócios.",
+          "cond": [
+            "consenso unânime dos sócios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o consenso unânime dos sócios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade; sócios",
+          "what": "Na sociedade de prazo indeterminado, a sociedade se dissolve pela deliberação dos sócios, por maioria absoluta.",
+          "cond": [
+            "sociedade de prazo indeterminado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta",
+          "scope": "",
+          "refs": [],
+          "quote": "a deliberação dos sócios, por maioria absoluta, na sociedade de prazo indeterminado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade",
+          "what": "A sociedade se dissolve pela extinção, na forma da lei, de autorização para funcionar.",
+          "cond": [
+            "extinção de autorização para funcionar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a extinção, na forma da lei, de autorização para funcionar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

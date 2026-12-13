@@ -1,0 +1,74 @@
+{
+ "art": "1.510-E",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: a ruína da construção-base extingue o direito real de laje, salvo nos casos dos incisos; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "titular da laje",
+     "what": "A ruína da construção-base não extingue o direito real de laje se este tiver sido instituído sobre o subsolo.",
+     "cond": [
+      "direito real de laje instituído sobre o subsolo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "se este tiver sido instituído sobre o subsolo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "titular da laje",
+     "what": "A ruína da construção-base não extingue o direito real de laje se a construção-base for reconstruída no prazo de cinco anos.",
+     "cond": [
+      "construção-base reconstruída no prazo"
+     ],
+     "exc": [],
+     "when": "prazo de 5 (cinco) anos",
+     "amt": "5 (cinco) anos",
+     "scope": "",
+     "refs": [],
+     "quote": "se a construção-base for reconstruída no prazo de 5 (cinco) anos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "interessado",
+     "what": "A extinção do direito real de laje pela ruína não afasta o direito a eventual reparação civil contra o culpado pela ruína.",
+     "cond": [
+      "culpado pela ruína"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O disposto neste artigo não afasta o direito a eventual reparação civil contra o culpado pela ruína."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

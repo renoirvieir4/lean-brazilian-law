@@ -1,0 +1,30 @@
+{
+  "art": "1.239",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor de área rural",
+          "what": "Quem não é proprietário de imóvel rural ou urbano e possui como sua, por cinco anos ininterruptos e sem oposição, área rural, tornando-a produtiva por seu trabalho ou de sua família e nela tendo sua moradia, adquire-lhe a propriedade.",
+          "cond": [
+            "não ser proprietário de imóvel rural ou urbano",
+            "posse como sua, ininterrupta e sem oposição",
+            "área de terra em zona rural não superior a cinquenta hectares",
+            "área tornada produtiva pelo trabalho do possuidor ou de sua família",
+            "moradia na área"
+          ],
+          "exc": [],
+          "when": "cinco anos ininterruptos",
+          "amt": "área não superior a cinquenta hectares",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que, não sendo proprietário de imóvel rural ou urbano, possua como sua, por cinco anos ininterruptos, sem oposição, área de terra em zona rural não superior a cinqüenta hectares"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

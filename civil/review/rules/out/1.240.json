@@ -1,0 +1,74 @@
+{
+  "art": "1.240",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor de área urbana",
+          "what": "Quem possui como sua área urbana de até duzentos e cinquenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquire-lhe o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.",
+          "cond": [
+            "posse como sua, ininterrupta e sem oposição",
+            "área urbana de até duzentos e cinquenta metros quadrados",
+            "utilização para moradia própria ou da família",
+            "não ser proprietário de outro imóvel urbano ou rural"
+          ],
+          "exc": [],
+          "when": "cinco anos ininterruptamente",
+          "amt": "duzentos e cinquenta metros quadrados",
+          "scope": "",
+          "refs": [],
+          "quote": "área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos ininterruptamente e sem oposição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "homem ou mulher, ou ambos, possuidores",
+          "what": "O título de domínio e a concessão de uso são conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "possuidor; juízo",
+          "what": "O direito do parágrafo antecedente não é reconhecido ao mesmo possuidor mais de uma vez.",
+          "cond": [
+            "mesmo possuidor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.240",
+              "path": "p1"
+            }
+          ],
+          "quote": "O direito previsto no parágrafo antecedente não será reconhecido ao mesmo possuidor mais de uma vez."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

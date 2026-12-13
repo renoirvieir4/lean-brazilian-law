@@ -1,0 +1,27 @@
+{
+  "art": "742",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "transportador",
+          "what": "Executado o transporte, o transportador tem direito de retenção sobre a bagagem e outros objetos pessoais do passageiro, para garantir o pagamento da passagem não feito no início ou durante o percurso.",
+          "cond": [
+            "transporte executado",
+            "passagem não paga no início ou durante o percurso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O transportador, uma vez executado o transporte, tem direito de retenção sobre a bagagem de passageiro e outros objetos pessoais deste, para garantir-se do pagamento do valor da passagem que não tiver sido feito no início ou durante o percurso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

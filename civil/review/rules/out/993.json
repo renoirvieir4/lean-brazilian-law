@@ -1,0 +1,57 @@
+{
+  "art": "993",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócios",
+          "what": "O contrato social produz efeito somente entre os sócios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O contrato social produz efeito somente entre os sócios"
+        },
+        {
+          "kind": "effect",
+          "who": "sociedade em conta de participação",
+          "what": "A inscrição do instrumento do contrato em qualquer registro não confere personalidade jurídica à sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não confere personalidade jurídica à sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sócio participante",
+          "what": "O sócio participante não pode tomar parte nas relações do sócio ostensivo com terceiros, sob pena de responder solidariamente com este pelas obrigações em que intervier.",
+          "cond": [],
+          "exc": [
+            "direito de fiscalizar a gestão dos negócios sociais"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sem prejuízo do direito de fiscalizar a gestão dos negócios sociais, o sócio participante não pode tomar parte nas relações do sócio ostensivo com terceiros, sob pena de responder solidariamente com este pelas obrigações em que intervier."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

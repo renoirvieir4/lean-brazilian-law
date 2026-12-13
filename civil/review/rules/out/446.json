@@ -1,0 +1,45 @@
+{
+  "art": "446",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Não correm os prazos do art. 445 enquanto vigorar cláusula de garantia.",
+          "cond": [
+            "vigência de cláusula de garantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "445",
+              "path": ""
+            }
+          ],
+          "quote": "Não correrão os prazos do artigo antecedente na constância de cláusula de garantia;"
+        },
+        {
+          "kind": "duty",
+          "who": "adquirente",
+          "what": "O adquirente deve denunciar o defeito ao alienante nos trinta dias seguintes ao seu descobrimento, sob pena de decadência.",
+          "cond": [
+            "defeito descoberto pelo adquirente"
+          ],
+          "exc": [],
+          "when": "nos trinta dias seguintes ao descobrimento do defeito",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas o adquirente deve denunciar o defeito ao alienante nos trinta dias seguintes ao seu descobrimento, sob pena de decadência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "art": "1.837",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivente; ascendentes em primeiro grau",
+          "what": "Concorrendo com ascendentes em primeiro grau, cabe ao cônjuge sobrevivente um terço da herança, salvo se houver um só ascendente.",
+          "cond": [
+            "concorrência com ascendentes em primeiro grau"
+          ],
+          "exc": [
+            "um só ascendente"
+          ],
+          "when": "",
+          "amt": "um terço da herança",
+          "scope": "",
+          "refs": [],
+          "quote": "Concorrendo com ascendente em primeiro grau, ao cônjuge tocará um terço da herança"
+        },
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivente",
+          "what": "Em concorrência com ascendentes, cabe ao cônjuge sobrevivente a metade da herança se houver um só ascendente, ou se o grau dos ascendentes for maior que o primeiro.",
+          "cond": [
+            "concorrência com um só ascendente",
+            "concorrência com ascendentes de grau maior que o primeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "metade da herança",
+          "scope": "",
+          "refs": [],
+          "quote": "caber-lhe-á a metade desta se houver um só ascendente, ou se maior for aquele grau"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

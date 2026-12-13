@@ -1,0 +1,141 @@
+{
+ "art": "1.510-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "proprietário da construção-base",
+     "what": "O proprietário de uma construção-base pode ceder a superfície superior ou inferior dela para que o titular da laje mantenha unidade distinta da originalmente construída sobre o solo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O proprietário de uma construção-base poderá ceder a superfície superior ou inferior de sua construção a fim de que o titular da laje mantenha unidade distinta daquela originalmente construída sobre o solo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "O direito real de laje contempla o espaço aéreo ou o subsolo de terrenos públicos ou privados, tomados em projeção vertical, como unidade imobiliária autônoma, não contemplando as demais áreas edificadas ou não pertencentes ao proprietário da construção-base.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "direito real de laje",
+     "refs": [],
+     "quote": "O direito real de laje contempla o espaço aéreo ou o subsolo de terrenos públicos ou privados, tomados em projeção vertical, como unidade imobiliária autônoma, não contemplando as demais áreas edificadas ou não pertencentes ao proprietário da construção-base."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "titular do direito real de laje",
+     "what": "O titular do direito real de laje responde pelos encargos e tributos que incidirem sobre a sua unidade.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O titular do direito real de laje responderá pelos encargos e tributos que incidirem sobre a sua unidade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "titulares da laje",
+     "what": "Os titulares da laje podem usar, gozar e dispor da unidade imobiliária autônoma constituída em matrícula própria.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os titulares da laje, unidade imobiliária autônoma constituída em matrícula própria, poderão dela usar, gozar e dispor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "titular da laje",
+     "what": "A instituição do direito real de laje não atribui fração ideal de terreno ao titular da laje nem participação proporcional em áreas já edificadas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A instituição do direito real de laje não implica a atribuição de fração ideal de terreno ao titular da laje ou a participação proporcional em áreas já edificadas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Municípios e Distrito Federal",
+     "what": "Os Municípios e o Distrito Federal podem dispor sobre posturas edilícias e urbanísticas associadas ao direito real de laje.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os Municípios e o Distrito Federal poderão dispor sobre posturas edilícias e urbanísticas associadas ao direito real de laje."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "titular da laje",
+     "what": "O titular da laje pode ceder a superfície de sua construção para a instituição de sucessivo direito real de laje, com autorização expressa dos titulares da construção-base e das demais lajes.",
+     "cond": [
+      "autorização expressa dos titulares da construção-base e das demais lajes",
+      "posturas edilícias e urbanísticas vigentes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O titular da laje poderá ceder a superfície de sua construção para a instituição de um sucessivo direito real de laje, desde que haja autorização expressa dos titulares da construção-base e das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

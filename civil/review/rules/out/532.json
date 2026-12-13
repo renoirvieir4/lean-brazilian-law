@@ -1,0 +1,61 @@
+{
+  "art": "532",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "estabelecimento bancário",
+          "what": "Estipulado o pagamento por intermédio de estabelecimento bancário, este deve efetuá-lo contra a entrega dos documentos.",
+          "cond": [
+            "pagamento estipulado por intermédio de estabelecimento bancário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caberá a este efetuá-lo contra a entrega dos documentos,"
+        },
+        {
+          "kind": "exemption",
+          "who": "estabelecimento bancário",
+          "what": "O estabelecimento bancário não tem obrigação de verificar a coisa vendida e não responde por ela.",
+          "cond": [
+            "pagamento por intermédio de estabelecimento bancário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem obrigação de verificar a coisa vendida, pela qual não responde."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "vendedor",
+          "what": "Somente após a recusa do estabelecimento bancário em efetuar o pagamento, o vendedor pode pretendê-lo diretamente do comprador.",
+          "cond": [
+            "recusa do estabelecimento bancário em efetuar o pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nesse caso, somente após a recusa do estabelecimento bancário a efetuar o pagamento, poderá o vendedor pretendê-lo, diretamente do comprador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "art": "822",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fiador",
+          "what": "Não sendo limitada, a fiança compreende todos os acessórios da dívida principal, inclusive as despesas judiciais.",
+          "cond": [
+            "fiança não limitada"
+          ],
+          "exc": [],
+          "when": "despesas judiciais a partir da citação do fiador",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não sendo limitada, a fiança compreenderá todos os acessórios da dívida principal, inclusive as despesas judiciais, desde a citação do fiador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

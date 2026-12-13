@@ -1,0 +1,46 @@
+{
+  "art": "1.931",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "legatário a quem coube a opção",
+          "what": "Se a opção do gênero determinado foi deixada ao legatário, ele pode escolher a melhor coisa do gênero que houver na herança.",
+          "cond": [
+            "opção deixada ao legatário",
+            "legado de gênero determinado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "este poderá escolher, do gênero determinado, a melhor coisa que houver na herança"
+        },
+        {
+          "kind": "duty",
+          "who": "herdeiro",
+          "what": "Não havendo coisa do gênero na herança, o herdeiro deve dar outra congênere ao legatário, observado o meio-termo do art. 1.929.",
+          "cond": [
+            "não há coisa do gênero legado na herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.929",
+              "path": ""
+            }
+          ],
+          "quote": "dar-lhe-á de outra congênere o herdeiro, observada a disposição na última parte do art. 1.929"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

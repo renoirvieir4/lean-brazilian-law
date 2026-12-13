@@ -1,0 +1,138 @@
+{
+  "art": "1.748",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera atos que o tutor pratica com autorização do juiz"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tutor",
+          "what": "Com autorização do juiz, compete ao tutor pagar as dívidas do menor.",
+          "cond": [
+            "autorização do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pagar as dívidas do menor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tutor",
+          "what": "Com autorização do juiz, compete ao tutor aceitar por ele heranças, legados ou doações, ainda que com encargos.",
+          "cond": [
+            "autorização do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aceitar por ele heranças, legados ou doações, ainda que com encargos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tutor",
+          "what": "Com autorização do juiz, compete ao tutor transigir pelo menor.",
+          "cond": [
+            "autorização do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "transigir;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tutor",
+          "what": "Com autorização do juiz, compete ao tutor vender os bens móveis do menor cuja conservação não convier, e os imóveis nos casos em que for permitido.",
+          "cond": [
+            "autorização do juiz",
+            "bens móveis cuja conservação não convier, ou imóveis nos casos permitidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vender-lhe os bens móveis, cuja conservação não convier, e os imóveis nos casos em que for permitido;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tutor",
+          "what": "Com autorização do juiz, compete ao tutor propor em juízo as ações, ou nelas assistir o menor, promover as diligências a bem dele e defendê-lo nos pleitos contra ele movidos.",
+          "cond": [
+            "autorização do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "propor em juízo as ações, ou nelas assistir o menor, e promover todas as diligências a bem deste, assim como defendê-lo nos pleitos contra ele movidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "tutor; menor",
+          "what": "Sem autorização judicial, a eficácia do ato do tutor depende da aprovação ulterior do juiz.",
+          "cond": [
+            "falta de autorização judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de falta de autorização, a eficácia de ato do tutor depende da aprovação ulterior do juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

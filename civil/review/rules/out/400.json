@@ -1,0 +1,56 @@
+{
+  "art": "400",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor isento de dolo",
+          "what": "A mora do credor subtrai o devedor isento de dolo à responsabilidade pela conservação da coisa.",
+          "cond": [
+            "mora do credor",
+            "devedor isento de dolo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A mora do credor subtrai o devedor isento de dolo à responsabilidade pela conservação da coisa"
+        },
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "A mora do credor obriga-o a ressarcir as despesas empregadas em conservar a coisa.",
+          "cond": [
+            "mora do credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obriga o credor a ressarcir as despesas empregadas em conservá-la"
+        },
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "Na mora do credor, este recebe a coisa pela estimação mais favorável ao devedor, se o seu valor oscilar entre o dia estabelecido para o pagamento e o da sua efetivação.",
+          "cond": [
+            "mora do credor",
+            "valor da coisa oscila entre o dia do pagamento e o da efetivação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sujeita-o a recebê-la pela estimação mais favorável ao devedor, se o seu valor oscilar entre o dia estabelecido para o pagamento e o da sua efetivação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

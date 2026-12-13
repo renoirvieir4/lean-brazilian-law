@@ -1,0 +1,52 @@
+{
+  "art": "827",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "fiador",
+          "what": "O fiador demandado pelo pagamento pode exigir que, antes dele, sejam executados os bens do devedor (benefício de ordem).",
+          "cond": [
+            "fiador demandado pelo pagamento"
+          ],
+          "exc": [],
+          "when": "até a contestação da lide",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem direito a exigir, até a contestação da lide, que sejam primeiro executados os bens do devedor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "fiador",
+          "what": "O fiador que alegar o benefício de ordem deve nomear bens do devedor, situados no mesmo município, livres e desembargados, em quantidade suficiente para solver o débito.",
+          "cond": [
+            "alegação do benefício de ordem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "827",
+              "path": ""
+            }
+          ],
+          "quote": "O fiador que alegar o benefício de ordem, a que se refere este artigo, deve nomear bens do devedor, sitos no mesmo município, livres e desembargados, quantos bastem para solver o débito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

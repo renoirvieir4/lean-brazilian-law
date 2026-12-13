@@ -1,0 +1,27 @@
+{
+  "art": "1.819",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "curador; bens da herança jacente",
+          "what": "Falecendo alguém sem testamento nem herdeiro legítimo notoriamente conhecido, os bens arrecadados da herança ficam sob a guarda e administração de um curador.",
+          "cond": [
+            "falecimento sem testamento nem herdeiro legítimo notoriamente conhecido",
+            "bens arrecadados"
+          ],
+          "exc": [],
+          "when": "até a entrega ao sucessor devidamente habilitado ou à declaração de vacância",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Falecendo alguém sem deixar testamento nem herdeiro legítimo notoriamente conhecido, os bens da herança, depois de arrecadados, ficarão sob a guarda e administração de um curador, até a sua entrega ao sucessor devidamente habilitado ou à declaração de sua vacância."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

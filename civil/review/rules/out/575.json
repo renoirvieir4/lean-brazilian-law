@@ -1,0 +1,61 @@
+{
+  "art": "575",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locatário",
+          "what": "Notificado, o locatário que não restituir a coisa deve pagar, enquanto a tiver em seu poder, o aluguel arbitrado pelo locador.",
+          "cond": [
+            "locatário notificado não restitui a coisa"
+          ],
+          "exc": [],
+          "when": "enquanto a coisa estiver em seu poder",
+          "amt": "aluguel arbitrado pelo locador",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, notificado o locatário, não restituir a coisa, pagará, enquanto a tiver em seu poder, o aluguel que o locador arbitrar,"
+        },
+        {
+          "kind": "duty",
+          "who": "locatário",
+          "what": "O locatário responde pelo dano que a coisa venha a sofrer nessa situação, ainda que proveniente de caso fortuito.",
+          "cond": [
+            "locatário notificado não restitui a coisa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e responderá pelo dano que ela venha a sofrer, embora proveniente de caso fortuito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Se o aluguel arbitrado for manifestamente excessivo, o juiz pode reduzi-lo, tendo sempre em conta o seu caráter de penalidade.",
+          "cond": [
+            "aluguel arbitrado manifestamente excessivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o aluguel arbitrado for manifestamente excessivo, poderá o juiz reduzi-lo, mas tendo sempre em conta o seu caráter de penalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

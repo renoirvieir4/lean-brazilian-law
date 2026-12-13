@@ -1,0 +1,54 @@
+{
+ "art": "1.449",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "devedor",
+     "what": "O devedor não pode, sem consentimento escrito do credor, alterar as coisas empenhadas, mudar-lhes a situação ou dispor delas.",
+     "cond": [
+      "sem consentimento escrito do credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O devedor não pode, sem o consentimento por escrito do credor, alterar as coisas empenhadas ou mudar-lhes a situação, nem delas dispor."
+    },
+    {
+     "kind": "duty",
+     "who": "devedor",
+     "what": "O devedor que, com a anuência do credor, alienar as coisas empenhadas deve repor outros bens da mesma natureza.",
+     "cond": [
+      "alienação das coisas empenhadas com anuência do credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O devedor que, anuindo o credor, alienar as coisas empenhadas, deverá repor outros bens da mesma natureza,"
+    },
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "Os bens repostos da mesma natureza ficam sub-rogados no penhor.",
+     "cond": [
+      "reposição de bens da mesma natureza"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "que ficarão sub-rogados no penhor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

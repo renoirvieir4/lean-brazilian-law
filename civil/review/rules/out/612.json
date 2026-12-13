@@ -1,0 +1,27 @@
+{
+  "art": "612",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "dono da obra",
+          "what": "Se o empreiteiro só forneceu mão-de-obra, os riscos em que ele não tiver culpa correm por conta do dono da obra.",
+          "cond": [
+            "empreiteiro só forneceu mão-de-obra",
+            "riscos sem culpa do empreiteiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o empreiteiro só forneceu mão-de-obra, todos os riscos em que não tiver culpa correrão por conta do dono."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

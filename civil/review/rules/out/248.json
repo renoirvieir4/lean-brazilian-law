@@ -1,0 +1,40 @@
+{
+  "art": "248",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor e credor",
+          "what": "Se a prestação do fato se tornar impossível sem culpa do devedor, resolve-se a obrigação.",
+          "cond": [
+            "impossibilidade do fato sem culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a prestação do fato tornar-se impossível sem culpa do devedor, resolver-se-á a obrigação; se por culpa dele, responderá por perdas e danos."
+        },
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "Se a impossibilidade for por culpa do devedor, ele responde por perdas e danos.",
+          "cond": [
+            "impossibilidade por culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a prestação do fato tornar-se impossível sem culpa do devedor, resolver-se-á a obrigação; se por culpa dele, responderá por perdas e danos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

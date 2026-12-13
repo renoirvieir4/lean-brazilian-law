@@ -1,0 +1,28 @@
+{
+  "art": "728",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "cliente",
+          "what": "Havendo mais de um corretor na intermediação do negócio, a remuneração deve ser paga a todos em partes iguais.",
+          "cond": [
+            "negócio concluído com a intermediação de mais de um corretor"
+          ],
+          "exc": [
+            "ajuste em contrário"
+          ],
+          "when": "",
+          "amt": "partes iguais",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o negócio se concluir com a intermediação de mais de um corretor, a remuneração será paga a todos em partes iguais, salvo ajuste em contrário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

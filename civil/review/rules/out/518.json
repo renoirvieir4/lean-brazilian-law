@@ -1,0 +1,40 @@
+{
+  "art": "518",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comprador",
+          "what": "O comprador responde por perdas e danos se alienar a coisa sem dar ao vendedor ciência do preço e das vantagens que lhe oferecem por ela.",
+          "cond": [
+            "comprador aliena a coisa sem dar ciência ao vendedor do preço e das vantagens oferecidas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Responderá por perdas e danos o comprador, se alienar a coisa sem ter dado ao vendedor ciência do preço e das vantagens que por ela lhe oferecem."
+        },
+        {
+          "kind": "duty",
+          "who": "adquirente",
+          "what": "O adquirente responde solidariamente com o comprador se tiver procedido de má-fé.",
+          "cond": [
+            "adquirente procedeu de má-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Responderá solidariamente o adquirente, se tiver procedido de má-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

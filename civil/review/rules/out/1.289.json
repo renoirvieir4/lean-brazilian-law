@@ -1,0 +1,45 @@
+{
+  "art": "1.289",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "dono do prédio inferior",
+          "what": "Se águas artificialmente levadas ao prédio superior, ou aí colhidas, correrem para o inferior, seu dono pode exigir o desvio ou ser indenizado pelo prejuízo.",
+          "cond": [
+            "águas artificialmente levadas ou colhidas no prédio superior correm para o inferior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá o dono deste reclamar que se desviem, ou se lhe indenize o prejuízo que sofrer"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "dono do prédio inferior",
+          "what": "A indenização é reduzida pelo valor do benefício obtido.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dedução do valor do benefício obtido",
+          "scope": "",
+          "refs": [],
+          "quote": "Da indenização será deduzido o valor do benefício obtido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "art": "1.369",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "proprietário do terreno",
+          "what": "Pode conceder a outrem o direito de construir ou plantar em seu terreno, por tempo determinado.",
+          "cond": [
+            "concessão por tempo determinado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proprietário pode conceder a outrem o direito de construir ou de plantar em seu terreno, por tempo determinado"
+        },
+        {
+          "kind": "procedure",
+          "who": "proprietário e superficiário",
+          "what": "A concessão faz-se por escritura pública devidamente registrada no Cartório de Registro de Imóveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante escritura pública devidamente registrada no Cartório de Registro de Imóveis"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "superficiário",
+          "what": "O direito de superfície não autoriza obra no subsolo, salvo se for inerente ao objeto da concessão.",
+          "cond": [],
+          "exc": [
+            "obra inerente ao objeto da concessão"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de superfície não autoriza obra no subsolo, salvo se for inerente ao objeto da concessão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "art": "1.237",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "autoridade competente",
+          "what": "Decorridos sessenta dias da divulgação da notícia pela imprensa ou do edital, sem que apareça quem comprove a propriedade da coisa, esta é vendida em hasta pública.",
+          "cond": [
+            "decurso de sessenta dias",
+            "ausência de quem comprove a propriedade"
+          ],
+          "exc": [],
+          "when": "sessenta dias da divulgação da notícia ou do edital",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Decorridos sessenta dias da divulgação da notícia pela imprensa, ou do edital, não se apresentando quem comprove a propriedade sobre a coisa, será esta vendida em hasta pública"
+        },
+        {
+          "kind": "effect",
+          "who": "Município em cuja circunscrição se achou a coisa",
+          "what": "Deduzidas do preço as despesas e a recompensa do descobridor, o remanescente pertence ao Município em cuja circunscrição se achou o objeto perdido.",
+          "cond": [
+            "venda em hasta pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deduzidas do preço as despesas, mais a recompensa do descobridor, pertencerá o remanescente ao Município em cuja circunscrição se deparou o objeto perdido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Município",
+          "what": "Sendo a coisa de diminuto valor, o Município pode abandoná-la em favor de quem a achou.",
+          "cond": [
+            "coisa de diminuto valor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo de diminuto valor, poderá o Município abandonar a coisa em favor de quem a achou."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

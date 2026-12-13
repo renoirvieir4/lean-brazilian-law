@@ -1,0 +1,59 @@
+{
+  "art": "1.601",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "marido",
+          "what": "Cabe ao marido o direito de contestar a paternidade dos filhos nascidos de sua mulher.",
+          "cond": [
+            "filhos nascidos de sua mulher"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cabe ao marido o direito de contestar a paternidade dos filhos nascidos de sua mulher"
+        },
+        {
+          "kind": "effect",
+          "who": "marido",
+          "what": "A ação do marido para contestar a paternidade é imprescritível.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo tal ação imprescritível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "herdeiros do impugnante",
+          "what": "Contestada a filiação, os herdeiros do impugnante têm direito de prosseguir na ação.",
+          "cond": [
+            "filiação contestada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Contestada a filiação, os herdeiros do impugnante têm direito de prosseguir na ação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

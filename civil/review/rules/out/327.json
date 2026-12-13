@@ -1,0 +1,48 @@
+{
+  "art": "327",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "devedor",
+          "what": "O pagamento efetua-se no domicílio do devedor, salvo convenção, lei, natureza da obrigação ou circunstâncias em contrário.",
+          "cond": [],
+          "exc": [
+            "as partes convencionarem diversamente",
+            "o contrário resultar da lei, da natureza da obrigação ou das circunstâncias"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Efetuar-se-á o pagamento no domicílio do devedor, salvo se as partes convencionarem diversamente, ou se o contrário resultar da lei, da natureza da obrigação ou das circunstâncias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Designados dois ou mais lugares, cabe ao credor escolher entre eles.",
+          "cond": [
+            "dois ou mais lugares designados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Designados dois ou mais lugares, cabe ao credor escolher entre eles."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

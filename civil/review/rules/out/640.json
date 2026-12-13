@@ -1,0 +1,48 @@
+{
+  "art": "640",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "depositário",
+          "what": "Sob pena de responder por perdas e danos, o depositário não pode servir-se da coisa depositada nem dá-la em depósito a outrem sem licença expressa do depositante.",
+          "cond": [
+            "ausência de licença expressa do depositante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sob pena de responder por perdas e danos, não poderá o depositário, sem licença expressa do depositante, servir-se da coisa depositada, nem a dar em depósito a outrem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "depositário autorizado",
+          "what": "O depositário autorizado que confie a coisa em depósito a terceiro responde se agiu com culpa na escolha deste.",
+          "cond": [
+            "depositário devidamente autorizado confia a coisa a terceiro",
+            "culpa na escolha do terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o depositário, devidamente autorizado, confiar a coisa em depósito a terceiro, será responsável se agiu com culpa na escolha deste."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

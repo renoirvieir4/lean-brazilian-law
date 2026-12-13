@@ -1,0 +1,62 @@
+{
+  "art": "496",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "ascendente e descendente (venda)",
+          "what": "É anulável a venda de ascendente a descendente.",
+          "cond": [
+            "venda de ascendente a descendente"
+          ],
+          "exc": [
+            "consentimento expresso dos outros descendentes e do cônjuge do alienante"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É anulável a venda de ascendente a descendente, salvo se os outros descendentes e o cônjuge do alienante expressamente houverem consentido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "cônjuge do alienante",
+          "what": "Nos casos de venda de ascendente a descendente, dispensa-se o consentimento do cônjuge se o regime de bens for o da separação obrigatória.",
+          "cond": [
+            "regime de bens da separação obrigatória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em ambos os casos, dispensa-se o consentimento do cônjuge se o regime de bens for o da separação obrigatória."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "extraWord",
+          "quote": "Em ambos os casos",
+          "other": [
+            {
+              "art": "496",
+              "path": ""
+            }
+          ],
+          "why": "The caput states a single case (venda de ascendente a descendente), but the paragraph speaks of 'ambos os casos'; the second case (descendente a ascendente) was dropped during passage (cf. CJF Enunciado 177). The meaning is clear: the spouse's consent is dispensed under mandatory separation.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

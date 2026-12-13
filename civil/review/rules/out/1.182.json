@@ -1,0 +1,44 @@
+{
+  "art": "1.182",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "Sem prejuízo do disposto no art. 1.174, a escrituração fica sob a responsabilidade de contabilista legalmente habilitado, exceto se nenhum houver na localidade.",
+          "cond": [],
+          "exc": [
+            "inexistência de contabilista habilitado na localidade"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.174",
+              "path": ""
+            }
+          ],
+          "quote": "a escrituração ficará sob a responsabilidade de contabilista legalmente habilitado, salvo se nenhum houver na localidade"
+        }
+      ],
+      "faults": [
+        {
+          "quote": "Sem prejuízo do disposto no art. 1.174",
+          "other": [
+            {
+              "art": "1.177",
+              "path": ""
+            }
+          ],
+          "why": "The saving attached to the rule that bookkeeping is the responsibility of a licensed accountant cites art. 1.174, which concerns filing the limits of a manager's powers and has no bearing on bookkeeping; the provision on prepostos encarregados da escrituração, which the saving must mean, is art. 1.177.",
+          "kind": "wrongReference",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "art": "1.799",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera quem pode ser chamado a suceder na sucessão testamentária, além dos já nascidos ou concebidos"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "filhos ainda não concebidos de pessoas indicadas pelo testador",
+          "what": "Na sucessão testamentária, podem ser chamados a suceder os filhos, ainda não concebidos, de pessoas indicadas pelo testador, desde que vivas estas ao abrir-se a sucessão.",
+          "cond": [
+            "pessoas indicadas pelo testador vivas ao abrir-se a sucessão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os filhos, ainda não concebidos, de pessoas indicadas pelo testador, desde que vivas estas ao abrir-se a sucessão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoas jurídicas",
+          "what": "Na sucessão testamentária, podem ser chamadas a suceder as pessoas jurídicas.",
+          "cond": [
+            "sucessão testamentária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as pessoas jurídicas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoas jurídicas organizadas como fundação",
+          "what": "Na sucessão testamentária, podem ser chamadas a suceder as pessoas jurídicas cuja organização for determinada pelo testador sob a forma de fundação.",
+          "cond": [
+            "sucessão testamentária",
+            "organização determinada pelo testador sob a forma de fundação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as pessoas jurídicas, cuja organização for determinada pelo testador sob a forma de fundação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "art": "1.693",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera os bens excluídos do usufruto e da administração dos pais; cada inciso é uma exclusão."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais; filhos",
+          "what": "Excluem-se do usufruto e da administração dos pais os bens adquiridos pelo filho havido fora do casamento, antes do reconhecimento.",
+          "cond": [
+            "filho havido fora do casamento",
+            "bens adquiridos antes do reconhecimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens adquiridos pelo filho havido fora do casamento, antes do reconhecimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais; filhos",
+          "what": "Excluem-se do usufruto e da administração dos pais os valores auferidos pelo filho maior de dezesseis anos no exercício de atividade profissional, e os bens com tais recursos adquiridos.",
+          "cond": [
+            "filho maior de dezesseis anos",
+            "atividade profissional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os valores auferidos pelo filho maior de dezesseis anos, no exercício de atividade profissional e os bens com tais recursos adquiridos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais; filhos",
+          "what": "Excluem-se do usufruto e da administração dos pais os bens deixados ou doados ao filho sob a condição de não serem usufruídos ou administrados por eles.",
+          "cond": [
+            "bens deixados ou doados sob condição de não serem usufruídos ou administrados pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens deixados ou doados ao filho, sob a condição de não serem usufruídos, ou administrados, pelos pais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais; filhos",
+          "what": "Excluem-se do usufruto e da administração dos pais os bens que couberem aos filhos na herança, quando os pais forem excluídos da sucessão.",
+          "cond": [
+            "pais excluídos da sucessão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens que aos filhos couberem na herança, quando os pais forem excluídos da sucessão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

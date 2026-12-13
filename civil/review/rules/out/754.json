@@ -1,0 +1,57 @@
+{
+  "art": "754",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "As mercadorias devem ser entregues ao destinatário ou a quem apresentar o conhecimento endossado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As mercadorias devem ser entregues ao destinatário, ou a quem apresentar o conhecimento endossado"
+        },
+        {
+          "kind": "duty",
+          "who": "destinatário",
+          "what": "O destinatário deve conferir as mercadorias e apresentar as reclamações que tiver, sob pena de decadência dos direitos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo aquele que as receber conferi-las e apresentar as reclamações que tiver, sob pena de decadência dos direitos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "destinatário",
+          "what": "Em caso de perda parcial ou avaria não perceptível à primeira vista, o destinatário conserva a ação contra o transportador, desde que denuncie o dano.",
+          "cond": [
+            "perda parcial ou avaria não perceptível à primeira vista"
+          ],
+          "exc": [],
+          "when": "denúncia do dano em dez dias a contar da entrega",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de perda parcial ou de avaria não perceptível à primeira vista, o destinatário conserva a sua ação contra o transportador, desde que denuncie o dano em dez dias a contar da entrega."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

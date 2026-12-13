@@ -1,0 +1,121 @@
+{
+  "art": "1.753",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "tutores",
+          "what": "Os tutores não podem manter em seu poder dinheiro dos tutelados além do necessário para as despesas ordinárias com o sustento, a educação e a administração dos bens.",
+          "cond": [],
+          "exc": [
+            "dinheiro necessário para as despesas ordinárias com o sustento, a educação e a administração dos bens do tutelado"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os tutores não podem conservar em seu poder dinheiro dos tutelados, além do necessário para as despesas ordinárias com o seu sustento, a sua educação e a administração de seus bens"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tutor; pessoa idônea avaliadora",
+          "what": "Havendo necessidade, os objetos de ouro e prata, pedras preciosas e móveis são avaliados por pessoa idônea e, após autorização judicial, alienados.",
+          "cond": [
+            "necessidade",
+            "autorização judicial para a alienação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os objetos de ouro e prata, pedras preciosas e móveis serão avaliados por pessoa idônea e, após autorização judicial, alienados"
+        },
+        {
+          "kind": "procedure",
+          "who": "tutor",
+          "what": "O produto da alienação é convertido em títulos, obrigações e letras de responsabilidade direta ou indireta da União ou dos Estados, com preferência pela rentabilidade, e recolhido ao estabelecimento bancário oficial ou aplicado na aquisição de imóveis, conforme determinar o juiz.",
+          "cond": [
+            "alienação dos bens do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o seu produto convertido em títulos, obrigações e letras de responsabilidade direta ou indireta da União ou dos Estados, atendendo-se preferentemente à rentabilidade, e recolhidos ao estabelecimento bancário oficial ou aplicado na aquisição de imóveis, conforme for determinado pelo juiz"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "O dinheiro de qualquer outra procedência tem o mesmo destino previsto no parágrafo antecedente.",
+          "cond": [
+            "dinheiro de qualquer outra procedência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.753",
+              "path": "p1"
+            }
+          ],
+          "quote": "O mesmo destino previsto no parágrafo antecedente terá o dinheiro proveniente de qualquer outra procedência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutores",
+          "what": "Os tutores respondem pela demora na aplicação dos valores referidos, pagando os juros legais desde o dia em que deveriam dar-lhes esse destino.",
+          "cond": [
+            "demora na aplicação dos valores referidos"
+          ],
+          "exc": [],
+          "when": "desde o dia em que deveriam dar esse destino",
+          "amt": "juros legais",
+          "scope": "",
+          "refs": [],
+          "quote": "Os tutores respondem pela demora na aplicação dos valores acima referidos, pagando os juros legais desde o dia em que deveriam dar esse destino"
+        },
+        {
+          "kind": "duty",
+          "who": "tutores; juiz",
+          "what": "O pagamento dos juros não exime os tutores da obrigação de aplicar os valores, obrigação que o juiz fará efetiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o que não os exime da obrigação, que o juiz fará efetiva, da referida aplicação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

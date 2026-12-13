@@ -1,0 +1,43 @@
+{
+  "art": "726",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "cliente",
+          "what": "Iniciado e concluído o negócio diretamente entre as partes, nenhuma remuneração é devida ao corretor.",
+          "cond": [
+            "negócio iniciado e concluído diretamente entre as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Iniciado e concluído o negócio diretamente entre as partes, nenhuma remuneração será devida ao corretor"
+        },
+        {
+          "kind": "right",
+          "who": "corretor",
+          "what": "Havendo corretagem com exclusividade ajustada por escrito, o corretor tem direito à remuneração integral, ainda que o negócio seja realizado sem a sua mediação.",
+          "cond": [
+            "corretagem com exclusividade ajustada por escrito",
+            "negócio realizado sem a mediação do corretor"
+          ],
+          "exc": [
+            "comprovada inércia ou ociosidade do corretor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se, por escrito, for ajustada a corretagem com exclusividade, terá o corretor direito à remuneração integral, ainda que realizado o negócio sem a sua mediação, salvo se comprovada sua inércia ou ociosidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

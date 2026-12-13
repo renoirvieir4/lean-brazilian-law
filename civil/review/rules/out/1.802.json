@@ -1,0 +1,47 @@
+{
+  "art": "1.802",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "testador; pessoas não legitimadas a suceder",
+          "what": "São nulas as disposições testamentárias em favor de pessoas não legitimadas a suceder, ainda que simuladas sob a forma de contrato oneroso ou feitas mediante interposta pessoa.",
+          "cond": [
+            "beneficiário não legitimado a suceder"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São nulas as disposições testamentárias em favor de pessoas não legitimadas a suceder, ainda quando simuladas sob a forma de contrato oneroso, ou feitas mediante interposta pessoa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "interpostas pessoas",
+          "what": "Presumem-se pessoas interpostas os ascendentes, os descendentes, os irmãos e o cônjuge ou companheiro do não legitimado a suceder.",
+          "cond": [
+            "parentesco ou união com o não legitimado a suceder"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Presumem-se pessoas interpostas os ascendentes, os descendentes, os irmãos e o cônjuge ou companheiro do não legitimado a suceder."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

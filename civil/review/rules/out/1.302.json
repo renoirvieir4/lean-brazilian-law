@@ -1,0 +1,74 @@
+{
+  "art": "1.302",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário do prédio sobre o qual se projeta a obra",
+          "what": "Pode, no prazo de ano e dia após a conclusão da obra, exigir que se desfaça janela, sacada, terraço ou goteira sobre seu prédio.",
+          "cond": [],
+          "exc": [],
+          "when": "no lapso de ano e dia após a conclusão da obra",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode, no lapso de ano e dia após a conclusão da obra, exigir que se desfaça janela, sacada, terraço ou goteira sobre o seu prédio"
+        },
+        {
+          "kind": "prohibition",
+          "who": "proprietário do prédio vizinho à janela",
+          "what": "Escoado o prazo, não pode edificar sem observar o art. 1.301.",
+          "cond": [],
+          "exc": [],
+          "when": "após escoado o prazo de ano e dia",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.301",
+              "path": ""
+            }
+          ],
+          "quote": "não poderá, por sua vez, edificar sem atender ao disposto no artigo antecedente"
+        },
+        {
+          "kind": "prohibition",
+          "who": "proprietário do prédio vizinho à janela",
+          "what": "Escoado o prazo, não pode impedir nem dificultar o escoamento das águas da goteira, com prejuízo para o prédio vizinho.",
+          "cond": [],
+          "exc": [],
+          "when": "após escoado o prazo de ano e dia",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nem impedir, ou dificultar, o escoamento das águas da goteira, com prejuízo para o prédio vizinho"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "vizinho",
+          "what": "Quanto a vãos ou aberturas para luz, de qualquer quantidade, altura ou disposição, o vizinho pode, a todo tempo, levantar sua edificação ou contramuro, ainda que lhes vede a claridade.",
+          "cond": [
+            "vãos ou aberturas para luz"
+          ],
+          "exc": [],
+          "when": "a todo tempo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o vizinho poderá, a todo tempo, levantar a sua edificação, ou contramuro, ainda que lhes vede a claridade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

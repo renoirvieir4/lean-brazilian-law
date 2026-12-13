@@ -1,0 +1,50 @@
+{
+  "art": "1.985",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros do testamenteiro",
+          "what": "O encargo da testamentaria não se transmite aos herdeiros do testamenteiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O encargo da testamentaria não se transmite aos herdeiros do testamenteiro"
+        },
+        {
+          "kind": "prohibition",
+          "who": "testamenteiro",
+          "what": "O encargo da testamentaria não é delegável pelo testamenteiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nem é delegável"
+        },
+        {
+          "kind": "permission",
+          "who": "testamenteiro",
+          "what": "O testamenteiro pode fazer-se representar em juízo e fora dele, mediante mandatário com poderes especiais.",
+          "cond": [
+            "mandatário com poderes especiais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode fazer-se representar em juízo e fora dele, mediante mandatário com poderes especiais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

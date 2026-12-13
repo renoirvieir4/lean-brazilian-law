@@ -1,0 +1,124 @@
+{
+  "art": "1.868",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "testador; tabelião",
+          "what": "O testamento escrito pelo testador, ou por outra pessoa a seu rogo, e por ele assinado, é válido se aprovado pelo tabelião ou seu substituto legal, observadas as formalidades dos incisos.",
+          "cond": [
+            "aprovação pelo tabelião ou seu substituto legal",
+            "observância das formalidades dos incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será válido se aprovado pelo tabelião ou seu substituto legal, observadas as seguintes formalidades"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "testador; tabelião; testemunhas",
+          "what": "Para a aprovação do testamento cerrado, é preciso que o testador o entregue ao tabelião em presença de duas testemunhas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que o testador o entregue ao tabelião em presença de duas testemunhas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "testador",
+          "what": "Para a aprovação do testamento cerrado, é preciso que o testador declare que aquele é o seu testamento e quer que seja aprovado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que o testador declare que aquele é o seu testamento e quer que seja aprovado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tabelião; testemunhas; testador",
+          "what": "Para a aprovação do testamento cerrado, o tabelião lavra, desde logo, o auto de aprovação, na presença de duas testemunhas, e o lê em seguida ao testador e às testemunhas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que o tabelião lavre, desde logo, o auto de aprovação, na presença de duas testemunhas, e o leia, em seguida, ao testador e testemunhas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tabelião; testemunhas; testador",
+          "what": "Para a aprovação do testamento cerrado, o auto de aprovação é assinado pelo tabelião, pelas testemunhas e pelo testador.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que o auto de aprovação seja assinado pelo tabelião, pelas testemunhas e pelo testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "O testamento cerrado pode ser escrito mecanicamente, desde que o subscritor numere e autentique, com a sua assinatura, todas as páginas.",
+          "cond": [
+            "numeração e autenticação de todas as páginas pelo subscritor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O testamento cerrado pode ser escrito mecanicamente, desde que seu subscritor numere e autentique, com a sua assinatura, todas as paginas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

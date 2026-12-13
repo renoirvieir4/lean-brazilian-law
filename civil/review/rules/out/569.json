@@ -1,0 +1,93 @@
+{
+  "art": "569",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O locatário é obrigado:\" introduces incisos I to IV; each inciso carries the rule."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locatário",
+          "what": "O locatário deve servir-se da coisa alugada para os usos convencionados ou presumidos, conforme a natureza dela e as circunstâncias, e tratá-la com o cuidado de quem a tem como própria.",
+          "cond": [
+            "usos convencionados ou presumidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a servir-se da coisa alugada para os usos convencionados ou presumidos, conforme a natureza dela e as circunstâncias, bem como tratá-la com o mesmo cuidado como se sua fosse;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locatário",
+          "what": "O locatário deve pagar pontualmente o aluguel nos prazos ajustados e, em falta de ajuste, segundo o costume do lugar.",
+          "cond": [],
+          "exc": [],
+          "when": "nos prazos ajustados ou, em falta de ajuste, segundo o costume do lugar",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pagar pontualmente o aluguel nos prazos ajustados, e, em falta de ajuste, segundo o costume do lugar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locatário",
+          "what": "O locatário deve levar ao conhecimento do locador as turbações de terceiros que se pretendam fundadas em direito.",
+          "cond": [
+            "turbações de terceiros que se pretendam fundadas em direito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a levar ao conhecimento do locador as turbações de terceiros, que se pretendam fundadas em direito;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locatário",
+          "what": "O locatário deve restituir a coisa, finda a locação, no estado em que a recebeu, salvas as deteriorações naturais ao uso regular.",
+          "cond": [],
+          "exc": [
+            "deteriorações naturais ao uso regular"
+          ],
+          "when": "finda a locação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a restituir a coisa, finda a locação, no estado em que a recebeu, salvas as deteriorações naturais ao uso regular."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "art": "282",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "credor",
+          "what": "O credor pode renunciar à solidariedade em favor de um, de alguns ou de todos os devedores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor pode renunciar à solidariedade em favor de um, de alguns ou de todos os devedores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "demais devedores",
+          "what": "Se o credor exonerar da solidariedade um ou mais devedores, subsiste a solidariedade dos demais.",
+          "cond": [
+            "exoneração da solidariedade de um ou mais devedores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o credor exonerar da solidariedade um ou mais devedores, subsistirá a dos demais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

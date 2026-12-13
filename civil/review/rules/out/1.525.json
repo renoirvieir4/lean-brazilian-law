@@ -1,0 +1,125 @@
+{
+ "art": "1.525",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "nubentes",
+     "what": "O requerimento de habilitação para o casamento deve ser firmado por ambos os nubentes, de próprio punho ou por procurador, e instruído com os documentos dos incisos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O requerimento de habilitação para o casamento será firmado por ambos os nubentes, de próprio punho, ou, a seu pedido, por procurador, e deve ser instruído com os seguintes documentos:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "nubentes",
+     "what": "A habilitação deve ser instruída com certidão de nascimento ou documento equivalente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "certidão de nascimento ou documento equivalente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "nubente sob dependência legal",
+     "what": "A habilitação deve ser instruída com autorização escrita das pessoas sob cuja dependência legal o nubente esteja, ou ato judicial que a supra.",
+     "cond": [
+      "nubente sob dependência legal de outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "autorização por escrito das pessoas sob cuja dependência legal estiverem, ou ato judicial que a supra;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "nubentes",
+     "what": "A habilitação deve ser instruída com declaração de duas testemunhas maiores que atestem conhecer os nubentes e afirmem não existir impedimento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "declaração de duas testemunhas maiores, parentes ou não, que atestem conhecê-los e afirmem não existir impedimento que os iniba de casar;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "contraentes",
+     "what": "A habilitação deve ser instruída com declaração do estado civil, do domicílio e da residência atual dos contraentes e de seus pais, se conhecidos.",
+     "cond": [
+      "pais conhecidos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "declaração do estado civil, do domicílio e da residência atual dos contraentes e de seus pais, se forem conhecidos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "nubentes",
+     "what": "A habilitação deve ser instruída com certidão de óbito do cônjuge falecido, sentença de nulidade ou de anulação de casamento transitada em julgado, ou registro da sentença de divórcio.",
+     "cond": [
+      "cônjuge falecido, ou casamento anterior nulo, anulado ou divorciado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "certidão de óbito do cônjuge falecido, de sentença declaratória de nulidade ou de anulação de casamento, transitada em julgado, ou do registro da sentença de divórcio."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

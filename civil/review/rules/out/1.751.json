@@ -1,0 +1,40 @@
+{
+  "art": "1.751",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "Antes de assumir a tutela, o tutor deve declarar todas as dívidas que o menor tenha com ele.",
+          "cond": [],
+          "exc": [],
+          "when": "antes de assumir a tutela",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Antes de assumir a tutela, o tutor declarará tudo o que o menor lhe deva"
+        },
+        {
+          "kind": "effect",
+          "who": "tutor",
+          "what": "O tutor que não declarar a dívida do menor perde o direito de cobrá-la enquanto exercer a tutoria.",
+          "cond": [
+            "dívida do menor não declarada antes de assumir a tutela"
+          ],
+          "exc": [
+            "prova de que não conhecia o débito quando assumiu a tutela"
+          ],
+          "when": "enquanto exerça a tutoria",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de não lhe poder cobrar, enquanto exerça a tutoria, salvo provando que não conhecia o débito quando a assumiu"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

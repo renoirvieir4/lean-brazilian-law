@@ -1,0 +1,54 @@
+{
+  "art": "1.788",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros legítimos",
+          "what": "Morrendo a pessoa sem testamento, a herança é transmitida aos herdeiros legítimos.",
+          "cond": [
+            "falecimento sem testamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Morrendo a pessoa sem testamento, transmite a herança aos herdeiros legítimos; o mesmo ocorrerá quanto aos bens que não forem compreendidos no testamento; e subsiste a sucessão legítima se o testamento caducar, ou for julgado nulo."
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiros legítimos",
+          "what": "O mesmo ocorre quanto aos bens que não forem compreendidos no testamento, que passam aos herdeiros legítimos.",
+          "cond": [
+            "bens não compreendidos no testamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o mesmo ocorrerá quanto aos bens que não forem compreendidos no testamento"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiros legítimos",
+          "what": "Subsiste a sucessão legítima se o testamento caducar ou for julgado nulo.",
+          "cond": [
+            "testamento caducado ou julgado nulo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "subsiste a sucessão legítima se o testamento caducar, ou for julgado nulo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

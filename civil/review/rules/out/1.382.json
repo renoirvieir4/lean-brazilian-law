@@ -1,0 +1,47 @@
+{
+  "art": "1.382",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "dono do prédio serviente",
+          "what": "Quando a obrigação lhe incumbir, o dono do prédio serviente pode exonerar-se abandonando, total ou parcialmente, a propriedade ao dono do dominante.",
+          "cond": [
+            "obrigação incumbe ao dono do prédio serviente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando a obrigação incumbir ao dono do prédio serviente, este poderá exonerar-se, abandonando, total ou parcialmente, a propriedade ao dono do dominante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono do prédio dominante",
+          "what": "Se recusar receber a propriedade do serviente, ou parte dela, deve custear as obras.",
+          "cond": [
+            "recusa de receber a propriedade abandonada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caber-lhe-á custear as obras"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

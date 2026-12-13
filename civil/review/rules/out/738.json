@@ -1,0 +1,57 @@
+{
+  "art": "738",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa transportada",
+          "what": "A pessoa transportada deve sujeitar-se às normas estabelecidas pelo transportador, constantes do bilhete ou afixadas à vista dos usuários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa transportada deve sujeitar-se às normas estabelecidas pelo transportador, constantes no bilhete ou afixadas à vista dos usuários"
+        },
+        {
+          "kind": "duty",
+          "who": "pessoa transportada",
+          "what": "A pessoa transportada deve abster-se de atos que causem incômodo ou prejuízo aos passageiros, danifiquem o veículo ou dificultem ou impeçam a execução normal do serviço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "abstendo-se de quaisquer atos que causem incômodo ou prejuízo aos passageiros, danifiquem o veículo, ou dificultem ou impeçam a execução normal do serviço"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; pessoa transportada",
+          "what": "Se o prejuízo da pessoa transportada decorrer da transgressão de normas e instruções regulamentares, o juiz reduz equitativamente a indenização, na medida em que a vítima concorreu para o dano.",
+          "cond": [
+            "prejuízo atribuível à transgressão de normas e instruções regulamentares"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução equitativa, na medida em que a vítima concorreu para o dano",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o prejuízo sofrido pela pessoa transportada for atribuível à transgressão de normas e instruções regulamentares, o juiz reduzirá eqüitativamente a indenização, na medida em que a vítima houver concorrido para a ocorrência do dano."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

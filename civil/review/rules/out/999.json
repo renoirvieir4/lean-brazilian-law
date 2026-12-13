@@ -1,0 +1,67 @@
+{
+  "art": "999",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "As modificações do contrato social que tenham por objeto matéria do art. 997 dependem do consentimento de todos os sócios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "997",
+              "path": ""
+            }
+          ],
+          "quote": "As modificações do contrato social, que tenham por objeto matéria indicada no art. 997, dependem do consentimento de todos os sócios"
+        },
+        {
+          "kind": "permission",
+          "who": "sócios",
+          "what": "As demais modificações podem ser decididas por maioria absoluta de votos.",
+          "cond": [],
+          "exc": [
+            "contrato que determine deliberação unânime"
+          ],
+          "when": "",
+          "amt": "maioria absoluta de votos",
+          "scope": "",
+          "refs": [],
+          "quote": "as demais podem ser decididas por maioria absoluta de votos, se o contrato não determinar a necessidade de deliberação unânime."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade",
+          "what": "Qualquer modificação do contrato social deve ser averbada, cumprindo-se as formalidades do artigo antecedente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "998",
+              "path": ""
+            }
+          ],
+          "quote": "Qualquer modificação do contrato social será averbada, cumprindo-se as formalidades previstas no artigo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

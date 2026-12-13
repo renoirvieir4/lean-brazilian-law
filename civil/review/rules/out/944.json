@@ -1,0 +1,45 @@
+{
+  "art": "944",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "autor do dano; vítima",
+          "what": "A indenização mede-se pela extensão do dano causado, ou seja, a reparação é medida pelo tamanho do dano.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A indenização mede-se pela extensão do dano."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Havendo excessiva desproporção entre a gravidade da culpa e o dano, o juiz pode reduzir, por equidade, a indenização.",
+          "cond": [
+            "excessiva desproporção entre a gravidade da culpa e o dano"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se houver excessiva desproporção entre a gravidade da culpa e o dano, poderá o juiz reduzir, eqüitativamente, a indenização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

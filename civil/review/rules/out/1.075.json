@@ -1,0 +1,83 @@
+{
+  "art": "1.075",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia dos sócios",
+          "what": "A assembleia é presidida e secretariada por sócios escolhidos entre os presentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A assembléia será presidida e secretariada por sócios escolhidos entre os presentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "mesa; sócios participantes",
+          "what": "Dos trabalhos e deliberações é lavrada ata no livro de atas da assembleia, assinada pela mesa e por sócios participantes, em número bastante à validade das deliberações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Dos trabalhos e deliberações será lavrada, no livro de atas da assembléia, ata assinada pelos membros da mesa e por sócios participantes da reunião, quantos bastem à validade das deliberações, mas sem prejuízo dos que queiram assiná-la."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "administradores ou mesa",
+          "what": "Cópia da ata autenticada é apresentada ao Registro Público de Empresas Mercantis, para arquivamento e averbação, nos vinte dias subseqüentes à reunião.",
+          "cond": [],
+          "exc": [],
+          "when": "nos vinte dias subseqüentes à reunião",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cópia da ata autenticada pelos administradores, ou pela mesa, será, nos vinte dias subseqüentes à reunião, apresentada ao Registro Público de Empresas Mercantis para arquivamento e averbação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "sócio",
+          "what": "O sócio que o solicitar tem direito a receber cópia autenticada da ata.",
+          "cond": [
+            "solicitação do sócio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao sócio, que a solicitar, será entregue cópia autenticada da ata."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

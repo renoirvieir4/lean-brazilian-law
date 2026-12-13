@@ -1,0 +1,71 @@
+{
+  "art": "648",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "depositário",
+          "what": "Norma de remissão: o depósito necessário do inciso I do art. 647 rege-se pela respectiva lei e, no silêncio ou deficiência dela, pelas regras do depósito voluntário.",
+          "cond": [
+            "depósito necessário do inciso I do art. 647"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "647",
+              "path": "I"
+            }
+          ],
+          "quote": "O depósito a que se refere o inciso I do artigo antecedente, reger-se-á pela disposição da respectiva lei, e, no silêncio ou deficiência dela, pelas concernentes ao depósito voluntário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "depositário",
+          "what": "As disposições do art. 648 aplicam-se aos depósitos necessários do inciso II do art. 647.",
+          "cond": [
+            "depósito necessário do inciso II do art. 647"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "647",
+              "path": "II"
+            }
+          ],
+          "quote": "As disposições deste artigo aplicam-se aos depósitos previstos no inciso II do artigo antecedente,"
+        },
+        {
+          "kind": "permission",
+          "who": "depositário e depositante",
+          "what": "Os depósitos do inciso II do art. 647 podem ser comprovados por qualquer meio de prova.",
+          "cond": [
+            "depósito necessário do inciso II do art. 647"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo estes certificarem-se por qualquer meio de prova."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

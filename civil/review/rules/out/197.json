@@ -1,0 +1,74 @@
+{
+  "art": "197",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Não corre a prescrição:' antecede os incisos I a III; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Não corre a prescrição entre os cônjuges, na constância da sociedade conjugal.",
+          "cond": [
+            "constância da sociedade conjugal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entre os cônjuges, na constância da sociedade conjugal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ascendentes e descendentes",
+          "what": "Não corre a prescrição entre ascendentes e descendentes, durante o poder familiar.",
+          "cond": [
+            "durante o poder familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entre ascendentes e descendentes, durante o poder familiar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "tutelados ou curatelados; tutores ou curadores",
+          "what": "Não corre a prescrição entre tutelados ou curatelados e seus tutores ou curadores, durante a tutela ou curatela.",
+          "cond": [
+            "durante a tutela ou curatela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entre tutelados ou curatelados e seus tutores ou curadores, durante a tutela ou curatela."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

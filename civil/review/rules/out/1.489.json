@@ -1,0 +1,115 @@
+{
+ "art": "1.489",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera as hipotecas que a lei confere; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "pessoas de direito público interno",
+     "what": "A lei confere hipoteca às pessoas de direito público interno sobre os imóveis dos encarregados da cobrança, guarda ou administração dos respectivos fundos e rendas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "41",
+       "path": ""
+      }
+     ],
+     "quote": "às pessoas de direito público interno (art. 41) sobre os imóveis pertencentes aos encarregados da cobrança, guarda ou administração dos respectivos fundos e rendas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "filhos",
+     "what": "A lei confere hipoteca aos filhos sobre os imóveis do pai ou da mãe que passar a outras núpcias, antes de fazer o inventário do casal anterior.",
+     "cond": [
+      "pai ou mãe que passa a outras núpcias"
+     ],
+     "exc": [],
+     "when": "antes de fazer o inventário do casal anterior",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "aos filhos, sobre os imóveis do pai ou da mãe que passar a outras núpcias, antes de fazer o inventário do casal anterior;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "ofendido; herdeiros do ofendido",
+     "what": "A lei confere hipoteca ao ofendido ou a seus herdeiros sobre os imóveis do delinquente, para satisfação do dano e pagamento das despesas judiciais.",
+     "cond": [
+      "dano causado por delito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ao ofendido, ou aos seus herdeiros, sobre os imóveis do delinqüente, para satisfação do dano causado pelo delito e pagamento das despesas judiciais;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "co-herdeiro",
+     "what": "A lei confere hipoteca ao co-herdeiro, para garantia do seu quinhão ou torna da partilha, sobre o imóvel adjudicado ao herdeiro reponente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ao co-herdeiro, para garantia do seu quinhão ou torna da partilha, sobre o imóvel adjudicado ao herdeiro reponente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "A lei confere hipoteca ao credor sobre o imóvel arrematado, para garantia do pagamento do restante do preço da arrematação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ao credor sobre o imóvel arrematado, para garantia do pagamento do restante do preço da arrematação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

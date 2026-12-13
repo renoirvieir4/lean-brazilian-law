@@ -1,0 +1,57 @@
+{
+  "art": "734",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "O transportador responde pelos danos causados às pessoas transportadas e suas bagagens.",
+          "cond": [],
+          "exc": [
+            "motivo de força maior"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O transportador responde pelos danos causados às pessoas transportadas e suas bagagens, salvo motivo de força maior"
+        },
+        {
+          "kind": "invalidity",
+          "who": "transportador",
+          "what": "É nula qualquer cláusula que exclua a responsabilidade do transportador.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo nula qualquer cláusula excludente da responsabilidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "transportador",
+          "what": "O transportador pode exigir a declaração do valor da bagagem para fixar o limite da indenização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "limite da indenização fixado pelo valor declarado da bagagem",
+          "scope": "",
+          "refs": [],
+          "quote": "É lícito ao transportador exigir a declaração do valor da bagagem a fim de fixar o limite da indenização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

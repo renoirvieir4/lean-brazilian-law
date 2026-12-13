@@ -1,0 +1,129 @@
+{
+  "art": "1.358-I",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera os direitos do multiproprietário, além dos previstos no instrumento e na convenção (incisos I a IV)."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "multiproprietário",
+          "what": "Tem direito de usar e gozar, no período de sua fração de tempo, do imóvel e de suas instalações, equipamentos e mobiliário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "usar e gozar, durante o período correspondente à sua fração de tempo, do imóvel e de suas instalações, equipamentos e mobiliário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "multiproprietário",
+          "what": "Tem direito de ceder a fração de tempo em locação ou comodato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ceder a fração de tempo em locação ou comodato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "multiproprietário",
+          "what": "Tem direito de alienar ou onerar sua fração de tempo, por ato entre vivos ou por causa de morte, a título oneroso ou gratuito.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "alienar a fração de tempo, por ato entre vivos ou por causa de morte, a título oneroso ou gratuito, ou onerá-la"
+        },
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "A alienação, a qualificação do sucessor ou a oneração devem ser informadas ao administrador.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo a alienação e a qualificação do sucessor, ou a oneração, ser informadas ao administrador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: participar e votar, pessoalmente ou por representante, desde que quite com as obrigações condominiais, nas assembleias de que tratam as alíneas a e b."
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "multiproprietário quite com as obrigações condominiais",
+          "what": "Tem direito de participar e votar, pessoalmente ou por intermédio de representante ou procurador, na assembleia geral do condomínio em multipropriedade, desde que quite com as obrigações condominiais; seu voto corresponde à quota de sua fração de tempo no imóvel.",
+          "cond": [
+            "quite com as obrigações condominiais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assembleia geral do condomínio em multipropriedade, e o voto do multiproprietário corresponderá à quota de sua fração de tempo no imóvel"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "multiproprietário quite com as obrigações condominiais",
+          "what": "Tem direito de participar e votar, pessoalmente ou por intermédio de representante ou procurador, na assembleia geral do condomínio edilício, quando for o caso, desde que quite com as obrigações condominiais; seu voto corresponde à quota de sua fração de tempo em relação à quota de poder político atribuída à unidade autônoma na convenção do condomínio edilício.",
+          "cond": [
+            "quando for o caso",
+            "quite com as obrigações condominiais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assembleia geral do condomínio edilício, quando for o caso, e o voto do multiproprietário corresponderá à quota de sua fração de tempo em relação à quota de poder político atribuído à unidade autônoma na respectiva convenção de condomínio edilício"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

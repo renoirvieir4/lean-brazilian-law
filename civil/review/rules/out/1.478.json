@@ -1,0 +1,48 @@
+{
+ "art": "1.478",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor hipotecário",
+     "what": "O credor hipotecário que pagar, a qualquer tempo, as dívidas garantidas pelas hipotecas anteriores sub-roga-se nos seus direitos, sem prejuízo dos que lhe competirem contra o devedor comum.",
+     "cond": [
+      "pagamento das dívidas garantidas por hipotecas anteriores"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O credor hipotecário que efetuar o pagamento, a qualquer tempo, das dívidas garantidas pelas hipotecas anteriores sub-rogar-se-á nos seus direitos, sem prejuízo dos que lhe competirem contra o devedor comum."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor da segunda hipoteca",
+     "what": "Se o primeiro credor estiver promovendo a execução da hipoteca, o credor da segunda hipoteca que efetuar o pagamento previsto no caput deve depositar a importância do débito e as despesas judiciais.",
+     "cond": [
+      "primeiro credor promove a execução da hipoteca",
+      "credor da segunda hipoteca efetua o pagamento das dívidas anteriores (caput)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o primeiro credor estiver promovendo a execução da hipoteca, o credor da segunda depositará a importância do débito e as despesas judiciais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "art": "1.114",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "A transformação depende do consentimento de todos os sócios, salvo se prevista no ato constitutivo.",
+          "cond": [
+            "transformação da sociedade"
+          ],
+          "exc": [
+            "transformação prevista no ato constitutivo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transformação depende do consentimento de todos os sócios, salvo se prevista no ato constitutivo"
+        },
+        {
+          "kind": "right",
+          "who": "sócio dissidente",
+          "what": "Quando a transformação é prevista no ato constitutivo, o sócio dissidente pode retirar-se da sociedade; no silêncio do estatuto ou do contrato social, aplica-se o disposto no art. 1.031.",
+          "cond": [
+            "transformação prevista no ato constitutivo",
+            "sócio dissidente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.031",
+              "path": ""
+            }
+          ],
+          "quote": "caso em que o dissidente poderá retirar-se da sociedade, aplicando-se, no silêncio do estatuto ou do contrato social, o disposto no art. 1.031"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

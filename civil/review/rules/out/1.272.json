@@ -1,0 +1,83 @@
+{
+  "art": "1.272",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "donos das coisas confundidas, misturadas ou adjuntadas",
+          "what": "As coisas de diversos donos, confundidas, misturadas ou adjuntadas sem o consentimento deles, continuam a pertencer-lhes, se forem separáveis sem deterioração.",
+          "cond": [
+            "confusão, mistura ou adjunção sem consentimento",
+            "separação possível sem deterioração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As coisas pertencentes a diversos donos, confundidas, misturadas ou adjuntadas sem o consentimento deles, continuam a pertencer-lhes, sendo possível separá-las sem deterioração"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "donos das coisas misturadas",
+          "what": "Não sendo possível a separação, ou exigindo dispêndio excessivo, subsiste indiviso o todo, cabendo a cada dono quinhão proporcional ao valor da coisa com que entrou para a mistura ou agregado.",
+          "cond": [
+            "separação impossível ou exigindo dispêndio excessivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não sendo possível a separação das coisas, ou exigindo dispêndio excessivo, subsiste indiviso o todo, cabendo a cada um dos donos quinhão proporcional ao valor da coisa com que entrou para a mistura ou agregado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "dono da coisa principal",
+          "what": "Se uma das coisas puder considerar-se principal, o dono dela é dono do todo.",
+          "cond": [
+            "uma das coisas considerada principal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se uma das coisas puder considerar-se principal, o dono sê-lo-á do todo"
+        },
+        {
+          "kind": "duty",
+          "who": "dono da coisa principal",
+          "what": "O dono da coisa principal deve indenizar os donos das demais coisas.",
+          "cond": [
+            "uma das coisas considerada principal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "indenizando os outros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

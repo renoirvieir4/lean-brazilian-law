@@ -1,0 +1,67 @@
+{
+  "art": "984",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade de objeto rural constituída ou transformada segundo tipo empresarial",
+          "what": "Essa sociedade pode, com as formalidades do art. 968, requerer inscrição no Registro Público de Empresas Mercantis da sua sede.",
+          "cond": [
+            "objeto é atividade própria de empresário rural",
+            "constituída ou transformada segundo um dos tipos de sociedade empresária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "968",
+              "path": ""
+            }
+          ],
+          "quote": "pode, com as formalidades do art. 968, requerer inscrição no Registro Público de Empresas Mercantis da sua sede"
+        },
+        {
+          "kind": "effect",
+          "who": "sociedade de objeto rural inscrita",
+          "what": "Depois de inscrita, a sociedade fica equiparada, para todos os efeitos, à sociedade empresária.",
+          "cond": [
+            "inscrição requerida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará equiparada, para todos os efeitos, à sociedade empresária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade já constituída",
+          "what": "Estando já constituída segundo um dos tipos empresariais, o pedido de inscrição se subordina, no que for aplicável, às normas que regem a transformação.",
+          "cond": [
+            "sociedade já constituída segundo um dos tipos empresariais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Embora já constituída a sociedade segundo um daqueles tipos, o pedido de inscrição se subordinará, no que for aplicável, às normas que regem a transformação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

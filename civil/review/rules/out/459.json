@@ -1,0 +1,63 @@
+{
+  "art": "459",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "alienante",
+          "what": "Em contrato aleatório sobre coisas futuras, em que o adquirente assume o risco de virem a existir em qualquer quantidade, o alienante tem direito a todo o preço, ainda que a coisa venha a existir em quantidade inferior à esperada.",
+          "cond": [
+            "contrato aleatório sobre coisas futuras",
+            "adquirente assume o risco de virem a existir em qualquer quantidade",
+            "alienante sem culpa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá também direito o alienante a todo o preço, desde que de sua parte não tiver concorrido culpa, ainda que a coisa venha a existir em quantidade inferior à esperada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Se da coisa nada vier a existir, não há alienação.",
+          "cond": [
+            "da coisa nada vier a existir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mas, se da coisa nada vier a existir, alienação não haverá"
+        },
+        {
+          "kind": "duty",
+          "who": "alienante",
+          "what": "Se da coisa nada vier a existir, o alienante restitui o preço recebido.",
+          "cond": [
+            "da coisa nada vier a existir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o alienante restituirá o preço recebido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

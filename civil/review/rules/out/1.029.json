@@ -1,0 +1,60 @@
+{
+  "art": "1.029",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer sócio",
+          "what": "Além dos casos previstos na lei ou no contrato, qualquer sócio pode retirar-se da sociedade de prazo indeterminado, mediante notificação aos demais sócios com antecedência mínima de sessenta dias.",
+          "cond": [
+            "sociedade de prazo indeterminado"
+          ],
+          "exc": [],
+          "when": "antecedência mínima de sessenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "qualquer sócio pode retirar-se da sociedade; se de prazo indeterminado, mediante notificação aos demais sócios, com antecedência mínima de sessenta dias"
+        },
+        {
+          "kind": "permission",
+          "who": "qualquer sócio",
+          "what": "Na sociedade de prazo determinado, o sócio pode retirar-se provando judicialmente justa causa.",
+          "cond": [
+            "sociedade de prazo determinado",
+            "prova judicial de justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se de prazo determinado, provando judicialmente justa causa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "demais sócios",
+          "what": "Nos trinta dias subseqüentes à notificação, os demais sócios podem optar pela dissolução da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "nos trinta dias subseqüentes à notificação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos trinta dias subseqüentes à notificação, podem os demais sócios optar pela dissolução da sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

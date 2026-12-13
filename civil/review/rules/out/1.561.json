@@ -1,0 +1,73 @@
+{
+  "art": "1.561",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges de boa-fé; filhos",
+          "what": "Mesmo anulável ou nulo, o casamento contraído de boa-fé por ambos os cônjuges produz, em relação a eles e aos filhos, todos os efeitos até o dia da sentença anulatória.",
+          "cond": [
+            "casamento contraído de boa-fé por ambos os cônjuges"
+          ],
+          "exc": [],
+          "when": "até o dia da sentença anulatória",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.563",
+              "path": ""
+            }
+          ],
+          "quote": "Embora anulável ou mesmo nulo, se contraído de boa-fé por ambos os cônjuges, o casamento, em relação a estes como aos filhos, produz todos os efeitos até o dia da sentença anulatória."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge de boa-fé; filhos",
+          "what": "Se só um dos cônjuges estava de boa-fé ao celebrar o casamento, os efeitos civis aproveitam apenas a ele e aos filhos.",
+          "cond": [
+            "apenas um dos cônjuges de boa-fé ao celebrar o casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se um dos cônjuges estava de boa-fé ao celebrar o casamento, os seus efeitos civis só a ele e aos filhos aproveitarão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos",
+          "what": "Se ambos os cônjuges estavam de má-fé ao celebrar o casamento, os efeitos civis aproveitam apenas aos filhos.",
+          "cond": [
+            "ambos os cônjuges de má-fé ao celebrar o casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se ambos os cônjuges estavam de má-fé ao celebrar o casamento, os seus efeitos civis só aos filhos aproveitarão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

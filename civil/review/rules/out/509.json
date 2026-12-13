@@ -1,0 +1,40 @@
+{
+  "art": "509",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "-",
+          "what": "A venda feita a contento do comprador presume-se realizada sob condição suspensiva, ainda que a coisa lhe tenha sido entregue.",
+          "cond": [
+            "venda feita a contento do comprador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A venda feita a contento do comprador entende-se realizada sob condição suspensiva, ainda que a coisa lhe tenha sido entregue;"
+        },
+        {
+          "kind": "effect",
+          "who": "adquirente",
+          "what": "A venda a contento não se reputa perfeita enquanto o adquirente não manifestar seu agrado.",
+          "cond": [
+            "adquirente não manifestou seu agrado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não se reputará perfeita, enquanto o adquirente não manifestar seu agrado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

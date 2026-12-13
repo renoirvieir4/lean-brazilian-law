@@ -1,0 +1,28 @@
+{
+  "art": "530",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comprador",
+          "what": "Não havendo estipulação em contrário, o pagamento deve ser efetuado na data e no lugar da entrega dos documentos.",
+          "cond": [
+            "não há estipulação em contrário"
+          ],
+          "exc": [
+            "estipulação em contrário"
+          ],
+          "when": "na data e no lugar da entrega dos documentos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não havendo estipulação em contrário, o pagamento deve ser efetuado na data e no lugar da entrega dos documentos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "art": "262",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "demais credores",
+          "what": "Se um dos credores remitir a dívida, a obrigação não fica extinta para com os outros credores.",
+          "cond": [
+            "remissão por um dos credores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se um dos credores remitir a dívida, a obrigação não ficará extinta para com os outros; mas estes só a poderão exigir, descontada a quota do credor remitente."
+        },
+        {
+          "kind": "right",
+          "who": "demais credores",
+          "what": "Os outros credores só podem exigir a dívida descontada a quota do credor remitente.",
+          "cond": [
+            "remissão por um dos credores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "descontada a quota do credor remitente",
+          "scope": "",
+          "refs": [],
+          "quote": "Se um dos credores remitir a dívida, a obrigação não ficará extinta para com os outros; mas estes só a poderão exigir, descontada a quota do credor remitente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O mesmo critério do caput se aplica à transação, à novação, à compensação e à confusão.",
+          "cond": [
+            "transação, novação, compensação ou confusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O mesmo critério se observará no caso de transação, novação, compensação ou confusão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

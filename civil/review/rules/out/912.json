@@ -1,0 +1,45 @@
+{
+  "art": "912",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "endossante",
+          "what": "Considera-se não escrita no endosso qualquer condição a que o endossante o subordine.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se não escrita no endosso qualquer condição a que o subordine o endossante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "endossante",
+          "what": "É nulo o endosso parcial.",
+          "cond": [
+            "endosso parcial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É nulo o endosso parcial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "art": "1.101",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sociedade",
+          "what": "Salvo disposição especial de lei, a sociedade não pode participar de outra que seja sua sócia por montante superior, segundo o balanço, ao das próprias reservas, excluída a reserva legal.",
+          "cond": [],
+          "exc": [
+            "disposição especial de lei"
+          ],
+          "when": "",
+          "amt": "montante superior ao das próprias reservas, excluída a reserva legal",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo disposição especial de lei, a sociedade não pode participar de outra, que seja sua sócia, por montante superior, segundo o balanço, ao das próprias reservas, excluída a reserva legal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sociedade participante em excesso",
+          "what": "Aprovado o balanço que verifique o excesso, a sociedade não pode exercer o direito de voto correspondente às ações ou quotas em excesso.",
+          "cond": [
+            "balanço aprovado com excesso do limite"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a sociedade não poderá exercer o direito de voto correspondente às ações ou quotas em excesso"
+        },
+        {
+          "kind": "duty",
+          "who": "sociedade participante em excesso",
+          "what": "As ações ou quotas em excesso devem ser alienadas nos cento e oitenta dias seguintes à aprovação do balanço.",
+          "cond": [
+            "balanço aprovado com excesso do limite"
+          ],
+          "exc": [],
+          "when": "nos cento e oitenta dias seguintes àquela aprovação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as quais devem ser alienadas nos cento e oitenta dias seguintes àquela aprovação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

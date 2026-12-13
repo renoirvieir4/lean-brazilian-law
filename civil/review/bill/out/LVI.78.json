@@ -1,0 +1,31 @@
+{
+  "art": "LVI.78",
+  "faults": [
+    {
+      "path": "p1/II/a",
+      "kind": "wrongWord",
+      "quote": "Cadastro de Enderaçamento Postal-CEP",
+      "other": [],
+      "why": "'Enderaçamento' is misspelt for 'Endereçamento' (the postal register is the Código de Endereçamento Postal, whose acronym is CEP)."
+    },
+    {
+      "path": "p1/II/a",
+      "kind": "wrongWord",
+      "quote": "Cadastro Nacional das Pessoas Físicas-CPF",
+      "other": [
+        {
+          "art": "LVI.78",
+          "path": "p1/II/b"
+        }
+      ],
+      "why": "The same register is named 'Cadastro de Pessoas Físicas (CPF)' in p1/II/b; the name in this item is not the one the bill uses elsewhere."
+    },
+    {
+      "path": "p1/II/b",
+      "kind": "extraWord",
+      "quote": "nome dos representantes legais, prepostos e dos demais envolvidos que compareçam ao ato",
+      "other": [],
+      "why": "The preceding clause already requires the 'nome completo' of the representantes legais, prepostos and demais envolvidos que compareçam ao ato; this final clause repeats it and should be struck."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "art": "971",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário rural",
+          "what": "O empresário cuja atividade rural constitua sua principal profissão pode, observadas as formalidades do art. 968 e seus parágrafos, requerer inscrição no Registro Público de Empresas Mercantis da respectiva sede.",
+          "cond": [
+            "atividade rural constitui sua principal profissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "968",
+              "path": ""
+            }
+          ],
+          "quote": "pode, observadas as formalidades de que tratam o art. 968 e seus parágrafos, requerer inscrição no Registro Público de Empresas Mercantis da respectiva sede"
+        },
+        {
+          "kind": "effect",
+          "who": "empresário rural",
+          "what": "Depois de inscrito, o empresário rural fica equiparado, para todos os efeitos, ao empresário sujeito a registro.",
+          "cond": [
+            "inscrição requerida nos termos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará equiparado, para todos os efeitos, ao empresário sujeito a registro"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "associação que desenvolva atividade futebolística em caráter habitual e profissional",
+          "what": "O disposto no caput aplica-se também à associação que desenvolva atividade futebolística em caráter habitual e profissional.",
+          "cond": [
+            "atividade futebolística em caráter habitual e profissional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "971",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se o disposto no caput deste artigo à associação que desenvolva atividade futebolística em caráter habitual e profissional"
+        },
+        {
+          "kind": "effect",
+          "who": "associação que desenvolva atividade futebolística em caráter habitual e profissional",
+          "what": "Com a inscrição, a associação futebolística é considerada empresária, para todos os efeitos.",
+          "cond": [
+            "inscrição realizada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caso em que, com a inscrição, será considerada empresária, para todos os efeitos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

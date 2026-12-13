@@ -1,0 +1,38 @@
+{
+  "art": "2.000",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "legatários e credores da herança",
+          "what": "Os legatários e credores da herança podem exigir que do patrimônio do falecido se discrimine o do herdeiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os legatários e credores da herança podem exigir que do patrimônio do falecido se discrimine o do herdeiro"
+        },
+        {
+          "kind": "effect",
+          "who": "legatários e credores da herança",
+          "what": "Em concurso com os credores do herdeiro, os legatários e credores da herança são preferidos no pagamento.",
+          "cond": [
+            "concurso com os credores do herdeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em concurso com os credores deste, ser-lhes-ão preferidos no pagamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

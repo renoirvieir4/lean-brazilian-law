@@ -1,0 +1,26 @@
+{
+  "art": "253",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Se uma das duas prestações não puder ser objeto de obrigação ou se tornar inexequível, subsiste o débito quanto à outra.",
+          "cond": [
+            "uma das prestações não pode ser objeto de obrigação ou torna-se inexequível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se uma das duas prestações não puder ser objeto de obrigação ou se tornada inexeqüível, subsistirá o débito quanto à outra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

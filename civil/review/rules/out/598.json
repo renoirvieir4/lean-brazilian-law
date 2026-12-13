@@ -1,0 +1,41 @@
+{
+  "art": "598",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "partes",
+          "what": "A prestação de serviço não pode ser convencionada por mais de quatro anos, ainda que o contrato tenha por causa o pagamento de dívida de quem a presta ou se destine à execução de certa e determinada obra.",
+          "cond": [
+            "contrato de prestação de serviço"
+          ],
+          "exc": [],
+          "when": "por mais de quatro anos",
+          "amt": "quatro anos",
+          "scope": "",
+          "refs": [],
+          "quote": "A prestação de serviço não se poderá convencionar por mais de quatro anos, embora o contrato tenha por causa o pagamento de dívida de quem o presta, ou se destine à execução de certa e determinada obra."
+        },
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Nos contratos destinados a obra certa e determinada, decorridos quatro anos, o contrato se dá por findo ainda que a obra não esteja concluída.",
+          "cond": [
+            "contrato destinado à execução de obra certa e determinada",
+            "obra não concluída"
+          ],
+          "exc": [],
+          "when": "decorridos quatro anos",
+          "amt": "quatro anos",
+          "scope": "",
+          "refs": [],
+          "quote": "decorridos quatro anos, dar-se-á por findo o contrato, ainda que não concluída a obra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

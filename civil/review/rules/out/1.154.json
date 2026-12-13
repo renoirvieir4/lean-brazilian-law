@@ -1,0 +1,51 @@
+{
+  "art": "1.154",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "parte que pretende opor o ato a terceiro",
+          "what": "O ato sujeito a registro não pode, antes do cumprimento das respectivas formalidades, ser oposto a terceiro.",
+          "cond": [
+            "ato sujeito a registro",
+            "formalidades de registro não cumpridas"
+          ],
+          "exc": [
+            "disposições especiais da lei",
+            "prova de que o terceiro conhecia o ato"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O ato sujeito a registro, ressalvadas disposições especiais da lei, não pode, antes do cumprimento das respectivas formalidades, ser oposto a terceiro, salvo prova de que este o conhecia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "terceiro",
+          "what": "O terceiro não pode alegar ignorância quando cumpridas as formalidades de registro.",
+          "cond": [
+            "formalidades de registro cumpridas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O terceiro não pode alegar ignorância, desde que cumpridas as referidas formalidades."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

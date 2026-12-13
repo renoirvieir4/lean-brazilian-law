@@ -1,0 +1,45 @@
+{
+ "art": "1.526",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "nubentes; oficial do registro civil",
+     "what": "A habilitação para o casamento é feita pessoalmente perante o oficial do Registro Civil, com a audiência do Ministério Público.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A habilitação será feita pessoalmente perante o oficial do Registro Civil, com a audiência do Ministério Público."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial; Ministério Público; terceiro",
+     "what": "Havendo impugnação do oficial, do Ministério Público ou de terceiro, a habilitação é submetida ao juiz.",
+     "cond": [
+      "impugnação do oficial, do Ministério Público ou de terceiro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Caso haja impugnação do oficial, do Ministério Público ou de terceiro, a habilitação será submetida ao juiz."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

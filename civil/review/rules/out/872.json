@@ -1,0 +1,65 @@
+{
+  "art": "872",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "terceiro que pagou o enterro",
+          "what": "As despesas do enterro, proporcionais aos usos locais e à condição do falecido, pagas por terceiro podem ser cobradas da pessoa que teria a obrigação de alimentar o falecido, ainda que este não tenha deixado bens.",
+          "cond": [
+            "despesas do enterro feitas por terceiro",
+            "despesas proporcionais aos usos locais e à condição do falecido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podem ser cobradas da pessoa que teria a obrigação de alimentar a que veio a falecer, ainda mesmo que esta não tenha deixado bens"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "Nas despesas do enterro",
+          "other": [],
+          "why": "\"Nas despesas do enterro, ... podem ser cobradas\" leaves \"podem ser cobradas\" without a subject; the expenses are the subject (\"As despesas do enterro ... podem ser cobradas\"), so \"Nas\" stands for \"As\".",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "pessoa obrigada a alimentar",
+          "what": "Não se aplicam os arts. 871 e 872, caput, se se provar que o gestor fez essas despesas com o simples intento de bem-fazer.",
+          "cond": [
+            "prova de que o gestor agiu com o simples intento de bem-fazer"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "871",
+              "path": ""
+            },
+            {
+              "art": "872",
+              "path": ""
+            }
+          ],
+          "quote": "Cessa o disposto neste artigo e no antecedente, em se provando que o gestor fez essas despesas com o simples intento de bem-fazer"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

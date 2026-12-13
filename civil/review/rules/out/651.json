@@ -1,0 +1,45 @@
+{
+  "art": "651",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "-",
+          "what": "O depósito necessário não se presume gratuito.",
+          "cond": [
+            "depósito necessário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O depósito necessário não se presume gratuito."
+        },
+        {
+          "kind": "effect",
+          "who": "hospedeiro",
+          "what": "No caso do art. 649, a remuneração pelo depósito está incluída no preço da hospedagem.",
+          "cond": [
+            "hipótese do art. 649"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "649",
+              "path": ""
+            }
+          ],
+          "quote": "Na hipótese do art. 649, a remuneração pelo depósito está incluída no preço da hospedagem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

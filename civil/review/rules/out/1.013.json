@@ -1,0 +1,82 @@
+{
+  "art": "1.013",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "sócios",
+          "what": "Não dispondo o contrato social de outra forma, a administração compete separadamente a cada um dos sócios.",
+          "cond": [
+            "contrato social omisso sobre a administração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A administração da sociedade, nada dispondo o contrato social, compete separadamente a cada um dos sócios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "administrador",
+          "what": "Se a administração competir separadamente a vários administradores, cada um pode impugnar operação pretendida por outro.",
+          "cond": [
+            "administração separada a vários administradores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cada um pode impugnar operação pretendida por outro"
+        },
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "A decisão sobre a operação impugnada cabe aos sócios, por maioria de votos.",
+          "cond": [
+            "impugnação, por um administrador, de operação pretendida por outro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria de votos",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo a decisão aos sócios, por maioria de votos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "O administrador que realizar operações, sabendo ou devendo saber que age em desacordo com a maioria, responde por perdas e danos perante a sociedade.",
+          "cond": [
+            "operação em desacordo com a maioria, sabendo ou devendo saber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Responde por perdas e danos perante a sociedade o administrador que realizar operações, sabendo ou devendo saber que estava agindo em desacordo com a maioria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

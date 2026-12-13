@@ -1,0 +1,57 @@
+{
+  "art": "1.037",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Ministério Público",
+          "what": "Ocorrendo a hipótese do inciso V do art. 1.033, o Ministério Público, tão logo lhe comunique a autoridade competente, promove a liquidação judicial da sociedade, se os administradores não o tiverem feito nos trinta dias seguintes à perda da autorização, ou se o sócio não houver exercido a faculdade do parágrafo único do artigo antecedente.",
+          "cond": [
+            "extinção de autorização para funcionar (art. 1.033, V)",
+            "administradores não promoveram a liquidação nos trinta dias seguintes à perda da autorização, ou sócio não exerceu a faculdade do art. 1.036, pu"
+          ],
+          "exc": [],
+          "when": "nos trinta dias seguintes à perda da autorização",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.033",
+              "path": "V"
+            },
+            {
+              "art": "1.036",
+              "path": "pu"
+            }
+          ],
+          "quote": "o Ministério Público, tão logo lhe comunique a autoridade competente, promoverá a liquidação judicial da sociedade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade competente para conceder a autorização",
+          "what": "Se o Ministério Público não promover a liquidação judicial nos quinze dias subseqüentes ao recebimento da comunicação, a autoridade nomeia interventor com poderes para requerer a medida e administrar a sociedade até a nomeação do liquidante.",
+          "cond": [
+            "Ministério Público não promove a liquidação"
+          ],
+          "exc": [],
+          "when": "nos quinze dias subseqüentes ao recebimento da comunicação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Caso o Ministério Público não promova a liquidação judicial da sociedade nos quinze dias subseqüentes ao recebimento da comunicação, a autoridade competente para conceder a autorização nomeará interventor com poderes para requerer a medida e administrar a sociedade até que seja nomeado o liquidante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

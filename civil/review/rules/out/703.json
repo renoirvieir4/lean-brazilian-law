@@ -1,0 +1,42 @@
+{
+  "art": "703",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "comissário",
+          "what": "Mesmo dispensado por motivo que deu, o comissário tem direito a ser remunerado pelos serviços úteis prestados ao comitente.",
+          "cond": [
+            "dispensa do comissário"
+          ],
+          "exc": [
+            "direito do comitente de exigir os prejuízos sofridos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá o comissário direito a ser remunerado pelos serviços úteis prestados ao comitente"
+        },
+        {
+          "kind": "right",
+          "who": "comitente",
+          "what": "O comitente tem direito de exigir do comissário os prejuízos sofridos.",
+          "cond": [
+            "dispensa do comissário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ressalvado a este o direito de exigir daquele os prejuízos sofridos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "art": "1.276",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário de imóvel urbano abandonado",
+          "what": "O imóvel urbano abandonado pelo proprietário, com a intenção de não mais o conservar, e não encontrado na posse de outrem, pode ser arrecadado como bem vago e passar à propriedade do Município ou do Distrito Federal, se situado nas respectivas circunscrições.",
+          "cond": [
+            "abandono com intenção de não mais conservar o imóvel",
+            "imóvel não encontrado na posse de outrem",
+            "imóvel situado na circunscrição do Município ou do Distrito Federal"
+          ],
+          "exc": [],
+          "when": "três anos depois da arrecadação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade do Município ou à do Distrito Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário de imóvel rural abandonado",
+          "what": "O imóvel rural abandonado nas mesmas circunstâncias pode ser arrecadado como bem vago e passar à propriedade da União, onde quer que se localize, três anos depois.",
+          "cond": [
+            "abandono nas mesmas circunstâncias",
+            "imóvel situado na zona rural"
+          ],
+          "exc": [],
+          "when": "três anos depois",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O imóvel situado na zona rural, abandonado nas mesmas circunstâncias, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade da União, onde quer que ele se localize."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "proprietário que abandona o imóvel",
+          "what": "Presume-se de modo absoluto a intenção de abandono quando, cessados os atos de posse, o proprietário deixa de satisfazer os ônus fiscais.",
+          "cond": [
+            "cessação dos atos de posse",
+            "não pagamento dos ônus fiscais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Presumir-se-á de modo absoluto a intenção a que se refere este artigo, quando, cessados os atos de posse, deixar o proprietário de satisfazer os ônus fiscais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

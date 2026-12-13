@@ -1,0 +1,132 @@
+{
+ "art": "1.510-C",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "proprietário da construção-base; titular da laje",
+     "what": "As despesas de conservação e fruição das partes que sirvam a todo o edifício, e de serviços de interesse comum, são partilhadas entre o proprietário da construção-base e o titular da laje, na proporção estipulada em contrato.",
+     "cond": [],
+     "exc": [
+      "sem prejuízo, no que couber, das normas aplicáveis aos condomínios edilícios"
+     ],
+     "when": "",
+     "amt": "proporção estipulada em contrato",
+     "scope": "",
+     "refs": [],
+     "quote": "as despesas necessárias à conservação e fruição das partes que sirvam a todo o edifício e ao pagamento de serviços de interesse comum serão partilhadas entre o proprietário da construção-base e o titular da laje, na proporção que venha a ser estipulada em contrato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera as partes que servem a todo o edifício; cada inciso traz a regra completa"
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Partes que servem a todo o edifício são os alicerces, colunas, pilares, paredes-mestras e demais partes que constituam a estrutura do prédio.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "partes que servem a todo o edifício (art. 1.510-C, § 1º)",
+     "refs": [],
+     "quote": "os alicerces, colunas, pilares, paredes-mestras e todas as partes restantes que constituam a estrutura do prédio;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Partes que servem a todo o edifício são o telhado ou os terraços de cobertura, ainda que de uso exclusivo do titular da laje.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "partes que servem a todo o edifício (art. 1.510-C, § 1º)",
+     "refs": [],
+     "quote": "o telhado ou os terraços de cobertura, ainda que destinados ao uso exclusivo do titular da laje;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Partes que servem a todo o edifício são as instalações gerais de água, esgoto, eletricidade, aquecimento, ar condicionado, gás, comunicações e semelhantes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "partes que servem a todo o edifício (art. 1.510-C, § 1º)",
+     "refs": [],
+     "quote": "as instalações gerais de água, esgoto, eletricidade, aquecimento, ar condicionado, gás, comunicações e semelhantes que sirvam a todo o edifício; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Partes que servem a todo o edifício são, em geral, as coisas afetadas ao uso de todo o edifício.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "partes que servem a todo o edifício (art. 1.510-C, § 1º)",
+     "refs": [],
+     "quote": "em geral, as coisas que sejam afetadas ao uso de todo o edifício."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "qualquer interessado",
+     "what": "Qualquer interessado pode promover reparações urgentes na construção, em qualquer caso.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "249",
+       "path": "pu"
+      }
+     ],
+     "quote": "É assegurado, em qualquer caso, o direito de qualquer interessado em promover reparações urgentes na construção na forma do parágrafo único do art. 249 deste Código."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

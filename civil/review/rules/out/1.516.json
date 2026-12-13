@@ -1,0 +1,106 @@
+{
+ "art": "1.516",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "casamento religioso",
+     "what": "O registro do casamento religioso submete-se aos mesmos requisitos exigidos para o casamento civil.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O registro do casamento religioso submete-se aos mesmos requisitos exigidos para o casamento civil."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "celebrante; interessado",
+     "what": "O registro civil do casamento religioso deve ser promovido dentro de noventa dias de sua realização, pelo celebrante ou por qualquer interessado, com a habilitação prévia homologada.",
+     "cond": [
+      "habilitação prévia homologada"
+     ],
+     "exc": [],
+     "when": "dentro de noventa dias de sua realização",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O registro civil do casamento religioso deverá ser promovido dentro de noventa dias de sua realização, mediante comunicação do celebrante ao ofício competente, ou por iniciativa de qualquer interessado, desde que haja sido homologada previamente a habilitação regulada neste Código."
+    },
+    {
+     "kind": "procedure",
+     "who": "nubentes",
+     "what": "Após o prazo de noventa dias, o registro do casamento religioso depende de nova habilitação.",
+     "cond": [],
+     "exc": [],
+     "when": "após noventa dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Após o referido prazo, o registro dependerá de nova habilitação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "casal",
+     "what": "O casamento religioso celebrado sem as formalidades deste Código tem efeitos civis se registrado, a requerimento do casal, a qualquer tempo, mediante prévia habilitação e observado o prazo do art. 1.532.",
+     "cond": [
+      "celebração sem as formalidades deste Código",
+      "requerimento do casal",
+      "prévia habilitação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.532",
+       "path": ""
+      }
+     ],
+     "quote": "O casamento religioso, celebrado sem as formalidades exigidas neste Código, terá efeitos civis se, a requerimento do casal, for registrado, a qualquer tempo, no registro civil, mediante prévia habilitação perante a autoridade competente e observado o prazo do art. 1.532."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "invalidity",
+     "who": "casamento religioso; consorciado",
+     "what": "É nulo o registro civil do casamento religioso se, antes dele, um dos consorciados houver contraído casamento civil com outrem.",
+     "cond": [
+      "casamento civil anterior de um dos consorciados com outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Será nulo o registro civil do casamento religioso se, antes dele, qualquer dos consorciados houver contraído com outrem casamento civil."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

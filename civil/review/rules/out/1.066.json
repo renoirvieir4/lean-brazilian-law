@@ -1,0 +1,72 @@
+{
+  "art": "1.066",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contrato social",
+          "what": "Sem prejuízo dos poderes da assembleia dos sócios, o contrato pode instituir conselho fiscal composto de três ou mais membros e respectivos suplentes, sócios ou não, residentes no País, eleitos na assembleia anual do art. 1.078.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três ou mais membros e respectivos suplentes",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.078",
+              "path": ""
+            }
+          ],
+          "quote": "pode o contrato instituir conselho fiscal composto de três ou mais membros e respectivos suplentes, sócios ou não, residentes no País, eleitos na assembléia anual prevista no art. 1.078."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros dos demais órgãos; empregados; cônjuge ou parente de administradores",
+          "what": "Além dos inelegíveis do § 1º do art. 1.011, não podem fazer parte do conselho fiscal os membros dos demais órgãos da sociedade ou de outra por ela controlada, os empregados de quaisquer delas ou dos respectivos administradores, e o cônjuge ou parente destes até o terceiro grau.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.011",
+              "path": "p1"
+            }
+          ],
+          "quote": "os membros dos demais órgãos da sociedade ou de outra por ela controlada, os empregados de quaisquer delas ou dos respectivos administradores, o cônjuge ou parente destes até o terceiro grau."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "sócios minoritários que representem pelo menos um quinto do capital social",
+          "what": "Os sócios minoritários que representem pelo menos um quinto do capital social têm direito de eleger, separadamente, um dos membros do conselho fiscal e o respectivo suplente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "pelo menos um quinto do capital social",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurado aos sócios minoritários, que representarem pelo menos um quinto do capital social, o direito de eleger, separadamente, um dos membros do conselho fiscal e o respectivo suplente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

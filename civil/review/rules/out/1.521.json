@@ -1,0 +1,146 @@
+{
+ "art": "1.521",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera os impedimentos ao casamento; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "ascendentes; descendentes",
+     "what": "Ascendentes e descendentes não podem casar entre si, seja o parentesco natural ou civil.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os ascendentes com os descendentes, seja o parentesco natural ou civil;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "afins em linha reta",
+     "what": "Afins em linha reta não podem casar entre si.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os afins em linha reta;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "adotante e adotado",
+     "what": "O adotante não pode casar com quem foi cônjuge do adotado, nem o adotado com quem foi cônjuge do adotante.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o adotante com quem foi cônjuge do adotado e o adotado com quem o foi do adotante;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "irmãos e demais colaterais",
+     "what": "Irmãos, unilaterais ou bilaterais, e demais colaterais até o terceiro grau inclusive não podem casar entre si.",
+     "cond": [
+      "parentesco colateral até o terceiro grau"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os irmãos, unilaterais ou bilaterais, e demais colaterais, até o terceiro grau inclusive;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "adotado e filho do adotante",
+     "what": "O adotado não pode casar com o filho do adotante.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o adotado com o filho do adotante;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "pessoas casadas",
+     "what": "Pessoa casada não pode casar.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as pessoas casadas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "cônjuge sobrevivente; condenado por homicídio contra o consorte",
+     "what": "O cônjuge sobrevivente não pode casar com o condenado por homicídio ou tentativa de homicídio contra o seu consorte.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o cônjuge sobrevivente com o condenado por homicídio ou tentativa de homicídio contra o seu consorte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

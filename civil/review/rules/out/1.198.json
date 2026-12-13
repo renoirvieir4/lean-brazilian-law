@@ -1,0 +1,50 @@
+{
+  "art": "1.198",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "detentor",
+          "what": "Detentor é aquele que, em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "pessoa que passou a comportar-se como detentor",
+          "what": "Quem começou a comportar-se do modo prescrito no caput, em relação ao bem e à outra pessoa, presume-se detentor até prova em contrário.",
+          "cond": [
+            "comportamento de detentor em relação ao bem e à outra pessoa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.198",
+              "path": ""
+            }
+          ],
+          "quote": "Aquele que começou a comportar-se do modo como prescreve este artigo, em relação ao bem e à outra pessoa, presume-se detentor, até que prove o contrário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

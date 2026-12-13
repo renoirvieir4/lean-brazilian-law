@@ -1,0 +1,50 @@
+{
+  "art": "941",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "autor da ação",
+          "what": "As penas dos arts. 939 e 940 não se aplicam quando o autor desistir da ação antes de contestada a lide.",
+          "cond": [
+            "desistência da ação antes de contestada a lide"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "939",
+              "path": ""
+            },
+            {
+              "art": "940",
+              "path": ""
+            }
+          ],
+          "quote": "As penas previstas nos arts. 939 e 940 não se aplicarão quando o autor desistir da ação antes de contestada a lide"
+        },
+        {
+          "kind": "right",
+          "who": "réu",
+          "what": "O réu tem direito a haver indenização por algum prejuízo que prove ter sofrido.",
+          "cond": [
+            "desistência da ação antes de contestada a lide",
+            "réu prova prejuízo sofrido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salvo ao réu o direito de haver indenização por algum prejuízo que prove ter sofrido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

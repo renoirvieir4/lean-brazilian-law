@@ -1,0 +1,75 @@
+{
+  "art": "1.767",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as pessoas sujeitas a curatela (incisos II e IV revogados, não codificados)"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoas que não podem exprimir sua vontade",
+          "what": "Ficam sujeitas a curatela as pessoas que, por causa transitória ou permanente, não puderem exprimir sua vontade.",
+          "cond": [
+            "causa transitória ou permanente que impeça a expressão da vontade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ébrios habituais; viciados em tóxico",
+          "what": "Ficam sujeitos a curatela os ébrios habituais e os viciados em tóxico.",
+          "cond": [
+            "ébrio habitual",
+            "viciado em tóxico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os ébrios habituais e os viciados em tóxico;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pródigos",
+          "what": "Ficam sujeitos a curatela os pródigos.",
+          "cond": [
+            "pródigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os pródigos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

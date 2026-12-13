@@ -1,0 +1,60 @@
+{
+  "art": "2.042",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "testador",
+          "what": "Regra transitória: aplica-se o caput do art. 1.848 às sucessões abertas no prazo de um ano após a entrada em vigor deste Código, ainda que o testamento tenha sido feito na vigência da lei anterior.",
+          "cond": [
+            "sucessão aberta no prazo de um ano após a entrada em vigor deste Código",
+            "testamento feito na vigência da lei anterior"
+          ],
+          "exc": [],
+          "when": "no prazo de um ano após a entrada em vigor deste Código",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.848",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se o disposto no caput do art. 1.848, quando aberta a sucessão no prazo de um ano após a entrada em vigor deste Código"
+        },
+        {
+          "kind": "invalidity",
+          "who": "cláusula aposta à legítima",
+          "what": "Se, no prazo, o testador não aditar o testamento para declarar a justa causa da cláusula aposta à legítima, a restrição não subsiste.",
+          "cond": [
+            "testador não adita o testamento no prazo",
+            "cláusula aposta à legítima sem justa causa declarada"
+          ],
+          "exc": [],
+          "when": "no prazo de um ano após a entrada em vigor deste Código",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.848",
+              "path": ""
+            }
+          ],
+          "quote": "se, no prazo, o testador não aditar o testamento para declarar a justa causa de cláusula aposta à legítima, não subsistirá a restrição"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "expired",
+          "quote": "no prazo de um ano após a entrada em vigor deste Código",
+          "other": [],
+          "why": "The Code entered into force in January 2003 (art. 2.044: one year after publication on 11 January 2002), so the one-year period for the testator to add the justa causa closed in January 2004; the words still state it as live ('se, no prazo, o testador não aditar ... não subsistirá').",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

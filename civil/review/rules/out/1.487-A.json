@@ -1,0 +1,149 @@
+{
+ "art": "1.487-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "proprietário; credor",
+     "what": "A hipoteca pode, a requerimento do proprietário, ser estendida para garantir novas obrigações em favor do mesmo credor.",
+     "cond": [
+      "requerimento do proprietário",
+      "novas obrigações em favor do mesmo credor"
+     ],
+     "exc": [
+      "prioridade de direitos contraditórios ingressos na matrícula do imóvel"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A hipoteca poderá, por requerimento do proprietário, ser posteriormente estendida para garantir novas obrigações em favor do mesmo credor,"
+    },
+    {
+     "kind": "effect",
+     "who": "credor; proprietário",
+     "what": "Com a extensão, mantêm-se o registro e a publicidade originais.",
+     "cond": [
+      "extensão da hipoteca"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mantidos o registro e a publicidade originais,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "credor; proprietário",
+     "what": "A extensão da hipoteca não pode exceder o prazo e o valor máximo garantido constantes da especialização da garantia original.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A extensão da hipoteca não poderá exceder ao prazo e ao valor máximo garantido constantes da especialização da garantia original."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "credor; proprietário",
+     "what": "A extensão da hipoteca deve ser averbada subsequentemente na matrícula do imóvel, assegurada a preferência creditória conforme os incisos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A extensão da hipoteca será objeto de averbação subsequente na matrícula do imóvel, assegurada a preferência creditória em favor da:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor da obrigação inicial",
+     "what": "A preferência creditória cabe à obrigação inicial, em relação às obrigações alcançadas pela extensão da hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "obrigação inicial, em relação às obrigações alcançadas pela extensão da hipoteca;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor da obrigação mais antiga",
+     "what": "Havendo mais de uma extensão, a preferência cabe à obrigação mais antiga, considerando-se o tempo da averbação.",
+     "cond": [
+      "mais de uma extensão de hipoteca"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "obrigação mais antiga, considerando-se o tempo da averbação, no caso de mais de uma extensão de hipoteca."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "credor titular do crédito mais prioritário",
+     "what": "Havendo multiplicidade superveniente de credores da mesma hipoteca estendida, só o credor do crédito mais prioritário (§ 2º) pode promover a execução judicial ou extrajudicial da garantia.",
+     "cond": [
+      "superveniente multiplicidade de credores garantidos pela mesma hipoteca estendida"
+     ],
+     "exc": [
+      "convencionado de modo diverso por todos os credores"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.487-A",
+       "path": "p2"
+      }
+     ],
+     "quote": "Na hipótese de superveniente multiplicidade de credores garantidos pela mesma hipoteca estendida, apenas o credor titular do crédito mais prioritário, conforme estabelecido no § 2º deste artigo, poderá promover a execução judicial ou extrajudicial da garantia,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

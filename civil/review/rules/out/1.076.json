@@ -1,0 +1,90 @@
+{
+  "art": "1.076",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: ressalvado o art. 1.061, as deliberações dos sócios são tomadas pelos quóruns dos incisos I a III"
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Nos casos dos incisos II, III, IV, V, VI e VIII do caput do art. 1.071, as deliberações são tomadas pelos votos correspondentes a mais da metade do capital social.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no art. 1.061"
+          ],
+          "when": "",
+          "amt": "mais da metade do capital social",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.071",
+              "path": "II"
+            },
+            {
+              "art": "1.071",
+              "path": "III"
+            },
+            {
+              "art": "1.071",
+              "path": "IV"
+            },
+            {
+              "art": "1.071",
+              "path": "V"
+            },
+            {
+              "art": "1.071",
+              "path": "VI"
+            },
+            {
+              "art": "1.071",
+              "path": "VIII"
+            },
+            {
+              "art": "1.061",
+              "path": ""
+            }
+          ],
+          "quote": "pelos votos correspondentes a mais da metade do capital social, nos casos previstos nos incisos II, III, IV, V, VI e VIII do caput do art. 1.071 deste Código;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Nos demais casos previstos na lei ou no contrato, se este não exigir maioria mais elevada, as deliberações são tomadas pela maioria de votos dos presentes.",
+          "cond": [
+            "demais casos previstos na lei ou no contrato",
+            "contrato não exige maioria mais elevada"
+          ],
+          "exc": [
+            "ressalvado o disposto no art. 1.061"
+          ],
+          "when": "",
+          "amt": "maioria de votos dos presentes",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.061",
+              "path": ""
+            }
+          ],
+          "quote": "pela maioria de votos dos presentes, nos demais casos previstos na lei ou no contrato, se este não exigir maioria mais elevada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

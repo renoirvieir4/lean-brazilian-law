@@ -1,0 +1,38 @@
+{
+  "art": "582",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comodatário",
+          "what": "O comodatário deve conservar a coisa emprestada como se sua própria fosse e usá-la apenas de acordo com o contrato ou a natureza dela, sob pena de responder por perdas e danos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O comodatário é obrigado a conservar, como se sua própria fora, a coisa emprestada, não podendo usá-la senão de acordo com o contrato ou a natureza dela, sob pena de responder por perdas e danos."
+        },
+        {
+          "kind": "duty",
+          "who": "comodatário em mora",
+          "what": "O comodatário constituído em mora responde pela mora e deve pagar, até restituir a coisa, o aluguel arbitrado pelo comodante.",
+          "cond": [
+            "comodatário constituído em mora"
+          ],
+          "exc": [],
+          "when": "até restituir a coisa",
+          "amt": "aluguel arbitrado pelo comodante",
+          "scope": "",
+          "refs": [],
+          "quote": "O comodatário constituído em mora, além de por ela responder, pagará, até restituí-la, o aluguel da coisa que for arbitrado pelo comodante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

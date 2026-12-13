@@ -1,0 +1,59 @@
+{
+ "art": "1.400",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "usufrutuário",
+     "what": "Antes de assumir o usufruto, o usufrutuário deve inventariar, à sua custa, os bens que receber, determinando o estado em que se acham.",
+     "cond": [],
+     "exc": [],
+     "when": "antes de assumir o usufruto",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O usufrutuário, antes de assumir o usufruto, inventariará, à sua custa, os bens que receber, determinando o estado em que se acham,"
+    },
+    {
+     "kind": "duty",
+     "who": "usufrutuário",
+     "what": "O usufrutuário deve dar caução, fidejussória ou real, se a exigir o dono, de velar pela conservação dos bens e entregá-los findo o usufruto.",
+     "cond": [
+      "exigência de caução pelo dono"
+     ],
+     "exc": [],
+     "when": "findo o usufruto",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e dará caução, fidejussória ou real, se lha exigir o dono, de velar-lhes pela conservação, e entregá-los findo o usufruto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "doador",
+     "what": "O doador que se reservar o usufruto da coisa doada não é obrigado a prestar caução.",
+     "cond": [
+      "doador que reserva o usufruto da coisa doada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não é obrigado à caução o doador que se reservar o usufruto da coisa doada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

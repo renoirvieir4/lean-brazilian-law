@@ -1,0 +1,89 @@
+{
+  "art": "1.674",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: na dissolução da sociedade conjugal apura-se o montante dos aquestos, excluindo da soma dos patrimônios próprios os itens dos incisos I a III."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuges",
+          "what": "Na apuração do montante dos aquestos, excluem-se da soma dos patrimônios próprios os bens anteriores ao casamento e os que em seu lugar se sub-rogaram.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens anteriores ao casamento e os que em seu lugar se sub-rogaram;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuges",
+          "what": "Na apuração do montante dos aquestos, excluem-se da soma dos patrimônios próprios os bens que sobrevieram a cada cônjuge por sucessão ou liberalidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os que sobrevieram a cada cônjuge por sucessão ou liberalidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuges",
+          "what": "Na apuração do montante dos aquestos, excluem-se da soma dos patrimônios próprios as dívidas relativas a esses bens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as dívidas relativas a esses bens."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "bens móveis",
+          "what": "Salvo prova em contrário, presumem-se adquiridos durante o casamento os bens móveis.",
+          "cond": [],
+          "exc": [
+            "prova em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo prova em contrário, presumem-se adquiridos durante o casamento os bens móveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

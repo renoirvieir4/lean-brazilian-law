@@ -1,0 +1,38 @@
+{
+  "art": "1.756",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutores; juiz",
+          "what": "Os tutores submetem ao juiz, no fim de cada ano de administração, o balanço respectivo.",
+          "cond": [],
+          "exc": [],
+          "when": "no fim de cada ano de administração",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No fim de cada ano de administração, os tutores submeterão ao juiz o balanço respectivo"
+        },
+        {
+          "kind": "procedure",
+          "who": "balanço anual do tutor; autos do inventário",
+          "what": "O balanço anual, depois de aprovado pelo juiz, é anexado aos autos do inventário.",
+          "cond": [
+            "balanço aprovado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que, depois de aprovado, se anexará aos autos do inventário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

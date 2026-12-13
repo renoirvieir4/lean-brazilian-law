@@ -1,0 +1,64 @@
+{
+  "art": "1.004",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sócios",
+          "what": "Os sócios são obrigados, na forma e prazo previstos, às contribuições estabelecidas no contrato social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os sócios são obrigados, na forma e prazo previstos, às contribuições estabelecidas no contrato social"
+        },
+        {
+          "kind": "duty",
+          "who": "sócio remisso",
+          "what": "O sócio que deixar de fazer a contribuição responde perante a sociedade pelo dano emergente da mora.",
+          "cond": [
+            "deixar de fazer a contribuição após notificação pela sociedade"
+          ],
+          "exc": [],
+          "when": "nos trinta dias seguintes ao da notificação pela sociedade",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aquele que deixar de fazê-lo, nos trinta dias seguintes ao da notificação pela sociedade, responderá perante esta pelo dano emergente da mora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "maioria dos demais sócios",
+          "what": "Verificada a mora, a maioria dos demais sócios pode preferir, à indenização, a exclusão do sócio remisso ou a redução de sua quota ao montante já realizado.",
+          "cond": [
+            "mora verificada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria dos demais sócios",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.031",
+              "path": "p1"
+            }
+          ],
+          "quote": "Verificada a mora, poderá a maioria dos demais sócios preferir, à indenização, a exclusão do sócio remisso, ou reduzir-lhe a quota ao montante já realizado, aplicando-se, em ambos os casos, o disposto no § 1º do art. 1.031."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

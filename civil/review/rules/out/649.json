@@ -1,0 +1,52 @@
+{
+  "art": "649",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "hospedeiros; viajantes e hóspedes",
+          "what": "Aos depósitos do art. 648 é equiparado o das bagagens dos viajantes ou hóspedes nas hospedarias onde estiverem.",
+          "cond": [
+            "bagagens de viajantes ou hóspedes nas hospedarias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "648",
+              "path": ""
+            }
+          ],
+          "quote": "Aos depósitos previstos no artigo antecedente é equiparado o das bagagens dos viajantes ou hóspedes nas hospedarias onde estiverem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "hospedeiros",
+          "what": "Os hospedeiros respondem como depositários, assim como pelos furtos e roubos que praticarem as pessoas empregadas ou admitidas nos seus estabelecimentos.",
+          "cond": [
+            "hospedeiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os hospedeiros responderão como depositários, assim como pelos furtos e roubos que perpetrarem as pessoas empregadas ou admitidas nos seus estabelecimentos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

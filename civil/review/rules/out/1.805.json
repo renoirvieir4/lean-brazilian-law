@@ -1,0 +1,80 @@
+{
+  "art": "1.805",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiro",
+          "what": "A aceitação expressa da herança faz-se por declaração escrita.",
+          "cond": [
+            "aceitação expressa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aceitação da herança, quando expressa, faz-se por declaração escrita"
+        },
+        {
+          "kind": "procedure",
+          "who": "herdeiro",
+          "what": "A aceitação tácita só pode resultar de atos próprios da qualidade de herdeiro.",
+          "cond": [
+            "aceitação tácita"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando tácita, há de resultar tão-somente de atos próprios da qualidade de herdeiro"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "herdeiro",
+          "what": "Os atos oficiosos, como o funeral do finado, os meramente conservatórios e os de administração e guarda provisória não exprimem aceitação da herança.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "aceitação tácita da herança",
+          "refs": [],
+          "quote": "Não exprimem aceitação de herança os atos oficiosos, como o funeral do finado, os meramente conservatórios, ou os de administração e guarda provisória."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "co-herdeiros",
+          "what": "A cessão gratuita, pura e simples, da herança aos demais co-herdeiros não importa aceitação.",
+          "cond": [
+            "cessão gratuita, pura e simples aos demais co-herdeiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "aceitação da herança",
+          "refs": [],
+          "quote": "Não importa igualmente aceitação a cessão gratuita, pura e simples, da herança, aos demais co-herdeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

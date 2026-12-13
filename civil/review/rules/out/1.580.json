@@ -1,0 +1,68 @@
+{
+  "art": "1.580",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer das partes",
+          "what": "Decorrido um ano do trânsito em julgado da sentença de separação judicial, ou da decisão que concede a medida cautelar de separação de corpos, qualquer das partes pode requerer a conversão em divórcio.",
+          "cond": [
+            "sentença de separação judicial transitada em julgado, ou decisão concessiva de medida cautelar de separação de corpos"
+          ],
+          "exc": [],
+          "when": "um ano do trânsito em julgado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Decorrido um ano do trânsito em julgado da sentença que houver decretado a separação judicial, ou da decisão concessiva da medida cautelar de separação de corpos, qualquer das partes poderá requerer sua conversão em divórcio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "A conversão da separação judicial em divórcio é decretada por sentença que não faz referência à causa que a determinou.",
+          "cond": [
+            "conversão da separação judicial em divórcio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A conversão em divórcio da separação judicial dos cônjuges será decretada por sentença, da qual não constará referência à causa que a determinou."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "um ou ambos os cônjuges",
+          "what": "O divórcio pode ser requerido por um ou por ambos os cônjuges, no caso de comprovada separação de fato.",
+          "cond": [
+            "separação de fato comprovada"
+          ],
+          "exc": [],
+          "when": "separação de fato por mais de dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O divórcio poderá ser requerido, por um ou por ambos os cônjuges, no caso de comprovada separação de fato por mais de dois anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

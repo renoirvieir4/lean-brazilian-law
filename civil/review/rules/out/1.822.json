@@ -1,0 +1,63 @@
+{
+  "art": "1.822",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros habilitados",
+          "what": "A declaração de vacância não prejudica os herdeiros que se habilitarem legalmente.",
+          "cond": [
+            "declaração de vacância",
+            "habilitação legal do herdeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A declaração de vacância da herança não prejudicará os herdeiros que legalmente se habilitarem"
+        },
+        {
+          "kind": "effect",
+          "who": "Município; Distrito Federal; União",
+          "what": "Decorridos cinco anos da abertura da sucessão, os bens arrecadados passam ao domínio do Município ou do Distrito Federal, se localizados nas respectivas circunscrições, e ao da União quando situados em território federal.",
+          "cond": [
+            "bens arrecadados e não reclamados",
+            "localização nas respectivas circunscrições ou em território federal"
+          ],
+          "exc": [],
+          "when": "decorridos cinco anos da abertura da sucessão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bens arrecadados passarão ao domínio do Município ou do Distrito Federal, se localizados nas respectivas circunscrições, incorporando-se ao domínio da União quando situados em território federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "colaterais",
+          "what": "Os colaterais que não se habilitarem até a declaração de vacância ficam excluídos da sucessão.",
+          "cond": [
+            "não habilitação até a declaração de vacância"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se habilitando até a declaração de vacância, os colaterais ficarão excluídos da sucessão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

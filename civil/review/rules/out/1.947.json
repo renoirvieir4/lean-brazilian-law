@@ -1,0 +1,40 @@
+{
+  "art": "1.947",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "O testador pode substituir outra pessoa ao herdeiro ou legatário nomeado, para o caso de este não querer ou não poder aceitar a herança ou o legado.",
+          "cond": [
+            "herdeiro ou legatário nomeado não quer ou não pode aceitar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O testador pode substituir outra pessoa ao herdeiro ou ao legatário nomeado, para o caso de um ou outro não querer ou não poder aceitar a herança ou o legado"
+        },
+        {
+          "kind": "presumption",
+          "who": "substituto",
+          "what": "Presume-se que a substituição vale para as duas alternativas, não querer e não poder aceitar, ainda que o testador só a uma se refira.",
+          "cond": [
+            "testador refere só uma das alternativas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "presumindo-se que a substituição foi determinada para as duas alternativas, ainda que o testador só a uma se refira"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

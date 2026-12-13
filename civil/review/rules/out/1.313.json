@@ -1,0 +1,120 @@
+{
+  "art": "1.313",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o dever de tolerar a entrada do vizinho no prédio, mediante prévio aviso, para os fins dos incisos I e II; cada inciso carrega a regra completa."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proprietário ou ocupante do imóvel",
+          "what": "Deve tolerar que o vizinho, com prévio aviso, use temporariamente o prédio quando indispensável à reparação, construção, reconstrução ou limpeza de sua casa ou do muro divisório.",
+          "cond": [
+            "prévio aviso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dele temporariamente usar, quando indispensável à reparação, construção, reconstrução ou limpeza de sua casa ou do muro divisório"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proprietário ou ocupante do imóvel",
+          "what": "Deve tolerar que o vizinho, com prévio aviso, entre no prédio para apoderar-se de coisas suas, inclusive animais que aí se encontrem casualmente.",
+          "cond": [
+            "prévio aviso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "apoderar-se de coisas suas, inclusive animais que aí se encontrem casualmente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proprietário ou ocupante do imóvel",
+          "what": "O dever de tolerar a entrada do vizinho vale também para limpeza ou reparação de esgotos, goteiras, aparelhos higiênicos, poços e nascentes e para o aparo de cerca viva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O disposto neste artigo aplica-se aos casos de limpeza ou reparação de esgotos, goteiras, aparelhos higiênicos, poços e nascentes e ao aparo de cerca viva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "proprietário ou ocupante do imóvel",
+          "what": "Na hipótese do inciso II, depois de entregues as coisas buscadas, pode impedir a entrada do vizinho no imóvel.",
+          "cond": [
+            "hipótese do inciso II",
+            "coisas buscadas já entregues"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.313",
+              "path": "II"
+            }
+          ],
+          "quote": "poderá ser impedida a sua entrada no imóvel"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "prejudicado pelo exercício do direito de entrada",
+          "what": "Se do exercício do direito de entrada provier dano, o prejudicado tem direito a ressarcimento.",
+          "cond": [
+            "dano decorrente do exercício do direito deste artigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá o prejudicado direito a ressarcimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

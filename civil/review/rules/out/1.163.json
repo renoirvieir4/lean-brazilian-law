@@ -1,0 +1,45 @@
+{
+  "art": "1.163",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário",
+          "what": "O nome do empresário deve distinguir-se de qualquer outro já inscrito no mesmo registro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O nome de empresário deve distinguir-se de qualquer outro já inscrito no mesmo registro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário com nome idêntico ao de outro inscrito",
+          "what": "Se o nome for idêntico ao de outros já inscritos, o empresário deve acrescentar designação que o distinga.",
+          "cond": [
+            "nome idêntico ao de outros já inscritos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o empresário tiver nome idêntico ao de outros já inscritos, deverá acrescentar designação que o distinga."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+ "asOf": [
+  2026,
+  12,
+  8
+ ],
+ "note": "Faults whose evidence is not generated from a check over the whole Code: a misaimed citation, the compilation's printing slips, a past deadline, court holdings, and readings confirmed by a second reading. The reference faults (refToInactive, danglingRef) are generated from BrLaw/Refs.lean and not listed here.",
+ "faults": [
+  {
+   "id": "CC-1829-I-ref",
+   "kind": "wrongReference",
+   "site": [
+    "1.829",
+    "I"
+   ],
+   "words": "(art. 1.640, parágrafo único)",
+   "evidence": {
+    "type": "misaimed",
+    "cited": [
+     "1.640",
+     "pu"
+    ],
+    "meant": [
+     "1.641",
+     ""
+    ],
+    "term": "obrigat",
+    "why": "The parenthesis explains 'separação obrigatória de bens', but art. 1.640, parágrafo único is about the spouses' choice of regime and the form of the pacto antenupcial; it mentions no obligation. The mandatory separation regime is art. 1.641 ('É obrigatório o regime da separação de bens'). The citation's words, 'obrigatória', share the stem 'obrigat' with art. 1.641 and not with art. 1.640, parágrafo único."
+   },
+   "note": "Known drafting slip of the 2002 Code: the citation of the mandatory separation regime points at art. 1.640, parágrafo único instead of art. 1.641.",
+   "introducedBy": "Lei nº 10.406, de 2002 (original text)"
+  },
+  {
+   "id": "CC-1636-artdot",
+   "kind": "punctuation",
+   "site": [
+    "1.636",
+    ""
+   ],
+   "words": "Art 1.636.",
+   "evidence": {
+    "type": "drafting",
+    "rule": "printed designation: Art without point"
+   },
+   "note": "The compilation prints 'Art 1.636.' without the point of 'Art.'. The enacted text (Câmara transcription of the DOU) prints 'Art. 1.636'. A slip of the compilation, not of the law.",
+   "introducedBy": "the Planalto compilation (not the law)"
+  },
+  {
+   "id": "CC-1337-label",
+   "kind": "punctuation",
+   "site": [
+    "1.337",
+    ""
+   ],
+   "words": "Art. 1337.",
+   "evidence": {
+    "type": "drafting",
+    "rule": "printed designation: number without thousands point"
+   },
+   "note": "'Art. 1337.' is printed without the thousands point every other article from 1.000 on carries. The slip is in the text as enacted: the Câmara transcription of the DOU text prints it too, as does the compilation.",
+   "introducedBy": "Lei nº 10.406, de 2002 (original text)"
+  },
+  {
+   "id": "CC-2031-expired",
+   "kind": "expired",
+   "site": [
+    "2.031",
+    ""
+   ],
+   "words": "até 11 de janeiro de 2007",
+   "evidence": {
+    "type": "pastDate",
+    "date": [
+     2007,
+     1,
+     11
+    ]
+   },
+   "note": "A transitional deadline (the time associations, companies, foundations and business persons had to adapt to the Code), extended by later laws (the compilation notes the last wording, Lei nº 11.127/2005), long spent and still worded as a live duty ('deverão se adaptar'). Informational: a spent transitional provision, not an error of the rule when it was made.",
+   "introducedBy": "Lei nº 11.127, de 2005 (redação)"
+  },
+  {
+   "id": "CC-1790-held",
+   "kind": "heldUnconstitutional",
+   "site": [
+    "1.790",
+    ""
+   ],
+   "words": "A companheira ou o companheiro participará da sucessão do outro, quanto aos bens adquiridos onerosamente na vigência da união estável",
+   "evidence": {
+    "type": "held",
+    "case": "Recurso Extraordinário nº 878.694",
+    "holding": "STF, RE 878.694 (Tema 809) and RE 646.721 (Tema 498), judged on 10 May 2017 with general repercussion: it is unconstitutional to distinguish the succession of spouses and companions as art. 1.790 does; the regime of art. 1.829 applies to marriage and stable union alike."
+   },
+   "note": "The compilation prints art. 1.790 in force, with only a 'Vide' note to the two cases; the Court held it unconstitutional in diffuse review with general repercussion. See BrLaw/Logic/Succession.lean for the inequality the Court struck down, proved over a model of the two articles.",
+   "introducedBy": "Lei nº 10.406, de 2002 (original text)"
+  },
+  {
+   "id": "CC-1580-ec66",
+   "kind": "supersededByAmendment",
+   "site": [
+    "1.580",
+    ""
+   ],
+   "words": "Decorrido um ano do trânsito em julgado da sentença que houver decretado a separação judicial",
+   "evidence": {
+    "type": "amendment",
+    "source": "Emenda Constitucional nº 66, de 2010 (Constituição, art. 226, § 6º); STF, RE 1.167.478 (Tema 1.053), judged on 8 Nov 2023",
+    "holding": "Since EC 66/2010 the Constitution reads 'O casamento civil pode ser dissolvido pelo divórcio', with no prior separation and no waiting period; in Tema 1.053 the STF held that separação judicial is no longer a requirement for divorce nor subsists as an autonomous institution, preserving the status of those already separated."
+   },
+   "note": "Art. 1.580 still makes divorce wait one year after separação judicial; the compilation prints it in force with no note.",
+   "introducedBy": "Emenda Constitucional nº 66, de 2010 (broke later)"
+  },
+  {
+   "id": "CC-1580-p2-ec66",
+   "kind": "supersededByAmendment",
+   "site": [
+    "1.580",
+    "p2"
+   ],
+   "words": "no caso de comprovada separação de fato por mais de dois anos",
+   "evidence": {
+    "type": "amendment",
+    "source": "Emenda Constitucional nº 66, de 2010 (Constituição, art. 226, § 6º); STF, RE 1.167.478 (Tema 1.053), judged on 8 Nov 2023",
+    "holding": "Since EC 66/2010 divorce needs no prior period of separation, de facto or judicial."
+   },
+   "note": "Art. 1.580, § 2º still conditions direct divorce on two years of de facto separation; the compilation prints it in force with no note.",
+   "introducedBy": "Emenda Constitucional nº 66, de 2010 (broke later)"
+  },
+  {
+   "id": "CC-1571-III-ec66",
+   "kind": "supersededByAmendment",
+   "site": [
+    "1.571",
+    "III"
+   ],
+   "words": "pela separação judicial;",
+   "evidence": {
+    "type": "amendment",
+    "source": "STF, RE 1.167.478 (Tema 1.053), judged on 8 Nov 2023",
+    "holding": "Separação judicial no longer subsists as an autonomous institution after EC 66/2010."
+   },
+   "note": "Art. 1.571, III, and the chapter on separação judicial (arts. 1.572 to 1.578) are printed in force with no note.",
+   "introducedBy": "Emenda Constitucional nº 66, de 2010 (broke later)"
+  },
+  {
+   "id": "CC-L-1790",
+   "kind": "contradiction",
+   "site": [
+    "1.790",
+    ""
+   ],
+   "words": "quanto aos bens adquiridos onerosamente na vigência da união estável",
+   "evidence": {
+    "type": "model",
+    "quote": "quanto aos bens adquiridos onerosamente na vigência da união estável",
+    "theorem": "BrLaw.Logic.Succession.caput_reading_leaves_goods_to_no_one"
+   },
+   "note": "Art. 1.790 confines the surviving companion's share to goods acquired for value during the union (caput), and gives the companion 'a totalidade da herança' when there are no relatives (IV). Read as the caput says, a companion who dies with no relatives leaves the other goods to no one, since art. 1.844 sends the estate to the Municipality only when no companion survives; read with IV over the caput, the companion takes all. Both rules are printed in force and the text does not say which wins. (The Supreme Federal Court held the article unconstitutional in RE 878.694, which the fault list records separately.)",
+   "introducedBy": "Lei nº 10.406, de 2002 (original text)",
+   "shape": "never applies",
+   "severity": "high",
+   "featured": true
+  },
+  {
+   "id": "CC-L-1520",
+   "kind": "gap",
+   "site": [
+    "1.551",
+    ""
+   ],
+   "words": "Não se anulará, por motivo de idade, o casamento de que resultou gravidez.",
+   "evidence": {
+    "type": "model",
+    "quote": "Não se anulará, por motivo de idade, o casamento de que resultou gravidez.",
+    "theorem": "BrLaw.Logic.Marriage.forbidden_yet_unannullable"
+   },
+   "note": "Since Lei nº 13.811/2019, art. 1.520 forbids the marriage of anyone below the minimum age 'em qualquer caso'; the civil sanction for such a marriage is annulment (art. 1.550, I). Art. 1.551, left as it was, still bars that annulment when the marriage resulted in pregnancy, so in that case a marriage the Code forbids in any case has no sanction for the age: the pregnancy exception the 2019 law removed from art. 1.520 survives in art. 1.551.",
+   "introducedBy": "Lei nº 13.811, de 2019 (rewrote art. 1.520 and left art. 1.551)",
+   "shape": "",
+   "severity": "medium",
+   "featured": true
+  }
+ ]
+}

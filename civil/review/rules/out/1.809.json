@@ -1,0 +1,49 @@
+{
+  "art": "1.809",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros do herdeiro falecido",
+          "what": "Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa aos seus herdeiros.",
+          "cond": [
+            "falecimento do herdeiro antes de declarar aceitação"
+          ],
+          "exc": [
+            "vocação adstrita a condição suspensiva ainda não verificada"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa-lhe aos herdeiros, a menos que se trate de vocação adstrita a uma condição suspensiva, ainda não verificada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "chamados à sucessão do herdeiro falecido",
+          "what": "Os chamados à sucessão do herdeiro falecido antes da aceitação podem aceitar ou renunciar a primeira herança, desde que concordem em receber a segunda.",
+          "cond": [
+            "concordância em receber a segunda herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os chamados à sucessão do herdeiro falecido antes da aceitação, desde que concordem em receber a segunda herança, poderão aceitar ou renunciar a primeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

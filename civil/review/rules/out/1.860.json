@@ -1,0 +1,47 @@
+{
+  "art": "1.860",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testador sem pleno discernimento",
+          "what": "Além dos incapazes, não podem testar os que, no ato de testar, não tiverem pleno discernimento.",
+          "cond": [
+            "falta de pleno discernimento no ato de testar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Além dos incapazes, não podem testar os que, no ato de fazê-lo, não tiverem pleno discernimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "maiores de dezesseis anos",
+          "what": "Podem testar os maiores de dezesseis anos.",
+          "cond": [
+            "maior de dezesseis anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Podem testar os maiores de dezesseis anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

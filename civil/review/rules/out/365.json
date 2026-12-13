@@ -1,0 +1,40 @@
+{
+  "art": "365",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor e devedor solidário que contrai a nova obrigação",
+          "what": "Na novação entre o credor e um dos devedores solidários, só sobre os bens do que contrai a nova obrigação subsistem as preferências e garantias do crédito novado.",
+          "cond": [
+            "novação entre o credor e um devedor solidário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Operada a novação entre o credor e um dos devedores solidários, somente sobre os bens do que contrair a nova obrigação subsistem as preferências e garantias do crédito novado. Os outros devedores solidários ficam por esse fato exonerados."
+        },
+        {
+          "kind": "exemption",
+          "who": "outros devedores solidários",
+          "what": "Os outros devedores solidários ficam exonerados pela novação.",
+          "cond": [
+            "novação entre o credor e um devedor solidário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Operada a novação entre o credor e um dos devedores solidários, somente sobre os bens do que contrair a nova obrigação subsistem as preferências e garantias do crédito novado. Os outros devedores solidários ficam por esse fato exonerados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

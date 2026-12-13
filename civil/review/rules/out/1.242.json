@@ -1,0 +1,55 @@
+{
+  "art": "1.242",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor com justo título e boa-fé",
+          "what": "Quem possui imóvel contínua e incontestadamente, com justo título e boa-fé, por dez anos, adquire-lhe a propriedade.",
+          "cond": [
+            "posse contínua e incontestada",
+            "justo título",
+            "boa-fé"
+          ],
+          "exc": [],
+          "when": "dez anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Adquire também a propriedade do imóvel aquele que, contínua e incontestadamente, com justo título e boa-fé, o possuir por dez anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidores com moradia ou investimentos no imóvel",
+          "what": "O prazo de dez anos é de cinco se o imóvel foi adquirido onerosamente com base em registro do cartório posteriormente cancelado e os possuidores nele estabeleceram moradia ou realizaram investimentos de interesse social e econômico.",
+          "cond": [
+            "aquisição onerosa com base em registro posteriormente cancelado",
+            "moradia ou investimentos de interesse social e econômico"
+          ],
+          "exc": [],
+          "when": "cinco anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.242",
+              "path": ""
+            }
+          ],
+          "quote": "Será de cinco anos o prazo previsto neste artigo se o imóvel houver sido adquirido, onerosamente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

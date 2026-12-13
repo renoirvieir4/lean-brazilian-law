@@ -1,0 +1,54 @@
+{
+ "art": "1.496",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "oficial do registro",
+     "what": "Havendo dúvida sobre a legalidade do registro requerido, o oficial deve fazer, ainda assim, a prenotação do pedido.",
+     "cond": [
+      "dúvida sobre a legalidade do registro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se tiver dúvida sobre a legalidade do registro requerido, o oficial fará, ainda assim, a prenotação do pedido."
+    },
+    {
+     "kind": "effect",
+     "who": "interessado",
+     "what": "Julgada improcedente a dúvida em noventa dias, o registro recebe o número da data da prenotação.",
+     "cond": [
+      "dúvida julgada improcedente"
+     ],
+     "exc": [],
+     "when": "dentro em noventa dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se a dúvida, dentro em noventa dias, for julgada improcedente, o registro efetuar-se-á com o mesmo número que teria na data da prenotação;"
+    },
+    {
+     "kind": "effect",
+     "who": "interessado",
+     "what": "Não sendo a dúvida julgada improcedente, a prenotação é cancelada e o registro recebe o número da data em que for requerido de novo.",
+     "cond": [
+      "dúvida não julgada improcedente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "no caso contrário, cancelada esta, receberá o registro o número correspondente à data em que se tornar a requerer."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "art": "1.259",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "construtor de boa-fé",
+          "what": "Se o construtor estiver de boa-fé e a invasão do solo alheio exceder a vigésima parte deste, adquire a propriedade da parte do solo invadido.",
+          "cond": [
+            "construtor de boa-fé",
+            "invasão do solo alheio excede a vigésima parte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vigésima parte do solo",
+          "scope": "",
+          "refs": [],
+          "quote": "adquire a propriedade da parte do solo invadido"
+        },
+        {
+          "kind": "duty",
+          "who": "construtor de boa-fé",
+          "what": "O construtor de boa-fé responde por perdas e danos que abranjam o valor que a invasão acrescer à construção, mais o da área perdida e o da desvalorização da área remanescente.",
+          "cond": [
+            "construtor de boa-fé",
+            "invasão do solo alheio excede a vigésima parte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "responde por perdas e danos que abranjam o valor que a invasão acrescer à construção, mais o da área perdida e o da desvalorização da área remanescente"
+        },
+        {
+          "kind": "duty",
+          "who": "construtor de má-fé",
+          "what": "O construtor de má-fé é obrigado a demolir o que construiu no solo alheio e a pagar as perdas e danos apurados, que são devidos em dobro.",
+          "cond": [
+            "construtor de má-fé",
+            "invasão do solo alheio excede a vigésima parte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "perdas e danos em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "se de má-fé, é obrigado a demolir o que nele construiu, pagando as perdas e danos apurados, que serão devidos em dobro"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

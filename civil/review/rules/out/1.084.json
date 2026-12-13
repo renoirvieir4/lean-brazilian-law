@@ -1,0 +1,104 @@
+{
+  "art": "1.084",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade",
+          "what": "No caso do inciso II do art. 1.082, a redução é feita restituindo-se parte do valor das quotas aos sócios, ou dispensando-se as prestações ainda devidas, com diminuição proporcional do valor nominal das quotas.",
+          "cond": [
+            "redução prevista no inciso II do art. 1.082"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.082",
+              "path": "II"
+            }
+          ],
+          "quote": "a redução do capital será feita restituindo-se parte do valor das quotas aos sócios, ou dispensando-se as prestações ainda devidas, com diminuição proporcional, em ambos os casos, do valor nominal das quotas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor quirografário",
+          "what": "O credor quirografário, por título líquido anterior à publicação da ata, pode opor-se ao deliberado no prazo de noventa dias contado da publicação da ata que aprovar a redução.",
+          "cond": [
+            "título líquido anterior à publicação da ata"
+          ],
+          "exc": [],
+          "when": "no prazo de noventa dias, contado da data da publicação da ata",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No prazo de noventa dias, contado da data da publicação da ata da assembléia que aprovar a redução, o credor quirografário, por título líquido anterior a essa data, poderá opor-se ao deliberado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "redução do capital",
+          "what": "A redução só se torna eficaz se, no prazo do parágrafo antecedente, não for impugnada, ou se provado o pagamento da dívida ou o depósito judicial do respectivo valor.",
+          "cond": [
+            "não impugnação no prazo do parágrafo antecedente, ou pagamento ou depósito provado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.084",
+              "path": "p1"
+            }
+          ],
+          "quote": "A redução somente se tornará eficaz se, no prazo estabelecido no parágrafo antecedente, não for impugnada, ou se provado o pagamento da dívida ou o depósito judicial do respectivo valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade",
+          "what": "Satisfeitas as condições do parágrafo antecedente, proceder-se-á à averbação, no Registro Público de Empresas Mercantis, da ata que aprovou a redução.",
+          "cond": [
+            "condições do parágrafo antecedente satisfeitas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.084",
+              "path": "p2"
+            }
+          ],
+          "quote": "Satisfeitas as condições estabelecidas no parágrafo antecedente, proceder-se-á à averbação, no Registro Público de Empresas Mercantis, da ata que tenha aprovado a redução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

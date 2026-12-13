@@ -1,0 +1,117 @@
+{
+  "art": "1.829",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: fixa a ordem da sucessão legítima nos incisos"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "descendentes; cônjuge sobrevivente",
+          "what": "Na sucessão legítima, são chamados em primeiro lugar os descendentes, em concorrência com o cônjuge sobrevivente, salvo nas exceções do inciso.",
+          "cond": [
+            "sucessão legítima aberta"
+          ],
+          "exc": [
+            "cônjuge casado com o falecido no regime da comunhão universal",
+            "cônjuge casado no regime da separação obrigatória de bens",
+            "regime da comunhão parcial sem bens particulares deixados pelo autor da herança"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.640",
+              "path": "pu"
+            }
+          ],
+          "quote": "aos descendentes, em concorrência com o cônjuge sobrevivente"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongReference",
+          "why": "The parenthesis glosses 'separação obrigatória de bens', but art. 1.640, parágrafo único governs the spouses' choice of regime and the form of the pacto antenupcial; the mandatory separation regime is art. 1.641. The cited unit exists and cannot be the one meant.",
+          "quote": "(art. 1.640, parágrafo único)",
+          "other": [
+            {
+              "art": "1.641",
+              "path": ""
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ascendentes; cônjuge sobrevivente",
+          "what": "Na falta de descendentes chamados no inciso I, a sucessão legítima defere-se aos ascendentes, em concorrência com o cônjuge.",
+          "cond": [
+            "ausência de descendentes chamados no inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos ascendentes, em concorrência com o cônjuge;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge sobrevivente",
+          "what": "Na falta de descendentes e de ascendentes, a sucessão legítima defere-se ao cônjuge sobrevivente.",
+          "cond": [
+            "ausência de descendentes e de ascendentes chamados nos incisos anteriores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao cônjuge sobrevivente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "colaterais",
+          "what": "Na falta dos chamados nos incisos anteriores, a sucessão legítima defere-se aos colaterais.",
+          "cond": [
+            "ausência dos chamados nos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos colaterais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

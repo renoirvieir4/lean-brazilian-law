@@ -1,0 +1,61 @@
+{
+ "art": "1.446",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "Os animais da mesma espécie, comprados para substituir os mortos, ficam sub-rogados no penhor.",
+     "cond": [
+      "animais comprados para substituir os mortos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os animais da mesma espécie, comprados para substituir os mortos, ficam sub-rogados no penhor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "presumption",
+     "who": "-",
+     "what": "Presume-se a substituição de animais prevista no caput.",
+     "cond": [
+      "substituição de animais prevista no caput"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Presume-se a substituição prevista neste artigo,"
+    },
+    {
+     "kind": "invalidity",
+     "who": "credor; terceiros",
+     "what": "A substituição não tem eficácia contra terceiros se não constar de menção adicional ao respectivo contrato, a qual deve ser averbada.",
+     "cond": [
+      "menção adicional ao contrato não consta ou não é averbada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas não terá eficácia contra terceiros, se não constar de menção adicional ao respectivo contrato, a qual deverá ser averbada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

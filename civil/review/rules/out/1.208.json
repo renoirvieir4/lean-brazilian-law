@@ -1,0 +1,40 @@
+{
+  "art": "1.208",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa que tolera ou permite o uso da coisa",
+          "what": "Atos de mera permissão ou tolerância não induzem posse.",
+          "cond": [
+            "mera permissão ou tolerância"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não induzem posse os atos de mera permissão ou tolerância"
+        },
+        {
+          "kind": "effect",
+          "who": "pessoa que pratica atos violentos ou clandestinos",
+          "what": "Atos violentos ou clandestinos não autorizam a aquisição da posse senão depois de cessar a violência ou a clandestinidade.",
+          "cond": [
+            "atos violentos ou clandestinos"
+          ],
+          "exc": [],
+          "when": "após cessar a violência ou a clandestinidade",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assim como não autorizam a sua aquisição os atos violentos, ou clandestinos, senão depois de cessar a violência ou a clandestinidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

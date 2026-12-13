@@ -1,0 +1,97 @@
+{
+  "art": "1.151",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pessoa obrigada em lei; sócio; qualquer interessado",
+          "what": "O registro dos atos sujeitos à formalidade do artigo antecedente é requerido pela pessoa obrigada em lei e, em caso de omissão ou demora, pelo sócio ou qualquer interessado.",
+          "cond": [
+            "ato sujeito à formalidade de registro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.150",
+              "path": ""
+            }
+          ],
+          "quote": "O registro dos atos sujeitos à formalidade exigida no artigo antecedente será requerido pela pessoa obrigada em lei, e, no caso de omissão ou demora, pelo sócio ou qualquer interessado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa obrigada ao registro",
+          "what": "Os documentos necessários ao registro devem ser apresentados no prazo de trinta dias, contado da lavratura dos atos respectivos.",
+          "cond": [],
+          "exc": [],
+          "when": "trinta dias, contado da lavratura dos atos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os documentos necessários ao registro deverão ser apresentados no prazo de trinta dias, contado da lavratura dos atos respectivos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "registro requerido fora do prazo",
+          "what": "Requerido o registro além do prazo do parágrafo antecedente, ele só produz efeito a partir da data de sua concessão.",
+          "cond": [
+            "requerimento além do prazo previsto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.151",
+              "path": "p1"
+            }
+          ],
+          "quote": "Requerido além do prazo previsto neste artigo, o registro somente produzirá efeito a partir da data de sua concessão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoas obrigadas a requerer o registro",
+          "what": "As pessoas obrigadas a requerer o registro respondem por perdas e danos em caso de omissão ou demora.",
+          "cond": [
+            "omissão ou demora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As pessoas obrigadas a requerer o registro responderão por perdas e danos, em caso de omissão ou demora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "art": "1.148",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente; contratantes do estabelecimento",
+          "what": "Salvo disposição em contrário, a transferência do estabelecimento importa a sub-rogação do adquirente nos contratos para sua exploração, se não tiverem caráter pessoal.",
+          "cond": [
+            "transferência do estabelecimento",
+            "contratos sem caráter pessoal"
+          ],
+          "exc": [
+            "disposição em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo disposição em contrário, a transferência importa a sub-rogação do adquirente nos contratos estipulados para exploração do estabelecimento, se não tiverem caráter pessoal"
+        },
+        {
+          "kind": "right",
+          "who": "terceiros contratantes",
+          "what": "Os terceiros podem rescindir o contrato, se houver justa causa, no prazo de noventa dias contados da publicação da transferência.",
+          "cond": [
+            "justa causa"
+          ],
+          "exc": [
+            "responsabilidade do alienante, ressalvada"
+          ],
+          "when": "noventa dias contados da publicação da transferência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo os terceiros rescindir o contrato em noventa dias a contar da publicação da transferência, se ocorrer justa causa, ressalvada, neste caso, a responsabilidade do alienante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

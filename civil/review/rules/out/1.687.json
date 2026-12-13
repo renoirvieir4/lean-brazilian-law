@@ -1,0 +1,40 @@
+{
+  "art": "1.687",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Estipulada a separação de bens, cada cônjuge administra exclusivamente os bens que lhe pertencem.",
+          "cond": [
+            "separação de bens estipulada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Estipulada a separação de bens, estes permanecerão sob a administração exclusiva de cada um dos cônjuges,"
+        },
+        {
+          "kind": "permission",
+          "who": "cônjuge",
+          "what": "Cada cônjuge pode alienar ou gravar de ônus real os bens sob sua administração exclusiva.",
+          "cond": [
+            "separação de bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que os poderá livremente alienar ou gravar de ônus real."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

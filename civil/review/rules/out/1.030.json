@@ -1,0 +1,63 @@
+{
+  "art": "1.030",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "maioria dos demais sócios; juiz",
+          "what": "O sócio pode ser excluído judicialmente, por iniciativa da maioria dos demais sócios, por falta grave no cumprimento de suas obrigações ou por incapacidade superveniente.",
+          "cond": [
+            "falta grave no cumprimento de suas obrigações ou incapacidade superveniente"
+          ],
+          "exc": [
+            "ressalvado o disposto no art. 1.004 e seu parágrafo único"
+          ],
+          "when": "",
+          "amt": "maioria dos demais sócios",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.004",
+              "path": ""
+            },
+            {
+              "art": "1.004",
+              "path": "pu"
+            }
+          ],
+          "quote": "pode o sócio ser excluído judicialmente, mediante iniciativa da maioria dos demais sócios, por falta grave no cumprimento de suas obrigações, ou, ainda, por incapacidade superveniente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio declarado falido; sócio cuja quota foi liquidada",
+          "what": "O sócio declarado falido, ou cuja quota tenha sido liquidada nos termos do parágrafo único do art. 1.026, é excluído da sociedade de pleno direito.",
+          "cond": [
+            "sócio declarado falido, ou cuja quota tenha sido liquidada nos termos do parágrafo único do art. 1.026"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.026",
+              "path": "pu"
+            }
+          ],
+          "quote": "Será de pleno direito excluído da sociedade o sócio declarado falido, ou aquele cuja quota tenha sido liquidada nos termos do parágrafo único do art. 1.026."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

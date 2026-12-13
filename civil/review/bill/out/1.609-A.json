@@ -1,0 +1,39 @@
+{
+  "art": "1.609-A",
+  "faults": [
+    {
+      "path": "p2",
+      "kind": "punctuation",
+      "quote": "Após encaminhará o expediente",
+      "other": [],
+      "why": "'Após' needs a comma (or a subject) before the verb; read as written, 'Após encaminhará' is ungrammatical."
+    },
+    {
+      "path": "p3",
+      "kind": "missingWord",
+      "quote": "ao Ministério Público ou Defensoria Pública",
+      "other": [],
+      "why": "§ 2º has 'à Defensoria Pública'; in § 3º the article 'à' is missing before 'Defensoria Pública'."
+    },
+    {
+      "path": "p4",
+      "kind": "contradiction",
+      "quote": "mediante a prova da ausência do vínculo genético ou socioafetivo",
+      "other": [
+        {
+          "art": "1.615-A",
+          "path": ""
+        },
+        {
+          "art": "1.615-B",
+          "path": ""
+        },
+        {
+          "art": "1.617-A",
+          "path": ""
+        }
+      ],
+      "why": "§ 4º lets the father exclude his name on proof of absence of the genetic OR the socioaffective bond. 1.617-A and 1.615-B say the absence of a genetic link does not exclude filiação while a socioaffective bond is shown, and 1.615-A limits contestação to vício de vontade or falsidade."
+    }
+  ]
+}

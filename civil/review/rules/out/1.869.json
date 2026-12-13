@@ -1,0 +1,57 @@
+{
+  "art": "1.869",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tabelião",
+          "what": "O tabelião deve começar o auto de aprovação imediatamente após a última palavra do testador, declarando, sob sua fé, que o testador lhe entregou o testamento para ser aprovado na presença das testemunhas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O tabelião deve começar o auto de aprovação imediatamente depois da última palavra do testador, declarando, sob sua fé, que o testador lhe entregou para ser aprovado na presença das testemunhas"
+        },
+        {
+          "kind": "procedure",
+          "who": "tabelião",
+          "what": "Após o auto, o tabelião cerra e costura o instrumento aprovado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "passando a cerrar e coser o instrumento aprovado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tabelião",
+          "what": "Se não houver espaço na última folha para o início da aprovação, o tabelião põe nela o seu sinal público e menciona a circunstância no auto.",
+          "cond": [
+            "falta de espaço na última folha do testamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não houver espaço na última folha do testamento, para início da aprovação, o tabelião aporá nele o seu sinal público, mencionando a circunstância no auto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

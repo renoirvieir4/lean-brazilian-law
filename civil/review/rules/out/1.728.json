@@ -1,0 +1,54 @@
+{
+  "art": "1.728",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: introduz as hipóteses em que os filhos menores são postos em tutela"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos menores; pais",
+          "what": "Os filhos menores são postos em tutela com o falecimento dos pais, ou quando estes são julgados ausentes.",
+          "cond": [
+            "falecimento dos pais",
+            "pais julgados ausentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "com o falecimento dos pais, ou sendo estes julgados ausentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos menores; pais",
+          "what": "Os filhos menores são postos em tutela quando os pais decaem do poder familiar.",
+          "cond": [
+            "pais decaídos do poder familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em caso de os pais decaírem do poder familiar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

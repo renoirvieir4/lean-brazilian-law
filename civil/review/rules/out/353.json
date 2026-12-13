@@ -1,0 +1,29 @@
+{
+  "art": "353",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "devedor",
+          "what": "O devedor que, não tendo indicado a imputação, aceita a quitação de uma das dívidas líquidas e vencidas não pode reclamar da imputação feita pelo credor.",
+          "cond": [
+            "devedor não indicou a imputação",
+            "aceitou a quitação de uma das dívidas"
+          ],
+          "exc": [
+            "prova de que o credor cometeu violência ou dolo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não tendo o devedor declarado em qual das dívidas líquidas e vencidas quer imputar o pagamento, se aceitar a quitação de uma delas, não terá direito a reclamar contra a imputação feita pelo credor, salvo provando haver ele cometido violência ou dolo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

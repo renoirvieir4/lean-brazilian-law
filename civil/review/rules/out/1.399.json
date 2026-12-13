@@ -1,0 +1,38 @@
+{
+ "art": "1.399",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "usufrutuário",
+     "what": "O usufrutuário pode usufruir o prédio em pessoa ou mediante arrendamento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O usufrutuário pode usufruir em pessoa, ou mediante arrendamento, o prédio,"
+    },
+    {
+     "kind": "prohibition",
+     "who": "usufrutuário",
+     "what": "O usufrutuário não pode mudar a destinação econômica do prédio sem expressa autorização do proprietário.",
+     "cond": [],
+     "exc": [
+      "expressa autorização do proprietário"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas não mudar-lhe a destinação econômica, sem expressa autorização do proprietário."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

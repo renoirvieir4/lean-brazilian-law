@@ -1,0 +1,45 @@
+{
+ "art": "1.448",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "devedor; credor",
+     "what": "O penhor industrial ou mercantil constitui-se mediante instrumento público ou particular, registrado no Cartório de Registro de Imóveis da circunscrição onde estiverem situadas as coisas empenhadas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constitui-se o penhor industrial, ou o mercantil, mediante instrumento público ou particular, registrado no Cartório de Registro de Imóveis da circunscrição onde estiverem situadas as coisas empenhadas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor",
+     "what": "O devedor que promete pagar em dinheiro a dívida garantida por penhor industrial ou mercantil pode emitir cédula do respectivo crédito, na forma e para os fins da lei especial.",
+     "cond": [
+      "promessa de pagar em dinheiro a dívida garantida por penhor industrial ou mercantil"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Prometendo pagar em dinheiro a dívida, que garante com penhor industrial ou mercantil, o devedor poderá emitir, em favor do credor, cédula do respectivo crédito, na forma e para os fins que a lei especial determinar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

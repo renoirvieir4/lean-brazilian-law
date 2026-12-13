@@ -1,0 +1,47 @@
+{
+  "art": "304",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer interessado na extinção da dívida",
+          "what": "Qualquer interessado na extinção da dívida pode pagá-la, usando, se o credor se opuser, dos meios conducentes à exoneração do devedor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer interessado na extinção da dívida pode pagá-la, usando, se o credor se opuser, dos meios conducentes à exoneração do devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "terceiro não interessado",
+          "what": "O terceiro não interessado pode pagar em nome e à conta do devedor.",
+          "cond": [
+            "pagamento em nome e à conta do devedor"
+          ],
+          "exc": [
+            "oposição do devedor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Igual direito cabe ao terceiro não interessado, se o fizer em nome e à conta do devedor, salvo oposição deste."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "art": "566",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O locador é obrigado:\" introduces incisos I and II; each inciso carries the rule."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locador",
+          "what": "O locador deve entregar ao locatário a coisa alugada, com suas pertenças, em estado de servir ao uso a que se destina, e mantê-la nesse estado pelo tempo do contrato, salvo cláusula expressa em contrário.",
+          "cond": [
+            "contrato de locação de coisa"
+          ],
+          "exc": [
+            "cláusula expressa em contrário"
+          ],
+          "when": "pelo tempo do contrato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a entregar ao locatário a coisa alugada, com suas pertenças, em estado de servir ao uso a que se destina, e a mantê-la nesse estado, pelo tempo do contrato, salvo cláusula expressa em contrário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "locador",
+          "what": "O locador deve garantir ao locatário, durante o tempo do contrato, o uso pacífico da coisa.",
+          "cond": [
+            "contrato de locação de coisa"
+          ],
+          "exc": [],
+          "when": "durante o tempo do contrato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a garantir-lhe, durante o tempo do contrato, o uso pacífico da coisa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "art": "856",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "promitente",
+          "what": "Antes de prestado o serviço ou preenchida a condição, o promitente pode revogar a promessa, desde que o faça com a mesma publicidade.",
+          "cond": [
+            "serviço não prestado e condição não preenchida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode o promitente revogar a promessa, contanto que o faça com a mesma publicidade"
+        },
+        {
+          "kind": "presumption",
+          "who": "promitente",
+          "what": "Se o promitente assinou prazo para a execução da tarefa, entende-se que renuncia ao arbítrio de retirar a oferta durante esse prazo.",
+          "cond": [
+            "prazo assinado para a execução da tarefa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se houver assinado prazo à execução da tarefa, entender-se-á que renuncia o arbítrio de retirar, durante ele, a oferta"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "candidato de boa-fé",
+          "what": "O candidato de boa-fé que fez despesas tem direito a reembolso.",
+          "cond": [
+            "candidato de boa-fé",
+            "despesas feitas pelo candidato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O candidato de boa-fé, que houver feito despesas, terá direito a reembolso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

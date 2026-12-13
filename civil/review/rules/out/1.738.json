@@ -1,0 +1,54 @@
+{
+  "art": "1.738",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "nomeado tutor",
+          "what": "A escusa deve ser apresentada em até dez dias após a designação para a tutela.",
+          "cond": [
+            "designação para a tutela"
+          ],
+          "exc": [],
+          "when": "nos dez dias subsequentes à designação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A escusa apresentar-se-á nos dez dias subseqüentes à designação"
+        },
+        {
+          "kind": "effect",
+          "who": "nomeado tutor",
+          "what": "Quem não apresentar a escusa no prazo perde o direito de alegá-la, considerando-se renunciado.",
+          "cond": [
+            "escusa não apresentada no prazo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de entender-se renunciado o direito de alegá-la"
+        },
+        {
+          "kind": "procedure",
+          "who": "nomeado tutor",
+          "what": "Se o motivo escusatório surgir depois de aceita a tutela, o prazo de dez dias para a escusa conta-se do momento em que ele sobrevier.",
+          "cond": [
+            "motivo escusatório surgido depois de aceita a tutela"
+          ],
+          "exc": [],
+          "when": "dez dias contados do em que o motivo escusatório sobrevier",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o motivo escusatório ocorrer depois de aceita a tutela, os dez dias contar-se-ão do em que ele sobrevier"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

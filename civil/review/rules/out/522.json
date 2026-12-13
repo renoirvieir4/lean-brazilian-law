@@ -1,0 +1,40 @@
+{
+  "art": "522",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "vendedor e comprador",
+          "what": "A cláusula de reserva de domínio deve ser estipulada por escrito.",
+          "cond": [
+            "cláusula de reserva de domínio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cláusula de reserva de domínio será estipulada por escrito"
+        },
+        {
+          "kind": "procedure",
+          "who": "vendedor",
+          "what": "Para valer contra terceiros, a cláusula de reserva de domínio depende de registro no domicílio do comprador.",
+          "cond": [
+            "efeito contra terceiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "depende de registro no domicílio do comprador para valer contra terceiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

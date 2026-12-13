@@ -1,0 +1,38 @@
+{
+ "art": "1.484",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "interessados",
+     "what": "Os interessados podem fazer constar das escrituras o valor ajustado entre eles dos imóveis hipotecados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É lícito aos interessados fazer constar das escrituras o valor entre si ajustado dos imóveis hipotecados,"
+    },
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O valor ajustado, devidamente atualizado, serve de base para arrematações, adjudicações e remições, dispensada a avaliação.",
+     "cond": [
+      "valor constante da escritura"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o qual, devidamente atualizado, será a base para as arrematações, adjudicações e remições, dispensada a avaliação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

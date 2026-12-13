@@ -1,0 +1,41 @@
+{
+  "art": "560",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros do doador; herdeiros do donatário",
+          "what": "O direito de revogar a doação não se transmite aos herdeiros do doador e não prejudica os herdeiros do donatário.",
+          "cond": [
+            "morte do doador ou do donatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de revogar a doação não se transmite aos herdeiros do doador, nem prejudica os do donatário."
+        },
+        {
+          "kind": "right",
+          "who": "herdeiros do doador",
+          "what": "Os herdeiros do doador podem prosseguir na ação por ele iniciada, continuando-a contra os herdeiros do donatário se este falecer depois de ajuizada a lide.",
+          "cond": [
+            "ação iniciada pelo doador",
+            "donatário falece depois de ajuizada a lide"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mas aqueles podem prosseguir na ação iniciada pelo doador, continuando-a contra os herdeiros do donatário, se este falecer depois de ajuizada a lide."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

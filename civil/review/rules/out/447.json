@@ -1,0 +1,40 @@
+{
+  "art": "447",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "alienante",
+          "what": "Nos contratos onerosos, o alienante responde pela evicção.",
+          "cond": [
+            "contrato oneroso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos contratos onerosos, o alienante responde pela evicção."
+        },
+        {
+          "kind": "effect",
+          "who": "alienante",
+          "what": "A garantia da evicção subsiste mesmo que a aquisição tenha sido feita em hasta pública.",
+          "cond": [
+            "aquisição realizada em hasta pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Subsiste esta garantia ainda que a aquisição se tenha realizado em hasta pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

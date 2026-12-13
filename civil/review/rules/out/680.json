@@ -1,0 +1,43 @@
+{
+  "art": "680",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "mandantes",
+          "what": "Quando o mandato é outorgado por duas ou mais pessoas para negócio comum, cada mandante responde solidariamente ao mandatário por todos os compromissos e efeitos do mandato.",
+          "cond": [
+            "mandato outorgado por duas ou mais pessoas",
+            "negócio comum"
+          ],
+          "exc": [
+            "direito regressivo contra os outros mandantes pelas quantias que pagar"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o mandato for outorgado por duas ou mais pessoas, e para negócio comum, cada uma ficará solidariamente responsável ao mandatário por todos os compromissos e efeitos do mandato"
+        },
+        {
+          "kind": "right",
+          "who": "mandante que paga",
+          "what": "O mandante que paga ao mandatário tem direito regressivo contra os outros mandantes pelas quantias pagas.",
+          "cond": [
+            "mandante pagou ao mandatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salvo direito regressivo, pelas quantias que pagar, contra os outros mandantes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

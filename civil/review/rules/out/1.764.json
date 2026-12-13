@@ -1,0 +1,74 @@
+{
+  "art": "1.764",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as hipóteses em que cessam as funções do tutor"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "tutor",
+          "what": "As funções do tutor cessam ao expirar o termo em que era obrigado a servir.",
+          "cond": [
+            "expiração do termo de serviço obrigatório"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao expirar o termo, em que era obrigado a servir;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "tutor",
+          "what": "As funções do tutor cessam ao sobrevir escusa legítima.",
+          "cond": [
+            "sobrevinda de escusa legítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao sobrevir escusa legítima;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "tutor",
+          "what": "As funções do tutor cessam ao ser removido.",
+          "cond": [
+            "remoção do tutor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao ser removido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

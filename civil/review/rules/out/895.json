@@ -1,0 +1,40 @@
+{
+  "art": "895",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "titulares dos direitos ou mercadorias representados",
+          "what": "Enquanto o título estiver em circulação, os direitos ou mercadorias que ele representa não podem ser dados em garantia ou objeto de medidas judiciais separadamente.",
+          "cond": [
+            "título em circulação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e não, separadamente, os direitos ou mercadorias que representa"
+        },
+        {
+          "kind": "permission",
+          "who": "titular do título",
+          "what": "Enquanto o título estiver em circulação, só ele pode ser dado em garantia ou ser objeto de medidas judiciais.",
+          "cond": [
+            "título em circulação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "só ele poderá ser dado em garantia, ou ser objeto de medidas judiciais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

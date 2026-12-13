@@ -1,0 +1,47 @@
+{
+  "art": "213",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "confitente incapaz de dispor do direito",
+          "what": "Não tem eficácia a confissão de quem não é capaz de dispor do direito a que se referem os fatos confessados.",
+          "cond": [
+            "confitente incapaz de dispor do direito confessado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não tem eficácia a confissão se provém de quem não é capaz de dispor do direito a que se referem os fatos confessados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "representado",
+          "what": "A confissão feita por representante só é eficaz nos limites em que este pode vincular o representado.",
+          "cond": [
+            "confissão feita por representante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se feita a confissão por um representante, somente é eficaz nos limites em que este pode vincular o representado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

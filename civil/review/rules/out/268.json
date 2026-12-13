@@ -1,0 +1,26 @@
+{
+  "art": "268",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedor comum",
+          "what": "Enquanto alguns dos credores solidários não demandarem o devedor comum, este pode pagar a qualquer deles.",
+          "cond": [
+            "alguns credores solidários ainda não demandaram o devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Enquanto alguns dos credores solidários não demandarem o devedor comum, a qualquer daqueles poderá este pagar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

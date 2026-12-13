@@ -1,0 +1,38 @@
+{
+  "art": "704",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "comitente",
+          "what": "Salvo disposição em contrário, o comitente pode, a qualquer tempo, alterar as instruções dadas ao comissário.",
+          "cond": [],
+          "exc": [
+            "disposição em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode o comitente, a qualquer tempo, alterar as instruções dadas ao comissário"
+        },
+        {
+          "kind": "effect",
+          "who": "comitente; comissário",
+          "what": "As instruções alteradas regem também os negócios pendentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entendendo-se por elas regidos também os negócios pendentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

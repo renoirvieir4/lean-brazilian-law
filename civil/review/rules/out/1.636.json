@@ -1,0 +1,66 @@
+{
+  "art": "1.636",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "pai ou mãe que contrai novas núpcias ou estabelece união estável",
+          "what": "O pai ou a mãe que contrai novas núpcias ou estabelece união estável não perde, quanto aos filhos do relacionamento anterior, os direitos ao poder familiar.",
+          "cond": [
+            "novas núpcias ou união estável do pai ou da mãe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não perde, quanto aos filhos do relacionamento anterior, os direitos ao poder familiar"
+        },
+        {
+          "kind": "prohibition",
+          "who": "novo cônjuge ou companheiro",
+          "what": "O novo cônjuge ou companheiro não pode interferir no exercício do poder familiar do pai ou da mãe sobre os filhos do relacionamento anterior.",
+          "cond": [
+            "novas núpcias ou união estável do pai ou da mãe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercendo-os sem qualquer interferência do novo cônjuge ou companheiro"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe solteiros",
+          "what": "O pai ou a mãe solteiros que casarem ou estabelecerem união estável não perdem, quanto aos filhos, os direitos ao poder familiar, exercendo-os sem qualquer interferência do novo cônjuge ou companheiro, como no caput.",
+          "cond": [
+            "pai ou mãe solteiros que casem ou estabeleçam união estável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.636",
+              "path": ""
+            }
+          ],
+          "quote": "Igual preceito ao estabelecido neste artigo aplica-se ao pai ou à mãe solteiros que casarem ou estabelecerem união estável."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

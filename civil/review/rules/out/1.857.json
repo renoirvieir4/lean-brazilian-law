@@ -1,0 +1,66 @@
+{
+  "art": "1.857",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa capaz",
+          "what": "Toda pessoa capaz pode dispor, por testamento, da totalidade ou de parte de seus bens para depois de sua morte.",
+          "cond": [
+            "pessoa capaz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "totalidade ou parte dos bens",
+          "scope": "",
+          "refs": [],
+          "quote": "Toda pessoa capaz pode dispor, por testamento, da totalidade dos seus bens, ou de parte deles, para depois de sua morte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "testador",
+          "what": "A legítima dos herdeiros necessários não pode ser incluída no testamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A legítima dos herdeiros necessários não poderá ser incluída no testamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros; legatários",
+          "what": "São válidas as disposições testamentárias de caráter não patrimonial, ainda que o testador só a elas se tenha limitado.",
+          "cond": [
+            "disposições de caráter não patrimonial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São válidas as disposições testamentárias de caráter não patrimonial, ainda que o testador somente a elas se tenha limitado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

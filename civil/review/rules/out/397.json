@@ -1,0 +1,47 @@
+{
+  "art": "397",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "O inadimplemento de obrigação positiva e líquida, no seu termo, constitui o devedor de pleno direito em mora.",
+          "cond": [
+            "obrigação positiva e líquida"
+          ],
+          "exc": [],
+          "when": "no termo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui de pleno direito em mora o devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "devedor",
+          "what": "Não havendo termo, a mora se constitui mediante interpelação judicial ou extrajudicial.",
+          "cond": [
+            "não havendo termo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não havendo termo, a mora se constitui mediante interpelação judicial ou extrajudicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

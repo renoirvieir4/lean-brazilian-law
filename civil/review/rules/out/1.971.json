@@ -1,0 +1,40 @@
+{
+  "art": "1.971",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "testamento revogatório",
+          "what": "A revogação produz efeitos mesmo que o testamento que a contém caduque por exclusão, incapacidade ou renúncia do herdeiro nele nomeado.",
+          "cond": [
+            "testamento que contém a revogação caduca por exclusão, incapacidade ou renúncia do herdeiro nomeado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A revogação produzirá seus efeitos, ainda quando o testamento, que a encerra, vier a caducar por exclusão, incapacidade ou renúncia do herdeiro nele nomeado"
+        },
+        {
+          "kind": "invalidity",
+          "who": "revogação",
+          "what": "A revogação não vale se o testamento revogatório for anulado por omissão ou infração de solenidades essenciais ou por vícios intrínsecos.",
+          "cond": [
+            "testamento revogatório anulado por omissão ou infração de solenidades essenciais, ou por vícios intrínsecos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não valerá, se o testamento revogatório for anulado por omissão ou infração de solenidades essenciais ou por vícios intrínsecos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

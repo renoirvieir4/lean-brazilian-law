@@ -1,0 +1,284 @@
+{
+  "art": "1.358-J",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera as obrigações do multiproprietário, além das previstas no instrumento e na convenção (incisos I a IX)."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve pagar a contribuição condominial do condomínio em multipropriedade e, quando for o caso, do condomínio edilício, ainda que renuncie ao uso e gozo.",
+          "cond": [
+            "quando for o caso (condomínio edilício)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pagar a contribuição condominial do condomínio em multipropriedade e, quando for o caso, do condomínio edilício, ainda que renuncie ao uso e gozo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve responder por danos causados ao imóvel, às instalações, aos equipamentos e ao mobiliário por si, seus acompanhantes, convidados, prepostos ou pessoas por ele autorizadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "responder por danos causados ao imóvel, às instalações, aos equipamentos e ao mobiliário por si, por qualquer de seus acompanhantes, convidados ou prepostos ou por pessoas por ele autorizadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve comunicar imediatamente ao administrador os defeitos, avarias e vícios do imóvel de que tiver ciência durante a utilização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comunicar imediatamente ao administrador os defeitos, avarias e vícios no imóvel dos quais tiver ciência durante a utilização"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "multiproprietário",
+          "what": "Não pode modificar, alterar ou substituir o mobiliário, os equipamentos e as instalações do imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não modificar, alterar ou substituir o mobiliário, os equipamentos e as instalações do imóvel"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve manter o imóvel em estado de conservação e limpeza condizente com seus fins e com a natureza da construção.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manter o imóvel em estado de conservação e limpeza condizente com os fins a que se destina e com a natureza da respectiva construção"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve usar o imóvel, suas instalações, equipamentos e mobiliário conforme seu destino e natureza.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "usar o imóvel, bem como suas instalações, equipamentos e mobiliário, conforme seu destino e natureza"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "multiproprietário",
+          "what": "Não pode usar o imóvel fora do período correspondente à sua fração de tempo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "usar o imóvel exclusivamente durante o período correspondente à sua fração de tempo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve desocupar o imóvel, impreterivelmente, até o dia e a hora fixados, sob pena de multa diária conforme convencionado.",
+          "cond": [
+            "dia e hora fixados no instrumento ou na convenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "multa diária, conforme convencionado no instrumento",
+          "scope": "",
+          "refs": [],
+          "quote": "desocupar o imóvel, impreterivelmente, até o dia e hora fixados no instrumento de instituição ou na convenção de condomínio em multipropriedade, sob pena de multa diária"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "multiproprietário",
+          "what": "Deve permitir a realização de obras ou reparos urgentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "permitir a realização de obras ou reparos urgentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: conforme previsão da convenção, o multiproprietário fica sujeito às sanções dos incisos I e II."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "multiproprietário",
+          "what": "Fica sujeito a multa, no caso de descumprimento de qualquer de seus deveres, conforme previsto na convenção.",
+          "cond": [
+            "descumprimento de qualquer dever",
+            "previsão na convenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "multa, no caso de descumprimento de qualquer de seus deveres"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "multiproprietário",
+          "what": "Fica sujeito a multa progressiva e à perda temporária do direito de utilizar o imóvel no período de sua fração, no caso de descumprimento reiterado de deveres.",
+          "cond": [
+            "descumprimento reiterado de deveres",
+            "previsão na convenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "multa progressiva e perda temporária do direito de utilização do imóvel no período correspondente à sua fração de tempo, no caso de descumprimento reiterado de deveres"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a responsabilidade pelas despesas de reparos no imóvel e nas suas instalações, equipamentos e mobiliário é fixada nos incisos I e II."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "todos os multiproprietários",
+          "what": "Os reparos decorrentes do uso normal e do desgaste natural do imóvel são de responsabilidade de todos os multiproprietários.",
+          "cond": [
+            "uso normal e desgaste natural do imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "de todos os multiproprietários, quando decorrentes do uso normal e do desgaste natural do imóvel"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "multiproprietário responsável pelo uso anormal",
+          "what": "Os reparos decorrentes de uso anormal são de responsabilidade exclusiva do multiproprietário responsável, sem prejuízo de multa.",
+          "cond": [
+            "uso anormal do imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exclusivamente do multiproprietário responsável pelo uso anormal, sem prejuízo de multa, quando decorrentes de uso anormal do imóvel"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "art": "1.091",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "acionista",
+          "what": "Somente o acionista pode administrar a sociedade em comandita por ações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Somente o acionista tem qualidade para administrar a sociedade"
+        },
+        {
+          "kind": "duty",
+          "who": "diretor acionista",
+          "what": "Como diretor, o acionista responde subsidiária e ilimitadamente pelas obrigações da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e, como diretor, responde subsidiária e ilimitadamente pelas obrigações da sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "diretores",
+          "what": "Havendo mais de um diretor, serão solidariamente responsáveis pelas obrigações sociais.",
+          "cond": [
+            "mais de um diretor",
+            "bens sociais esgotados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se houver mais de um diretor, serão solidariamente responsáveis, depois de esgotados os bens sociais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "diretores",
+          "what": "Os diretores são nomeados no ato constitutivo da sociedade, sem limitação de tempo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os diretores serão nomeados no ato constitutivo da sociedade, sem limitação de tempo"
+        },
+        {
+          "kind": "procedure",
+          "who": "diretores; acionistas",
+          "what": "Os diretores somente podem ser destituídos por deliberação de acionistas que representem, no mínimo, dois terços do capital social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "no mínimo dois terços do capital social",
+          "scope": "",
+          "refs": [],
+          "quote": "somente poderão ser destituídos por deliberação de acionistas que representem no mínimo dois terços do capital social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "diretor destituído ou exonerado",
+          "what": "O diretor destituído ou exonerado continua responsável, durante dois anos, pelas obrigações sociais contraídas sob sua administração.",
+          "cond": [],
+          "exc": [],
+          "when": "durante dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O diretor destituído ou exonerado continua, durante dois anos, responsável pelas obrigações sociais contraídas sob sua administração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

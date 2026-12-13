@@ -1,0 +1,38 @@
+{
+  "art": "830",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "fiador",
+          "what": "Cada fiador pode fixar no contrato a parte da dívida que toma sob sua responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cada fiador pode fixar no contrato a parte da dívida que toma sob sua responsabilidade"
+        },
+        {
+          "kind": "exemption",
+          "who": "fiador",
+          "what": "Fixada no contrato a parte da dívida, o fiador não fica obrigado por mais.",
+          "cond": [
+            "parte da dívida fixada no contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caso em que não será por mais obrigado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

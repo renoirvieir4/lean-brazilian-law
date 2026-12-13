@@ -1,0 +1,26 @@
+{
+  "art": "390",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Nas obrigações negativas, o devedor é havido por inadimplente desde o dia em que executou o ato de que se devia abster.",
+          "cond": [
+            "obrigação negativa"
+          ],
+          "exc": [],
+          "when": "desde o dia em que executou o ato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas obrigações negativas o devedor é havido por inadimplente desde o dia em que executou o ato de que se devia abster."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

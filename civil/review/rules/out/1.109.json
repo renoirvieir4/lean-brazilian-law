@@ -1,0 +1,48 @@
+{
+  "art": "1.109",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade; sócios",
+          "what": "Aprovadas as contas, encerra-se a liquidação e a sociedade se extingue quando a ata da assembleia for averbada no registro próprio.",
+          "cond": [
+            "contas aprovadas",
+            "averbação da ata no registro próprio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aprovadas as contas, encerra-se a liquidação, e a sociedade se extingue, ao ser averbada no registro próprio a ata da assembléia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "sócio dissidente",
+          "what": "O sócio dissidente tem o prazo de trinta dias, contados da publicação da ata devidamente averbada, para promover a ação que couber.",
+          "cond": [
+            "sócio dissidente"
+          ],
+          "exc": [],
+          "when": "trinta dias, contados da publicação da ata averbada",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O dissidente tem o prazo de trinta dias, a contar da publicação da ata, devidamente averbada, para promover a ação que couber."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

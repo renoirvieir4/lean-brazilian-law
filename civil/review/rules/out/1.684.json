@@ -1,0 +1,47 @@
+{
+  "art": "1.684",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; cônjuge não proprietário",
+          "what": "Não sendo possível nem conveniente a divisão de todos os bens em natureza, calcula-se o valor de alguns ou de todos para reposição em dinheiro ao cônjuge não proprietário.",
+          "cond": [
+            "divisão de todos os bens em natureza impossível ou inconveniente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não for possível nem conveniente a divisão de todos os bens em natureza, calcular-se-á o valor de alguns ou de todos para reposição em dinheiro ao cônjuge não-proprietário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "Não se podendo realizar a reposição em dinheiro, os bens são avaliados e, mediante autorização judicial, alienados até bastarem.",
+          "cond": [
+            "reposição em dinheiro impossível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se podendo realizar a reposição em dinheiro, serão avaliados e, mediante autorização judicial, alienados tantos bens quantos bastarem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

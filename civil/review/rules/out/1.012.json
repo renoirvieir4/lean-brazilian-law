@@ -1,0 +1,38 @@
+{
+  "art": "1.012",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador nomeado por instrumento em separado",
+          "what": "O administrador nomeado por instrumento em separado deve averbá-lo à margem da inscrição da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deve averbá-lo à margem da inscrição da sociedade"
+        },
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Pelos atos praticados antes de requerer a averbação, o administrador responde pessoal e solidariamente com a sociedade.",
+          "cond": [
+            "atos praticados antes de requerer a averbação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelos atos que praticar, antes de requerer a averbação, responde pessoal e solidariamente com a sociedade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

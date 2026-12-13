@@ -1,0 +1,87 @@
+{
+  "art": "1.663",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "qualquer dos cônjuges",
+          "what": "Qualquer dos cônjuges tem competência para administrar o patrimônio comum.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A administração do patrimônio comum compete a qualquer dos cônjuges."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge que administra; outro cônjuge",
+          "what": "As dívidas contraídas no exercício da administração obrigam os bens comuns e os particulares do cônjuge que administra, e os do outro na razão do proveito que houver auferido.",
+          "cond": [
+            "dívidas contraídas no exercício da administração do patrimônio comum"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As dívidas contraídas no exercício da administração obrigam os bens comuns e particulares do cônjuge que os administra, e os do outro na razão do proveito que houver auferido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuges",
+          "what": "Para atos a título gratuito que impliquem cessão do uso ou gozo dos bens comuns é necessária a anuência de ambos os cônjuges.",
+          "cond": [
+            "atos a título gratuito que impliquem cessão do uso ou gozo dos bens comuns"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A anuência de ambos os cônjuges é necessária para os atos, a título gratuito, que impliquem cessão do uso ou gozo dos bens comuns."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Em caso de malversação dos bens, o juiz pode atribuir a administração a apenas um dos cônjuges.",
+          "cond": [
+            "malversação dos bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em caso de malversação dos bens, o juiz poderá atribuir a administração a apenas um dos cônjuges."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

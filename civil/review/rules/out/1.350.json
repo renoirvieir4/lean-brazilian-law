@@ -1,0 +1,78 @@
+{
+  "art": "1.350",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "síndico",
+          "what": "Deve convocar a assembleia dos condôminos anualmente, na forma da convenção.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Convocará o síndico, anualmente, reunião da assembléia dos condôminos, na forma prevista na convenção"
+        },
+        {
+          "kind": "power",
+          "who": "assembleia dos condôminos",
+          "what": "A assembleia convocada aprova o orçamento, as contribuições e a prestação de contas, pode eleger o substituto do síndico e alterar o regimento interno.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a fim de aprovar o orçamento das despesas, as contribuições dos condôminos e a prestação de contas, e eventualmente eleger-lhe o substituto e alterar o regimento interno"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "um quarto dos condôminos",
+          "what": "Se o síndico não convocar a assembleia, um quarto dos condôminos pode fazê-lo.",
+          "cond": [
+            "síndico não convoca a assembleia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "um quarto dos condôminos",
+          "scope": "",
+          "refs": [],
+          "quote": "um quarto dos condôminos poderá fazê-lo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Se a assembleia não se reunir, o juiz decide a requerimento de qualquer condômino.",
+          "cond": [
+            "assembleia não se reúne"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a assembléia não se reunir, o juiz decidirá, a requerimento de qualquer condômino."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

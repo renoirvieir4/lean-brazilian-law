@@ -1,0 +1,28 @@
+{
+  "art": "363",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor primitivo",
+          "what": "Se o novo devedor for insolvente, o credor que o aceitou não tem ação regressiva contra o primeiro devedor.",
+          "cond": [
+            "novo devedor insolvente"
+          ],
+          "exc": [
+            "primeiro devedor obteve por má-fé a substituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o novo devedor for insolvente, não tem o credor, que o aceitou, ação regressiva contra o primeiro, salvo se este obteve por má-fé a substituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

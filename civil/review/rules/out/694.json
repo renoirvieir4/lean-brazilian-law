@@ -1,0 +1,38 @@
+{
+  "art": "694",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "O comissário fica diretamente obrigado para com as pessoas com que contratar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O comissário fica diretamente obrigado para com as pessoas com quem contratar"
+        },
+        {
+          "kind": "exemption",
+          "who": "comitente; terceiros contratantes",
+          "what": "As pessoas com quem o comissário contrata não têm ação contra o comitente, nem este contra elas.",
+          "cond": [],
+          "exc": [
+            "comissário cede seus direitos a qualquer das partes"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem que estas tenham ação contra o comitente, nem este contra elas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

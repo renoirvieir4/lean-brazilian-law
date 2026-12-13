@@ -1,0 +1,45 @@
+{
+  "art": "950",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "ofensor",
+          "what": "Se a ofensa resultar em defeito que impeça o ofendido de exercer seu ofício ou profissão, ou que lhe diminua a capacidade de trabalho, a indenização inclui pensão correspondente à importância do trabalho para o qual se inabilitou ou à depreciação sofrida, além das despesas do tratamento e dos lucros cessantes.",
+          "cond": [
+            "ofensa que resulte em defeito que impeça o exercício do ofício ou profissão, ou diminua a capacidade de trabalho"
+          ],
+          "exc": [],
+          "when": "lucros cessantes até ao fim da convalescença",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "incluirá pensão correspondente à importância do trabalho para que se inabilitou, ou da depreciação que ele sofreu."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "prejudicado",
+          "what": "O prejudicado pode, se preferir, exigir que a indenização seja arbitrada e paga de uma só vez.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O prejudicado, se preferir, poderá exigir que a indenização seja arbitrada e paga de uma só vez."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

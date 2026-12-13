@@ -1,0 +1,41 @@
+{
+  "art": "308",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "O pagamento deve ser feito ao credor ou a quem de direito o represente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O pagamento deve ser feito ao credor ou a quem de direito o represente, sob pena de só valer depois de por ele ratificado, ou tanto quanto reverter em seu proveito."
+        },
+        {
+          "kind": "invalidity",
+          "who": "devedor",
+          "what": "O pagamento não feito ao credor ou a seu representante só vale depois de ratificado pelo credor, ou tanto quanto reverter em seu proveito.",
+          "cond": [
+            "pagamento não feito ao credor ou a seu representante"
+          ],
+          "exc": [
+            "ratificação pelo credor",
+            "tanto quanto reverter em seu proveito"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O pagamento deve ser feito ao credor ou a quem de direito o represente, sob pena de só valer depois de por ele ratificado, ou tanto quanto reverter em seu proveito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

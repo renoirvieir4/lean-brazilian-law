@@ -1,0 +1,136 @@
+{
+  "art": "1.275",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: « Além das causas consideradas neste Código, perde-se a propriedade: » introduz os incisos I a V."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário",
+          "what": "Além das causas deste Código, perde-se a propriedade por alienação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por alienação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário",
+          "what": "Além das causas deste Código, perde-se a propriedade pela renúncia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela renúncia;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário",
+          "what": "Além das causas deste Código, perde-se a propriedade por abandono.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por abandono;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário",
+          "what": "Além das causas deste Código, perde-se a propriedade por perecimento da coisa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por perecimento da coisa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário",
+          "what": "Além das causas deste Código, perde-se a propriedade por desapropriação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por desapropriação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "proprietário de imóvel",
+          "what": "Nos casos dos incisos I e II, a perda da propriedade imóvel fica subordinada ao registro do título transmissivo ou do ato renunciativo no Registro de Imóveis.",
+          "cond": [
+            "alienação ou renúncia de imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.275",
+              "path": "I"
+            },
+            {
+              "art": "1.275",
+              "path": "II"
+            }
+          ],
+          "quote": "Nos casos dos incisos I e II, os efeitos da perda da propriedade imóvel serão subordinados ao registro do título transmissivo ou do ato renunciativo no Registro de Imóveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

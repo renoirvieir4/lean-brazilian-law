@@ -1,0 +1,47 @@
+{
+  "art": "672",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "mandatário",
+          "what": "Havendo dois ou mais mandatários no mesmo instrumento, qualquer deles pode exercer os poderes, salvo se declarados conjuntos, designados para atos diferentes ou subordinados a atos sucessivos.",
+          "cond": [
+            "dois ou mais mandatários no mesmo instrumento"
+          ],
+          "exc": [
+            "mandatários declarados conjuntos",
+            "designação para atos diferentes",
+            "subordinação a atos sucessivos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "qualquer deles poderá exercer os poderes outorgados, se não forem expressamente declarados conjuntos, nem especificamente designados para atos diferentes, ou subordinados a atos sucessivos."
+        },
+        {
+          "kind": "invalidity",
+          "who": "mandatários conjuntos",
+          "what": "Declarados os mandatários conjuntos, não tem eficácia o ato praticado sem a interferência de todos; a ratificação, que retroage à data do ato, a supre.",
+          "cond": [
+            "mandatários declarados conjuntos",
+            "ato praticado sem interferência de todos"
+          ],
+          "exc": [
+            "ratificação, que retroage à data do ato"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se os mandatários forem declarados conjuntos, não terá eficácia o ato praticado sem interferência de todos, salvo havendo ratificação, que retroagirá à data do ato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

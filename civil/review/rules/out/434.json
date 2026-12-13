@@ -1,0 +1,98 @@
+{
+  "art": "434",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "contratantes entre ausentes",
+          "what": "Os contratos entre ausentes tornam-se perfeitos com a expedição da aceitação, salvo nas hipóteses dos incisos.",
+          "cond": [
+            "contrato entre ausentes"
+          ],
+          "exc": [
+            "caso do artigo antecedente (art. 433)",
+            "proponente comprometido a esperar resposta",
+            "resposta não chega no prazo convencionado"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os contratos entre ausentes tornam-se perfeitos desde que a aceitação é expedida, exceto:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "contratantes entre ausentes",
+          "what": "O contrato entre ausentes não se torna perfeito com a expedição da aceitação no caso do artigo antecedente (art. 433).",
+          "cond": [
+            "retratação do aceitante chega antes da aceitação ou com ela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "433",
+              "path": ""
+            }
+          ],
+          "quote": "no caso do artigo antecedente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "contratantes entre ausentes",
+          "what": "O contrato entre ausentes não se torna perfeito com a expedição da aceitação se o proponente se houver comprometido a esperar resposta.",
+          "cond": [
+            "proponente comprometido a esperar resposta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o proponente se houver comprometido a esperar resposta;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "contratantes entre ausentes",
+          "what": "O contrato entre ausentes não se torna perfeito com a expedição da aceitação se ela não chegar no prazo convencionado.",
+          "cond": [
+            "aceitação não chega no prazo convencionado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se ela não chegar no prazo convencionado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

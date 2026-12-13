@@ -1,0 +1,47 @@
+{
+  "art": "1.123",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade dependente de autorização",
+          "what": "A sociedade que dependa de autorização do Poder Executivo para funcionar rege-se por este título, sem prejuízo de lei especial.",
+          "cond": [
+            "dependa de autorização do Poder Executivo para funcionar"
+          ],
+          "exc": [
+            "sem prejuízo do disposto em lei especial"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade que dependa de autorização do Poder Executivo para funcionar reger-se-á por este título, sem prejuízo do disposto em lei especial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Executivo federal",
+          "what": "A competência para a autorização é sempre do Poder Executivo federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A competência para a autorização será sempre do Poder Executivo federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

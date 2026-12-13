@@ -1,0 +1,95 @@
+{
+  "art": "1.368-C",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Fundo de investimento é uma comunhão de recursos, constituída como condomínio de natureza especial, destinada à aplicação em ativos financeiros, bens e direitos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O fundo de investimento é uma comunhão de recursos, constituído sob a forma de condomínio de natureza especial, destinado à aplicação em ativos financeiros, bens e direitos de qualquer natureza."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "fundo de investimento",
+          "what": "Não se aplicam ao fundo de investimento as disposições dos arts. 1.314 a 1.358-A deste Código.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.314",
+              "path": ""
+            },
+            {
+              "art": "1.358-A",
+              "path": ""
+            }
+          ],
+          "quote": "Não se aplicam ao fundo de investimento as disposições constantes dos arts. 1.314 ao 1.358-A deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Comissão de Valores Mobiliários",
+          "what": "Compete à CVM disciplinar o disposto no caput do artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.368-C",
+              "path": ""
+            }
+          ],
+          "quote": "Competirá à Comissão de Valores Mobiliários disciplinar o disposto no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "fundos de investimento e CVM",
+          "what": "O registro dos regulamentos dos fundos na CVM é condição suficiente para garantir sua publicidade e a oponibilidade a terceiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O registro dos regulamentos dos fundos de investimentos na Comissão de Valores Mobiliários é condição suficiente para garantir a sua publicidade e a oponibilidade de efeitos em relação a terceiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

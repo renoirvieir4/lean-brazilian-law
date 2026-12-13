@@ -1,0 +1,29 @@
+{
+ "art": "LVI.10",
+ "faults": [
+  {
+   "path": "p1/II",
+   "kind": "contradiction",
+   "quote": "pessoais cujo consentimento que autorizou seu tratamento tenha sido retirado, ainda que autorizado por lei;",
+   "other": [
+    {
+     "art": "LVI.10",
+     "path": "p2/III"
+    }
+   ],
+   "why": "§ 1º II makes data excludable after consent is withdrawn 'ainda que autorizado por lei'. § 2º III bars exercising the right while treatment results from a legal duty. Data processed under a legal duty after withdrawal fall under both."
+  },
+  {
+   "path": "p1/VI",
+   "kind": "contradiction",
+   "quote": "pessoais excessivamente expostos sem finalidade justificada",
+   "other": [
+    {
+     "art": "LVI.10",
+     "path": "p2/II"
+    }
+   ],
+   "why": "§ 2º II bars exercising the right while the data are 'manifestamente públicos'. Data that are excessively exposed will in practice always be manifestly public, so § 1º VI is blocked by § 2º II in every case it describes."
+  }
+ ]
+}

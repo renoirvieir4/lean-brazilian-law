@@ -1,0 +1,42 @@
+{
+  "art": "939",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "O credor que demanda o devedor antes de vencida a dívida, fora dos casos permitidos em lei, deve esperar o tempo que faltava para o vencimento e descontar os juros correspondentes, embora estipulados.",
+          "cond": [
+            "demanda antes de vencida a dívida",
+            "fora dos casos em que a lei o permita"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "descontar os juros correspondentes",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará obrigado a esperar o tempo que faltava para o vencimento, a descontar os juros correspondentes, embora estipulados"
+        },
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "O credor que demanda antes de vencida a dívida, fora dos casos permitidos em lei, deve pagar as custas em dobro.",
+          "cond": [
+            "demanda antes de vencida a dívida",
+            "fora dos casos em que a lei o permita"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "custas em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "a pagar as custas em dobro"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

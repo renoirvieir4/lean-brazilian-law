@@ -1,0 +1,81 @@
+{
+  "art": "1.210",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "possuidor",
+          "what": "O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho e segurado de violência iminente, se tiver justo receio de ser molestado.",
+          "cond": [
+            "turbação",
+            "esbulho",
+            "violência iminente com justo receio de ser molestado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho, e segurado de violência iminente, se tiver justo receio de ser molestado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "possuidor turbado ou esbulhado",
+          "what": "O possuidor turbado ou esbulhado pode manter-se ou restituir-se por sua própria força, desde que o faça logo.",
+          "cond": [
+            "turbação ou esbulho",
+            "ação imediata"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo"
+        },
+        {
+          "kind": "prohibition",
+          "who": "possuidor turbado ou esbulhado",
+          "what": "Os atos de defesa ou de desforço não podem ir além do indispensável à manutenção ou restituição da posse.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor em manutenção ou reintegração de posse",
+          "what": "A alegação de propriedade, ou de outro direito sobre a coisa, não obsta à manutenção ou reintegração na posse.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não obsta à manutenção ou reintegração na posse a alegação de propriedade, ou de outro direito sobre a coisa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

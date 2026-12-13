@@ -1,0 +1,78 @@
+{
+  "art": "1.056",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "quota",
+          "what": "A quota é indivisível em relação à sociedade, salvo para efeito de transferência, caso em que se observa o art. 1.057.",
+          "cond": [],
+          "exc": [
+            "efeito de transferência"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.057",
+              "path": ""
+            }
+          ],
+          "quote": "A quota é indivisível em relação à sociedade, salvo para efeito de transferência, caso em que se observará o disposto no artigo seguinte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condômino representante; inventariante do espólio de sócio falecido",
+          "what": "No condomínio de quota, somente o condômino representante ou o inventariante do espólio de sócio falecido pode exercer os direitos inerentes à quota.",
+          "cond": [
+            "condomínio de quota"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os direitos a ela inerentes somente podem ser exercidos pelo condômino representante, ou pelo inventariante do espólio de sócio falecido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condôminos de quota indivisa",
+          "what": "Os condôminos de quota indivisa respondem solidariamente pelas prestações necessárias à sua integralização.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo do disposto no art. 1.052"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.052",
+              "path": ""
+            }
+          ],
+          "quote": "os condôminos de quota indivisa respondem solidariamente pelas prestações necessárias à sua integralização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

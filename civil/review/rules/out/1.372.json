@@ -1,0 +1,57 @@
+{
+  "art": "1.372",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "superficiário",
+          "what": "O direito de superfície pode ser transferido a terceiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de superfície pode transferir-se a terceiros"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiros do superficiário",
+          "what": "Por morte do superficiário, o direito de superfície passa aos seus herdeiros.",
+          "cond": [
+            "morte do superficiário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e, por morte do superficiário, aos seus herdeiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "concedente",
+          "what": "O concedente não pode estipular, a qualquer título, pagamento pela transferência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não poderá ser estipulado pelo concedente, a nenhum título, qualquer pagamento pela transferência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "art": "644",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "depositário",
+          "what": "O depositário pode reter o depósito até que se lhe pague a retribuição devida, o valor líquido das despesas ou dos prejuízos a que se refere o art. 643, provando-os imediatamente.",
+          "cond": [
+            "retribuição devida, despesas ou prejuízos do art. 643",
+            "prova imediata das despesas ou prejuízos"
+          ],
+          "exc": [],
+          "when": "até que se lhe pague",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "643",
+              "path": ""
+            }
+          ],
+          "quote": "O depositário poderá reter o depósito até que se lhe pague a retribuição devida, o líquido valor das despesas, ou dos prejuízos a que se refere o artigo anterior, provando imediatamente esses prejuízos ou essas despesas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "depositário",
+          "what": "Se as dívidas, despesas ou prejuízos não forem suficientemente provados ou forem ilíquidos, o depositário pode exigir caução idônea do depositante ou, na falta desta, a remoção da coisa para o Depósito Público.",
+          "cond": [
+            "dívidas, despesas ou prejuízos não suficientemente provados, ou ilíquidos"
+          ],
+          "exc": [],
+          "when": "até que se liquidem",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se essas dívidas, despesas ou prejuízos não forem provados suficientemente, ou forem ilíquidos, o depositário poderá exigir caução idônea do depositante ou, na falta desta, a remoção da coisa para o Depósito Público, até que se liquidem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

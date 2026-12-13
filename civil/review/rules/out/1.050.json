@@ -1,0 +1,40 @@
+{
+  "art": "1.050",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade; sucessores do comanditário",
+          "what": "No caso de morte de sócio comanditário, a sociedade continua com os seus sucessores.",
+          "cond": [
+            "morte de sócio comanditário"
+          ],
+          "exc": [
+            "disposição do contrato"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de morte de sócio comanditário, a sociedade, salvo disposição do contrato, continuará com os seus sucessores"
+        },
+        {
+          "kind": "duty",
+          "who": "sucessores do comanditário",
+          "what": "Os sucessores designam quem os represente na sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que designarão quem os represente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

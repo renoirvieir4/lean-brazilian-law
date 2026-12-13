@@ -1,0 +1,125 @@
+{
+  "art": "1.900",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as disposições nulas; cada inciso traz a regra completa"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "disposição com condição captatória",
+          "what": "É nula a disposição que institua herdeiro ou legatário sob a condição captatória de que este disponha, também por testamento, em benefício do testador ou de terceiro.",
+          "cond": [
+            "condição captatória de que o herdeiro ou legatário disponha por testamento em benefício do testador ou de terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que institua herdeiro ou legatário sob a condição captatória de que este disponha, também por testamento, em benefício do testador, ou de terceiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "disposição em favor de pessoa incerta",
+          "what": "É nula a disposição que se refira a pessoa incerta cuja identidade não se possa averiguar.",
+          "cond": [
+            "pessoa incerta cuja identidade não se possa averiguar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que se refira a pessoa incerta, cuja identidade não se possa averiguar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "disposição em favor de pessoa incerta",
+          "what": "É nula a disposição que favoreça a pessoa incerta, cometendo a determinação de sua identidade a terceiro.",
+          "cond": [
+            "determinação da identidade de pessoa incerta cometida a terceiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que favoreça a pessoa incerta, cometendo a determinação de sua identidade a terceiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "disposição de legado com valor deixado ao arbítrio",
+          "what": "É nula a disposição que deixe a arbítrio do herdeiro, ou de outrem, fixar o valor do legado.",
+          "cond": [
+            "valor do legado deixado ao arbítrio do herdeiro ou de outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que deixe a arbítrio do herdeiro, ou de outrem, fixar o valor do legado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "disposição em favor de pessoas dos arts. 1.801 e 1.802",
+          "what": "É nula a disposição que favoreça as pessoas a que se referem os arts. 1.801 e 1.802.",
+          "cond": [
+            "favorecimento de pessoa referida nos arts. 1.801 e 1.802"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.801",
+              "path": ""
+            },
+            {
+              "art": "1.802",
+              "path": ""
+            }
+          ],
+          "quote": "que favoreça as pessoas a que se referem os arts. 1.801 e 1.802."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

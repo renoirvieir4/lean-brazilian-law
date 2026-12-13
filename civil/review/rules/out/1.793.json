@@ -1,0 +1,104 @@
+{
+  "art": "1.793",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "co-herdeiro; herdeiro",
+          "what": "O direito à sucessão aberta, bem como o quinhão de que disponha o co-herdeiro, pode ser objeto de cessão.",
+          "cond": [
+            "sucessão aberta",
+            "quinhão do co-herdeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito à sucessão aberta, bem como o quinhão de que disponha o co-herdeiro, pode ser objeto de cessão"
+        },
+        {
+          "kind": "procedure",
+          "who": "co-herdeiro; cessionário",
+          "what": "A cessão do direito à sucessão aberta ou do quinhão deve ser feita por escritura pública.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode ser objeto de cessão por escritura pública"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "herdeiro beneficiado por substituição ou direito de acrescer",
+          "what": "Presume-se que os direitos conferidos ao herdeiro por substituição ou por direito de acrescer não estão abrangidos pela cessão feita anteriormente.",
+          "cond": [
+            "direitos conferidos por substituição ou direito de acrescer",
+            "cessão feita anteriormente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os direitos, conferidos ao herdeiro em conseqüência de substituição ou de direito de acrescer, presumem-se não abrangidos pela cessão feita anteriormente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "co-herdeiro; cessionário",
+          "what": "É ineficaz a cessão, pelo co-herdeiro, de seu direito hereditário sobre qualquer bem da herança considerado singularmente.",
+          "cond": [
+            "cessão de bem da herança considerado singularmente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É ineficaz a cessão, pelo co-herdeiro, de seu direito hereditário sobre qualquer bem da herança considerado singularmente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "herdeiro; juiz da sucessão",
+          "what": "É ineficaz a disposição, por qualquer herdeiro, de bem do acervo hereditário feita sem prévia autorização do juiz da sucessão, pendente a indivisibilidade.",
+          "cond": [
+            "sem prévia autorização do juiz da sucessão",
+            "pendente a indivisibilidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ineficaz é a disposição, sem prévia autorização do juiz da sucessão, por qualquer herdeiro, de bem componente do acervo hereditário, pendente a indivisibilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "art": "1.368-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "fiduciante, seu cessionário ou sucessor",
+          "what": "A alienação fiduciária de bem móvel ou imóvel confere direito real de aquisição ao fiduciante, a seu cessionário ou sucessor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A alienação fiduciária em garantia de bem móvel ou imóvel confere direito real de aquisição ao fiduciante, seu cessionário ou sucessor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "credor fiduciário que se torna proprietário pleno",
+          "what": "Após tornar-se proprietário pleno do bem pela realização da garantia, o credor fiduciário responde pelos tributos, taxas, despesas condominiais e demais encargos sobre o bem.",
+          "cond": [
+            "consolidação da propriedade, adjudicação, dação ou outra forma de propriedade plena"
+          ],
+          "exc": [],
+          "when": "a partir da data em que vier a ser imitido na posse direta do bem",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "passa a responder pelo pagamento dos tributos sobre a propriedade e a posse, taxas, despesas condominiais e quaisquer outros encargos, tributários ou não, incidentes sobre o bem objeto da garantia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

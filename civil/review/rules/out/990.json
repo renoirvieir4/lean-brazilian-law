@@ -1,0 +1,41 @@
+{
+  "art": "990",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "todos os sócios",
+          "what": "Na sociedade em comum, todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais"
+        },
+        {
+          "kind": "effect",
+          "who": "sócio que contratou pela sociedade",
+          "what": "O sócio que contratou pela sociedade fica excluído do benefício de ordem previsto no art. 1.024, podendo seus bens particulares ser executados antes dos bens sociais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.024",
+              "path": ""
+            }
+          ],
+          "quote": "excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "art": "599",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "qualquer das partes",
+          "what": "Não havendo prazo estipulado nem podendo ser inferido da natureza do contrato ou do costume do lugar, qualquer das partes pode, a seu arbítrio e mediante prévio aviso, resolver o contrato.",
+          "cond": [
+            "ausência de prazo estipulado",
+            "prazo não inferível da natureza do contrato ou do costume do lugar",
+            "prévio aviso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não havendo prazo estipulado, nem se podendo inferir da natureza do contrato, ou do costume do lugar, qualquer das partes, a seu arbítrio, mediante prévio aviso, pode resolver o contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Dar-se-á o aviso:\" introduces incisos I to III, which state the periods of notice; each inciso carries the rule."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "parte que resolve o contrato",
+          "what": "O aviso prévio deve ser dado com antecedência de oito dias, se o salário se houver fixado por tempo de um mês ou mais.",
+          "cond": [
+            "salário fixado por tempo de um mês ou mais"
+          ],
+          "exc": [],
+          "when": "com antecedência de oito dias",
+          "amt": "oito dias",
+          "scope": "",
+          "refs": [],
+          "quote": "com antecedência de oito dias, se o salário se houver fixado por tempo de um mês, ou mais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "parte que resolve o contrato",
+          "what": "O aviso prévio deve ser dado com antecipação de quatro dias, se o salário se tiver ajustado por semana ou quinzena.",
+          "cond": [
+            "salário ajustado por semana ou quinzena"
+          ],
+          "exc": [],
+          "when": "com antecipação de quatro dias",
+          "amt": "quatro dias",
+          "scope": "",
+          "refs": [],
+          "quote": "com antecipação de quatro dias, se o salário se tiver ajustado por semana, ou quinzena;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "parte que resolve o contrato",
+          "what": "O aviso deve ser dado de véspera quando o contrato tenha sido ajustado por menos de sete dias.",
+          "cond": [
+            "contratado por menos de sete dias"
+          ],
+          "exc": [],
+          "when": "de véspera",
+          "amt": "um dia (véspera)",
+          "scope": "",
+          "refs": [],
+          "quote": "de véspera, quando se tenha contratado por menos de sete dias."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "gap",
+          "quote": "de véspera, quando se tenha contratado por menos de sete dias.",
+          "other": [
+            {
+              "art": "599",
+              "path": "pu/I"
+            },
+            {
+              "art": "599",
+              "path": "pu/II"
+            }
+          ],
+          "why": "Branches I and II key on the period by which the salary is fixed (a month or more; a week or a fortnight), III on having contracted 'por menos de sete dias'. A contract without stipulated term whose salary is fixed by a period of seven days or more that is neither a week, a fortnight nor a month or more (e.g. by ten days; or by the day, if III is read as the contract's duration) reaches no branch, though 'Dar-se-á o aviso' means every resolution under the caput to have a notice period.",
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

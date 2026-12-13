@@ -1,0 +1,16 @@
+{"file": "rules",
+ "verdicts": [],
+ "added": [
+  {"kind": "conflictingFigures",
+   "site": {"art": "39", "path": "pu"},
+   "quote": "nos dez anos a que se refere este artigo, o ausente não regressar, e nenhum interessado promover a sucessão definitiva, os bens arrecadados passarão ao domínio do Município",
+   "other": [
+    {"art": "1.822", "path": "", "quote": "decorridos cinco anos da abertura da sucessão, os bens arrecadados passarão ao domínio do Município"},
+    {"art": "28", "path": "p2", "quote": "proceder-se-á à arrecadação dos bens do ausente pela forma estabelecida nos arts. 1.819 a 1.823"},
+    {"art": "39", "path": "", "quote": "nos dez anos seguintes à abertura da sucessão definitiva"}
+   ],
+   "shape": "two periods",
+   "severity": "medium",
+   "explanation": "Art. 39, parágrafo único passes an absent person's collected goods (bens arrecadados) to the Município only after the ten years of art. 39, which follow the opening of the definitive succession (itself at least ten years after the provisional one, art. 37), if the absent does not return and no interested party comes forward. Art. 28, § 2 sends those same goods, when no heir appears after the provisional succession opens, to be collected under arts. 1.819 to 1.823, and art. 1.822, inside that range, passes collected goods to the Município five years after the opening of the succession. So two periods (five years, ten years) govern the same transfer of the same goods, and neither text says which wins; doctrine may reconcile them (e.g. by reading 'pela forma' as procedure only), but the text does not.",
+   "candidate": "pair (similarity 0.92): 39 pu and 1.822 caput"}
+ ]}

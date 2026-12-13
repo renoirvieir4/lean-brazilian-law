@@ -1,0 +1,96 @@
+{
+  "art": "1.320",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condômino",
+          "what": "A todo tempo pode exigir a divisão da coisa comum.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A todo tempo será lícito ao condômino exigir a divisão da coisa comum"
+        },
+        {
+          "kind": "duty",
+          "who": "condômino",
+          "what": "Responde pela sua parte nas despesas da divisão, na proporção do seu quinhão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "respondendo o quinhão de cada um pela sua parte nas despesas da divisão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condôminos",
+          "what": "Podem acordar que a coisa comum fique indivisa por prazo não maior de cinco anos, prorrogável.",
+          "cond": [],
+          "exc": [],
+          "when": "por prazo não maior de cinco anos, suscetível de prorrogação ulterior",
+          "amt": "cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Podem os condôminos acordar que fique indivisa a coisa comum por prazo não maior de cinco anos, suscetível de prorrogação ulterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "doador ou testador que estabelece a indivisão",
+          "what": "A indivisão estabelecida pelo doador ou pelo testador não pode exceder cinco anos.",
+          "cond": [],
+          "exc": [],
+          "when": "não pode exceder cinco anos",
+          "amt": "cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Não poderá exceder de cinco anos a indivisão estabelecida pelo doador ou pelo testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "A pedido de qualquer interessado e havendo graves razões, o juiz pode determinar a divisão da coisa comum antes do prazo.",
+          "cond": [
+            "requerimento de qualquer interessado",
+            "graves razões"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A requerimento de qualquer interessado e se graves razões o aconselharem, pode o juiz determinar a divisão da coisa comum antes do prazo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "art": "1.459",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera os direitos do credor em penhor de título de crédito; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor tem direito de conservar a posse do título e de recuperá-la de quem quer que o detenha.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "conservar a posse do título e recuperá-la de quem quer que o detenha;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor tem direito de usar dos meios judiciais convenientes para assegurar os seus direitos e os do credor do título empenhado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "usar dos meios judiciais convenientes para assegurar os seus direitos, e os do credor do título empenhado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor tem direito de fazer intimar o devedor do título a não pagar ao seu credor, enquanto durar o penhor.",
+     "cond": [],
+     "exc": [],
+     "when": "enquanto durar o penhor",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fazer intimar ao devedor do título que não pague ao seu credor, enquanto durar o penhor;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor tem direito de receber a importância consubstanciada no título e os respectivos juros, se exigíveis, restituindo o título ao devedor quando este solver a obrigação.",
+     "cond": [
+      "importância e juros exigíveis"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "receber a importância consubstanciada no título e os respectivos juros, se exigíveis, restituindo o título ao devedor, quando este solver a obrigação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

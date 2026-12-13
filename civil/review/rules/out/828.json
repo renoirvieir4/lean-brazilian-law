@@ -1,0 +1,74 @@
+{
+  "art": "828",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: lists the cases in which the benefício de ordem does not benefit the fiador; each inciso carries the rule"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fiador",
+          "what": "O fiador não pode invocar o benefício de ordem se o renunciou expressamente.",
+          "cond": [
+            "renúncia expressa ao benefício de ordem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se ele o renunciou expressamente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fiador",
+          "what": "O fiador não pode invocar o benefício de ordem se se obrigou como principal pagador ou devedor solidário.",
+          "cond": [
+            "obrigação como principal pagador ou devedor solidário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se se obrigou como principal pagador, ou devedor solidário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fiador",
+          "what": "O fiador não pode invocar o benefício de ordem se o devedor for insolvente ou falido.",
+          "cond": [
+            "devedor insolvente ou falido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o devedor for insolvente, ou falido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

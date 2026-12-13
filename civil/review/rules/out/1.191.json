@@ -1,0 +1,68 @@
+{
+  "art": "1.191",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz só pode autorizar a exibição integral dos livros e papéis de escrituração quando necessária para resolver questões de sucessão, comunhão ou sociedade, administração ou gestão à conta de outrem, ou em caso de falência.",
+          "cond": [
+            "questões de sucessão, comunhão ou sociedade, administração ou gestão à conta de outrem, ou falência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz só poderá autorizar a exibição integral dos livros e papéis de escrituração quando necessária para resolver questões relativas a sucessão, comunhão ou sociedade, administração ou gestão à conta de outrem, ou em caso de falência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz ou tribunal",
+          "what": "O juiz ou tribunal que conhecer de medida cautelar ou de ação pode, a requerimento ou de ofício, ordenar o exame dos livros de qualquer das partes na presença do empresário ou da sociedade a que pertencerem, ou de pessoas por estes nomeadas, para extrair o que interesse à questão.",
+          "cond": [
+            "medida cautelar ou ação em curso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz ou tribunal que conhecer de medida cautelar ou de ação pode, a requerimento ou de ofício, ordenar que os livros de qualquer das partes, ou de ambas, sejam examinados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo",
+          "what": "Achando-se os livros em outra jurisdição, o exame é feito perante o respectivo juiz dessa jurisdição.",
+          "cond": [
+            "livros em outra jurisdição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Achando-se os livros em outra jurisdição, nela se fará o exame, perante o respectivo juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

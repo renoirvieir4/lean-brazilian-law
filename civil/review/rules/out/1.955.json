@@ -1,0 +1,40 @@
+{
+  "art": "1.955",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "fideicomissário",
+          "what": "O fideicomissário pode renunciar à herança ou ao legado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O fideicomissário pode renunciar a herança ou o legado"
+        },
+        {
+          "kind": "effect",
+          "who": "fiduciário",
+          "what": "Se o fideicomissário renunciar, o fideicomisso caduca e a propriedade do fiduciário deixa de ser resolúvel.",
+          "cond": [
+            "fideicomissário renuncia"
+          ],
+          "exc": [
+            "disposição contrária do testador"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e, neste caso, o fideicomisso caduca, deixando de ser resolúvel a propriedade do fiduciário, se não houver disposição contrária do testador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

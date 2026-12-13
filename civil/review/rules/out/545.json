@@ -1,0 +1,43 @@
+{
+  "art": "545",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "donatário beneficiado",
+          "what": "A doação em forma de subvenção periódica extingue-se com a morte do doador, salvo se este dispuser de outra forma.",
+          "cond": [
+            "doação em forma de subvenção periódica",
+            "morte do doador"
+          ],
+          "exc": [
+            "doador dispôs de outra forma"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A doação em forma de subvenção periódica ao beneficiado extingue-se morrendo o doador, salvo se este outra coisa dispuser,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "doador",
+          "what": "A subvenção periódica doada não pode ultrapassar a vida do donatário.",
+          "cond": [
+            "doação em forma de subvenção periódica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas não poderá ultrapassar a vida do donatário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

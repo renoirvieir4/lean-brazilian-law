@@ -1,0 +1,128 @@
+{
+  "art": "1.609",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filho havido fora do casamento",
+          "what": "O reconhecimento de filho havido fora do casamento é irrevogável.",
+          "cond": [
+            "reconhecimento de filho havido fora do casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.610",
+              "path": ""
+            }
+          ],
+          "quote": "O reconhecimento dos filhos havidos fora do casamento é irrevogável"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pai ou mãe",
+          "what": "O reconhecimento de filho havido fora do casamento é feito no registro do nascimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no registro do nascimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pai ou mãe",
+          "what": "O reconhecimento de filho havido fora do casamento, irrevogável, pode ser feito por escritura pública ou escrito particular, a ser arquivado em cartório.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por escritura pública ou escrito particular, a ser arquivado em cartório;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pai ou mãe",
+          "what": "O reconhecimento de filho havido fora do casamento, irrevogável, pode ser feito por testamento, ainda que incidentalmente manifestado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por testamento, ainda que incidentalmente manifestado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pai ou mãe",
+          "what": "O reconhecimento de filho havido fora do casamento, irrevogável, pode ser feito por manifestação direta e expressa perante o juiz, ainda que o reconhecimento não tenha sido o objeto único e principal do ato que o contém.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por manifestação direta e expressa perante o juiz, ainda que o reconhecimento não haja sido o objeto único e principal do ato que o contém."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pai ou mãe",
+          "what": "O reconhecimento pode preceder o nascimento do filho ou ser posterior ao seu falecimento, se ele deixar descendentes.",
+          "cond": [
+            "reconhecimento posterior ao falecimento do filho, se ele deixar descendentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O reconhecimento pode preceder o nascimento do filho ou ser posterior ao seu falecimento, se ele deixar descendentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "art": "686",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "terceiros de boa-fé",
+          "what": "A revogação do mandato, notificada somente ao mandatário, não é oponível aos terceiros que, ignorando-a e de boa-fé, trataram com ele.",
+          "cond": [
+            "revogação notificada somente ao mandatário",
+            "terceiro ignorava a revogação e agiu de boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A revogação do mandato, notificada somente ao mandatário, não se pode opor aos terceiros que, ignorando-a, de boa-fé com ele trataram"
+        },
+        {
+          "kind": "right",
+          "who": "mandante",
+          "what": "O mandante conserva contra o procurador as ações que no caso lhe caibam.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficam salvas ao constituinte as ações que no caso lhe possam caber contra o procurador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mandante",
+          "what": "O mandato que contém poderes de cumprimento ou confirmação de negócios já encetados é irrevogável.",
+          "cond": [
+            "poderes de cumprimento ou confirmação de negócios encetados",
+            "negócios aos quais se ache vinculado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É irrevogável o mandato que contenha poderes de cumprimento ou confirmação de negócios encetados, aos quais se ache vinculado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

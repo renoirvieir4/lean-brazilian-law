@@ -1,0 +1,47 @@
+{
+  "art": "1.946",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "co-legatários de usufruto conjunto",
+          "what": "Legado um só usufruto a duas ou mais pessoas conjuntamente, a parte da que faltar acresce aos co-legatários.",
+          "cond": [
+            "usufruto legado conjuntamente a duas ou mais pessoas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Legado um só usufruto conjuntamente a duas ou mais pessoas, a parte da que faltar acresce aos co-legatários"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "co-legatários",
+          "what": "Sem conjunção entre os co-legatários, ou havendo legado de certa parte do usufruto, as quotas dos que faltarem consolidam-se na propriedade à medida que faltam.",
+          "cond": [
+            "não há conjunção entre os co-legatários, ou só foi legada certa parte do usufruto"
+          ],
+          "exc": [],
+          "when": "à medida que forem faltando",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não houver conjunção entre os co-legatários, ou se, apesar de conjuntos, só lhes foi legada certa parte do usufruto, consolidar-se-ão na propriedade as quotas dos que faltarem, à medida que eles forem faltando."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "art": "1.550",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz as hipóteses de anulabilidade dos incisos I a VI."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "nubentes",
+          "what": "É anulável o casamento de quem não completou a idade mínima para casar.",
+          "cond": [
+            "nubente não atingiu a idade mínima para casar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.517",
+              "path": ""
+            }
+          ],
+          "quote": "de quem não completou a idade mínima para casar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "menor em idade núbil; representante legal",
+          "what": "É anulável o casamento do menor em idade núbil não autorizado por seu representante legal.",
+          "cond": [
+            "menor em idade núbil",
+            "ausência de autorização do representante legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.517",
+              "path": ""
+            }
+          ],
+          "quote": "do menor em idade núbil, quando não autorizado por seu representante legal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "nubentes",
+          "what": "É anulável o casamento por vício da vontade, nos termos dos arts. 1.556 a 1.558.",
+          "cond": [
+            "vício da vontade (erro essencial ou coação)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.556",
+              "path": ""
+            },
+            {
+              "art": "1.557",
+              "path": ""
+            },
+            {
+              "art": "1.558",
+              "path": ""
+            }
+          ],
+          "quote": "por vício da vontade, nos termos dos arts. 1.556 a 1.558;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "incapaz de consentir",
+          "what": "É anulável o casamento do incapaz de consentir ou de manifestar, de modo inequívoco, o consentimento.",
+          "cond": [
+            "incapacidade de consentir ou de manifestar, de modo inequívoco, o consentimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do incapaz de consentir ou manifestar, de modo inequívoco, o consentimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "mandatário; outro contraente",
+          "what": "É anulável o casamento celebrado pelo mandatário quando nem ele nem o outro contraente sabiam da revogação do mandato e não sobreveio coabitação entre os cônjuges.",
+          "cond": [
+            "casamento celebrado por mandatário",
+            "revogação do mandato ignorada pelo mandatário e pelo outro contraente",
+            "não sobreveio coabitação entre os cônjuges"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "realizado pelo mandatário, sem que ele ou o outro contraente soubesse da revogação do mandato, e não sobrevindo coabitação entre os cônjuges;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "nubentes",
+          "what": "É anulável o casamento celebrado por autoridade celebrante incompetente.",
+          "cond": [
+            "autoridade celebrante incompetente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por incompetência da autoridade celebrante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "mandante; mandatário",
+          "what": "A invalidade do mandato judicialmente decretada equipara-se à sua revogação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "inciso V do art. 1.550",
+          "refs": [],
+          "quote": "Equipara-se à revogação a invalidade do mandato judicialmente decretada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa com deficiência mental ou intelectual",
+          "what": "A pessoa com deficiência mental ou intelectual em idade núbil pode casar, manifestando sua vontade diretamente ou por meio de responsável ou curador.",
+          "cond": [
+            "pessoa com deficiência mental ou intelectual",
+            "idade núbil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa com deficiência mental ou intelectual em idade núbia poderá contrair matrimônio, expressando sua vontade diretamente ou por meio de seu responsável ou curador."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "em idade núbia",
+          "why": "\"Idade núbia\" is a slip for \"idade núbil\" (marriageable age), the term used in inciso II and in arts. 1.553 and 1.555; \"núbia\" means Nubian. The meaning is clear.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

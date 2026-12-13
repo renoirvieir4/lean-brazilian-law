@@ -1,0 +1,200 @@
+{
+  "art": "1.078",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administradores",
+          "what": "A assembleia dos sócios deve realizar-se ao menos uma vez por ano, nos quatro meses seguintes ao término do exercício social, para os fins dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "ao menos uma vez por ano, nos quatro meses seguintes ao término do exercício social",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A assembléia dos sócios deve realizar-se ao menos uma vez por ano, nos quatro meses seguintes à ao término do exercício social"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "extraWord",
+          "quote": "nos quatro meses seguintes à ao término do exercício social",
+          "why": "'nos quatro meses seguintes à ao término': the 'à' before 'ao' is a stray word; the sense is plainly 'seguintes ao término do exercício social'.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sócios; administradores",
+          "what": "Na assembleia anual, os sócios devem tomar as contas dos administradores e deliberar sobre o balanço patrimonial e o de resultado econômico.",
+          "cond": [
+            "assembleia anual dos sócios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tomar as contas dos administradores e deliberar sobre o balanço patrimonial e o de resultado econômico;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sócios",
+          "what": "Na assembleia anual, os sócios designam administradores, quando for o caso.",
+          "cond": [
+            "assembleia anual dos sócios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "designar administradores, quando for o caso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Na assembleia anual, pode-se tratar de qualquer outro assunto constante da ordem do dia.",
+          "cond": [
+            "assembleia anual dos sócios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tratar de qualquer outro assunto constante da ordem do dia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administradores",
+          "what": "Até trinta dias antes da data marcada para a assembleia, os documentos do inciso I devem ser postos, por escrito e com prova de recebimento, à disposição dos sócios que não exerçam a administração.",
+          "cond": [],
+          "exc": [],
+          "when": "até trinta dias antes da data marcada para a assembleia",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.078",
+              "path": "I"
+            }
+          ],
+          "quote": "Até trinta dias antes da data marcada para a assembléia, os documentos referidos no inciso I deste artigo devem ser postos, por escrito, e com a prova do respectivo recebimento, à disposição dos sócios que não exerçam a administração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "presidente da assembleia",
+          "what": "Instalada a assembleia, procede-se à leitura dos documentos referidos no § 1º, que o presidente submete a discussão e votação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.078",
+              "path": "p1"
+            }
+          ],
+          "quote": "Instalada a assembléia, proceder-se-á à leitura dos documentos referidos no parágrafo antecedente, os quais serão submetidos, pelo presidente, a discussão e votação"
+        },
+        {
+          "kind": "prohibition",
+          "who": "membros da administração; membros do conselho fiscal",
+          "what": "Os membros da administração e, se houver, os do conselho fiscal não podem tomar parte na votação desses documentos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nesta não podendo tomar parte os membros da administração e, se houver, os do conselho fiscal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "membros da administração e do conselho fiscal",
+          "what": "A aprovação, sem reserva, do balanço patrimonial e do de resultado econômico exonera de responsabilidade os membros da administração e, se houver, os do conselho fiscal.",
+          "cond": [],
+          "exc": [
+            "erro, dolo ou simulação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aprovação, sem reserva, do balanço patrimonial e do de resultado econômico, salvo erro, dolo ou simulação, exonera de responsabilidade os membros da administração e, se houver, os do conselho fiscal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócios",
+          "what": "O direito de anular a aprovação a que se refere o parágrafo antecedente extingue-se em dois anos.",
+          "cond": [],
+          "exc": [],
+          "when": "em dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.078",
+              "path": "p3"
+            }
+          ],
+          "quote": "Extingue-se em dois anos o direito de anular a aprovação a que se refere o parágrafo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

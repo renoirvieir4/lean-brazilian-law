@@ -1,0 +1,45 @@
+{
+  "art": "2.026",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "co-herdeiros",
+          "what": "O evicto é indenizado pelos co-herdeiros na proporção de suas quotas hereditárias.",
+          "cond": [
+            "evicção de bem partilhado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "2.024",
+              "path": ""
+            }
+          ],
+          "quote": "O evicto será indenizado pelos co-herdeiros na proporção de suas quotas hereditárias"
+        },
+        {
+          "kind": "duty",
+          "who": "co-herdeiros solventes",
+          "what": "Se um co-herdeiro for insolvente, os demais respondem pela parte dele, na mesma proporção, menos a quota que corresponderia ao indenizado.",
+          "cond": [
+            "co-herdeiro insolvente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se algum deles se achar insolvente, responderão os demais na mesma proporção, pela parte desse, menos a quota que corresponderia ao indenizado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

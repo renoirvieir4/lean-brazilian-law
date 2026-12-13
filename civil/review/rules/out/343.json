@@ -1,0 +1,40 @@
+{
+  "art": "343",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "As despesas com o depósito, quando julgado procedente, correm à conta do credor.",
+          "cond": [
+            "depósito julgado procedente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As despesas com o depósito, quando julgado procedente, correrão à conta do credor, e, no caso contrário, à conta do devedor."
+        },
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "As despesas com o depósito, quando julgado improcedente, correm à conta do devedor.",
+          "cond": [
+            "depósito julgado improcedente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As despesas com o depósito, quando julgado procedente, correrão à conta do credor, e, no caso contrário, à conta do devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

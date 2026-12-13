@@ -1,0 +1,57 @@
+{
+  "art": "1.183",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "A escrituração é feita em idioma e moeda corrente nacionais, em forma contábil e por ordem cronológica de dia, mês e ano.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A escrituração será feita em idioma e moeda corrente nacionais e em forma contábil, por ordem cronológica de dia, mês e ano"
+        },
+        {
+          "kind": "prohibition",
+          "who": "empresário; sociedade empresária",
+          "what": "Na escrituração não pode haver intervalos em branco, entrelinhas, borrões, rasuras, emendas ou transportes para as margens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem intervalos em branco, nem entrelinhas, borrões, rasuras, emendas ou transportes para as margens"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário; sociedade empresária",
+          "what": "É permitido o uso de código de números ou de abreviaturas constantes de livro próprio, regularmente autenticado.",
+          "cond": [
+            "código ou abreviaturas constantes de livro próprio autenticado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É permitido o uso de código de números ou de abreviaturas, que constem de livro próprio, regularmente autenticado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

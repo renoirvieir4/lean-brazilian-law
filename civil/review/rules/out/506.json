@@ -1,0 +1,47 @@
+{
+  "art": "506",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "vendedor",
+          "what": "Se o comprador recusar-se a receber as quantias devidas, o vendedor, para exercer o direito de resgate, deve depositá-las judicialmente.",
+          "cond": [
+            "comprador recusa-se a receber as quantias devidas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o comprador se recusar a receber as quantias a que faz jus, o vendedor, para exercer o direito de resgate, as depositará judicialmente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "vendedor",
+          "what": "Verificada a insuficiência do depósito judicial, o vendedor não é restituído no domínio da coisa até e enquanto o comprador não for integralmente pago.",
+          "cond": [
+            "insuficiência do depósito judicial"
+          ],
+          "exc": [],
+          "when": "até e enquanto o comprador não for integralmente pago",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Verificada a insuficiência do depósito judicial, não será o vendedor restituído no domínio da coisa, até e enquanto não for integralmente pago o comprador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

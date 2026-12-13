@@ -1,0 +1,73 @@
+{
+  "art": "1.690",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "pais; na falta de um, o outro",
+          "what": "Compete aos pais, e na falta de um deles ao outro com exclusividade, representar os filhos menores de dezesseis anos.",
+          "cond": [
+            "filhos menores de dezesseis anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "representar os filhos menores de dezesseis anos"
+        },
+        {
+          "kind": "power",
+          "who": "pais; na falta de um, o outro",
+          "what": "Compete aos pais, e na falta de um deles ao outro com exclusividade, assistir os filhos até completarem a maioridade ou serem emancipados.",
+          "cond": [
+            "filhos menores até a maioridade ou emancipação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "bem como assisti-los até completarem a maioridade ou serem emancipados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pais",
+          "what": "Os pais devem decidir em comum as questões relativas aos filhos e a seus bens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os pais devem decidir em comum as questões relativas aos filhos e a seus bens"
+        },
+        {
+          "kind": "permission",
+          "who": "qualquer dos pais",
+          "what": "Havendo divergência, qualquer dos pais pode recorrer ao juiz para a solução necessária.",
+          "cond": [
+            "divergência entre os pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "havendo divergência, poderá qualquer deles recorrer ao juiz para a solução necessária"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

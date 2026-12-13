@@ -1,0 +1,59 @@
+{
+  "art": "527",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "vendedor",
+          "what": "Na recuperação da posse, é facultado ao vendedor reter as prestações pagas até o necessário para cobrir a depreciação da coisa, as despesas feitas e o mais que de direito lhe for devido.",
+          "cond": [
+            "recuperação da posse da coisa vendida (segunda hipótese do art. 526)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "526",
+              "path": ""
+            }
+          ],
+          "quote": "é facultado ao vendedor reter as prestações pagas até o necessário para cobrir a depreciação da coisa, as despesas feitas e o mais que de direito lhe for devido."
+        },
+        {
+          "kind": "duty",
+          "who": "vendedor",
+          "what": "O excedente das prestações pagas, que a retenção não alcança, deve ser devolvido ao comprador.",
+          "cond": [
+            "prestações pagas excedem o retido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O excedente será devolvido ao comprador;"
+        },
+        {
+          "kind": "duty",
+          "who": "comprador",
+          "what": "O que faltar para cobrir a depreciação, as despesas e o mais devido deve ser cobrado do comprador, na forma da lei processual.",
+          "cond": [
+            "prestações pagas não cobrem a retenção devida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e o que faltar lhe será cobrado, tudo na forma da lei processual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

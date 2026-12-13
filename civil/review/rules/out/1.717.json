@@ -1,0 +1,60 @@
+{
+  "art": "1.717",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "instituidor; administrador",
+          "what": "O prédio e os valores mobiliários do bem de família não podem ter destino diverso do previsto no art. 1.712.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.712",
+              "path": ""
+            }
+          ],
+          "quote": "não podem ter destino diverso do previsto no art. 1.712"
+        },
+        {
+          "kind": "prohibition",
+          "who": "instituidor; interessados; representantes legais",
+          "what": "O prédio e os valores mobiliários do bem de família não podem ser alienados sem o consentimento dos interessados e de seus representantes legais, ouvido o Ministério Público.",
+          "cond": [],
+          "exc": [
+            "consentimento dos interessados e de seus representantes legais, ouvido o Ministério Público"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ou serem alienados sem o consentimento dos interessados e seus representantes legais, ouvido o Ministério Público."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "constituídos como bem da família",
+          "other": [
+            {
+              "art": "1.711",
+              "path": ""
+            },
+            {
+              "art": "1.714",
+              "path": ""
+            }
+          ],
+          "why": "The institution is \"bem de família\" everywhere else in this chapter (arts. 1.711 to 1.722); \"bem da família\" (the family's property) is a slip for the technical term. The meaning is clear.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

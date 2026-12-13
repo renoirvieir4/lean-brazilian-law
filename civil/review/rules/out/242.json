@@ -1,0 +1,75 @@
+{
+  "art": "242",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor; credor",
+          "what": "Se o devedor empregou trabalho ou dispêndio no melhoramento ou aumento, o caso se regula pelas normas sobre benfeitorias do possuidor de boa-fé ou de má-fé.",
+          "cond": [
+            "devedor empregou trabalho ou dispêndio no melhoramento ou aumento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.219",
+              "path": ""
+            },
+            {
+              "art": "1.220",
+              "path": ""
+            },
+            {
+              "art": "1.221",
+              "path": ""
+            },
+            {
+              "art": "1.222",
+              "path": ""
+            }
+          ],
+          "quote": "Se para o melhoramento, ou aumento, empregou o devedor trabalho ou dispêndio, o caso se regulará pelas normas deste Código atinentes às benfeitorias realizadas pelo possuidor de boa-fé ou de má-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor; credor",
+          "what": "Quanto aos frutos percebidos, observa-se o disposto no Código sobre o possuidor de boa-fé ou de má-fé.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.214",
+              "path": ""
+            },
+            {
+              "art": "1.215",
+              "path": ""
+            },
+            {
+              "art": "1.216",
+              "path": ""
+            }
+          ],
+          "quote": "Quanto aos frutos percebidos, observar-se-á, do mesmo modo, o disposto neste Código, acerca do possuidor de boa-fé ou de má-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

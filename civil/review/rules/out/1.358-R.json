@@ -1,0 +1,126 @@
+{
+  "art": "1.358-R",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condomínio edilício com multipropriedade",
+          "what": "O condomínio edilício com multipropriedade instituída terá necessariamente um administrador profissional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O condomínio edilício em que tenha sido instituído o regime de multipropriedade em parte ou na totalidade de suas unidades autônomas terá necessariamente um administrador profissional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "partes do contrato de administração",
+          "what": "O prazo de duração do contrato de administração é livremente convencionado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O prazo de duração do contrato de administração será livremente convencionado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administrador profissional",
+          "what": "O administrador do condomínio é também o administrador de todos os condomínios em multipropriedade de suas unidades autônomas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-R",
+              "path": ""
+            }
+          ],
+          "quote": "O administrador do condomínio referido no caput deste artigo será também o administrador de todos os condomínios em multipropriedade de suas unidades autônomas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administrador e multiproprietários",
+          "what": "O administrador é mandatário legal de todos os multiproprietários, exclusivamente para atos de gestão ordinária, incluindo manutenção, conservação e limpeza.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O administrador será mandatário legal de todos os multiproprietários, exclusivamente para a realização dos atos de gestão ordinária da multipropriedade, incluindo manutenção, conservação e limpeza do imóvel e de suas instalações, equipamentos e mobiliário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "administrador",
+          "what": "O administrador pode modificar o regimento interno quanto aos aspectos estritamente operacionais da gestão da multipropriedade.",
+          "cond": [
+            "aspectos estritamente operacionais da gestão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O administrador poderá modificar o regimento interno quanto aos aspectos estritamente operacionais da gestão da multipropriedade no condomínio edilício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "administrador",
+          "what": "O administrador pode ou não ser prestador de serviços de hospedagem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O administrador pode ser ou não um prestador de serviços de hospedagem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

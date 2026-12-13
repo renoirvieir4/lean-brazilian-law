@@ -1,0 +1,27 @@
+{
+  "art": "329",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedor",
+          "what": "Havendo motivo grave para que não se efetue o pagamento no lugar determinado, o devedor pode pagar em outro, sem prejuízo para o credor.",
+          "cond": [
+            "motivo grave",
+            "sem prejuízo para o credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ocorrendo motivo grave para que se não efetue o pagamento no lugar determinado, poderá o devedor fazê-lo em outro, sem prejuízo para o credor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

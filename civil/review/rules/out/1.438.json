@@ -1,0 +1,45 @@
+{
+ "art": "1.438",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "devedor; credor",
+     "what": "O penhor rural constitui-se mediante instrumento público ou particular, registrado no Cartório de Registro de Imóveis da circunscrição em que estiverem situadas as coisas empenhadas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constitui-se o penhor rural mediante instrumento público ou particular, registrado no Cartório de Registro de Imóveis da circunscrição em que estiverem situadas as coisas empenhadas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor",
+     "what": "O devedor que promete pagar em dinheiro a dívida garantida por penhor rural pode emitir, em favor do credor, cédula rural pignoratícia, na forma da lei especial.",
+     "cond": [
+      "promessa de pagar em dinheiro a dívida garantida por penhor rural"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Prometendo pagar em dinheiro a dívida, que garante com penhor rural, o devedor poderá emitir, em favor do credor, cédula rural pignoratícia, na forma determinada em lei especial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "art": "534",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Contrato estimatório é aquele pelo qual o consignante entrega bens móveis ao consignatário, que fica autorizado a vendê-los, pagando ao consignante o preço ajustado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pelo contrato estimatório, o consignante entrega bens móveis ao consignatário, que fica autorizado a vendê-los, pagando àquele o preço ajustado,"
+        },
+        {
+          "kind": "permission",
+          "who": "consignatário",
+          "what": "O consignatário pode, no prazo estabelecido, restituir a coisa consignada em vez de pagar o preço.",
+          "cond": [
+            "prazo estabelecido no contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salvo se preferir, no prazo estabelecido, restituir-lhe a coisa consignada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

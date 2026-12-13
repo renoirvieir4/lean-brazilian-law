@@ -1,0 +1,49 @@
+{
+  "art": "1.337",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condômino ou possuidor que descumpre reiteradamente seus deveres",
+          "what": "Por deliberação de três quartos dos condôminos restantes, pode ser constrangido a pagar multa de até o quíntuplo da contribuição, conforme a gravidade e a reiteração das faltas, sem prejuízo das perdas e danos.",
+          "cond": [
+            "descumprimento reiterado dos deveres perante o condomínio",
+            "deliberação de três quartos dos condôminos restantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o quíntuplo do valor atribuído à contribuição",
+          "scope": "",
+          "refs": [],
+          "quote": "por deliberação de três quartos dos condôminos restantes, ser constrangido a pagar multa correspondente até ao quíntuplo do valor atribuído à contribuição para as despesas condominiais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condômino ou possuidor de comportamento antissocial",
+          "what": "Por reiterado comportamento antissocial que gere incompatibilidade de convivência, pode ser constrangido a pagar multa de dez vezes a contribuição, até ulterior deliberação da assembleia.",
+          "cond": [
+            "reiterado comportamento antissocial",
+            "incompatibilidade de convivência com os demais"
+          ],
+          "exc": [],
+          "when": "até ulterior deliberação da assembleia",
+          "amt": "décuplo do valor atribuído à contribuição",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser constrangido a pagar multa correspondente ao décuplo do valor atribuído à contribuição para as despesas condominiais, até ulterior deliberação da assembléia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

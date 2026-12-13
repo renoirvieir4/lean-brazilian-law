@@ -1,0 +1,41 @@
+{
+ "art": "1.515",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "casamento religioso",
+     "what": "O casamento religioso que atender às exigências da lei para a validade do casamento civil equipara-se a este, desde que registrado no registro próprio.",
+     "cond": [
+      "atende às exigências da lei para a validade do casamento civil",
+      "registro no registro próprio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O casamento religioso, que atender às exigências da lei para a validade do casamento civil, equipara-se a este, desde que registrado no registro próprio,"
+    },
+    {
+     "kind": "effect",
+     "who": "casamento religioso",
+     "what": "Os efeitos do casamento religioso registrado iniciam-se na data de sua celebração.",
+     "cond": [
+      "casamento religioso registrado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "produzindo efeitos a partir da data de sua celebração."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

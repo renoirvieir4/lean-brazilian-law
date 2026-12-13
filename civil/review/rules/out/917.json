@@ -1,0 +1,87 @@
+{
+  "art": "917",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "endossatário",
+          "what": "A cláusula de mandato lançada no endosso confere ao endossatário o exercício dos direitos inerentes ao título.",
+          "cond": [
+            "cláusula constitutiva de mandato lançada no endosso"
+          ],
+          "exc": [
+            "restrição expressamente estatuída"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cláusula constitutiva de mandato, lançada no endosso, confere ao endossatário o exercício dos direitos inerentes ao título, salvo restrição expressamente estatuída."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "endossatário de endosso-mandato",
+          "what": "O endossatário de endosso-mandato só pode endossar novamente o título como procurador, com os mesmos poderes que recebeu.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O endossatário de endosso-mandato só pode endossar novamente o título na qualidade de procurador, com os mesmos poderes que recebeu."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "endossatário de endosso-mandato",
+          "what": "A morte ou a superveniente incapacidade do endossante não faz perder a eficácia do endosso-mandato.",
+          "cond": [
+            "morte ou superveniente incapacidade do endossante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Com a morte ou a superveniente incapacidade do endossante, não perde eficácia o endosso-mandato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "O devedor pode opor ao endossatário de endosso-mandato somente as exceções que tiver contra o endossante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pode o devedor opor ao endossatário de endosso-mandato somente as exceções que tiver contra o endossante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

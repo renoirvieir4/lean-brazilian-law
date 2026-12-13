@@ -1,0 +1,31 @@
+{
+  "art": "1.165",
+  "faults": [
+    {
+      "path": "",
+      "kind": "missingWord",
+      "quote": "O nome sócio que vier a falecer",
+      "other": [],
+      "why": "Missing 'do': 'O nome do sócio que vier a falecer'."
+    },
+    {
+      "path": "",
+      "kind": "missingWord",
+      "quote": "o nome daquele for excluído",
+      "other": [],
+      "why": "Missing 'que': 'o nome daquele que for excluído'."
+    },
+    {
+      "path": "",
+      "kind": "contradiction",
+      "quote": "não poderão ser conservados no nome empresarial",
+      "other": [
+        {
+          "art": "1.165",
+          "path": "pu"
+        }
+      ],
+      "why": "The caput forbids keeping the name of a deceased, excluded or withdrawing partner, with no 'salvo' clause; the pu lets the partners authorize its keeping. In the authorized case both rules cannot be followed."
+    }
+  ]
+}

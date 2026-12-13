@@ -1,0 +1,67 @@
+{
+ "art": "1.539",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "presidente do ato; testemunhas",
+     "what": "Havendo moléstia grave de um nubente, o presidente do ato celebra o casamento onde ele se encontrar, perante duas testemunhas que saibam ler e escrever, mesmo à noite se urgente.",
+     "cond": [
+      "moléstia grave de um dos nubentes",
+      "nubente impedido de comparecer"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "No caso de moléstia grave de um dos nubentes, o presidente do ato irá celebrá-lo onde se encontrar o impedido, sendo urgente, ainda que à noite, perante duas testemunhas que saibam ler e escrever."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "presidente do ato",
+     "what": "A falta ou impedimento da autoridade competente é suprido pelos substitutos legais, e a do oficial do Registro Civil por outro ad hoc nomeado pelo presidente do ato.",
+     "cond": [
+      "falta ou impedimento da autoridade ou do oficial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A falta ou impedimento da autoridade competente para presidir o casamento suprir-se-á por qualquer dos seus substitutos legais, e a do oficial do Registro Civil por outro ad hoc, nomeado pelo presidente do ato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial ad hoc",
+     "what": "O termo avulso lavrado pelo oficial ad hoc é registrado no respectivo registro dentro de cinco dias, perante duas testemunhas, e fica arquivado.",
+     "cond": [],
+     "exc": [],
+     "when": "dentro em cinco dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O termo avulso, lavrado pelo oficial ad hoc, será registrado no respectivo registro dentro em cinco dias, perante duas testemunhas, ficando arquivado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

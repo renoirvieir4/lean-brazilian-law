@@ -1,0 +1,68 @@
+{
+  "art": "899",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "avalista",
+          "what": "O avalista equipara-se àquele cujo nome indicar; na falta de indicação, ao emitente ou devedor final.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O avalista equipara-se àquele cujo nome indicar; na falta de indicação, ao emitente ou devedor final."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "avalista",
+          "what": "Pagando o título, o avalista tem ação de regresso contra o avalizado e demais coobrigados anteriores.",
+          "cond": [
+            "avalista paga o título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pagando o título, tem o avalista ação de regresso contra o seu avalizado e demais coobrigados anteriores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "avalista",
+          "what": "Subsiste a responsabilidade do avalista, ainda que nula a obrigação daquele a quem se equipara.",
+          "cond": [
+            "nulidade da obrigação do avalizado"
+          ],
+          "exc": [
+            "nulidade decorrente de vício de forma"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Subsiste a responsabilidade do avalista, ainda que nula a obrigação daquele a quem se equipara, a menos que a nulidade decorra de vício de forma"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

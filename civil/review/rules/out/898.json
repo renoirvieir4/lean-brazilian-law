@@ -1,0 +1,64 @@
+{
+  "art": "898",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "avalista",
+          "what": "O aval deve ser dado no verso ou no anverso do próprio título.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O aval deve ser dado no verso ou no anverso do próprio título."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "avalista",
+          "what": "Para a validade do aval dado no anverso do título, basta a simples assinatura do avalista.",
+          "cond": [
+            "aval dado no anverso do título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para a validade do aval, dado no anverso do título, é suficiente a simples assinatura do avalista."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "avalista",
+          "what": "O aval cancelado considera-se não escrito.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se não escrito o aval cancelado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

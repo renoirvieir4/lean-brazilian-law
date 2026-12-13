@@ -1,0 +1,45 @@
+{
+  "art": "240",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "Se a coisa restituível se deteriorar sem culpa do devedor, o credor a recebe tal qual se ache, sem direito a indenização.",
+          "cond": [
+            "coisa restituível deteriorada sem culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a coisa restituível se deteriorar sem culpa do devedor, recebê-la-á o credor, tal qual se ache, sem direito a indenização; se por culpa do devedor, observar-se-á o disposto no art. 239."
+        },
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "Se a deterioração for por culpa do devedor, observa-se o disposto no art. 239.",
+          "cond": [
+            "deterioração por culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "239",
+              "path": ""
+            }
+          ],
+          "quote": "Se a coisa restituível se deteriorar sem culpa do devedor, recebê-la-á o credor, tal qual se ache, sem direito a indenização; se por culpa do devedor, observar-se-á o disposto no art. 239."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

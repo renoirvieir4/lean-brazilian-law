@@ -1,0 +1,45 @@
+{
+  "art": "897",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor; avalista",
+          "what": "O pagamento de título de crédito que contenha obrigação de pagar soma determinada pode ser garantido por aval.",
+          "cond": [
+            "obrigação de pagar soma determinada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O pagamento de título de crédito, que contenha obrigação de pagar soma determinada, pode ser garantido por aval."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "avalista",
+          "what": "É vedado o aval parcial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedado o aval parcial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

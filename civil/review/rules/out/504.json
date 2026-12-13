@@ -1,0 +1,78 @@
+{
+  "art": "504",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condômino em coisa indivisível",
+          "what": "Se outro consorte quiser, tanto por tanto, o condômino em coisa indivisível não pode vender a sua parte a estranhos.",
+          "cond": [
+            "coisa indivisível",
+            "outro consorte quer a parte, tanto por tanto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não pode um condômino em coisa indivisível vender a sua parte a estranhos, se outro consorte a quiser, tanto por tanto."
+        },
+        {
+          "kind": "right",
+          "who": "condômino a quem não se deu conhecimento da venda",
+          "what": "O condômino a quem não se deu conhecimento da venda pode, depositando o preço, haver para si a parte vendida a estranhos, se o requerer.",
+          "cond": [
+            "venda a estranhos feita sem conhecimento do condômino",
+            "depósito do preço"
+          ],
+          "exc": [],
+          "when": "no prazo de cento e oitenta dias, sob pena de decadência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O condômino, a quem não se der conhecimento da venda, poderá, depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de cento e oitenta dias, sob pena de decadência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condômino com benfeitorias de maior valor ou quinhão maior",
+          "what": "Sendo muitos os condôminos, tem preferência o que tiver benfeitorias de maior valor e, na falta de benfeitorias, o de quinhão maior.",
+          "cond": [
+            "pluralidade de condôminos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo muitos os condôminos, preferirá o que tiver benfeitorias de maior valor e, na falta de benfeitorias, o de quinhão maior."
+        },
+        {
+          "kind": "right",
+          "who": "comproprietários",
+          "what": "Se as partes forem iguais, os comproprietários que quiserem a parte vendida podem havê-la, depositando previamente o preço.",
+          "cond": [
+            "partes iguais em benfeitorias e quinhão",
+            "comproprietário que a quiser, depositando previamente o preço"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se as partes forem iguais, haverão a parte vendida os comproprietários, que a quiserem, depositando previamente o preço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

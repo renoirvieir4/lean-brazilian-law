@@ -1,0 +1,49 @@
+{
+  "art": "439",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "promitente do fato de terceiro",
+          "what": "Quem prometeu fato de terceiro responde por perdas e danos quando este não o executar.",
+          "cond": [
+            "terceiro não executa o fato prometido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que tiver prometido fato de terceiro responderá por perdas e danos, quando este o não executar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "promitente do fato de terceiro",
+          "what": "O promitente não responde por perdas e danos se o terceiro for o seu cônjuge, se o ato a ser praticado depender da anuência deste e se, pelo regime do casamento, a indenização vier de algum modo a recair sobre os bens do cônjuge.",
+          "cond": [
+            "terceiro é cônjuge do promitente",
+            "ato a ser praticado depende da anuência do cônjuge",
+            "pelo regime do casamento, a indenização viria de algum modo a recair sobre os bens do cônjuge"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Tal responsabilidade não existirá se o terceiro for o cônjuge do promitente, dependendo da sua anuência o ato a ser praticado, e desde que, pelo regime do casamento, a indenização, de algum modo, venha a recair sobre os seus bens."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

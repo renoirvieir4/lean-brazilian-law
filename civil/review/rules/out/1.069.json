@@ -1,0 +1,146 @@
+{
+  "art": "1.069",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: incumbem aos membros do conselho fiscal, individual ou conjuntamente, os deveres dos incisos I a VI"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "membros do conselho fiscal",
+          "what": "Os membros do conselho fiscal devem examinar, pelo menos trimestralmente, os livros e papéis da sociedade e o estado da caixa e da carteira.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo menos trimestralmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "examinar, pelo menos trimestralmente, os livros e papéis da sociedade e o estado da caixa e da carteira, devendo os administradores ou liquidantes prestar-lhes as informações solicitadas;"
+        },
+        {
+          "kind": "duty",
+          "who": "administradores ou liquidantes",
+          "what": "Os administradores ou liquidantes devem prestar aos membros do conselho fiscal as informações por eles solicitadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo os administradores ou liquidantes prestar-lhes as informações solicitadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "membros do conselho fiscal",
+          "what": "Os membros do conselho fiscal devem lavrar no livro de atas e pareceres o resultado dos exames do inciso I.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.069",
+              "path": "I"
+            }
+          ],
+          "quote": "lavrar no livro de atas e pareceres do conselho fiscal o resultado dos exames referidos no inciso I deste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "membros do conselho fiscal",
+          "what": "Os membros do conselho fiscal devem exarar parecer sobre os negócios e as operações sociais do exercício e apresentá-lo à assembleia anual, com base no balanço patrimonial e no de resultado econômico.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exarar no mesmo livro e apresentar à assembléia anual dos sócios parecer sobre os negócios e as operações sociais do exercício em que servirem, tomando por base o balanço patrimonial e o de resultado econômico;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "membros do conselho fiscal",
+          "what": "Os membros do conselho fiscal devem denunciar os erros, fraudes ou crimes que descobrirem, sugerindo providências úteis à sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "denunciar os erros, fraudes ou crimes que descobrirem, sugerindo providências úteis à sociedade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "membros do conselho fiscal",
+          "what": "Os membros do conselho fiscal devem convocar a assembleia dos sócios se a diretoria retardar por mais de trinta dias a convocação anual, ou sempre que ocorram motivos graves e urgentes.",
+          "cond": [
+            "retardo da diretoria, por mais de trinta dias, na convocação anual, ou ocorrência de motivos graves e urgentes"
+          ],
+          "exc": [],
+          "when": "mais de trinta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "convocar a assembléia dos sócios se a diretoria retardar por mais de trinta dias a sua convocação anual, ou sempre que ocorram motivos graves e urgentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "membros do conselho fiscal",
+          "what": "Durante o período de liquidação da sociedade, os membros do conselho fiscal devem praticar os atos do artigo, observadas as disposições reguladoras da liquidação.",
+          "cond": [
+            "período de liquidação da sociedade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "praticar, durante o período da liquidação da sociedade, os atos a que se refere este artigo, tendo em vista as disposições especiais reguladoras da liquidação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

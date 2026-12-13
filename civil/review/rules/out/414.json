@@ -1,0 +1,77 @@
+{
+  "art": "414",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "todos os devedores",
+          "what": "Sendo indivisível a obrigação, todos os devedores incorrem na pena se um deles faltar.",
+          "cond": [
+            "obrigação indivisível",
+            "falta de um dos devedores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo indivisível a obrigação, todos os devedores, caindo em falta um deles, incorrerão na pena; mas esta só se poderá demandar integralmente do culpado, respondendo cada um dos outros somente pela sua quota."
+        },
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "A pena só pode ser demandada integralmente do devedor culpado.",
+          "cond": [
+            "obrigação indivisível",
+            "devedor culpado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo indivisível a obrigação, todos os devedores, caindo em falta um deles, incorrerão na pena; mas esta só se poderá demandar integralmente do culpado, respondendo cada um dos outros somente pela sua quota."
+        },
+        {
+          "kind": "exemption",
+          "who": "devedores não culpados",
+          "what": "Cada um dos outros devedores responde somente pela sua quota.",
+          "cond": [
+            "obrigação indivisível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo indivisível a obrigação, todos os devedores, caindo em falta um deles, incorrerão na pena; mas esta só se poderá demandar integralmente do culpado, respondendo cada um dos outros somente pela sua quota."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedores não culpados",
+          "what": "Aos devedores não culpados fica reservada ação regressiva contra quem deu causa à aplicação da pena.",
+          "cond": [
+            "pena aplicada por culpa de outro devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aos não culpados fica reservada a ação regressiva contra aquele que deu causa à aplicação da pena."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

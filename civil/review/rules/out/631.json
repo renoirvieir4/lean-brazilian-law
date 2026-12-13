@@ -1,0 +1,40 @@
+{
+  "art": "631",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "depositário",
+          "what": "Salvo disposição em contrário, a restituição da coisa deve dar-se no lugar em que ela tiver de ser guardada.",
+          "cond": [
+            "ausência de disposição em contrário"
+          ],
+          "exc": [
+            "disposição em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a restituição da coisa deve dar-se no lugar em que tiver de ser guardada."
+        },
+        {
+          "kind": "duty",
+          "who": "depositante",
+          "what": "As despesas de restituição correm por conta do depositante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As despesas de restituição correm por conta do depositante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

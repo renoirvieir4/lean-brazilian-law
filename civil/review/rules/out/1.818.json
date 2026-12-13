@@ -1,0 +1,48 @@
+{
+  "art": "1.818",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "indigno reabilitado",
+          "what": "O indigno que incorreu em atos que determinem a exclusão da herança é admitido a suceder se o ofendido o tiver expressamente reabilitado em testamento ou em outro ato autêntico.",
+          "cond": [
+            "reabilitação expressa do ofendido em testamento ou ato autêntico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que incorreu em atos que determinem a exclusão da herança será admitido a suceder, se o ofendido o tiver expressamente reabilitado em testamento, ou em outro ato autêntico."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "indigno contemplado em testamento",
+          "what": "Na falta de reabilitação expressa, o indigno contemplado em testamento pode suceder no limite da disposição testamentária, se o testador já conhecia a causa da indignidade ao testar.",
+          "cond": [
+            "ausência de reabilitação expressa",
+            "testador conhecia a causa da indignidade ao testar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "limite da disposição testamentária",
+          "scope": "",
+          "refs": [],
+          "quote": "Não havendo reabilitação expressa, o indigno, contemplado em testamento do ofendido, quando o testador, ao testar, já conhecia a causa da indignidade, pode suceder no limite da disposição testamentária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

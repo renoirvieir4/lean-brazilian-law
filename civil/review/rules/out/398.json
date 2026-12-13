@@ -1,0 +1,26 @@
+{
+  "art": "398",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Nas obrigações provenientes de ato ilícito, o devedor considera-se em mora desde a prática do ato.",
+          "cond": [
+            "obrigação proveniente de ato ilícito"
+          ],
+          "exc": [],
+          "when": "desde a prática do ato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas obrigações provenientes de ato ilícito, considera-se o devedor em mora, desde que o praticou."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

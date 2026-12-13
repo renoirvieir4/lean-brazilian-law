@@ -1,0 +1,47 @@
+{
+  "art": "393",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "O devedor não responde pelos prejuízos resultantes de caso fortuito ou força maior, salvo se expressamente se houver responsabilizado por eles.",
+          "cond": [
+            "prejuízos resultantes de caso fortuito ou força maior"
+          ],
+          "exc": [
+            "responsabilização expressa do devedor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor não responde pelos prejuízos resultantes de caso fortuito ou força maior, se expressamente não se houver por eles responsabilizado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "O caso fortuito ou de força maior verifica-se no fato necessário, cujos efeitos não era possível evitar ou impedir.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O caso fortuito ou de força maior verifica-se no fato necessário, cujos efeitos não era possível evitar ou impedir."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

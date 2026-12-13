@@ -1,0 +1,38 @@
+{
+ "art": "1.423",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor anticrético",
+     "what": "O credor anticrético tem direito a reter em seu poder o bem enquanto a dívida não for paga.",
+     "cond": [
+      "dívida não paga"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O credor anticrético tem direito a reter em seu poder o bem, enquanto a dívida não for paga;"
+    },
+    {
+     "kind": "effect",
+     "who": "credor anticrético",
+     "what": "O direito de retenção do credor anticrético se extingue decorridos quinze anos da data de sua constituição.",
+     "cond": [],
+     "exc": [],
+     "when": "quinze anos da data de sua constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "extingue-se esse direito decorridos quinze anos da data de sua constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

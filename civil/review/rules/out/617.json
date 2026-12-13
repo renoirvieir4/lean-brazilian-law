@@ -1,0 +1,27 @@
+{
+  "art": "617",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empreiteiro",
+          "what": "O empreiteiro deve pagar os materiais que recebeu, se os inutilizar por imperícia ou negligência.",
+          "cond": [
+            "empreiteiro recebeu os materiais",
+            "inutilização por imperícia ou negligência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O empreiteiro é obrigado a pagar os materiais que recebeu, se por imperícia ou negligência os inutilizar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

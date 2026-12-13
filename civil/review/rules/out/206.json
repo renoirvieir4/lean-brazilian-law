@@ -1,0 +1,434 @@
+{
+  "art": "206",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Prescreve:' antecede os §§ 1º a 5º, cada um com seu prazo."
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Em um ano:' antecede os incisos I, III, IV e V (o II está revogado)."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "hospedeiros; fornecedores de víveres",
+          "what": "Prescreve em um ano a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos.",
+          "cond": [],
+          "exc": [],
+          "when": "um ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "tabeliães; auxiliares da justiça; serventuários judiciais; árbitros; peritos",
+          "what": "Prescreve em um ano a pretensão dos tabeliães, auxiliares da justiça, serventuários judiciais, árbitros e peritos pela percepção de emolumentos, custas e honorários.",
+          "cond": [],
+          "exc": [],
+          "when": "um ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão dos tabeliães, auxiliares da justiça, serventuários judiciais, árbitros e peritos, pela percepção de emolumentos, custas e honorários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "peritos",
+          "what": "Prescreve em um ano a pretensão contra os peritos pela avaliação dos bens que entraram para a formação do capital de sociedade anônima.",
+          "cond": [],
+          "exc": [],
+          "when": "um ano, contado da publicação da ata da assembleia que aprovar o laudo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão contra os peritos, pela avaliação dos bens que entraram para a formação do capital de sociedade anônima, contado da publicação da ata da assembléia que aprovar o laudo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credores não pagos; sócios, acionistas e liquidantes",
+          "what": "Prescreve em um ano a pretensão dos credores não pagos contra os sócios ou acionistas e os liquidantes.",
+          "cond": [],
+          "exc": [],
+          "when": "um ano, contado da publicação da ata de encerramento da liquidação da sociedade",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão dos credores não pagos contra os sócios ou acionistas e os liquidantes, contado o prazo da publicação da ata de encerramento da liquidação da sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor de prestações alimentares",
+          "what": "Prescreve em dois anos a pretensão para haver prestações alimentares.",
+          "cond": [],
+          "exc": [],
+          "when": "dois anos, a partir da data em que se vencerem",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em dois anos, a pretensão para haver prestações alimentares, a partir da data em que se vencerem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Em três anos:' antecede os incisos I a IX; o VII tem alíneas a a c."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em três anos a pretensão relativa a aluguéis de prédios urbanos ou rústicos.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão relativa a aluguéis de prédios urbanos ou rústicos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em três anos a pretensão para receber prestações vencidas de rendas temporárias ou vitalícias.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão para receber prestações vencidas de rendas temporárias ou vitalícias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em três anos a pretensão para haver juros, dividendos ou quaisquer prestações acessórias, pagáveis em períodos não maiores de um ano, com capitalização ou sem ela.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão para haver juros, dividendos ou quaisquer prestações acessórias, pagáveis, em períodos não maiores de um ano, com capitalização ou sem ela;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em três anos a pretensão de ressarcimento de enriquecimento sem causa.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão de ressarcimento de enriquecimento sem causa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em três anos a pretensão de reparação civil.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão de reparação civil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VI",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "quem recebeu lucros ou dividendos de má-fé",
+          "what": "Prescreve em três anos a pretensão de restituição dos lucros ou dividendos recebidos de má-fé.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos, da data em que foi deliberada a distribuição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão de restituição dos lucros ou dividendos recebidos de má-fé, correndo o prazo da data em que foi deliberada a distribuição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VII",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fundadores; administradores e fiscais; liquidantes",
+          "what": "Prescreve em três anos a pretensão contra as pessoas indicadas nas alíneas, por violação da lei ou do estatuto, contado o prazo conforme a alínea aplicável.",
+          "cond": [
+            "violação da lei ou do estatuto"
+          ],
+          "exc": [],
+          "when": "três anos, contado conforme a alínea aplicável",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão contra as pessoas em seguida indicadas por violação da lei ou do estatuto, contado o prazo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VII/a",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fundadores",
+          "what": "Para os fundadores, o prazo de três anos conta-se da publicação dos atos constitutivos da sociedade anônima.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos, da publicação dos atos constitutivos da sociedade anônima",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para os fundadores, da publicação dos atos constitutivos da sociedade anônima;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VII/b",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administradores; fiscais",
+          "what": "Para os administradores ou fiscais, o prazo de três anos conta-se da apresentação aos sócios do balanço do exercício em que a violação foi praticada, ou da reunião ou assembleia geral que dela deva tomar conhecimento.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos, da apresentação do balanço ou da reunião ou assembleia que deva tomar conhecimento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para os administradores, ou fiscais, da apresentação, aos sócios, do balanço referente ao exercício em que a violação tenha sido praticada, ou da reunião ou assembléia geral que dela deva tomar conhecimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VII/c",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "liquidantes",
+          "what": "Para os liquidantes, o prazo de três anos conta-se da primeira assembleia semestral posterior à violação.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos, da primeira assembleia semestral posterior à violação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para os liquidantes, da primeira assembléia semestral posterior à violação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VIII",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em três anos a pretensão para haver o pagamento de título de crédito, ressalvadas as disposições de lei especial.",
+          "cond": [],
+          "exc": [
+            "disposições de lei especial"
+          ],
+          "when": "três anos, a contar do vencimento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão para haver o pagamento de título de crédito, a contar do vencimento, ressalvadas as disposições de lei especial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IX",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "beneficiário e terceiro prejudicado, contra o segurador",
+          "what": "Prescreve em três anos a pretensão do beneficiário contra o segurador, e a do terceiro prejudicado, no seguro de responsabilidade civil obrigatório.",
+          "cond": [
+            "seguro de responsabilidade civil obrigatório"
+          ],
+          "exc": [],
+          "when": "três anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão do beneficiário contra o segurador, e a do terceiro prejudicado, no caso de seguro de responsabilidade civil obrigatório."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular da pretensão relativa à tutela",
+          "what": "Prescreve em quatro anos a pretensão relativa à tutela.",
+          "cond": [],
+          "exc": [],
+          "when": "quatro anos, a contar da data da aprovação das contas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em quatro anos, a pretensão relativa à tutela, a contar da data da aprovação das contas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Em cinco anos:' antecede os incisos I a III."
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Prescreve em cinco anos a pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular.",
+          "cond": [],
+          "exc": [],
+          "when": "cinco anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "profissionais liberais; procuradores judiciais; curadores; professores",
+          "what": "Prescreve em cinco anos a pretensão dessas pessoas pelos seus honorários.",
+          "cond": [],
+          "exc": [],
+          "when": "cinco anos, contado da conclusão dos serviços, da cessação dos respectivos contratos ou mandato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão dos profissionais liberais em geral, procuradores judiciais, curadores e professores pelos seus honorários, contado o prazo da conclusão dos serviços, da cessação dos respectivos contratos ou mandato;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "vencedor da demanda",
+          "what": "Prescreve em cinco anos a pretensão do vencedor para haver do vencido o que despendeu em juízo.",
+          "cond": [],
+          "exc": [],
+          "when": "cinco anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pretensão do vencedor para haver do vencido o que despendeu em juízo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

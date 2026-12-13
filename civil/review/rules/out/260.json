@@ -1,0 +1,69 @@
+{
+  "art": "260",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cada credor",
+          "what": "Havendo pluralidade de credores, cada um pode exigir a dívida inteira.",
+          "cond": [
+            "pluralidade de credores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a pluralidade for dos credores, poderá cada um destes exigir a dívida inteira; mas o devedor ou devedores se desobrigarão, pagando:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor ou devedores",
+          "what": "No caso de pluralidade de credores, o devedor se desobriga pagando a todos conjuntamente.",
+          "cond": [
+            "pluralidade de credores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a todos conjuntamente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor ou devedores",
+          "what": "No caso de pluralidade de credores, o devedor se desobriga pagando a um deles, desde que este dê caução de ratificação dos outros credores.",
+          "cond": [
+            "pluralidade de credores",
+            "caução de ratificação dada pelo credor recebedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a um, dando este caução de ratificação dos outros credores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

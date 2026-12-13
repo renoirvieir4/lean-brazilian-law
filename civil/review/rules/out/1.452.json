@@ -1,0 +1,47 @@
+{
+ "art": "1.452",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "devedor; credor",
+     "what": "O penhor de direito constitui-se mediante instrumento público ou particular, registrado no Registro de Títulos e Documentos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constitui-se o penhor de direito mediante instrumento público ou particular, registrado no Registro de Títulos e Documentos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "titular do direito empenhado",
+     "what": "O titular do direito empenhado deve entregar ao credor pignoratício os documentos comprobatórios desse direito.",
+     "cond": [
+      "penhor de direito"
+     ],
+     "exc": [
+      "titular com interesse legítimo em conservar os documentos"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O titular de direito empenhado deverá entregar ao credor pignoratício os documentos comprobatórios desse direito, salvo se tiver interesse legítimo em conservá-los."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

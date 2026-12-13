@@ -1,0 +1,40 @@
+{
+  "art": "1.015",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "administradores",
+          "what": "No silêncio do contrato, os administradores podem praticar todos os atos pertinentes à gestão da sociedade.",
+          "cond": [
+            "silêncio do contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os administradores podem praticar todos os atos pertinentes à gestão da sociedade"
+        },
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Não constituindo objeto social, a oneração ou a venda de bens imóveis depende da decisão da maioria dos sócios.",
+          "cond": [
+            "oneração ou venda de bens imóveis que não constitua objeto social"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria dos sócios",
+          "scope": "",
+          "refs": [],
+          "quote": "a oneração ou a venda de bens imóveis depende do que a maioria dos sócios decidir."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "art": "927",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "causador do dano",
+          "what": "Quem, por ato ilícito (arts. 186 e 187), causa dano a outrem fica obrigado a repará-lo.",
+          "cond": [
+            "ato ilícito (arts. 186 e 187)",
+            "dano a outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "186",
+              "path": ""
+            },
+            {
+              "art": "187",
+              "path": ""
+            }
+          ],
+          "quote": "Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autor do dano",
+          "what": "Há obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei ou quando a atividade normalmente desenvolvida pelo autor implicar, por sua natureza, risco para os direitos de outrem.",
+          "cond": [
+            "casos especificados em lei",
+            "atividade de risco normalmente desenvolvida pelo autor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

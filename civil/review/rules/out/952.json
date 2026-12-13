@@ -1,0 +1,64 @@
+{
+  "art": "952",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "quem usurpa ou esbulha bem alheio",
+          "what": "Havendo usurpação ou esbulho do alheio, além da restituição da coisa, a indenização consiste em pagar o valor das deteriorações e os lucros cessantes.",
+          "cond": [
+            "usurpação ou esbulho do alheio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a indenização consistirá em pagar o valor das suas deteriorações e o devido a título de lucros cessantes"
+        },
+        {
+          "kind": "duty",
+          "who": "quem usurpa ou esbulha bem alheio",
+          "what": "Faltando a coisa, deve reembolsar ao prejudicado o seu equivalente.",
+          "cond": [
+            "usurpação ou esbulho do alheio",
+            "falta a própria coisa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "faltando a coisa, dever-se-á reembolsar o seu equivalente ao prejudicado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "quem deve restituir o equivalente",
+          "what": "Quando não exista a própria coisa, o equivalente é estimado pelo preço ordinário e pelo preço de afeição.",
+          "cond": [
+            "não exista a própria coisa"
+          ],
+          "exc": [
+            "preço de afeição que se avantaje ao preço ordinário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para se restituir o equivalente, quando não exista a própria coisa, estimar-se-á ela pelo seu preço ordinário e pelo de afeição, contanto que este não se avantaje àquele."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

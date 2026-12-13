@@ -1,0 +1,63 @@
+{
+  "art": "1.757",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutores",
+          "what": "Os tutores prestam contas de dois em dois anos, e também ao deixarem o exercício da tutela ou quando o juiz achar conveniente.",
+          "cond": [
+            "ao deixarem o exercício da tutela",
+            "quando o juiz achar conveniente"
+          ],
+          "exc": [],
+          "when": "de dois em dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os tutores prestarão contas de dois em dois anos, e também quando, por qualquer motivo, deixarem o exercício da tutela ou toda vez que o juiz achar conveniente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tutores; juiz; interessados",
+          "what": "As contas são prestadas em juízo e julgadas depois da audiência dos interessados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As contas serão prestadas em juízo, e julgadas depois da audiência dos interessados"
+        },
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "O tutor recolhe imediatamente a estabelecimento bancário oficial os saldos, ou adquire bens imóveis, títulos, obrigações ou letras, na forma do § 1º do art. 1.753.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.753",
+              "path": "p1"
+            }
+          ],
+          "quote": "recolhendo o tutor imediatamente a estabelecimento bancário oficial os saldos, ou adquirindo bens imóveis, ou títulos, obrigações ou letras, na forma do § 1 o do art. 1.753"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

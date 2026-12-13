@@ -1,0 +1,58 @@
+{
+  "art": "1.564",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz as consequências, para o cônjuge culpado, da anulação do casamento; cada inciso enuncia uma."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge culpado pela anulação",
+          "what": "Quando o casamento for anulado por culpa de um dos cônjuges, o culpado perde todas as vantagens havidas do cônjuge inocente.",
+          "cond": [
+            "casamento anulado por culpa de um dos cônjuges"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na perda de todas as vantagens havidas do cônjuge inocente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "cônjuge culpado pela anulação",
+          "what": "Quando o casamento for anulado por culpa de um dos cônjuges, o culpado deve cumprir as promessas que lhe fez no contrato antenupcial.",
+          "cond": [
+            "casamento anulado por culpa de um dos cônjuges"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.653",
+              "path": ""
+            }
+          ],
+          "quote": "na obrigação de cumprir as promessas que lhe fez no contrato antenupcial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

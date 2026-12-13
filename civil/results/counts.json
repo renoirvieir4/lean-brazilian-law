@@ -1,0 +1,208 @@
+{
+ "source": {
+  "title": "Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), texto compilado",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "file": "data/source/l10406compilada.htm",
+  "sha256": "c7155168530f44d559ec668650ad9c7c62bb53d0acfce41c62b83446fdee6613",
+  "encoding": "cp1252"
+ },
+ "articles": {
+  "total": 2092,
+  "numbered": 2046,
+  "lettered": 46,
+  "byStatus": {
+   "inForce": 2017,
+   "revoked": 74,
+   "vetoed": 1
+  }
+ },
+ "units": {
+  "total": 3866,
+  "byKind": {
+   "caput": 2092,
+   "inciso": 857,
+   "paragrafoUnico": 380,
+   "paragrafo": 525,
+   "alinea": 12
+  },
+  "byStatus": {
+   "inForce": 3764,
+   "revoked": 95,
+   "vetoed": 7
+  }
+ },
+ "amendmentNotes": {
+  "unitsWithNotes": 494,
+  "redacaoDada": 99,
+  "incluido": 302,
+  "revogado": 95
+ },
+ "references": {
+  "citations": 330,
+  "internalCitations": 322,
+  "externalCitations": 8,
+  "internalTargets": 446,
+  "byForm": {
+   "previousArticle": 73,
+   "explicit": 180,
+   "sameArticle": 31,
+   "previousArticles": 9,
+   "previousInciso": 3,
+   "external": 8,
+   "nextArticles": 4,
+   "previousParagraph": 13,
+   "nextArticle": 4,
+   "nextParagraph": 2,
+   "possessive": 1,
+   "contextual": 2
+  },
+  "failing": 4,
+  "censusSecondReading": {
+   "right": 309,
+   "wrong": 0,
+   "partial": 19,
+   "missed": 3,
+   "notACitation": 96
+  }
+ },
+ "structure": {
+  "seqFaults": 0,
+  "gaps": 0,
+  "dups": 0,
+  "badSegs": 0,
+  "artOrdinalFaults": 0,
+  "parOrdinalFaults": 0,
+  "loneParagraphs": 0,
+  "uniqueBesideNumbered": 0,
+  "artDotFaults": 1,
+  "printedLabelFaults": 9
+ },
+ "figures": {
+  "pairs": 23,
+  "disagree": 0
+ },
+ "faults": {
+  "total": 45,
+  "byKind": {
+   "refToInactive": 4,
+   "wrongReference": 4,
+   "punctuation": 2,
+   "expired": 3,
+   "heldUnconstitutional": 1,
+   "supersededByAmendment": 3,
+   "contradiction": 1,
+   "gap": 2,
+   "staleName": 3,
+   "extraWord": 2,
+   "wrongWord": 19,
+   "conflictingDefinition": 1
+  },
+  "byOrigin": {
+   "law": 44,
+   "compilation": 1
+  },
+  "lawByKind": {
+   "refToInactive": 4,
+   "wrongReference": 4,
+   "punctuation": 1,
+   "expired": 3,
+   "heldUnconstitutional": 1,
+   "supersededByAmendment": 3,
+   "contradiction": 1,
+   "gap": 2,
+   "staleName": 3,
+   "extraWord": 2,
+   "wrongWord": 19,
+   "conflictingDefinition": 1
+  },
+  "proved": 7,
+  "recorded": 36
+ },
+ "rules": {
+  "total": 4189,
+  "byKind": {
+   "definition": 278,
+   "effect": 993,
+   "right": 406,
+   "other": 64,
+   "presumption": 84,
+   "power": 155,
+   "procedure": 504,
+   "prohibition": 282,
+   "permission": 475,
+   "duty": 650,
+   "invalidity": 143,
+   "exemption": 155
+  },
+  "unitsEncoded": 3576
+ },
+ "originAudit": {
+  "unitsChecked": 3764,
+  "unitsNotInCompilationPage": 0,
+  "unannotatedUnitsNotInEnactedText": 0
+ },
+ "bill": {
+  "instructions": 1117,
+  "rewritten": 900,
+  "added": 217,
+  "unnumbered": 86,
+  "revocations": 202,
+  "findings": 224,
+  "byEvidence": {
+   "proved": 87,
+   "counted": 1,
+   "read (two readings agree)": 136
+  },
+  "byKind": {
+   "reusesRevoked": 30,
+   "keepMissing": 1,
+   "designationGap": 6,
+   "duplicateDesignation": 2,
+   "uniqueBesideNumbered": 20,
+   "loneParagraph": 1,
+   "designation": 15,
+   "danglingRef": 6,
+   "refToInactive": 5,
+   "unnumbered": 1,
+   "noNR": 1,
+   "wrongWord": 44,
+   "punctuation": 34,
+   "circular": 1,
+   "extraWord": 14,
+   "missingWord": 11,
+   "other": 6,
+   "wrongReference": 12,
+   "gap": 4,
+   "vacuousCondition": 1,
+   "contradiction": 6,
+   "conflictingFigures": 2,
+   "conflictingDefinition": 1
+  },
+  "correctedInAvulso": 12,
+  "readingRejected": 136
+ },
+ "secondReading": {
+  "batchesReviewed": 11,
+  "units": 3764,
+  "ok": 3406,
+  "fixed": 358,
+  "fixedFields": {
+   "cond": 104,
+   "refs": 111,
+   "kind": 31,
+   "who": 27,
+   "exc": 37,
+   "scope": 11,
+   "what": 93,
+   "quote": 11,
+   "amt": 44,
+   "faults": 1,
+   "when": 16,
+   "rules": 23,
+   "note": 8
+  },
+  "faultsConfirmed": 14,
+  "faultsRejected": 8,
+  "faultsAdded": 20
+ }
+}

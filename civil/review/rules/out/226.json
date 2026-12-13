@@ -1,0 +1,72 @@
+{
+  "art": "226",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empresários e sociedades",
+          "what": "Os livros e fichas dos empresários e sociedades provam contra as pessoas a que pertencem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os livros e fichas dos empresários e sociedades provam contra as pessoas a que pertencem, e, em seu favor, quando, escriturados sem vício extrínseco ou intrínseco, forem confirmados por outros subsídios."
+        },
+        {
+          "kind": "effect",
+          "who": "empresários e sociedades",
+          "what": "Os livros e fichas provam em favor do empresário ou da sociedade quando escriturados sem vício extrínseco ou intrínseco e confirmados por outros subsídios.",
+          "cond": [
+            "escriturados sem vício extrínseco ou intrínseco",
+            "confirmados por outros subsídios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os livros e fichas dos empresários e sociedades provam contra as pessoas a que pertencem, e, em seu favor, quando, escriturados sem vício extrínseco ou intrínseco, forem confirmados por outros subsídios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A prova resultante dos livros e fichas não basta nos casos em que a lei exige escritura pública ou escrito particular revestido de requisitos especiais.",
+          "cond": [
+            "lei exige escritura pública ou escrito particular com requisitos especiais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A prova resultante dos livros e fichas não é bastante nos casos em que a lei exige escritura pública, ou escrito particular revestido de requisitos especiais, e pode ser ilidida pela comprovação da falsidade ou inexatidão dos lançamentos."
+        },
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A prova dos livros e fichas pode ser ilidida pela comprovação da falsidade ou inexatidão dos lançamentos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A prova resultante dos livros e fichas não é bastante nos casos em que a lei exige escritura pública, ou escrito particular revestido de requisitos especiais, e pode ser ilidida pela comprovação da falsidade ou inexatidão dos lançamentos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

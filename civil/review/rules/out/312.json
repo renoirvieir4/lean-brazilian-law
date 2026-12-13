@@ -1,0 +1,54 @@
+{
+  "art": "312",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "terceiros (penhorante ou impugnante)",
+          "what": "Se o devedor pagar ao credor, apesar de intimado da penhora do crédito ou da impugnação de terceiros, o pagamento não vale contra estes.",
+          "cond": [
+            "devedor intimado da penhora ou da impugnação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o devedor pagar ao credor, apesar de intimado da penhora feita sobre o crédito, ou da impugnação a ele oposta por terceiros, o pagamento não valerá contra estes, que poderão constranger o devedor a pagar de novo, ficando-lhe ressalvado o regresso contra o credor."
+        },
+        {
+          "kind": "right",
+          "who": "terceiros",
+          "what": "Os terceiros podem constranger o devedor a pagar de novo.",
+          "cond": [
+            "pagamento feito apesar de intimado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o devedor pagar ao credor, apesar de intimado da penhora feita sobre o crédito, ou da impugnação a ele oposta por terceiros, o pagamento não valerá contra estes, que poderão constranger o devedor a pagar de novo, ficando-lhe ressalvado o regresso contra o credor."
+        },
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Fica ressalvado ao devedor o regresso contra o credor.",
+          "cond": [
+            "pagamento feito apesar de intimado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o devedor pagar ao credor, apesar de intimado da penhora feita sobre o crédito, ou da impugnação a ele oposta por terceiros, o pagamento não valerá contra estes, que poderão constranger o devedor a pagar de novo, ficando-lhe ressalvado o regresso contra o credor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

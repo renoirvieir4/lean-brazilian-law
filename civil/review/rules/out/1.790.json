@@ -1,0 +1,99 @@
+{
+  "art": "1.790",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: a companheira ou o companheiro participa da sucessão do outro nas condições dos incisos; cada inciso traz a regra completa"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "companheira ou companheiro sobrevivente; filhos comuns",
+          "what": "Na sucessão quanto aos bens adquiridos onerosamente na vigência da união estável, a companheira ou o companheiro, se concorrer com filhos comuns, tem direito a uma quota equivalente à que a lei atribuir ao filho.",
+          "cond": [
+            "bens adquiridos onerosamente na união estável",
+            "concorrência com filhos comuns"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "quota equivalente à atribuída por lei ao filho",
+          "scope": "",
+          "refs": [],
+          "quote": "se concorrer com filhos comuns, terá direito a uma quota equivalente à que por lei for atribuída ao filho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "companheira ou companheiro sobrevivente; descendentes só do autor da herança",
+          "what": "Na sucessão quanto aos bens adquiridos onerosamente na vigência da união estável, a companheira ou o companheiro, se concorrer com descendentes só do autor da herança, tem direito à metade do que couber a cada um destes.",
+          "cond": [
+            "bens adquiridos onerosamente na união estável",
+            "concorrência com descendentes só do autor da herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "metade do que couber a cada descendente",
+          "scope": "",
+          "refs": [],
+          "quote": "se concorrer com descendentes só do autor da herança, tocar-lhe-á a metade do que couber a cada um daqueles;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "companheira ou companheiro sobrevivente; outros parentes sucessíveis",
+          "what": "Na sucessão quanto aos bens adquiridos onerosamente na vigência da união estável, a companheira ou o companheiro, se concorrer com outros parentes sucessíveis, tem direito a um terço da herança.",
+          "cond": [
+            "bens adquiridos onerosamente na união estável",
+            "concorrência com outros parentes sucessíveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "um terço da herança",
+          "scope": "",
+          "refs": [],
+          "quote": "se concorrer com outros parentes sucessíveis, terá direito a um terço da herança;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "companheira ou companheiro sobrevivente",
+          "what": "Na sucessão quanto aos bens adquiridos onerosamente na vigência da união estável, não havendo parentes sucessíveis, a companheira ou o companheiro tem direito à totalidade da herança.",
+          "cond": [
+            "bens adquiridos onerosamente na união estável",
+            "não havendo parentes sucessíveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "totalidade da herança",
+          "scope": "",
+          "refs": [],
+          "quote": "não havendo parentes sucessíveis, terá direito à totalidade da herança."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

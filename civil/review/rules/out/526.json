@@ -1,0 +1,40 @@
+{
+  "art": "526",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "vendedor",
+          "what": "Verificada a mora do comprador, o vendedor pode mover contra ele ação de cobrança das prestações vencidas e vincendas e do que mais lhe for devido.",
+          "cond": [
+            "mora do comprador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá o vendedor mover contra ele a competente ação de cobrança das prestações vencidas e vincendas e o mais que lhe for devido;"
+        },
+        {
+          "kind": "right",
+          "who": "vendedor",
+          "what": "Verificada a mora do comprador, o vendedor pode, em alternativa, recuperar a posse da coisa vendida.",
+          "cond": [
+            "mora do comprador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ou poderá recuperar a posse da coisa vendida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

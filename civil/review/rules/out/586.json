@@ -1,0 +1,38 @@
+{
+  "art": "586",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "O mútuo é o empréstimo de coisas fungíveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O mútuo é o empréstimo de coisas fungíveis."
+        },
+        {
+          "kind": "duty",
+          "who": "mutuário",
+          "what": "O mutuário deve restituir ao mutuante o que dele recebeu, em coisa do mesmo gênero, qualidade e quantidade.",
+          "cond": [
+            "mútuo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O mutuário é obrigado a restituir ao mutuante o que dele recebeu em coisa do mesmo gênero, qualidade e quantidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

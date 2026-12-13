@@ -1,0 +1,76 @@
+{
+  "art": "416",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "credor",
+          "what": "Para exigir a pena convencional, o credor não precisa alegar prejuízo.",
+          "cond": [
+            "exigência da pena convencional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para exigir a pena convencional, não é necessário que o credor alegue prejuízo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "credor",
+          "what": "Ainda que o prejuízo exceda o previsto na cláusula penal, o credor não pode exigir indenização suplementar se assim não foi convencionado.",
+          "cond": [
+            "prejuízo excede a pena",
+            "indenização suplementar não convencionada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ainda que o prejuízo exceda ao previsto na cláusula penal, não pode o credor exigir indenização suplementar se assim não foi convencionado. Se o tiver sido, a pena vale como mínimo da indenização, competindo ao credor provar o prejuízo excedente."
+        },
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Se a indenização suplementar foi convencionada, a pena vale como mínimo da indenização.",
+          "cond": [
+            "indenização suplementar convencionada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a pena como mínimo da indenização",
+          "scope": "",
+          "refs": [],
+          "quote": "Ainda que o prejuízo exceda ao previsto na cláusula penal, não pode o credor exigir indenização suplementar se assim não foi convencionado. Se o tiver sido, a pena vale como mínimo da indenização, competindo ao credor provar o prejuízo excedente."
+        },
+        {
+          "kind": "procedure",
+          "who": "credor",
+          "what": "Se a indenização suplementar foi convencionada, cabe ao credor provar o prejuízo excedente.",
+          "cond": [
+            "indenização suplementar convencionada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ainda que o prejuízo exceda ao previsto na cláusula penal, não pode o credor exigir indenização suplementar se assim não foi convencionado. Se o tiver sido, a pena vale como mínimo da indenização, competindo ao credor provar o prejuízo excedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "art": "1.937",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiro ou onerado com a entrega",
+          "what": "A coisa legada entrega-se com seus acessórios, no lugar e no estado em que se achava ao falecer o testador.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A coisa legada entregar-se-á, com seus acessórios, no lugar e estado em que se achava ao falecer o testador"
+        },
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "A coisa legada passa ao legatário com todos os encargos que a onerarem.",
+          "cond": [
+            "coisa legada onerada por encargos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "passando ao legatário com todos os encargos que a onerarem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "art": "1.843",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos de irmãos do falecido",
+          "what": "Na falta de irmãos, herdam os filhos destes.",
+          "cond": [
+            "falta de irmãos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "herdarão os filhos destes"
+        },
+        {
+          "kind": "effect",
+          "who": "tios do falecido",
+          "what": "Na falta de irmãos e dos filhos destes, herdam os tios.",
+          "cond": [
+            "falta de irmãos",
+            "falta de filhos de irmãos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não os havendo, os tios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos de irmãos falecidos",
+          "what": "Se concorrerem à herança somente filhos de irmãos falecidos, herdam por cabeça.",
+          "cond": [
+            "concorrência somente de filhos de irmãos falecidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se concorrerem à herança somente filhos de irmãos falecidos, herdarão por cabeça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos de irmãos bilaterais e de irmãos unilaterais",
+          "what": "Se concorrerem filhos de irmãos bilaterais com filhos de irmãos unilaterais, cada filho de irmão unilateral herda a metade do que herdar cada filho de irmão bilateral.",
+          "cond": [
+            "concorrência de filhos de irmãos bilaterais com filhos de irmãos unilaterais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "metade do que herdar cada filho de irmão bilateral",
+          "scope": "",
+          "refs": [],
+          "quote": "Se concorrem filhos de irmãos bilaterais com filhos de irmãos unilaterais, cada um destes herdará a metade do que herdar cada um daqueles."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filhos de irmãos",
+          "what": "Se todos forem filhos de irmãos bilaterais, ou todos de irmãos unilaterais, herdam por igual.",
+          "cond": [
+            "todos filhos de irmãos bilaterais, ou todos de irmãos unilaterais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se todos forem filhos de irmãos bilaterais, ou todos de irmãos unilaterais, herdarão por igual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

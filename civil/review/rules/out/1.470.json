@@ -1,0 +1,50 @@
+{
+ "art": "1.470",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "credores do art. 1.467",
+     "what": "Os credores do art. 1.467 podem fazer efetivo o penhor antes de recorrerem à autoridade judiciária, sempre que haja perigo na demora.",
+     "cond": [
+      "perigo na demora"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.467",
+       "path": ""
+      }
+     ],
+     "quote": "Os credores, compreendidos no art. 1.467, podem fazer efetivo o penhor, antes de recorrerem à autoridade judiciária, sempre que haja perigo na demora,"
+    },
+    {
+     "kind": "duty",
+     "who": "credores do art. 1.467",
+     "what": "Ao fazer efetivo o penhor, o credor deve dar aos devedores comprovante dos bens de que se apossar.",
+     "cond": [
+      "penhor feito efetivo antes da autoridade judiciária"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.467",
+       "path": ""
+      }
+     ],
+     "quote": "dando aos devedores comprovante dos bens de que se apossarem."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

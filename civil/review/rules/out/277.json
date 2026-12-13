@@ -1,0 +1,26 @@
+{
+  "art": "277",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "outros devedores",
+          "what": "O pagamento parcial feito por um dos devedores, e a remissão por ele obtida, não aproveitam aos outros devedores senão até a concorrência da quantia paga ou relevada.",
+          "cond": [
+            "pagamento parcial ou remissão obtida por um devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até a concorrência da quantia paga ou relevada",
+          "scope": "",
+          "refs": [],
+          "quote": "O pagamento parcial feito por um dos devedores e a remissão por ele obtida não aproveitam aos outros devedores, senão até à concorrência da quantia paga ou relevada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "520",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "O direito de preferência não pode ser cedido.",
+          "cond": [
+            "direito de preferência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de preferência não se pode ceder"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiros",
+          "what": "O direito de preferência não passa aos herdeiros.",
+          "cond": [
+            "falecimento do titular do direito de preferência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nem passa aos herdeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

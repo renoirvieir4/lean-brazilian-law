@@ -1,0 +1,34 @@
+{
+  "art": "613",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empreiteiro",
+          "what": "Na empreitada apenas de lavor, se a coisa perecer antes de entregue, sem mora do dono nem culpa do empreiteiro, este perde a retribuição.",
+          "cond": [
+            "empreitada unicamente de lavor",
+            "perecimento antes de entregue, sem mora do dono nem culpa do empreiteiro"
+          ],
+          "exc": [
+            "prova de que a perda resultou de defeito dos materiais e de reclamação em tempo quanto à sua quantidade ou qualidade"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "610",
+              "path": ""
+            }
+          ],
+          "quote": "Sendo a empreitada unicamente de lavor (art. 610), se a coisa perecer antes de entregue, sem mora do dono nem culpa do empreiteiro, este perderá a retribuição, se não provar que a perda resultou de defeito dos materiais e que em tempo reclamara contra a sua quantidade ou qualidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

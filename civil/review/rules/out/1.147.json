@@ -1,0 +1,52 @@
+{
+  "art": "1.147",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "alienante do estabelecimento",
+          "what": "Sem autorização expressa, o alienante do estabelecimento não pode fazer concorrência ao adquirente nos cinco anos subsequentes à transferência.",
+          "cond": [
+            "ausência de autorização expressa"
+          ],
+          "exc": [],
+          "when": "cinco anos subsequentes à transferência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não havendo autorização expressa, o alienante do estabelecimento não pode fazer concorrência ao adquirente, nos cinco anos subseqüentes à transferência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "arrendatário ou usufrutuário; alienante",
+          "what": "No arrendamento ou usufruto do estabelecimento, a proibição de concorrência persiste durante o prazo do contrato.",
+          "cond": [
+            "arrendamento ou usufruto do estabelecimento"
+          ],
+          "exc": [],
+          "when": "prazo do contrato",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.147",
+              "path": ""
+            }
+          ],
+          "quote": "No caso de arrendamento ou usufruto do estabelecimento, a proibição prevista neste artigo persistirá durante o prazo do contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

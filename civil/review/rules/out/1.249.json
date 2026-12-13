@@ -1,0 +1,89 @@
+{
+  "art": "1.249",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietários ribeirinhos fronteiros",
+          "what": "As ilhas formadas em correntes comuns ou particulares pertencem aos proprietários ribeirinhos fronteiros, observadas as regras seguintes.",
+          "cond": [
+            "formação de ilhas em correntes comuns ou particulares"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As ilhas que se formarem em correntes comuns ou particulares pertencem aos proprietários ribeirinhos fronteiros, observadas as regras seguintes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "proprietários ribeirinhos fronteiros de ambas as margens",
+          "what": "As ilhas formadas no meio do rio consideram-se acréscimos aos terrenos ribeirinhos fronteiros de ambas as margens, na proporção de suas testadas, até a linha que divide o álveo em duas partes iguais.",
+          "cond": [
+            "formação no meio do rio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as que se formarem no meio do rio consideram-se acréscimos sobrevindos aos terrenos ribeirinhos fronteiros de ambas as margens, na proporção de suas testadas, até a linha que dividir o álveo em duas partes iguais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "proprietários ribeirinhos fronteiros do mesmo lado",
+          "what": "As ilhas formadas entre a linha que divide o álveo e uma das margens consideram-se acréscimos aos terrenos ribeirinhos fronteiros desse mesmo lado.",
+          "cond": [
+            "formação entre a linha divisória do álveo e uma das margens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as que se formarem entre a referida linha e uma das margens consideram-se acréscimos aos terrenos ribeirinhos fronteiros desse mesmo lado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietários dos terrenos à custa dos quais a ilha se constituiu",
+          "what": "As ilhas formadas pelo desdobramento de um novo braço do rio continuam a pertencer aos proprietários dos terrenos à custa dos quais se constituíram.",
+          "cond": [
+            "desdobramento de um novo braço do rio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as que se formarem pelo desdobramento de um novo braço do rio continuam a pertencer aos proprietários dos terrenos à custa dos quais se constituíram."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

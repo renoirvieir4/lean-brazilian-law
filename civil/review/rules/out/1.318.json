@@ -1,0 +1,42 @@
+{
+  "art": "1.318",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condômino contratante",
+          "what": "A dívida contraída por um condômino em proveito da comunhão, e durante ela, obriga o contratante.",
+          "cond": [
+            "dívida em proveito da comunhão",
+            "contraída durante a comunhão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As dívidas contraídas por um dos condôminos em proveito da comunhão, e durante ela, obrigam o contratante"
+        },
+        {
+          "kind": "right",
+          "who": "condômino contratante",
+          "what": "Tem ação regressiva contra os demais condôminos.",
+          "cond": [
+            "dívida em proveito da comunhão",
+            "contraída durante a comunhão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá este ação regressiva contra os demais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

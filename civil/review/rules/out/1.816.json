@@ -1,0 +1,47 @@
+{
+  "art": "1.816",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiro excluído; descendentes",
+          "what": "Os efeitos da exclusão são pessoais: os descendentes do herdeiro excluído sucedem como se ele fosse morto antes da abertura da sucessão.",
+          "cond": [
+            "exclusão do herdeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São pessoais os efeitos da exclusão; os descendentes do herdeiro excluído sucedem, como se ele morto fosse antes da abertura da sucessão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "excluído da sucessão",
+          "what": "O excluído da sucessão não tem direito ao usufruto ou à administração dos bens que couberem a seus sucessores na herança, nem à sucessão eventual desses bens.",
+          "cond": [
+            "excluído da sucessão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O excluído da sucessão não terá direito ao usufruto ou à administração dos bens que a seus sucessores couberem na herança, nem à sucessão eventual desses bens."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

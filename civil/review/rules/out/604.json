@@ -1,0 +1,40 @@
+{
+  "art": "604",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "prestador de serviço",
+          "what": "Findo o contrato, o prestador tem direito a exigir da outra parte a declaração de que o contrato está findo.",
+          "cond": [
+            "contrato findo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem direito a exigir da outra parte a declaração de que o contrato está findo."
+        },
+        {
+          "kind": "right",
+          "who": "prestador de serviço",
+          "what": "O mesmo direito cabe ao prestador despedido sem justa causa ou que tenha tido motivo justo para deixar o serviço.",
+          "cond": [
+            "prestador despedido sem justa causa, ou com motivo justo para deixar o serviço"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Igual direito lhe cabe, se for despedido sem justa causa, ou se tiver havido motivo justo para deixar o serviço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

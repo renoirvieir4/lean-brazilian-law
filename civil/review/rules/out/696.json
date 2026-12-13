@@ -1,0 +1,45 @@
+{
+  "art": "696",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "O comissário deve agir com cuidado e diligência para evitar prejuízo ao comitente e para lhe proporcionar o lucro que razoavelmente se podia esperar do negócio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No desempenho das suas incumbências o comissário é obrigado a agir com cuidado e diligência, não só para evitar qualquer prejuízo ao comitente, mas ainda para lhe proporcionar o lucro que razoavelmente se podia esperar do negócio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "O comissário responde por qualquer prejuízo que, por ação ou omissão, ocasionar ao comitente.",
+          "cond": [],
+          "exc": [
+            "motivo de força maior"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Responderá o comissário, salvo motivo de força maior, por qualquer prejuízo que, por ação ou omissão, ocasionar ao comitente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

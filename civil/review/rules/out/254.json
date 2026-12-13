@@ -1,0 +1,28 @@
+{
+  "art": "254",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "Se, por culpa do devedor, não se puder cumprir nenhuma das prestações, e a escolha não couber ao credor, o devedor paga o valor da prestação que por último se impossibilitou, mais as perdas e danos que o caso determinar.",
+          "cond": [
+            "culpa do devedor",
+            "nenhuma prestação cumprível",
+            "escolha não cabe ao credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "valor da prestação que por último se impossibilitou, mais perdas e danos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, por culpa do devedor, não se puder cumprir nenhuma das prestações, não competindo ao credor a escolha, ficará aquele obrigado a pagar o valor da que por último se impossibilitou, mais as perdas e danos que o caso determinar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

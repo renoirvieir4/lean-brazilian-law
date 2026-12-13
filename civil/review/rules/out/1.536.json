@@ -1,0 +1,161 @@
+{
+ "art": "1.536",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro; cônjuges",
+     "what": "O assento do casamento é lavrado no livro de registro logo depois de celebrado, assinado pelo presidente do ato, pelos cônjuges, pelas testemunhas e pelo oficial.",
+     "cond": [],
+     "exc": [],
+     "when": "logo depois de celebrado",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Do casamento, logo depois de celebrado, lavrar-se-á o assento no livro de registro."
+    }
+   ],
+   "faults": [],
+   "note": "lead-in: enumera o que deve constar do assento; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "O assento do casamento deve conter os prenomes, sobrenomes, datas de nascimento, profissão, domicílio e residência atual dos cônjuges.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os prenomes, sobrenomes, datas de nascimento, profissão, domicílio e residência atual dos cônjuges;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "O assento do casamento deve conter os prenomes, sobrenomes, datas de nascimento ou de morte, domicílio e residência atual dos pais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os prenomes, sobrenomes, datas de nascimento ou de morte, domicílio e residência atual dos pais;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "O assento do casamento deve conter o prenome e sobrenome do cônjuge precedente e a data da dissolução do casamento anterior.",
+     "cond": [
+      "cônjuge com casamento anterior dissolvido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o prenome e sobrenome do cônjuge precedente e a data da dissolução do casamento anterior;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "O assento do casamento deve conter a data da publicação dos proclamas e da celebração.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a data da publicação dos proclamas e da celebração do casamento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "O assento do casamento deve conter a relação dos documentos apresentados ao oficial.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a relação dos documentos apresentados ao oficial do registro;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "O assento do casamento deve conter o prenome, sobrenome, profissão, domicílio e residência atual das testemunhas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o prenome, sobrenome, profissão, domicílio e residência atual das testemunhas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro; cônjuges",
+     "what": "O assento do casamento deve conter o regime de bens, com a data e o cartório da escritura antenupcial, quando o regime não for o da comunhão parcial ou o obrigatoriamente estabelecido.",
+     "cond": [
+      "regime diverso da comunhão parcial ou obrigatório"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o regime do casamento, com a declaração da data e do cartório em cujas notas foi lavrada a escritura antenupcial, quando o regime não for o da comunhão parcial, ou o obrigatoriamente estabelecido."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

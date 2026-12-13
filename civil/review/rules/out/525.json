@@ -1,0 +1,26 @@
+{
+  "art": "525",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "vendedor",
+          "what": "O vendedor só pode executar a cláusula de reserva de domínio depois de constituir o comprador em mora, por protesto do título ou interpelação judicial.",
+          "cond": [
+            "comprador constituído em mora por protesto do título ou interpelação judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O vendedor somente poderá executar a cláusula de reserva de domínio após constituir o comprador em mora, mediante protesto do título ou interpelação judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

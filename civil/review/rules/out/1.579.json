@@ -1,0 +1,52 @@
+{
+  "art": "1.579",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais",
+          "what": "O divórcio não modifica os direitos e deveres dos pais em relação aos filhos.",
+          "cond": [
+            "divórcio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O divórcio não modificará os direitos e deveres dos pais em relação aos filhos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais; filhos",
+          "what": "O novo casamento de qualquer dos pais, ou de ambos, não pode importar restrições aos direitos e deveres dos pais em relação aos filhos previstos no caput.",
+          "cond": [
+            "novo casamento de qualquer dos pais, ou de ambos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.579",
+              "path": ""
+            }
+          ],
+          "quote": "Novo casamento de qualquer dos pais, ou de ambos, não poderá importar restrições aos direitos e deveres previstos neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

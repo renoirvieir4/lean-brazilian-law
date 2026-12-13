@@ -1,0 +1,40 @@
+{
+ "art": "1.495",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "oficial do registro",
+     "what": "Se o título de hipoteca mencionar anterior não registrada, o oficial prenota a nova e sobrestá-la-á até trinta dias, aguardando a inscrição da precedente.",
+     "cond": [
+      "título menciona hipoteca anterior não registrada"
+     ],
+     "exc": [],
+     "when": "até trinta dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sobrestará ele na inscrição da nova, depois de a prenotar, até trinta dias, aguardando que o interessado inscreva a precedente;"
+    },
+    {
+     "kind": "effect",
+     "who": "credor da hipoteca ulterior",
+     "what": "Esgotado o prazo sem inscrição da precedente, a hipoteca ulterior é registrada e obtém preferência.",
+     "cond": [
+      "prazo esgotado sem inscrição da precedente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "esgotado o prazo, sem que se requeira a inscrição desta, a hipoteca ulterior será registrada e obterá preferência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

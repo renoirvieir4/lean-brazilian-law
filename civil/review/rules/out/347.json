@@ -1,0 +1,55 @@
+{
+  "art": "347",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'A sub-rogação é convencional:' antecede os incisos I e II; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor; terceiro que paga",
+          "what": "A sub-rogação é convencional quando o credor recebe o pagamento de terceiro e lhe transfere expressamente todos os seus direitos.",
+          "cond": [
+            "pagamento de terceiro",
+            "transferência expressa de todos os direitos pelo credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando o credor recebe o pagamento de terceiro e expressamente lhe transfere todos os seus direitos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuante",
+          "what": "A sub-rogação é convencional quando terceira pessoa empresta ao devedor a quantia para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do credor satisfeito.",
+          "cond": [
+            "empréstimo da quantia para solver a dívida",
+            "condição expressa de sub-rogação do mutuante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do credor satisfeito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

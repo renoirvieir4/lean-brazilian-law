@@ -1,0 +1,77 @@
+{
+  "art": "602",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "prestador de serviço",
+          "what": "O prestador contratado por tempo certo ou por obra determinada não pode ausentar-se nem despedir-se sem justa causa antes de preenchido o tempo ou concluída a obra.",
+          "cond": [
+            "contratado por tempo certo ou por obra determinada"
+          ],
+          "exc": [
+            "justa causa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O prestador de serviço contratado por tempo certo, ou por obra determinada, não se pode ausentar, ou despedir, sem justa causa, antes de preenchido o tempo, ou concluída a obra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "prestador de serviço",
+          "what": "Se o prestador se despedir sem justa causa, tem direito à retribuição vencida.",
+          "cond": [
+            "prestador se despede sem justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se se despedir sem justa causa, terá direito à retribuição vencida,"
+        },
+        {
+          "kind": "duty",
+          "who": "prestador de serviço",
+          "what": "Se o prestador se despedir sem justa causa, responde por perdas e danos.",
+          "cond": [
+            "prestador se despede sem justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas responderá por perdas e danos."
+        },
+        {
+          "kind": "effect",
+          "who": "prestador de serviço",
+          "what": "Os mesmos efeitos aplicam-se ao prestador despedido por justa causa.",
+          "cond": [
+            "prestador despedido por justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O mesmo dar-se-á, se despedido por justa causa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

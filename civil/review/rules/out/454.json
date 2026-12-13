@@ -1,0 +1,27 @@
+{
+  "art": "454",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "alienante; evicto",
+          "what": "Quando as benfeitorias abonadas ao evicto tiverem sido feitas pelo alienante, o seu valor é levado em conta na restituição devida.",
+          "cond": [
+            "benfeitorias abonadas ao evicto",
+            "benfeitorias feitas pelo alienante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se as benfeitorias abonadas ao que sofreu a evicção tiverem sido feitas pelo alienante, o valor delas será levado em conta na restituição devida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

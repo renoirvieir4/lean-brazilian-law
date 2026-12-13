@@ -1,0 +1,42 @@
+{
+  "art": "1.614",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pai ou mãe",
+          "what": "O filho maior não pode ser reconhecido sem o seu consentimento.",
+          "cond": [
+            "filho maior"
+          ],
+          "exc": [
+            "consentimento do filho maior"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O filho maior não pode ser reconhecido sem o seu consentimento"
+        },
+        {
+          "kind": "permission",
+          "who": "filho menor",
+          "what": "O filho menor pode impugnar o reconhecimento nos quatro anos que se seguirem à maioridade ou à emancipação.",
+          "cond": [
+            "filho menor"
+          ],
+          "exc": [],
+          "when": "quatro anos que se seguirem à maioridade ou à emancipação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o menor pode impugnar o reconhecimento, nos quatro anos que se seguirem à maioridade, ou à emancipação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

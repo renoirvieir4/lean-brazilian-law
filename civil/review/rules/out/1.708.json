@@ -1,0 +1,47 @@
+{
+  "art": "1.708",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor de alimentos",
+          "what": "Com o casamento, a união estável ou o concubinato do credor, cessa o dever de prestar alimentos.",
+          "cond": [
+            "casamento, união estável ou concubinato do credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Com o casamento, a união estável ou o concubinato do credor, cessa o dever de prestar alimentos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor de alimentos",
+          "what": "O credor perde também o direito a alimentos se tiver procedimento indigno em relação ao devedor.",
+          "cond": [
+            "procedimento indigno do credor em relação ao devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Com relação ao credor cessa, também, o direito a alimentos, se tiver procedimento indigno em relação ao devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

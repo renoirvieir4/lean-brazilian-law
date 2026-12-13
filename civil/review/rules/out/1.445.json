@@ -1,0 +1,47 @@
+{
+ "art": "1.445",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "devedor",
+     "what": "O devedor não pode alienar os animais empenhados sem prévio consentimento, por escrito, do credor.",
+     "cond": [
+      "sem prévio consentimento escrito do credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O devedor não poderá alienar os animais empenhados sem prévio consentimento, por escrito, do credor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor",
+     "what": "Quando o devedor pretende alienar o gado empenhado, ou por negligência ameaça prejudicar o credor, este pode requerer o depósito dos animais sob a guarda de terceiro ou exigir o pagamento imediato da dívida.",
+     "cond": [
+      "devedor pretende alienar o gado empenhado ou, por negligência, ameaça prejudicar o credor"
+     ],
+     "exc": [],
+     "when": "pagamento de imediato",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando o devedor pretende alienar o gado empenhado ou, por negligência, ameace prejudicar o credor, poderá este requerer se depositem os animais sob a guarda de terceiro, ou exigir que se lhe pague a dívida de imediato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

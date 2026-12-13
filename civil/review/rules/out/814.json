@@ -1,0 +1,127 @@
+{
+  "art": "814",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "credor de dívida de jogo ou de aposta",
+          "what": "As dívidas de jogo ou de aposta não são exigíveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As dívidas de jogo ou de aposta não obrigam a pagamento"
+        },
+        {
+          "kind": "prohibition",
+          "who": "quem pagou",
+          "what": "Não se pode recobrar a quantia que se pagou voluntariamente em jogo ou aposta.",
+          "cond": [
+            "pagamento voluntário"
+          ],
+          "exc": [
+            "ganha por dolo",
+            "perdente menor ou interdito"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas não se pode recobrar a quantia, que voluntariamente se pagou, salvo se foi ganha por dolo, ou se o perdente é menor ou interdito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "partes de contrato que encubra dívida de jogo",
+          "what": "A regra do caput estende-se a qualquer contrato que encubra ou envolva reconhecimento, novação ou fiança de dívida de jogo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "814",
+              "path": ""
+            }
+          ],
+          "quote": "Estende-se esta disposição a qualquer contrato que encubra ou envolva reconhecimento, novação ou fiança de dívida de jogo"
+        },
+        {
+          "kind": "invalidity",
+          "who": "terceiro de boa-fé",
+          "what": "A nulidade resultante desses contratos não é oponível ao terceiro de boa-fé.",
+          "cond": [
+            "terceiro de boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a nulidade resultante não pode ser oposta ao terceiro de boa-fé"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "jogadores; apostadores",
+          "what": "A regra do caput aplica-se mesmo a jogo não proibido, excetuados os jogos e apostas legalmente permitidos.",
+          "cond": [],
+          "exc": [
+            "jogos e apostas legalmente permitidos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "814",
+              "path": ""
+            }
+          ],
+          "quote": "tem aplicação, ainda que se trate de jogo não proibido, só se excetuando os jogos e apostas legalmente permitidos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "promitente do prêmio; vencedor",
+          "what": "Os prêmios oferecidos ou prometidos ao vencedor de competição esportiva, intelectual ou artística ficam excetuados da regra do caput.",
+          "cond": [
+            "competição de natureza esportiva, intelectual ou artística",
+            "interessados se submetem às prescrições legais e regulamentares"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Excetuam-se, igualmente, os prêmios oferecidos ou prometidos para o vencedor em competição de natureza esportiva, intelectual ou artística, desde que os interessados se submetam às prescrições legais e regulamentares"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

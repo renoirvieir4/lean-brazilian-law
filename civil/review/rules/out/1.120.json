@@ -1,0 +1,86 @@
+{
+  "art": "1.120",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedades que pretendam unir-se",
+          "what": "A fusão é decidida, na forma estabelecida para os respectivos tipos, pelas sociedades que pretendam unir-se.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A fusão será decidida, na forma estabelecida para os respectivos tipos, pelas sociedades que pretendam unir-se."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios de cada sociedade",
+          "what": "Deliberada a fusão e aprovados o projeto do ato constitutivo da nova sociedade e o plano de distribuição do capital social, são nomeados em reunião ou assembleia dos sócios de cada sociedade os peritos para avaliar o patrimônio da sociedade.",
+          "cond": [
+            "fusão deliberada",
+            "projeto do ato constitutivo e plano de capital aprovados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em reunião ou assembléia dos sócios de cada sociedade, deliberada a fusão e aprovado o projeto do ato constitutivo da nova sociedade, bem como o plano de distribuição do capital social, serão nomeados os peritos para a avaliação do patrimônio da sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administradores",
+          "what": "Apresentados os laudos, os administradores convocam reunião ou assembleia dos sócios para tomar conhecimento deles e decidir sobre a constituição definitiva da nova sociedade.",
+          "cond": [
+            "laudos apresentados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Apresentados os laudos, os administradores convocarão reunião ou assembléia dos sócios para tomar conhecimento deles, decidindo sobre a constituição definitiva da nova sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sócios",
+          "what": "É vedado aos sócios votar o laudo de avaliação do patrimônio da sociedade de que façam parte.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedado aos sócios votar o laudo de avaliação do patrimônio da sociedade de que façam parte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "art": "1.052",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio",
+          "what": "Na sociedade limitada, a responsabilidade de cada sócio é restrita ao valor de suas quotas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a responsabilidade de cada sócio é restrita ao valor de suas quotas"
+        },
+        {
+          "kind": "duty",
+          "who": "todos os sócios",
+          "what": "Todos os sócios respondem solidariamente pela integralização do capital social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "todos respondem solidariamente pela integralização do capital social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade limitada",
+          "what": "A sociedade limitada pode ser constituída por uma ou mais pessoas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "1 (uma) ou mais pessoas",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade limitada pode ser constituída por 1 (uma) ou mais pessoas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócio único",
+          "what": "Na sociedade unipessoal, aplicam-se ao documento de constituição do sócio único, no que couber, as disposições sobre o contrato social.",
+          "cond": [
+            "sociedade unipessoal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se for unipessoal, aplicar-se-ão ao documento de constituição do sócio único, no que couber, as disposições sobre o contrato social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

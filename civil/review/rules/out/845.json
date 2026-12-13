@@ -1,0 +1,61 @@
+{
+  "art": "845",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "transigentes",
+          "what": "Havendo evicção da coisa renunciada por um transigente, ou por ele transferida à outra parte, não revive a obrigação extinta pela transação.",
+          "cond": [
+            "evicção da coisa renunciada ou transferida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Dada a evicção da coisa renunciada por um dos transigentes, ou por ele transferida à outra parte, não revive a obrigação extinta pela transação"
+        },
+        {
+          "kind": "right",
+          "who": "evicto",
+          "what": "O evicto tem direito a reclamar perdas e danos.",
+          "cond": [
+            "evicção da coisa renunciada ou transferida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas ao evicto cabe o direito de reclamar perdas e danos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "transigente",
+          "what": "O transigente que adquire, depois da transação, novo direito sobre a coisa renunciada ou transferida pode exercê-lo, pois a transação não o inibe.",
+          "cond": [
+            "aquisição de novo direito após a transação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se um dos transigentes adquirir, depois da transação, novo direito sobre a coisa renunciada ou transferida, a transação feita não o inibirá de exercê-lo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

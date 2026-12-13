@@ -1,0 +1,111 @@
+{
+  "art": "859",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "promitente",
+          "what": "Nos concursos com promessa pública de recompensa, a fixação de um prazo é condição essencial para que valham.",
+          "cond": [
+            "concurso com promessa pública de recompensa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "859",
+              "path": "p1"
+            },
+            {
+              "art": "859",
+              "path": "p2"
+            },
+            {
+              "art": "859",
+              "path": "p3"
+            }
+          ],
+          "quote": "é condição essencial, para valerem, a fixação de um prazo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "interessados",
+          "what": "A decisão da pessoa nomeada nos anúncios como juiz obriga os interessados.",
+          "cond": [
+            "pessoa nomeada nos anúncios como juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A decisão da pessoa nomeada, nos anúncios, como juiz, obriga os interessados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "promitente",
+          "what": "Não havendo pessoa designada para julgar o mérito dos trabalhos apresentados, entende-se que o promitente reservou para si essa função.",
+          "cond": [
+            "falta de pessoa designada para julgar o mérito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em falta de pessoa designada para julgar o mérito dos trabalhos que se apresentarem, entender-se-á que o promitente se reservou essa função"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "promitente; candidatos",
+          "what": "Se os trabalhos tiverem mérito igual, aplica-se o disposto nos arts. 857 e 858.",
+          "cond": [
+            "trabalhos de mérito igual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "857",
+              "path": ""
+            },
+            {
+              "art": "858",
+              "path": ""
+            }
+          ],
+          "quote": "Se os trabalhos tiverem mérito igual, proceder-se-á de acordo com os arts. 857 e 858."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

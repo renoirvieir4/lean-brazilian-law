@@ -1,0 +1,42 @@
+{
+  "art": "717",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "agente",
+          "what": "Mesmo dispensado por justa causa, o agente tem direito a ser remunerado pelos serviços úteis prestados ao proponente.",
+          "cond": [
+            "dispensa por justa causa"
+          ],
+          "exc": [
+            "direito do proponente a perdas e danos pelos prejuízos sofridos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá o agente direito a ser remunerado pelos serviços úteis prestados ao proponente"
+        },
+        {
+          "kind": "right",
+          "who": "proponente",
+          "what": "O proponente tem direito a perdas e danos pelos prejuízos sofridos, sem embargo da remuneração do agente.",
+          "cond": [
+            "agente dispensado por justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem embargo de haver este perdas e danos pelos prejuízos sofridos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

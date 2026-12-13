@@ -1,0 +1,97 @@
+{
+  "art": "557",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Podem ser revogadas por ingratidão as doações:\" introduces the grounds of incisos I to IV; each inciso carries the rule."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "doador",
+          "what": "O doador pode revogar por ingratidão a doação se o donatário atentou contra a vida do doador ou cometeu contra ele homicídio doloso.",
+          "cond": [
+            "donatário atentou contra a vida do doador ou cometeu contra ele homicídio doloso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o donatário atentou contra a vida do doador ou cometeu crime de homicídio doloso contra ele;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "doador",
+          "what": "O doador pode revogar por ingratidão a doação se o donatário cometeu contra ele ofensa física.",
+          "cond": [
+            "donatário cometeu ofensa física contra o doador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se cometeu contra ele ofensa física;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "doador",
+          "what": "O doador pode revogar por ingratidão a doação se o donatário o injuriou gravemente ou o caluniou.",
+          "cond": [
+            "donatário injuriou gravemente ou caluniou o doador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o injuriou gravemente ou o caluniou;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "doador",
+          "what": "O doador pode revogar por ingratidão a doação se o donatário, podendo ministrar-lhe alimentos, os recusou ao doador que deles necessitava.",
+          "cond": [
+            "donatário podia ministrar alimentos",
+            "doador necessitava dos alimentos",
+            "donatário recusou os alimentos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se, podendo ministrá-los, recusou ao doador os alimentos de que este necessitava."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "art": "1.595",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "cônjuge ou companheiro",
+          "what": "Cada cônjuge ou companheiro é aliado aos parentes do outro pelo vínculo da afinidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "parentesco por afinidade",
+          "refs": [],
+          "quote": "Cada cônjuge ou companheiro é aliado aos parentes do outro pelo vínculo da afinidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "cônjuge ou companheiro",
+          "what": "O parentesco por afinidade limita-se aos ascendentes, aos descendentes e aos irmãos do cônjuge ou companheiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "parentesco por afinidade",
+          "refs": [],
+          "quote": "O parentesco por afinidade limita-se aos ascendentes, aos descendentes e aos irmãos do cônjuge ou companheiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "parentes por afinidade em linha reta",
+          "what": "Na linha reta, a afinidade não se extingue com a dissolução do casamento ou da união estável.",
+          "cond": [
+            "dissolução do casamento ou da união estável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na linha reta, a afinidade não se extingue com a dissolução do casamento ou da união estável."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

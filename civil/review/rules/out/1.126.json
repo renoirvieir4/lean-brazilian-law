@@ -1,0 +1,58 @@
+{
+  "art": "1.126",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "sociedade",
+          "what": "É nacional a sociedade organizada conforme a lei brasileira e que tenha no País a sede de sua administração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É nacional a sociedade organizada de conformidade com a lei brasileira e que tenha no País a sede de sua administração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade anônima; sócios",
+          "what": "Quando a lei exigir que todos ou alguns sócios sejam brasileiros, as ações da sociedade anônima revestem, no silêncio da lei, a forma nominativa.",
+          "cond": [
+            "lei exige que todos ou alguns sócios sejam brasileiros",
+            "silêncio da lei quanto à forma das ações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando a lei exigir que todos ou alguns sócios sejam brasileiros, as ações da sociedade anônima revestirão, no silêncio da lei, a forma nominativa"
+        },
+        {
+          "kind": "procedure",
+          "who": "sociedade",
+          "what": "Qualquer que seja o tipo, arquiva-se na sede cópia autêntica do documento que comprova a nacionalidade dos sócios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer que seja o tipo da sociedade, na sua sede ficará arquivada cópia autêntica do documento comprobatório da nacionalidade dos sócios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

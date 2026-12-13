@@ -1,0 +1,49 @@
+{
+  "art": "1.017",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "O administrador que, sem consentimento escrito dos sócios, aplicar créditos ou bens sociais em proveito próprio ou de terceiros deve restituí-los à sociedade, ou pagar o equivalente, com os lucros resultantes, respondendo por eventual prejuízo.",
+          "cond": [
+            "aplicação de créditos ou bens sociais sem consentimento escrito dos sócios",
+            "em proveito próprio ou de terceiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá de restituí-los à sociedade, ou pagar o equivalente, com todos os lucros resultantes, e, se houver prejuízo, por ele também responderá."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador com interesse contrário",
+          "what": "O administrador que, tendo em qualquer operação interesse contrário ao da sociedade, tome parte na correspondente deliberação fica sujeito às sanções.",
+          "cond": [
+            "interesse contrário ao da sociedade em qualquer operação",
+            "participação na correspondente deliberação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica sujeito às sanções o administrador que, tendo em qualquer operação interesse contrário ao da sociedade, tome parte na correspondente deliberação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

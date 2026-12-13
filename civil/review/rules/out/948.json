@@ -1,0 +1,53 @@
+{
+  "art": "948",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: no homicídio, a indenização consiste nas reparações dos incisos I e II, sem excluir outras reparações"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autor do homicídio",
+          "what": "No caso de homicídio, o responsável deve pagar as despesas com o tratamento da vítima, seu funeral e o luto da família, sem excluir outras reparações.",
+          "cond": [
+            "homicídio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no pagamento das despesas com o tratamento da vítima, seu funeral e o luto da família;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autor do homicídio",
+          "what": "No caso de homicídio, o responsável deve prestar alimentos às pessoas a quem o morto os devia, considerada a duração provável da vida da vítima, sem excluir outras reparações.",
+          "cond": [
+            "homicídio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na prestação de alimentos às pessoas a quem o morto os devia, levando-se em conta a duração provável da vida da vítima."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "605",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "tomador de serviço",
+          "what": "O tomador dos serviços não pode transferir a outrem o direito aos serviços ajustados.",
+          "cond": [
+            "serviços ajustados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá transferir a outrem o direito aos serviços ajustados,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "prestador de serviço",
+          "what": "O prestador não pode dar substituto que preste os serviços sem aprazimento da outra parte.",
+          "cond": [
+            "ausência de aprazimento da outra parte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nem o prestador de serviços, sem aprazimento da outra parte, dar substituto que os preste."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

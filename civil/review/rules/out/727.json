@@ -1,0 +1,43 @@
+{
+  "art": "727",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "corretor",
+          "what": "Se, sem prazo determinado, o dono do negócio dispensa o corretor e o negócio se realiza depois, como fruto da mediação, a corretagem é devida ao corretor.",
+          "cond": [
+            "ausência de prazo determinado",
+            "dispensa do corretor pelo dono do negócio",
+            "negócio realizado posteriormente como fruto da mediação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, por não haver prazo determinado, o dono do negócio dispensar o corretor, e o negócio se realizar posteriormente, como fruto da sua mediação, a corretagem lhe será devida"
+        },
+        {
+          "kind": "right",
+          "who": "corretor",
+          "what": "A corretagem é devida também se o negócio se realizar após o prazo contratual, por efeito dos trabalhos do corretor.",
+          "cond": [
+            "negócio realizado após o prazo contratual",
+            "por efeito dos trabalhos do corretor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "igual solução se adotará se o negócio se realizar após a decorrência do prazo contratual, mas por efeito dos trabalhos do corretor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "1.633",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filho não reconhecido pelo pai",
+          "what": "O filho não reconhecido pelo pai fica sob o poder familiar exclusivo da mãe.",
+          "cond": [
+            "filho não reconhecido pelo pai"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O filho, não reconhecido pelo pai, fica sob poder familiar exclusivo da mãe;"
+        },
+        {
+          "kind": "effect",
+          "who": "filho menor",
+          "what": "Se a mãe não for conhecida ou não puder exercer o poder familiar, é dado tutor ao menor.",
+          "cond": [
+            "mãe desconhecida ou incapaz de exercer o poder familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a mãe não for conhecida ou capaz de exercê-lo, dar-se-á tutor ao menor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

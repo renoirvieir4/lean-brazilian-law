@@ -1,0 +1,28 @@
+{
+ "art": "1.647",
+ "faults": [
+  {
+   "path": "p2",
+   "kind": "wrongWord",
+   "quote": "que não participaram do ato",
+   "other": [],
+   "why": "The antecedent 'cônjuge ou convivente' is singular, so the verb must be 'participou'."
+  },
+  {
+   "path": "III",
+   "kind": "gap",
+   "quote": "prestar fiança;",
+   "other": [
+    {
+     "art": "1.647",
+     "path": "p2"
+    },
+    {
+     "art": "1.649",
+     "path": ""
+    }
+   ],
+   "why": "The Code's III read 'prestar fiança ou aval'; the bill keeps only fiança, yet §2 still addresses the lack of outorga for the aval, a case it plainly means to cover that III no longer reaches. §2's 'ineficácia parcial' also differs from 1.649's anulabilidade for an act lacking consent."
+  }
+ ]
+}

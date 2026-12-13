@@ -1,0 +1,38 @@
+{
+  "art": "629",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "depositário",
+          "what": "O depositário deve ter na guarda e conservação da coisa depositada o cuidado e a diligência que costuma dispensar ao que lhe pertence.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é obrigado a ter na guarda e conservação da coisa depositada o cuidado e diligência que costuma com o que lhe pertence,"
+        },
+        {
+          "kind": "duty",
+          "who": "depositário",
+          "what": "O depositário deve restituir a coisa depositada, com todos os frutos e acrescidos, quando o depositante a exigir.",
+          "cond": [
+            "depositante exige a restituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "bem como a restituí-la, com todos os frutos e acrescidos, quando o exija o depositante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

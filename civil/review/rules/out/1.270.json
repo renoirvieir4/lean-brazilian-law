@@ -1,0 +1,70 @@
+{
+  "art": "1.270",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "especificador de boa-fé",
+          "what": "Se toda a matéria for alheia e não puder ser reduzida à forma precedente, a espécie nova pertence ao especificador de boa-fé.",
+          "cond": [
+            "matéria inteiramente alheia",
+            "impossibilidade de redução à forma precedente",
+            "especificador de boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se toda a matéria for alheia, e não se puder reduzir à forma precedente, será do especificador de boa-fé a espécie nova."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "dono da matéria-prima",
+          "what": "Se a redução for praticável, ou se impraticável a espécie nova tiver sido obtida de má-fé, a espécie pertence ao dono da matéria-prima.",
+          "cond": [
+            "redução praticável, ou impraticável com espécie nova obtida de má-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo praticável a redução, ou quando impraticável, se a espécie nova se obteve de má-fé, pertencerá ao dono da matéria-prima."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "especificador",
+          "what": "Em qualquer caso, inclusive na pintura sobre tela, na escultura, na escritura e em qualquer trabalho gráfico, a espécie nova é do especificador se o seu valor exceder consideravelmente o da matéria-prima.",
+          "cond": [
+            "valor da espécie nova excede consideravelmente o da matéria-prima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em qualquer caso, inclusive o da pintura em relação à tela, da escultura, escritura e outro qualquer trabalho gráfico em relação à matéria-prima, a espécie nova será do especificador, se o seu valor exceder consideravelmente o da matéria-prima"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

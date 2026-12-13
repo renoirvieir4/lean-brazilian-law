@@ -1,0 +1,48 @@
+{
+  "art": "1.080-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sócio",
+          "what": "O sócio pode participar e votar a distância em reunião ou assembleia, nos termos do regulamento do órgão competente do Poder Executivo federal.",
+          "cond": [
+            "nos termos do regulamento do órgão competente do Poder Executivo federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O sócio poderá participar e votar a distância em reunião ou em assembleia, nos termos do regulamento do órgão competente do Poder Executivo federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade; sócios",
+          "what": "A reunião ou assembleia pode ser realizada de forma digital, respeitados os direitos legalmente previstos de participação e de manifestação dos sócios e os demais requisitos regulamentares.",
+          "cond": [
+            "respeitados os direitos de participação e manifestação dos sócios",
+            "requisitos regulamentares"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A reunião ou a assembleia poderá ser realizada de forma digital, respeitados os direitos legalmente previstos de participação e de manifestação dos sócios e os demais requisitos regulamentares."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

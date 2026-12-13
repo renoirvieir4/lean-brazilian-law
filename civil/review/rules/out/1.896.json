@@ -1,0 +1,53 @@
+{
+  "art": "1.896",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "militares em combate ou feridos",
+          "what": "As pessoas do art. 1.893, empenhadas em combate ou feridas, podem testar oralmente, confiando sua última vontade a duas testemunhas.",
+          "cond": [
+            "empenhadas em combate ou feridas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.893",
+              "path": ""
+            }
+          ],
+          "quote": "As pessoas designadas no art. 1.893, estando empenhadas em combate, ou feridas, podem testar oralmente, confiando a sua última vontade a duas testemunhas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "testamento oral de militar",
+          "what": "Não terá efeito o testamento oral se o testador não morrer na guerra ou convalescer do ferimento.",
+          "cond": [
+            "testador não morre na guerra",
+            "testador convalesce do ferimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não terá efeito o testamento se o testador não morrer na guerra ou convalescer do ferimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

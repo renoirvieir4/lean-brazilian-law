@@ -1,0 +1,49 @@
+{
+  "art": "1.352",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia (primeira convocação)",
+          "what": "Salvo quórum especial, as deliberações em primeira convocação exigem maioria dos votos dos presentes que representem pelo menos metade das frações ideais.",
+          "cond": [
+            "primeira convocação"
+          ],
+          "exc": [
+            "quórum especial exigido"
+          ],
+          "when": "",
+          "amt": "maioria dos presentes que representem pelo menos metade das frações ideais",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo quando exigido quorum especial, as deliberações da assembléia serão tomadas, em primeira convocação, por maioria de votos dos condôminos presentes que representem pelo menos metade das frações ideais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condôminos",
+          "what": "Os votos são proporcionais às frações ideais de cada condômino, salvo disposição diversa da convenção de constituição do condomínio.",
+          "cond": [],
+          "exc": [
+            "disposição diversa da convenção de constituição do condomínio"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os votos serão proporcionais às frações ideais no solo e nas outras partes comuns pertencentes a cada condômino, salvo disposição diversa da convenção de constituição do condomínio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

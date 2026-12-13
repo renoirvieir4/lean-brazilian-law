@@ -1,0 +1,51 @@
+{
+  "art": "1.765",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "O tutor é obrigado a servir por dois anos.",
+          "cond": [],
+          "exc": [],
+          "when": "por espaço de dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O tutor é obrigado a servir por espaço de dois anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "tutor; juiz",
+          "what": "O tutor pode continuar no exercício da tutela além do prazo do caput, se o quiser e o juiz julgar conveniente ao menor.",
+          "cond": [
+            "vontade do tutor de continuar",
+            "juiz julga conveniente ao menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.765",
+              "path": ""
+            }
+          ],
+          "quote": "Pode o tutor continuar no exercício da tutela, além do prazo previsto neste artigo, se o quiser e o juiz julgar conveniente ao menor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "art": "744",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "transportador",
+          "what": "Ao receber a coisa, o transportador deve emitir conhecimento com a menção dos dados que a identifiquem, observada a lei especial.",
+          "cond": [
+            "recebimento da coisa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao receber a coisa, o transportador emitirá conhecimento com a menção dos dados que a identifiquem, obedecido o disposto em lei especial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "transportador",
+          "what": "O transportador pode exigir do remetente relação discriminada das coisas, assinada, em duas vias, uma das quais autenticada por ele e integrante do conhecimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O transportador poderá exigir que o remetente lhe entregue, devidamente assinada, a relação discriminada das coisas a serem transportadas, em duas vias, uma das quais, por ele devidamente autenticada, ficará fazendo parte integrante do conhecimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "art": "1.158",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade limitada",
+          "what": "A sociedade limitada pode adotar firma ou denominação integrada pela palavra final « limitada » ou por sua abreviatura.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pode a sociedade limitada adotar firma ou denominação, integradas pela palavra final \"limitada\" ou a sua abreviatura"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade limitada",
+          "what": "A firma é composta com o nome de um ou mais sócios, desde que pessoas físicas, de modo indicativo da relação social.",
+          "cond": [
+            "sócios pessoas físicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A firma será composta com o nome de um ou mais sócios, desde que pessoas físicas, de modo indicativo da relação social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade limitada",
+          "what": "A denominação deve designar o objeto da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A denominação deve designar o objeto da sociedade"
+        },
+        {
+          "kind": "permission",
+          "who": "sociedade limitada",
+          "what": "Na denominação pode figurar o nome de um ou mais sócios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo permitido nela figurar o nome de um ou mais sócios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administradores que empregarem a firma ou denominação",
+          "what": "A omissão da palavra « limitada » determina a responsabilidade solidária e ilimitada dos administradores que assim empregarem a firma ou a denominação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A omissão da palavra \"limitada\" determina a responsabilidade solidária e ilimitada dos administradores que assim empregarem a firma ou a denominação da sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "art": "1.967",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "herdeiros e legatários instituídos",
+          "what": "As disposições que excederem a parte disponível reduzem-se aos limites dela, conforme os parágrafos seguintes.",
+          "cond": [
+            "disposições excedem a parte disponível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.967",
+              "path": "p1"
+            },
+            {
+              "art": "1.967",
+              "path": "p2"
+            }
+          ],
+          "quote": "As disposições que excederem a parte disponível reduzir-se-ão aos limites dela, de conformidade com o disposto nos parágrafos seguintes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiros instituídos e legatários",
+          "what": "O excesso reduz proporcionalmente as quotas dos herdeiros instituídos, até onde baste, e, não bastando, também os legados, na proporção do seu valor.",
+          "cond": [
+            "excesso sobre a parte disponível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em se verificando excederem as disposições testamentárias a porção disponível, serão proporcionalmente reduzidas as quotas do herdeiro ou herdeiros instituídos, até onde baste, e, não bastando, também os legados, na proporção do seu valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "testador",
+          "what": "Se o testador, prevenindo o caso, dispuser que se inteirem de preferência certos herdeiros e legatários, a redução far-se-á nos outros quinhões ou legados, na ordem do parágrafo antecedente.",
+          "cond": [
+            "testador prevê o excesso e dispõe preferência para certos herdeiros e legatários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.967",
+              "path": "p1"
+            }
+          ],
+          "quote": "Se o testador, prevenindo o caso, dispuser que se inteirem, de preferência, certos herdeiros e legatários, a redução far-se-á nos outros quinhões ou legados, observando-se a seu respeito a ordem estabelecida no parágrafo antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

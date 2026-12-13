@@ -1,0 +1,83 @@
+{
+ "art": "1.487",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor hipotecante",
+     "what": "A hipoteca pode ser constituída para garantia de dívida futura ou condicionada.",
+     "cond": [
+      "dívida futura ou condicionada",
+      "valor máximo do crédito determinado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A hipoteca pode ser constituída para garantia de dívida futura ou condicionada, desde que determinado o valor máximo do crédito a ser garantido."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "devedor; credor",
+     "what": "Nos casos deste artigo, a execução da hipoteca depende de prévia e expressa concordância do devedor quanto à verificação da condição ou ao montante da dívida.",
+     "cond": [
+      "dívida futura ou condicionada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos casos deste artigo, a execução da hipoteca dependerá de prévia e expressa concordância do devedor quanto à verificação da condição, ou ao montante da dívida."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "credor",
+     "what": "Havendo divergência entre credor e devedor, o credor deve fazer prova do seu crédito.",
+     "cond": [
+      "divergência entre credor e devedor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Havendo divergência entre o credor e o devedor, caberá àquele fazer prova de seu crédito."
+    },
+    {
+     "kind": "duty",
+     "who": "devedor",
+     "what": "Reconhecido o crédito, o devedor responde, inclusive por perdas e danos, pela superveniente desvalorização do imóvel.",
+     "cond": [
+      "crédito reconhecido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Reconhecido este, o devedor responderá, inclusive, por perdas e danos, em razão da superveniente desvalorização do imóvel."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

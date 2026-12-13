@@ -1,0 +1,40 @@
+{
+  "art": "1.875",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; testamento",
+          "what": "Falecido o testador, o testamento é apresentado ao juiz, que o abre e o faz registrar.",
+          "cond": [
+            "falecimento do testador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Falecido o testador, o testamento será apresentado ao juiz, que o abrirá e o fará registrar, ordenando seja cumprido, se não achar vício externo que o torne eivado de nulidade ou suspeito de falsidade."
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz ordena que o testamento seja cumprido, se não achar vício externo que o torne eivado de nulidade ou suspeito de falsidade.",
+          "cond": [
+            "não ocorrência de vício externo que torne o testamento nulo ou suspeito de falsidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ordenando seja cumprido, se não achar vício externo que o torne eivado de nulidade ou suspeito de falsidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "art": "1.928",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "Sendo periódicas as prestações do legado, só se podem exigir no termo de cada período.",
+          "cond": [
+            "prestações periódicas"
+          ],
+          "exc": [],
+          "when": "no termo de cada período",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo periódicas as prestações, só no termo de cada período se poderão exigir."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "onerado com o legado de alimentos",
+          "what": "Por exceção ao caput, as prestações deixadas a título de alimentos pagam-se no começo de cada período, salvo outra disposição do testador.",
+          "cond": [
+            "prestações periódicas deixadas a título de alimentos"
+          ],
+          "exc": [
+            "testador dispôs de outra forma"
+          ],
+          "when": "no começo de cada período",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.928",
+              "path": ""
+            }
+          ],
+          "quote": "Se as prestações forem deixadas a título de alimentos, pagar-se-ão no começo de cada período, sempre que outra coisa não tenha disposto o testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

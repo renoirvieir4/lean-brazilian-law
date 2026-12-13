@@ -1,0 +1,89 @@
+{
+  "art": "1.339",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condômino",
+          "what": "Os direitos sobre as partes comuns são inseparáveis da propriedade exclusiva, e as frações ideais, com suas partes acessórias, são inseparáveis da unidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os direitos de cada condômino às partes comuns são inseparáveis de sua propriedade exclusiva; são também inseparáveis das frações ideais correspondentes as unidades imobiliárias, com as suas partes acessórias."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "correspondentes as unidades imobiliárias",
+          "other": [],
+          "why": "'correspondentes as unidades imobiliárias' lacks the crase: 'correspondente a' governs the preposition and 'as unidades' carries the article, so it must read 'correspondentes às unidades imobiliárias'; the meaning is still clear.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condôminos",
+          "what": "Nos casos deste artigo, é proibido alienar ou gravar os bens em separado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos casos deste artigo é proibido alienar ou gravar os bens em separado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condômino",
+          "what": "Pode alienar parte acessória de sua unidade a outro condômino.",
+          "cond": [
+            "parte acessória da unidade",
+            "alienação a outro condômino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É permitido ao condômino alienar parte acessória de sua unidade imobiliária a outro condômino"
+        },
+        {
+          "kind": "permission",
+          "who": "condômino",
+          "what": "Só pode alienar parte acessória a terceiro se a faculdade constar do ato constitutivo do condomínio e a assembleia geral não se opuser.",
+          "cond": [
+            "alienação a terceiro",
+            "faculdade constante do ato constitutivo do condomínio",
+            "assembleia geral não se opõe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

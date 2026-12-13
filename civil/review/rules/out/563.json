@@ -1,0 +1,68 @@
+{
+  "art": "563",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "terceiros",
+          "what": "A revogação por ingratidão não prejudica os direitos adquiridos por terceiros.",
+          "cond": [
+            "revogação por ingratidão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A revogação por ingratidão não prejudica os direitos adquiridos por terceiros,"
+        },
+        {
+          "kind": "exemption",
+          "who": "donatário",
+          "what": "O donatário não é obrigado a restituir os frutos percebidos antes da citação válida.",
+          "cond": [
+            "frutos percebidos antes da citação válida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nem obriga o donatário a restituir os frutos percebidos antes da citação válida;"
+        },
+        {
+          "kind": "duty",
+          "who": "donatário",
+          "what": "O donatário deve pagar os frutos percebidos após a citação válida.",
+          "cond": [
+            "frutos percebidos após a citação válida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas sujeita-o a pagar os posteriores,"
+        },
+        {
+          "kind": "duty",
+          "who": "donatário",
+          "what": "Quando não possa restituir em espécie as coisas doadas, o donatário deve indenizá-las pelo meio termo do seu valor.",
+          "cond": [
+            "donatário não pode restituir em espécie as coisas doadas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "meio termo do valor das coisas doadas",
+          "scope": "",
+          "refs": [],
+          "quote": "e, quando não possa restituir em espécie as coisas doadas, a indenizá-la pelo meio termo do seu valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

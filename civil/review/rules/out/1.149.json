@@ -1,0 +1,38 @@
+{
+  "art": "1.149",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cessionário; devedores dos créditos",
+          "what": "A cessão dos créditos referentes ao estabelecimento transferido produz efeito em relação aos devedores desde a publicação da transferência.",
+          "cond": [],
+          "exc": [],
+          "when": "desde a publicação da transferência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cessão dos créditos referentes ao estabelecimento transferido produzirá efeito em relação aos respectivos devedores, desde o momento da publicação da transferência"
+        },
+        {
+          "kind": "exemption",
+          "who": "devedor de boa-fé",
+          "what": "O devedor fica exonerado se, de boa-fé, pagar ao cedente.",
+          "cond": [
+            "pagamento de boa-fé ao cedente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas o devedor ficará exonerado se de boa-fé pagar ao cedente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

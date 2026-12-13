@@ -1,0 +1,40 @@
+{
+  "art": "319",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor que paga",
+          "what": "O devedor que paga tem direito a quitação regular.",
+          "cond": [
+            "pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor que paga tem direito a quitação regular, e pode reter o pagamento, enquanto não lhe seja dada."
+        },
+        {
+          "kind": "permission",
+          "who": "devedor que paga",
+          "what": "O devedor pode reter o pagamento enquanto não lhe seja dada a quitação.",
+          "cond": [
+            "quitação não dada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor que paga tem direito a quitação regular, e pode reter o pagamento, enquanto não lhe seja dada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

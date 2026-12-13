@@ -1,0 +1,28 @@
+{
+  "art": "300",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor primitivo",
+          "what": "Salvo assentimento expresso do devedor primitivo, consideram-se extintas, a partir da assunção da dívida, as garantias especiais que ele originariamente deu ao credor.",
+          "cond": [
+            "assunção da dívida"
+          ],
+          "exc": [
+            "assentimento expresso do devedor primitivo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo assentimento expresso do devedor primitivo, consideram-se extintas, a partir da assunção da dívida, as garantias especiais por ele originariamente dadas ao credor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "1.758",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "menor emancipado ou maior (quitação); tutor",
+          "what": "A quitação do menor, ao fim da tutela por emancipação ou maioridade, não produz efeito antes de aprovadas as contas pelo juiz.",
+          "cond": [
+            "tutela finda por emancipação ou maioridade"
+          ],
+          "exc": [],
+          "when": "antes de aprovadas as contas pelo juiz",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a quitação do menor não produzirá efeito antes de aprovadas as contas pelo juiz"
+        },
+        {
+          "kind": "effect",
+          "who": "tutor",
+          "what": "Até a aprovação das contas, subsiste inteira a responsabilidade do tutor.",
+          "cond": [
+            "tutela finda por emancipação ou maioridade"
+          ],
+          "exc": [],
+          "when": "até a aprovação das contas pelo juiz",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "subsistindo inteira, até então, a responsabilidade do tutor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "art": "1.358-O",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o condomínio edilício pode adotar a multipropriedade, em parte ou na totalidade das unidades, por um dos meios alternativos dos incisos I e II; cada inciso carrega a regra completa."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condomínio edilício",
+          "what": "O condomínio edilício pode adotar o regime de multipropriedade, em parte ou na totalidade de suas unidades autônomas, mediante previsão no instrumento de instituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "previsão no instrumento de instituição; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condomínio edilício; condôminos",
+          "what": "O condomínio edilício pode adotar o regime de multipropriedade, em parte ou na totalidade de suas unidades autônomas, mediante deliberação da maioria absoluta dos condôminos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta dos condôminos",
+          "scope": "",
+          "refs": [],
+          "quote": "deliberação da maioria absoluta dos condôminos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "instituidor; condomínio edilício",
+          "what": "Na hipótese do inciso I, a iniciativa e a responsabilidade pela instituição da multipropriedade caberão às mesmas pessoas e observarão os requisitos das alíneas a, b e c e do § 1º do art. 31 da Lei nº 4.591/1964.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-O",
+              "path": "I"
+            }
+          ],
+          "quote": "No caso previsto no inciso I do caput deste artigo, a iniciativa e a responsabilidade para a instituição do regime da multipropriedade serão atribuídas às mesmas pessoas e observarão os mesmos requisitos indicados nas alíneas a, b e c e no § 1º do art. 31 da Lei nº 4.591, de 16 de dezembro de 1964."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

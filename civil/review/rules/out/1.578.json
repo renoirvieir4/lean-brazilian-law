@@ -1,0 +1,136 @@
+{
+  "art": "1.578",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge declarado culpado",
+          "what": "O cônjuge declarado culpado na separação judicial perde o direito de usar o sobrenome do outro, se o cônjuge inocente o requerer expressamente e a alteração não acarretar as hipóteses dos incisos.",
+          "cond": [
+            "declarado culpado na ação de separação judicial",
+            "pedido expresso do cônjuge inocente"
+          ],
+          "exc": [
+            "alteração que acarrete evidente prejuízo para a identificação",
+            "alteração que acarrete manifesta distinção entre o seu nome de família e o dos filhos havidos da união dissolvida",
+            "alteração que acarrete dano grave reconhecido na decisão judicial"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O cônjuge declarado culpado na ação de separação judicial perde o direito de usar o sobrenome do outro, desde que expressamente requerido pelo cônjuge inocente e se a alteração não acarretar:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "cônjuge culpado",
+          "what": "O cônjuge culpado não perde o direito de usar o sobrenome do outro quando a alteração causar evidente prejuízo para a sua identificação.",
+          "cond": [
+            "alteração causaria evidente prejuízo para a identificação do cônjuge culpado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "evidente prejuízo para a sua identificação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "cônjuge culpado",
+          "what": "O cônjuge culpado não perde o direito de usar o sobrenome do outro quando a alteração causar manifesta distinção entre o seu nome de família e o dos filhos havidos da união dissolvida.",
+          "cond": [
+            "alteração causaria manifesta distinção em relação ao nome dos filhos havidos da união dissolvida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manifesta distinção entre o seu nome de família e o dos filhos havidos da união dissolvida;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "cônjuge culpado",
+          "what": "O cônjuge culpado não perde o direito de usar o sobrenome do outro quando a alteração causar dano grave reconhecido na decisão judicial.",
+          "cond": [
+            "alteração causaria dano grave reconhecido na decisão judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dano grave reconhecido na decisão judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuge inocente",
+          "what": "O cônjuge inocente na separação judicial pode renunciar, a qualquer momento, ao direito de usar o sobrenome do outro.",
+          "cond": [
+            "cônjuge inocente na separação judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O cônjuge inocente na ação de separação judicial poderá renunciar, a qualquer momento, ao direito de usar o sobrenome do outro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuge",
+          "what": "Nos demais casos cabe ao cônjuge a opção pela conservação do nome de casado.",
+          "cond": [
+            "casos não abrangidos pelo caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos demais casos caberá a opção pela conservação do nome de casado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "art": "1.305",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "confinante que primeiro constrói",
+          "what": "Pode assentar a parede divisória até meia espessura no terreno contíguo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "até meia espessura no terreno contíguo",
+          "scope": "",
+          "refs": [],
+          "quote": "pode assentar a parede divisória até meia espessura no terreno contíguo"
+        },
+        {
+          "kind": "right",
+          "who": "confinante que primeiro constrói",
+          "what": "Mantém o direito a haver meio valor da parede se o vizinho a travejar.",
+          "cond": [
+            "vizinho traveja a parede"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "meio valor da parede",
+          "scope": "",
+          "refs": [],
+          "quote": "sem perder por isso o direito a haver meio valor dela se o vizinho a travejar"
+        },
+        {
+          "kind": "power",
+          "who": "confinante que primeiro constrói",
+          "what": "Se o vizinho travejar a parede, fixa a largura e a profundidade do alicerce.",
+          "cond": [
+            "vizinho traveja a parede"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caso em que o primeiro fixará a largura e a profundidade do alicerce"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "vizinho que não pode travejar a parede alheia",
+          "what": "Não pode fazer alicerce ao pé de parede divisória que pertence ao outro e não suporta ser travejada, sem prestar caução ao dono.",
+          "cond": [
+            "parede divisória pertence a um dos vizinhos",
+            "parede sem capacidade para ser travejada pelo outro"
+          ],
+          "exc": [
+            "prestação de caução ao dono da parede"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderá este fazer-lhe alicerce ao pé sem prestar caução àquele, pelo risco a que expõe a construção anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

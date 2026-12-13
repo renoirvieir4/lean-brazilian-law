@@ -1,0 +1,54 @@
+{
+  "art": "470",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O contrato será eficaz somente entre os contratantes originários:\" introduces the cases of incisos I and II; each inciso carries the rule."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "contratantes originários",
+          "what": "O contrato é eficaz somente entre os contratantes originários se não houver indicação de pessoa, ou se o nomeado se recusar a aceitá-la.",
+          "cond": [
+            "não há indicação de pessoa, ou o nomeado recusa-se a aceitá-la"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se não houver indicação de pessoa, ou se o nomeado se recusar a aceitá-la;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "contratantes originários",
+          "what": "O contrato é eficaz somente entre os contratantes originários se a pessoa nomeada era insolvente e a outra parte o desconhecia no momento da indicação.",
+          "cond": [
+            "pessoa nomeada era insolvente",
+            "outra parte desconhecia a insolvência no momento da indicação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a pessoa nomeada era insolvente, e a outra pessoa o desconhecia no momento da indicação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

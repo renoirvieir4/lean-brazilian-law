@@ -1,0 +1,41 @@
+{
+  "art": "1.811",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "quem representa herdeiro renunciante",
+          "what": "Ninguém pode suceder representando herdeiro renunciante.",
+          "cond": [
+            "sucessão por representação de herdeiro renunciante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ninguém pode suceder, representando herdeiro renunciante"
+        },
+        {
+          "kind": "permission",
+          "who": "filhos do renunciante",
+          "what": "Os filhos do renunciante podem vir à sucessão, por direito próprio e por cabeça, se ele for o único legítimo da sua classe ou se todos os outros da mesma classe renunciarem.",
+          "cond": [
+            "renunciante único legítimo da sua classe",
+            "todos os outros da mesma classe renunciaram"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão os filhos vir à sucessão, por direito próprio, e por cabeça"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

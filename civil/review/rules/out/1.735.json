@@ -1,0 +1,147 @@
+{
+  "art": "1.735",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as pessoas que não podem ser tutores e que são exoneradas se exercerem a tutela"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoas sem livre administração de seus bens",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, os que não tiverem a livre administração de seus bens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que não tiverem a livre administração de seus bens;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoas em obrigação para com o menor ou com direitos a fazer valer contra ele",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, os que, no momento de lhes ser deferida a tutela, se acharem constituídos em obrigação para com o menor ou tiverem que fazer valer direitos contra este.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que, no momento de lhes ser deferida a tutela, se acharem constituídos em obrigação para com o menor, ou tiverem que fazer valer direitos contra este"
+        },
+        {
+          "kind": "prohibition",
+          "who": "pessoas cujos pais, filhos ou cônjuges tenham demanda contra o menor",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, aqueles cujos pais, filhos ou cônjuges tiverem demanda contra o menor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles cujos pais, filhos ou cônjuges tiverem demanda contra o menor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "inimigos do menor ou de seus pais; excluídos pelos pais",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, os inimigos do menor ou de seus pais, e os que tenham sido por estes expressamente excluídos da tutela.",
+          "cond": [
+            "inimizade com o menor ou com seus pais",
+            "exclusão expressa pelos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os inimigos do menor, ou de seus pais, ou que tiverem sido por estes expressamente excluídos da tutela;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condenados por crimes patrimoniais, contra a família ou os costumes",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, os condenados por crime de furto, roubo, estelionato, falsidade, contra a família ou os costumes, tenham ou não cumprido pena.",
+          "cond": [
+            "condenação por crime de furto, roubo, estelionato, falsidade, contra a família ou os costumes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os condenados por crime de furto, roubo, estelionato, falsidade, contra a família ou os costumes, tenham ou não cumprido pena;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoas de mau procedimento ou falhas em probidade; culpadas de abuso em tutorias anteriores",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, as pessoas de mau procedimento ou com falhas em probidade, e as culpadas de abuso em tutorias anteriores.",
+          "cond": [
+            "mau procedimento ou falha em probidade",
+            "abuso em tutorias anteriores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as pessoas de mau procedimento, ou falhas em probidade, e as culpadas de abuso em tutorias anteriores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "quem exerce função pública incompatível com a tutela",
+          "what": "Não podem ser tutores, e serão exonerados da tutela caso a exerçam, os que exercerem função pública incompatível com a boa administração da tutela.",
+          "cond": [
+            "função pública incompatível com a boa administração da tutela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que exercerem função pública incompatível com a boa administração da tutela."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

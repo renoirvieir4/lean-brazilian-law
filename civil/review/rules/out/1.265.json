@@ -1,0 +1,28 @@
+{
+  "art": "1.265",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietário do prédio",
+          "what": "O tesouro pertence por inteiro ao proprietário do prédio se for achado por ele, em pesquisa que ordenou, ou por terceiro não autorizado.",
+          "cond": [
+            "achado pelo proprietário",
+            "achado em pesquisa por ele ordenada",
+            "achado por terceiro não autorizado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "por inteiro",
+          "scope": "",
+          "refs": [],
+          "quote": "O tesouro pertencerá por inteiro ao proprietário do prédio, se for achado por ele, ou em pesquisa que ordenou, ou por terceiro não autorizado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

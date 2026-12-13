@@ -1,0 +1,52 @@
+{
+  "art": "1.057",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sócio cedente",
+          "what": "Na omissão do contrato, o sócio pode ceder sua quota, total ou parcialmente, a quem seja sócio, independentemente de audiência dos outros sócios, ou a estranho.",
+          "cond": [
+            "omissão do contrato"
+          ],
+          "exc": [
+            "cessão a estranho havendo oposição de titulares de mais de um quarto do capital social"
+          ],
+          "when": "",
+          "amt": "mais de um quarto do capital social",
+          "scope": "",
+          "refs": [],
+          "quote": "Na omissão do contrato, o sócio pode ceder sua quota, total ou parcialmente, a quem seja sócio, independentemente de audiência dos outros, ou a estranho, se não houver oposição de titulares de mais de um quarto do capital social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade; terceiros",
+          "what": "A cessão tem eficácia quanto à sociedade e a terceiros, inclusive para os fins do parágrafo único do art. 1.003, a partir da averbação do instrumento subscrito pelos sócios anuentes.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir da averbação do respectivo instrumento",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.003",
+              "path": "pu"
+            }
+          ],
+          "quote": "A cessão terá eficácia quanto à sociedade e terceiros, inclusive para os fins do parágrafo único do art. 1.003, a partir da averbação do respectivo instrumento, subscrito pelos sócios anuentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

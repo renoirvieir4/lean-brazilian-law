@@ -1,0 +1,45 @@
+{
+  "art": "513",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comprador",
+          "what": "Na preempção ou preferência, o comprador deve oferecer ao vendedor a coisa que vai vender ou dar em pagamento, tanto por tanto.",
+          "cond": [
+            "comprador vai vender ou dar em pagamento a coisa comprada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A preempção, ou preferência, impõe ao comprador a obrigação de oferecer ao vendedor a coisa que aquele vai vender, ou dar em pagamento, para que este use de seu direito de prelação na compra, tanto por tanto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "contratantes",
+          "what": "O prazo para exercer o direito de preferência não pode exceder cento e oitenta dias, se a coisa for móvel, ou dois anos, se imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "máximo de cento e oitenta dias (móvel) ou dois anos (imóvel)",
+          "amt": "cento e oitenta dias (móvel); dois anos (imóvel)",
+          "scope": "",
+          "refs": [],
+          "quote": "O prazo para exercer o direito de preferência não poderá exceder a cento e oitenta dias, se a coisa for móvel, ou a dois anos, se imóvel."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

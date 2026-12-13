@@ -1,0 +1,41 @@
+{
+  "art": "611",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empreiteiro",
+          "what": "Quando o empreiteiro fornece os materiais, os riscos correm por sua conta até a entrega da obra, a contento de quem a encomendou, se este não estiver em mora de receber.",
+          "cond": [
+            "empreiteiro fornece os materiais",
+            "quem encomendou a obra não está em mora de receber"
+          ],
+          "exc": [],
+          "when": "até a entrega da obra, a contento de quem a encomendou",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando o empreiteiro fornece os materiais, correm por sua conta os riscos até o momento da entrega da obra, a contento de quem a encomendou, se este não estiver em mora de receber."
+        },
+        {
+          "kind": "effect",
+          "who": "quem encomendou a obra",
+          "what": "Se quem encomendou a obra estiver em mora de recebê-la, os riscos correm por sua conta.",
+          "cond": [
+            "quem encomendou a obra está em mora de recebê-la"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mas se estiver, por sua conta correrão os riscos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

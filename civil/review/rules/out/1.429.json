@@ -1,0 +1,57 @@
+{
+ "art": "1.429",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "sucessores do devedor",
+     "what": "Os sucessores do devedor não podem remir parcialmente o penhor ou a hipoteca na proporção dos seus quinhões.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os sucessores do devedor não podem remir parcialmente o penhor ou a hipoteca na proporção dos seus quinhões;"
+    },
+    {
+     "kind": "permission",
+     "who": "qualquer sucessor do devedor",
+     "what": "Qualquer dos sucessores do devedor pode remir o penhor ou a hipoteca no todo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "qualquer deles, porém, pode fazê-lo no todo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "herdeiro ou sucessor que remir",
+     "what": "O herdeiro ou sucessor que fizer a remição fica sub-rogado nos direitos do credor pelas quotas que houver satisfeito.",
+     "cond": [
+      "remição feita pelo herdeiro ou sucessor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O herdeiro ou sucessor que fizer a remição fica sub-rogado nos direitos do credor pelas quotas que houver satisfeito."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

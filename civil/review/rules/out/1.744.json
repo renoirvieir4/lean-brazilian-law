@@ -1,0 +1,54 @@
+{
+  "art": "1.744",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: fixa a natureza da responsabilidade do juiz nos dois incisos"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "A responsabilidade do juiz é direta e pessoal quando não tiver nomeado o tutor, ou não o houver feito oportunamente.",
+          "cond": [
+            "juiz não nomeou o tutor, ou não o fez oportunamente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "direta e pessoal, quando não tiver nomeado o tutor, ou não o houver feito oportunamente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "A responsabilidade do juiz é subsidiária quando não tiver exigido garantia legal do tutor, nem o removido tanto que se tornou suspeito.",
+          "cond": [
+            "juiz não exigiu garantia legal do tutor",
+            "juiz não removeu o tutor tanto que se tornou suspeito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "subsidiária, quando não tiver exigido garantia legal do tutor, nem o removido, tanto que se tornou suspeito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

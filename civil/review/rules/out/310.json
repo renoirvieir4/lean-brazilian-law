@@ -1,0 +1,28 @@
+{
+  "art": "310",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "devedor",
+          "what": "Não vale o pagamento feito com conhecimento ao credor incapaz de quitar.",
+          "cond": [
+            "pagamento feito cientemente ao credor incapaz de quitar"
+          ],
+          "exc": [
+            "devedor prova que em benefício do credor o pagamento efetivamente reverteu"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não vale o pagamento cientemente feito ao credor incapaz de quitar, se o devedor não provar que em benefício dele efetivamente reverteu."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "art": "1.141",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade estrangeira admitida a funcionar",
+          "what": "Mediante autorização do Poder Executivo, a sociedade estrangeira admitida a funcionar no País pode nacionalizar-se, transferindo sua sede para o Brasil.",
+          "cond": [
+            "autorização do Poder Executivo",
+            "sociedade estrangeira admitida a funcionar no País"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mediante autorização do Poder Executivo, a sociedade estrangeira admitida a funcionar no País pode nacionalizar-se, transferindo sua sede para o Brasil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "representantes da sociedade",
+          "what": "Para a nacionalização, a sociedade, por seus representantes, deve oferecer com o requerimento os documentos do art. 1.134, a prova da realização do capital pela forma declarada no contrato ou estatuto e o ato que deliberou a nacionalização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.134",
+              "path": ""
+            }
+          ],
+          "quote": "Para o fim previsto neste artigo, deverá a sociedade, por seus representantes, oferecer, com o requerimento, os documentos exigidos no art. 1.134, e ainda a prova da realização do capital, pela forma declarada no contrato, ou no estatuto, e do ato em que foi deliberada a nacionalização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo pode impor as condições que julgar convenientes à defesa dos interesses nacionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Poder Executivo poderá impor as condições que julgar convenientes à defesa dos interesses nacionais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade; representante",
+          "what": "Aceitas as condições pelo representante, procede-se, após a expedição do decreto de autorização, à inscrição da sociedade e à publicação do respectivo termo.",
+          "cond": [
+            "condições aceitas pelo representante",
+            "decreto de autorização expedido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aceitas as condições pelo representante, proceder-se-á, após a expedição do decreto de autorização, à inscrição da sociedade e publicação do respectivo termo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

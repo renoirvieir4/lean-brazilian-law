@@ -1,0 +1,64 @@
+{
+  "art": "1.011",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "O administrador deve ter, no exercício de suas funções, o cuidado e a diligência que todo homem ativo e probo costuma empregar na administração de seus próprios negócios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O administrador da sociedade deverá ter, no exercício de suas funções, o cuidado e a diligência que todo homem ativo e probo costuma empregar na administração de seus próprios negócios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condenados",
+          "what": "Não podem ser administradores, além das pessoas impedidas por lei especial, os condenados a pena que vede o acesso a cargos públicos ou por crimes falimentares, de prevaricação, peita ou suborno, concussão, peculato, ou contra a economia popular, o sistema financeiro nacional, as normas de defesa da concorrência, as relações de consumo, a fé pública ou a propriedade.",
+          "cond": [
+            "condenação nas hipóteses indicadas"
+          ],
+          "exc": [],
+          "when": "enquanto perdurarem os efeitos da condenação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não podem ser administradores, além das pessoas impedidas por lei especial, os condenados a pena que vede, ainda que temporariamente, o acesso a cargos públicos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administradores",
+          "what": "As disposições concernentes ao mandato aplicam-se à atividade dos administradores, no que couber.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplicam-se à atividade dos administradores, no que couber, as disposições concernentes ao mandato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

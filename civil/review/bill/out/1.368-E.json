@@ -1,0 +1,26 @@
+{
+ "art": "1.368-E",
+ "faults": [
+  {
+   "path": "p1",
+   "kind": "punctuation",
+   "quote": "Os fundos de investimento, sujeitam-se às regras previstas",
+   "other": [],
+   "why": "A comma separates the subject 'Os fundos de investimento' from its verb 'sujeitam-se'; it should be removed."
+  },
+  {
+   "path": "p1",
+   "kind": "wrongReference",
+   "quote": "Lei nº 11.105, de 9 de fevereiro de 2005",
+   "other": [],
+   "why": "Lei nº 11.105 is the Lei de Biossegurança, of 24 March 2005. The law of 9 February 2005 on falência and recuperação, which this paragraph needs in place of the insolvency rules it replaces, is Lei nº 11.101 (the date matches 11.101, not 11.105)."
+  },
+  {
+   "path": "p3",
+   "kind": "missingWord",
+   "quote": "a ação reparação de danos contra os prestadores de serviço",
+   "other": [],
+   "why": "'ação de reparação de danos' needs the preposition 'de' before 'reparação'."
+  }
+ ]
+}

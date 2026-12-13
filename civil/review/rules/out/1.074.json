@@ -1,0 +1,76 @@
+{
+  "art": "1.074",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia dos sócios",
+          "what": "A assembleia instala-se, em primeira convocação, com a presença de titulares de no mínimo três quartos do capital social, e, em segunda convocação, com qualquer número.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "no mínimo três quartos do capital social, em primeira convocação; qualquer número, em segunda convocação",
+          "scope": "",
+          "refs": [],
+          "quote": "A assembléia dos sócios instala-se com a presença, em primeira convocação, de titulares de no mínimo três quartos do capital social, e, em segunda, com qualquer número."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sócio",
+          "what": "O sócio pode ser representado na assembleia por outro sócio ou por advogado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O sócio pode ser representado na assembléia por outro sócio, ou por advogado"
+        },
+        {
+          "kind": "procedure",
+          "who": "sócio representado; mandatário",
+          "what": "O mandato deve especificar os atos autorizados, e o instrumento deve ser levado a registro, juntamente com a ata.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante outorga de mandato com especificação dos atos autorizados, devendo o instrumento ser levado a registro, juntamente com a ata."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sócio, por si ou como mandatário",
+          "what": "Nenhum sócio, por si ou como mandatário, pode votar matéria que lhe diga respeito diretamente.",
+          "cond": [
+            "matéria que diga respeito diretamente ao sócio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nenhum sócio, por si ou na condição de mandatário, pode votar matéria que lhe diga respeito diretamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

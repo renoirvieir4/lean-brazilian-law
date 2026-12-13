@@ -1,0 +1,126 @@
+{
+  "art": "1.635",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera as causas de extinção do poder familiar; cada inciso é uma causa."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pais; filho",
+          "what": "Extingue-se o poder familiar pela morte dos pais ou do filho.",
+          "cond": [
+            "morte dos pais ou do filho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela morte dos pais ou do filho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filho emancipado; pais",
+          "what": "Extingue-se o poder familiar pela emancipação, nos termos do art. 5º, parágrafo único.",
+          "cond": [
+            "emancipação nos termos do art. 5º, parágrafo único"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "5",
+              "path": "pu"
+            }
+          ],
+          "quote": "pela emancipação, nos termos do art. 5 o, parágrafo único;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filho; pais",
+          "what": "Extingue-se o poder familiar pela maioridade do filho.",
+          "cond": [
+            "maioridade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela maioridade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "filho; pais",
+          "what": "Extingue-se o poder familiar pela adoção.",
+          "cond": [
+            "adoção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela adoção;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe",
+          "what": "Extingue-se o poder familiar por decisão judicial, na forma do art. 1.638.",
+          "cond": [
+            "decisão judicial na forma do art. 1.638"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.638",
+              "path": ""
+            }
+          ],
+          "quote": "por decisão judicial, na forma do artigo 1.638."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

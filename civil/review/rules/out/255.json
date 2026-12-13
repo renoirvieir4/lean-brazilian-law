@@ -1,0 +1,42 @@
+{
+  "art": "255",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Se a escolha couber ao credor e uma das prestações se tornar impossível por culpa do devedor, o credor pode exigir a prestação subsistente ou o valor da outra, com perdas e danos.",
+          "cond": [
+            "escolha cabe ao credor",
+            "uma prestação impossível por culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o credor terá direito de exigir a prestação subsistente ou o valor da outra, com perdas e danos"
+        },
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Se, por culpa do devedor, ambas as prestações se tornarem inexequíveis, o credor pode reclamar o valor de qualquer das duas, além da indenização por perdas e danos.",
+          "cond": [
+            "escolha cabe ao credor",
+            "ambas as prestações inexequíveis por culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "valor de qualquer das duas prestações, além de perdas e danos",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá o credor reclamar o valor de qualquer das duas, além da indenização por perdas e danos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

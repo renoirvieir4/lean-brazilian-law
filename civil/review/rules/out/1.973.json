@@ -1,0 +1,27 @@
+{
+  "art": "1.973",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "testamento",
+          "what": "Sobrevindo descendente sucessível ao testador que ele não tinha ou não conhecia ao testar, rompe-se o testamento em todas as suas disposições, se esse descendente sobreviver ao testador.",
+          "cond": [
+            "descendente sucessível sobrevive ao testador",
+            "testador não tinha ou não conhecia o descendente ao testar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sobrevindo descendente sucessível ao testador, que não o tinha ou não o conhecia quando testou, rompe-se o testamento em todas as suas disposições, se esse descendente sobreviver ao testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

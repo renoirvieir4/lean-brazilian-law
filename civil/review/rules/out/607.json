@@ -1,0 +1,40 @@
+{
+  "art": "607",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O contrato de prestação de serviço acaba com a morte de qualquer das partes.",
+          "cond": [
+            "morte de qualquer das partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O contrato de prestação de serviço acaba com a morte de qualquer das partes."
+        },
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O contrato de prestação de serviço termina também pelo escoamento do prazo, pela conclusão da obra, pela rescisão mediante aviso prévio, pelo inadimplemento de qualquer das partes ou pela impossibilidade de continuação motivada por força maior.",
+          "cond": [
+            "escoamento do prazo, conclusão da obra, rescisão mediante aviso prévio, inadimplemento de qualquer das partes ou impossibilidade de continuação por força maior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Termina, ainda, pelo escoamento do prazo, pela conclusão da obra, pela rescisão do contrato mediante aviso prévio, por inadimplemento de qualquer das partes ou pela impossibilidade da continuação do contrato, motivada por força maior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

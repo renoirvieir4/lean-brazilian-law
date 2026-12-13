@@ -1,0 +1,104 @@
+{
+ "art": "1.507",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "credor anticrético",
+     "what": "O credor anticrético pode administrar os bens dados em anticrese e fruir seus frutos e utilidades.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O credor anticrético pode administrar os bens dados em anticrese e fruir seus frutos e utilidades,"
+    },
+    {
+     "kind": "duty",
+     "who": "credor anticrético",
+     "what": "O credor anticrético deve apresentar anualmente balanço, exato e fiel, de sua administração.",
+     "cond": [],
+     "exc": [],
+     "when": "anualmente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "deverá apresentar anualmente balanço, exato e fiel, de sua administração."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "devedor anticrético",
+     "what": "O devedor anticrético pode impugnar o balanço se não o concordar por ser inexato ou por ruinosa a administração, e pode requerer a transformação em arrendamento.",
+     "cond": [
+      "balanço inexato ou administração ruinosa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o devedor anticrético não concordar com o que se contém no balanço, por ser inexato, ou ruinosa a administração, poderá impugná-lo, e, se o quiser, requerer a transformação em arrendamento,"
+    },
+    {
+     "kind": "power",
+     "who": "juiz",
+     "what": "Na transformação em arrendamento, o juiz fixa o valor mensal do aluguel, que pode ser corrigido anualmente.",
+     "cond": [],
+     "exc": [],
+     "when": "anualmente",
+     "amt": "valor mensal do aluguel, corrigível anualmente",
+     "scope": "",
+     "refs": [],
+     "quote": "fixando o juiz o valor mensal do aluguel, o qual poderá ser corrigido anualmente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "credor anticrético",
+     "what": "Salvo pacto em sentido contrário, o credor anticrético pode arrendar os bens dados em anticrese a terceiro.",
+     "cond": [],
+     "exc": [
+      "pacto em sentido contrário"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O credor anticrético pode, salvo pacto em sentido contrário, arrendar os bens dados em anticrese a terceiro,"
+    },
+    {
+     "kind": "effect",
+     "who": "credor anticrético",
+     "what": "O credor anticrético que arrendar os bens a terceiro mantém, até ser pago, o direito de retenção do imóvel, embora o aluguel desse arrendamento não vincule o devedor.",
+     "cond": [
+      "arrendamento pelo credor anticrético"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mantendo, até ser pago, direito de retenção do imóvel, embora o aluguel desse arrendamento não seja vinculativo para o devedor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

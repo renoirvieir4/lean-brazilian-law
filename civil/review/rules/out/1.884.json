@@ -1,0 +1,67 @@
+{
+  "art": "1.884",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "codicilos anteriores",
+          "what": "Os codicilos revogam-se por atos iguais.",
+          "cond": [
+            "ato igual posterior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.881",
+              "path": ""
+            },
+            {
+              "art": "1.882",
+              "path": ""
+            },
+            {
+              "art": "1.883",
+              "path": ""
+            }
+          ],
+          "quote": "revogam-se por atos iguais"
+        },
+        {
+          "kind": "effect",
+          "who": "codicilos anteriores",
+          "what": "Os codicilos consideram-se revogados se houver testamento posterior, de qualquer natureza, que não os confirme ou modifique.",
+          "cond": [
+            "testamento posterior, de qualquer natureza",
+            "testamento posterior que não confirma nem modifica os codicilos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.881",
+              "path": ""
+            },
+            {
+              "art": "1.882",
+              "path": ""
+            },
+            {
+              "art": "1.883",
+              "path": ""
+            }
+          ],
+          "quote": "consideram-se revogados, se, havendo testamento posterior, de qualquer natureza, este os não confirmar ou modificar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

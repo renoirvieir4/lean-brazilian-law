@@ -1,0 +1,66 @@
+{
+  "art": "1.694",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "parentes; cônjuges; companheiros",
+          "what": "Parentes, cônjuges e companheiros podem pedir uns aos outros os alimentos de que necessitem para viver de modo compatível com a sua condição social, inclusive para a educação.",
+          "cond": [
+            "necessidade de alimentos do requerente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Podem os parentes, os cônjuges ou companheiros pedir uns aos outros os alimentos de que necessitem para viver de modo compatível com a sua condição social, inclusive para atender às necessidades de sua educação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; pessoa obrigada",
+          "what": "Os alimentos são fixados na proporção das necessidades do reclamante e dos recursos da pessoa obrigada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os alimentos devem ser fixados na proporção das necessidades do reclamante e dos recursos da pessoa obrigada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "pessoa obrigada a alimentos",
+          "what": "Os alimentos são apenas os indispensáveis à subsistência quando a necessidade resulta de culpa de quem os pleiteia.",
+          "cond": [
+            "necessidade resultante de culpa de quem pleiteia os alimentos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os alimentos serão apenas os indispensáveis à subsistência, quando a situação de necessidade resultar de culpa de quem os pleiteia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

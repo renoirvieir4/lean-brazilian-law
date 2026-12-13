@@ -1,0 +1,48 @@
+{
+  "art": "1.201",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "possuidor",
+          "what": "A posse é de boa-fé quando o possuidor ignora o vício ou o obstáculo que impede a aquisição da coisa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É de boa-fé a posse, se o possuidor ignora o vício, ou o obstáculo que impede a aquisição da coisa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "possuidor com justo título",
+          "what": "O possuidor com justo título tem por si a presunção de boa-fé, salvo prova em contrário ou quando a lei expressamente não admitir essa presunção.",
+          "cond": [
+            "justo título"
+          ],
+          "exc": [
+            "prova em contrário",
+            "lei que expressamente não admite a presunção"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O possuidor com justo título tem por si a presunção de boa-fé, salvo prova em contrário, ou quando a lei expressamente não admite esta presunção"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "art": "1.995",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sonegador",
+          "what": "Se os bens sonegados não forem restituídos por já não estarem em seu poder, o sonegador paga o valor dos bens que ocultou, mais perdas e danos.",
+          "cond": [
+            "bens sonegados não restituídos porque já não estão em seu poder"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "valor dos bens ocultados, mais perdas e danos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não se restituírem os bens sonegados, por já não os ter o sonegador em seu poder, pagará ele a importância dos valores que ocultou, mais as perdas e danos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

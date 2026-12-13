@@ -1,0 +1,53 @@
+{
+  "art": "875",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "gestor; dono",
+          "what": "Se os negócios alheios forem conexos aos do gestor, de modo que não se possam gerir separadamente, o gestor é havido como sócio daquele cujos interesses agenciou.",
+          "cond": [
+            "negócios alheios conexos aos do gestor",
+            "negócios não geríveis separadamente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "haver-se-á o gestor por sócio daquele cujos interesses agenciar de envolta com os seus"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "dono em cujo benefício interveio o gestor",
+          "what": "No caso do caput, o dono em cujo benefício interveio o gestor só é obrigado na razão das vantagens que lograr.",
+          "cond": [
+            "caso do caput do art. 875"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "na razão das vantagens que lograr",
+          "scope": "",
+          "refs": [
+            {
+              "art": "875",
+              "path": ""
+            }
+          ],
+          "quote": "No caso deste artigo, aquele em cujo benefício interveio o gestor só é obrigado na razão das vantagens que lograr."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "art": "1.994",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiros; credores da herança",
+          "what": "A pena de sonegados só pode ser requerida e imposta em ação movida pelos herdeiros ou pelos credores da herança.",
+          "cond": [
+            "ação movida por herdeiro ou credor da herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena de sonegados só se pode requerer e impor em ação movida pelos herdeiros ou pelos credores da herança."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "demais herdeiros e interessados",
+          "what": "A sentença na ação de sonegados, movida por qualquer herdeiro ou credor, aproveita aos demais interessados.",
+          "cond": [
+            "ação de sonegados movida por qualquer herdeiro ou credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.994",
+              "path": ""
+            }
+          ],
+          "quote": "A sentença que se proferir na ação de sonegados, movida por qualquer dos herdeiros ou credores, aproveita aos demais interessados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

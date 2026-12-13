@@ -1,0 +1,68 @@
+{
+  "art": "1.363",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedor",
+          "what": "Antes de vencida a dívida, o devedor pode usar a coisa segundo sua destinação, a suas expensas e risco.",
+          "cond": [
+            "dívida ainda não vencida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Antes de vencida a dívida, o devedor, a suas expensas e risco, pode usar a coisa segundo sua destinação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor como depositário",
+          "what": "Como depositário, deve empregar na guarda da coisa a diligência exigida por sua natureza.",
+          "cond": [
+            "antes de vencida a dívida, o devedor detém a coisa como depositário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a empregar na guarda da coisa a diligência exigida por sua natureza"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor como depositário",
+          "what": "Como depositário, deve entregar a coisa ao credor se a dívida não for paga no vencimento.",
+          "cond": [
+            "dívida não paga no vencimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a entregá-la ao credor, se a dívida não for paga no vencimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

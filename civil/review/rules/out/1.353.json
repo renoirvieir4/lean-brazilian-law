@@ -1,0 +1,188 @@
+{
+  "art": "1.353",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia (segunda convocação)",
+          "what": "Em segunda convocação, a assembleia pode deliberar por maioria dos votos dos presentes, salvo quórum especial.",
+          "cond": [
+            "segunda convocação"
+          ],
+          "exc": [
+            "quórum especial exigido"
+          ],
+          "when": "",
+          "amt": "maioria dos votos dos presentes",
+          "scope": "",
+          "refs": [],
+          "quote": "Em segunda convocação, a assembléia poderá deliberar por maioria dos votos dos presentes, salvo quando exigido quorum especial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "assembleia, por decisão da maioria dos presentes, através do presidente",
+          "what": "Não atingido o quórum especial, a assembleia pode, por maioria dos presentes, autorizar o presidente a converter a reunião em sessão permanente, desde que cumpridos cumulativamente os incisos.",
+          "cond": [
+            "deliberação exige quórum especial previsto em lei ou convenção",
+            "quórum especial não atingido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria dos presentes",
+          "scope": "",
+          "refs": [],
+          "quote": "a assembleia poderá, por decisão da maioria dos presentes, autorizar o presidente a converter a reunião em sessão permanente, desde que cumulativamente:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia",
+          "what": "Para a conversão em sessão permanente, devem ser indicadas a data e a hora da sessão seguinte, que não pode ultrapassar 60 dias, e identificadas as deliberações pretendidas.",
+          "cond": [
+            "conversão em sessão permanente"
+          ],
+          "exc": [],
+          "when": "sessão seguinte não pode ultrapassar 60 (sessenta) dias",
+          "amt": "60 (sessenta) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "sejam indicadas a data e a hora da sessão em seguimento, que não poderá ultrapassar 60 (sessenta) dias, e identificadas as deliberações pretendidas, em razão do quórum especial não atingido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "assembleia; síndico ou convocador",
+          "what": "Para a conversão em sessão permanente, os presentes devem ficar expressamente convocados e as unidades ausentes devem ser obrigatoriamente convocadas, na forma da convenção.",
+          "cond": [
+            "conversão em sessão permanente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fiquem expressamente convocados os presentes e sejam obrigatoriamente convocadas as unidades ausentes, na forma prevista em convenção"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia",
+          "what": "Para a conversão, lavra-se ata parcial do segmento presencial, com as transcrições dos argumentos apresentados, que deve ser remetida aos condôminos ausentes.",
+          "cond": [
+            "conversão em sessão permanente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "seja lavrada ata parcial, relativa ao segmento presencial da reunião da assembleia, da qual deverão constar as transcrições circunstanciadas de todos os argumentos até então apresentados relativos à ordem do dia, que deverá ser remetida aos condôminos ausentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "assembleia",
+          "what": "Para a conversão, as deliberações continuam no dia e na hora designados, e a ata é lavrada em seguimento à parcial, com a consolidação de todas as deliberações.",
+          "cond": [
+            "conversão em sessão permanente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "seja dada continuidade às deliberações no dia e na hora designados, e seja a ata correspondente lavrada em seguimento à que estava parcialmente redigida, com a consolidação de todas as deliberações"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condôminos que votaram na primeira sessão",
+          "what": "Os votos da primeira sessão ficam registrados, sem necessidade de confirmação pelos condôminos.",
+          "cond": [
+            "sessão permanente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os votos consignados na primeira sessão ficarão registrados, sem que haja necessidade de comparecimento dos condôminos para sua confirmação"
+        },
+        {
+          "kind": "permission",
+          "who": "condôminos presentes no encontro seguinte",
+          "what": "Os condôminos presentes no encontro seguinte podem requerer a alteração de seu voto até o desfecho da deliberação.",
+          "cond": [
+            "presentes no encontro seguinte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os quais poderão, se estiverem presentes no encontro seguinte, requerer a alteração do seu voto até o desfecho da deliberação pretendida"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "assembleia em sessão permanente",
+          "what": "A sessão permanente pode ser prorrogada quantas vezes necessárias, desde que a assembleia seja concluída em 90 dias contados da abertura inicial.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo total de 90 (noventa) dias, contado da data de sua abertura inicial",
+          "amt": "90 (noventa) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "A sessão permanente poderá ser prorrogada tantas vezes quantas necessárias, desde que a assembleia seja concluída no prazo total de 90 (noventa) dias, contado da data de sua abertura inicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

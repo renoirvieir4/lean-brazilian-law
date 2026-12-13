@@ -1,0 +1,2841 @@
+{
+ "precision": [
+  {
+   "id": 0,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 1,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 2,
+   "verdict": "right",
+   "note": "Range: endpoints 1.819 and 1.823 carry rangeStart/rangeEnd markers in refs.json (interior 1.820-1.822 implied; all in force). The census input drops the markers."
+  },
+  {
+   "id": 3,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 4,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 5,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 6,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 7,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 8,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 9,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 10,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 11,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 12,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 13,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "166",
+     "path": ""
+    },
+    {
+     "article": "167",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (art. 168, Cap. V Da Invalidade): the nullities are in arts. 166 and 167; program kept only the immediately preceding article."
+  },
+  {
+   "id": 14,
+   "verdict": "right",
+   "note": "Range 172-174 (endpoints with range markers in refs.json)."
+  },
+  {
+   "id": 15,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 16,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 17,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 18,
+   "verdict": "right",
+   "note": "'inciso antecedente' = preceding inciso of same article; matches."
+  },
+  {
+   "id": 19,
+   "verdict": "right",
+   "note": "External: art. 921 of the CPC (Lei 13.105/2015); correctly not resolved internally."
+  },
+  {
+   "id": 20,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 21,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 22,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 23,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 24,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 25,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "316",
+     "path": ""
+    },
+    {
+     "article": "317",
+     "path": ""
+    },
+    {
+     "article": "318",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos subseqüentes': the exceptions to nominalism follow in arts. 316-318 (319+ deal with quitação); program kept only 316."
+  },
+  {
+   "id": 26,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 27,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 28,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 29,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 30,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 31,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 32,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 33,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 34,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 35,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 36,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 37,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "467",
+     "path": ""
+    },
+    {
+     "article": "468",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Seção IX, contrato com pessoa a declarar): arts. 467 and 468; program kept only 468."
+  },
+  {
+   "id": 38,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 39,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 40,
+   "verdict": "right",
+   "note": "'segunda hipótese do artigo antecedente' - article-level 526; right."
+  },
+  {
+   "id": 41,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 42,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 43,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 44,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 45,
+   "verdict": "right",
+   "note": "'segunda parte do artigo antecedente' - article-level target 615 is the finest unit available; right."
+  },
+  {
+   "id": 46,
+   "verdict": "right",
+   "note": "Article plus its parágrafo único; right."
+  },
+  {
+   "id": 47,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 48,
+   "verdict": "right",
+   "note": "'artigo antecedente, última parte' - article-level 633; right."
+  },
+  {
+   "id": 49,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 50,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 51,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 52,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 53,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 54,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 55,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 56,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 57,
+   "verdict": "right",
+   "note": "'artigo seguinte' = immediately following article; target matches."
+  },
+  {
+   "id": 58,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 59,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 60,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 61,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 62,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 63,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "859",
+     "path": "p1"
+    },
+    {
+     "article": "859",
+     "path": "p2"
+    },
+    {
+     "article": "859",
+     "path": "p3"
+    }
+   ],
+   "note": "Plural 'parágrafos seguintes': §§ 1º-3º of art. 859; program kept only § 1º."
+  },
+  {
+   "id": 64,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 65,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 66,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 67,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 68,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 69,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 70,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "921",
+     "path": ""
+    },
+    {
+     "article": "922",
+     "path": ""
+    },
+    {
+     "article": "923",
+     "path": ""
+    },
+    {
+     "article": "924",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Cap. IV Do Título Nominativo, arts. 921-924; modes of transfer are in 922-924); program kept only 924."
+  },
+  {
+   "id": 71,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 72,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 73,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 74,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 75,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 76,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 77,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 78,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 79,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 80,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 81,
+   "verdict": "right",
+   "note": "External: LC 123/2006; correctly not resolved internally."
+  },
+  {
+   "id": 82,
+   "verdict": "right",
+   "note": "Range 1.113-1.115 (endpoints with range markers)."
+  },
+  {
+   "id": 83,
+   "verdict": "right",
+   "note": "External (LC 123/2006, art. 18-A) correctly; but the recorded external-law name overruns into the following words ('..., bem como qualquer exigência par')."
+  },
+  {
+   "id": 84,
+   "verdict": "right",
+   "note": "External: 'da mesma Lei' = LC 123/2006; correct."
+  },
+  {
+   "id": 85,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 86,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "968",
+     "path": ""
+    },
+    {
+     "article": "968",
+     "path": "p1"
+    },
+    {
+     "article": "968",
+     "path": "p2"
+    },
+    {
+     "article": "968",
+     "path": "p3"
+    },
+    {
+     "article": "968",
+     "path": "p4"
+    },
+    {
+     "article": "968",
+     "path": "p5"
+    }
+   ],
+   "note": "'art. 968 e seus parágrafos' cites the article and its §§ 1º-5º; program gave only 968 caput (note 'e seus parágrafos' recorded but no paragraph targets), unlike rows 46/99/111 where 'e seu parágrafo único' got a pu target."
+  },
+  {
+   "id": 87,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 88,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 89,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 90,
+   "verdict": "right",
+   "note": "Range 1.039-1.092 (endpoints with range markers; 54 interior articles all in force)."
+  },
+  {
+   "id": 91,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 92,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 93,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 94,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 95,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 96,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 97,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 98,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 99,
+   "verdict": "right",
+   "note": "Article plus its parágrafo único; right."
+  },
+  {
+   "id": 100,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 101,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 102,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 103,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 104,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 105,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 106,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 107,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 108,
+   "verdict": "right",
+   "note": "'artigo seguinte' = immediately following article; target matches."
+  },
+  {
+   "id": 109,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 110,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 111,
+   "verdict": "right",
+   "note": "Article plus its parágrafo único; right."
+  },
+  {
+   "id": 112,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 113,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 114,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 115,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 116,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 117,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 118,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 119,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 120,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 121,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 122,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 123,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 124,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 125,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 126,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 127,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 128,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 129,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 130,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 131,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 132,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 133,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 134,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 135,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 136,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.098",
+     "path": ""
+    },
+    {
+     "article": "1.099",
+     "path": ""
+    },
+    {
+     "article": "1.100",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos seguintes': controladas (1.098), filiadas (1.099), simples participação (1.100) - arguably also 1.101 in the same chapter; program kept only 1.098."
+  },
+  {
+   "id": 137,
+   "verdict": "right",
+   "note": "'inciso antecedente' = preceding inciso of same article; matches."
+  },
+  {
+   "id": 138,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 139,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 140,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 141,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 142,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 143,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 144,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 145,
+   "verdict": "right",
+   "note": "External: Lei 13.874/2019; correct."
+  },
+  {
+   "id": 146,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 147,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 148,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 149,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 150,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 151,
+   "verdict": "right",
+   "note": "Possessive 'seu § 1º' refers to the artigo antecedente (1.191) named just before; 1.191 § 1º is right."
+  },
+  {
+   "id": 152,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.210",
+     "path": ""
+    },
+    {
+     "article": "1.211",
+     "path": ""
+    },
+    {
+     "article": "1.212",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Cap. III Dos Efeitos da Posse begins at 1.210): arts. 1.210-1.212; program kept only 1.212."
+  },
+  {
+   "id": 153,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 154,
+   "verdict": "right",
+   "note": "Range 1.245-1.247 (endpoints with range markers)."
+  },
+  {
+   "id": 155,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 156,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 157,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 158,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 159,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 160,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 161,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.238",
+     "path": ""
+    },
+    {
+     "article": "1.239",
+     "path": ""
+    },
+    {
+     "article": "1.240",
+     "path": ""
+    },
+    {
+     "article": "1.240-A",
+     "path": ""
+    },
+    {
+     "article": "1.242",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' = the usucapião articles that fix a time (1.238, 1.239, 1.240, 1.240-A, 1.242; 1.241 fixes none); program kept only 1.242."
+  },
+  {
+   "id": 162,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 163,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 164,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 165,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 166,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 167,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 168,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 169,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 170,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 171,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 172,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 173,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 174,
+   "verdict": "right",
+   "note": "Range 2.013-2.022 (endpoints with range markers)."
+  },
+  {
+   "id": 175,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.297",
+     "path": ""
+    },
+    {
+     "article": "1.298",
+     "path": ""
+    },
+    {
+     "article": "1.304",
+     "path": ""
+    },
+    {
+     "article": "1.305",
+     "path": ""
+    },
+    {
+     "article": "1.306",
+     "path": ""
+    },
+    {
+     "article": "1.307",
+     "path": ""
+    }
+   ],
+   "note": "Citation is '(arts. 1.297 e 1.298; 1.304 a 1.307)'; program stopped at the semicolon and missed the range 1.304 a 1.307."
+  },
+  {
+   "id": 176,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 177,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 178,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 179,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 180,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 181,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 182,
+   "verdict": "right",
+   "note": "Parse right: § 5º of art. 1.358-J; the target is VETADO (see flagged)."
+  },
+  {
+   "id": 183,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 184,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 185,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 186,
+   "verdict": "right",
+   "note": "External: § 1º of art. 31 of Lei 4.591/1964; correct (but the alíneas a, b e c of the same art. 31 were not read - see recall)."
+  },
+  {
+   "id": 187,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 188,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 189,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.332",
+     "path": ""
+    },
+    {
+     "article": "1.334",
+     "path": ""
+    },
+    {
+     "article": "1.358-G",
+     "path": ""
+    }
+   ],
+   "note": "Citation is 'arts. 1.332, 1.334 e, se for o caso, 1.358-G deste Código'; program missed 1.358-G after the parenthetical 'se for o caso'."
+  },
+  {
+   "id": 190,
+   "verdict": "right",
+   "note": "External (Lei 11.771/2008, art. 23 § 2º) correctly; but the recorded external-law name overruns ('..., seja do período de fruição da fração de t')."
+  },
+  {
+   "id": 191,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 192,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 193,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 194,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 195,
+   "verdict": "right",
+   "note": "Range 'arts. 1.314 ao 1.358-A' (endpoints with range markers; interior all in force)."
+  },
+  {
+   "id": 196,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 197,
+   "verdict": "right",
+   "note": "'desta Lei' here means the Code itself (text inserted into the CC); internal resolution correct."
+  },
+  {
+   "id": 198,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 199,
+   "verdict": "right",
+   "note": "Range 955-965 (endpoints with range markers)."
+  },
+  {
+   "id": 200,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 201,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 202,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 203,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 204,
+   "verdict": "right",
+   "note": "'2ª parte' of 1.408 is below unit granularity; article-level target is correct."
+  },
+  {
+   "id": 205,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 206,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 207,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 208,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 209,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 210,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 211,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 212,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 213,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 214,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 215,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 216,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 217,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 218,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 219,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 220,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 221,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 222,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 223,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 224,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 225,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 226,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 227,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 228,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 229,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 230,
+   "verdict": "right",
+   "note": "'deste e do artigo antecedente' - 1.540 right ('deste' is a self-reference)."
+  },
+  {
+   "id": 231,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 232,
+   "verdict": "right",
+   "note": "Range 1.556-1.558 (endpoints with range markers)."
+  },
+  {
+   "id": 233,
+   "verdict": "right",
+   "note": "Parse right: incisos III and IV of art. 1.557; inciso IV is revoked (see flagged)."
+  },
+  {
+   "id": 234,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 235,
+   "verdict": "right",
+   "note": "Parse right: incisos I-IV of art. 1.557; inciso IV is revoked (see flagged)."
+  },
+  {
+   "id": 236,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 237,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 238,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 239,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 240,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.583",
+     "path": ""
+    },
+    {
+     "article": "1.584",
+     "path": ""
+    },
+    {
+     "article": "1.585",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Cap. XI Da Proteção da Pessoa dos Filhos starts at 1.583): arts. 1.583-1.585; program kept only 1.585."
+  },
+  {
+   "id": 241,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 242,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 243,
+   "verdict": "right",
+   "note": "'art. 1597' printed without the thousands dot; resolved correctly to 1.597 I."
+  },
+  {
+   "id": 244,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 245,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 246,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 247,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 248,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 249,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 250,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 251,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 252,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 253,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 254,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 255,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 256,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.659",
+     "path": ""
+    },
+    {
+     "article": "1.661",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'com as exceções dos artigos seguintes': exceptions to communion are in 1.659 and 1.661 (1.660 lists inclusions; chapter runs to 1.666); program kept only 1.659."
+  },
+  {
+   "id": 257,
+   "verdict": "right",
+   "note": "'artigo seguinte' = immediately following article; target matches."
+  },
+  {
+   "id": 258,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 259,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 260,
+   "verdict": "right",
+   "note": "'artigo seguinte' = immediately following article; target matches."
+  },
+  {
+   "id": 261,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.672",
+     "path": ""
+    },
+    {
+     "article": "1.673",
+     "path": ""
+    },
+    {
+     "article": "1.674",
+     "path": ""
+    },
+    {
+     "article": "1.675",
+     "path": ""
+    },
+    {
+     "article": "1.676",
+     "path": ""
+    },
+    {
+     "article": "1.677",
+     "path": ""
+    },
+    {
+     "article": "1.678",
+     "path": ""
+    },
+    {
+     "article": "1.679",
+     "path": ""
+    },
+    {
+     "article": "1.680",
+     "path": ""
+    },
+    {
+     "article": "1.681",
+     "path": ""
+    },
+    {
+     "article": "1.682",
+     "path": ""
+    },
+    {
+     "article": "1.683",
+     "path": ""
+    },
+    {
+     "article": "1.684",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Cap. V Participação Final nos Aqüestos, arts. 1.672-1.684); program kept only 1.684."
+  },
+  {
+   "id": 262,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 263,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 264,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 265,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 266,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 267,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 268,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 269,
+   "verdict": "right",
+   "note": "Contextual 'inciso VI' refers to art. 1.521 cited earlier in the same sentence; right."
+  },
+  {
+   "id": 270,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 271,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 272,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 273,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 274,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 275,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 276,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.775",
+     "path": ""
+    },
+    {
+     "article": "1.775-A",
+     "path": ""
+    },
+    {
+     "article": "1.777",
+     "path": ""
+    },
+    {
+     "article": "1.778",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos seguintes' (rest of Seção I Dos Interditos: 1.775, 1.775-A, 1.777, 1.778; 1.776 revoked; arguably the chapter through 1.783); program kept only 1.775."
+  },
+  {
+   "id": 277,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 278,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 279,
+   "verdict": "right",
+   "note": "Parse right: art. 1.772, which is revoked (see flagged)."
+  },
+  {
+   "id": 280,
+   "verdict": "right",
+   "note": "Subdivision of the citing article; target path matches."
+  },
+  {
+   "id": 281,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.797",
+     "path": "I"
+    },
+    {
+     "article": "1.797",
+     "path": "II"
+    },
+    {
+     "article": "1.797",
+     "path": "III"
+    }
+   ],
+   "note": "Plural 'incisos antecedentes' from inciso IV: incisos I-III of art. 1.797; program kept only III."
+  },
+  {
+   "id": 282,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 283,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 284,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 285,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 286,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 287,
+   "verdict": "right",
+   "note": "Range 1.214-1.222 (endpoints with range markers)."
+  },
+  {
+   "id": 288,
+   "verdict": "right",
+   "note": "Literal citation 1.640 pu is read correctly (the substantive rule on separação obrigatória is in 1.641 - a known drafting slip in the law, not a parse error)."
+  },
+  {
+   "id": 289,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 290,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 291,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 292,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 293,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.881",
+     "path": ""
+    },
+    {
+     "article": "1.882",
+     "path": ""
+    },
+    {
+     "article": "1.883",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Cap. IV Dos Codicilos, 1.881-1.883); program kept only 1.883."
+  },
+  {
+   "id": 294,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 295,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 296,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 297,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 298,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 299,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 300,
+   "verdict": "right",
+   "note": "Second 'artigo antecedente' in art. 1.930 ('última parte do artigo antecedente'); 1.929 right."
+  },
+  {
+   "id": 301,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 302,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 303,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 304,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 305,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 306,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 307,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 308,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.967",
+     "path": "p1"
+    },
+    {
+     "article": "1.967",
+     "path": "p2"
+    }
+   ],
+   "note": "Plural 'parágrafos seguintes': §§ 1º and 2º of art. 1.967; program kept only § 1º."
+  },
+  {
+   "id": 309,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 310,
+   "verdict": "partial",
+   "rightTargets": [
+    {
+     "article": "1.976",
+     "path": ""
+    },
+    {
+     "article": "1.977",
+     "path": ""
+    },
+    {
+     "article": "1.978",
+     "path": ""
+    },
+    {
+     "article": "1.979",
+     "path": ""
+    },
+    {
+     "article": "1.980",
+     "path": ""
+    },
+    {
+     "article": "1.981",
+     "path": ""
+    }
+   ],
+   "note": "Plural 'artigos antecedentes' (Cap. XIV Do Testamenteiro, attributions in 1.976-1.981); program kept only 1.981."
+  },
+  {
+   "id": 311,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 312,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 313,
+   "verdict": "right",
+   "note": "'parágrafo antecedente/anterior' = preceding § of the same article; matches."
+  },
+  {
+   "id": 314,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 315,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 316,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 317,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 318,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 319,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 320,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 321,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  },
+  {
+   "id": 322,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 323,
+   "verdict": "right",
+   "note": "External: art. 827, IV of the Código Civil anterior (Lei 3.071/1916); correct, but recorded external name overruns ('..., poderá ser cance')."
+  },
+  {
+   "id": 324,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 325,
+   "verdict": "right",
+   "note": "Range 1.829-1.844 (endpoints with range markers)."
+  },
+  {
+   "id": 326,
+   "verdict": "right",
+   "note": "Explicit citation; target article/path match the words."
+  },
+  {
+   "id": 327,
+   "verdict": "right",
+   "note": "'artigo antecedente/anterior' = immediately preceding article in Code order; target matches."
+  }
+ ],
+ "flagged": [
+  {
+   "id": 182,
+   "target": {
+    "article": "1.358-J",
+    "path": "p5"
+   },
+   "genuine": true,
+   "note": "Art. 1.358-L § 2º (Lei 13.777/2018) cites § 5º of art. 1.358-J, but §§ 3º-5º of 1.358-J were vetoed in the same law; the Code's text genuinely cites a vetoed provision."
+  },
+  {
+   "id": 233,
+   "target": {
+    "article": "1.557",
+    "path": "IV"
+   },
+   "genuine": true,
+   "note": "Art. 1.559 still cites incisos III e IV of art. 1.557; inciso IV was revoked by Lei 13.146/2015 and 1.559 was not updated - genuine defect."
+  },
+  {
+   "id": 235,
+   "target": {
+    "article": "1.557",
+    "path": "IV"
+   },
+   "genuine": true,
+   "note": "Art. 1.560, III cites incisos I a IV of art. 1.557; inciso IV revoked by Lei 13.146/2015 - genuine defect (the range end is a dead unit)."
+  },
+  {
+   "id": 279,
+   "target": {
+    "article": "1.772",
+    "path": ""
+   },
+   "genuine": true,
+   "note": "Art. 1.781 cites 'a restrição do art. 1.772'; art. 1.772 was revoked by Lei 13.105/2015 (CPC) - genuine defect in the law's text."
+  }
+ ],
+ "recall": [
+  {
+   "article": "12",
+   "path": "pu",
+   "at": 80,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "13",
+   "path": "pu",
+   "at": 21,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "30",
+   "path": "p1",
+   "at": 92,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "39",
+   "path": "pu",
+   "at": 38,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "48",
+   "path": "pu",
+   "at": 72,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "50",
+   "path": "p1",
+   "at": 31,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "50",
+   "path": "p3",
+   "at": 43,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'deste artigo' is the container of the already-captured '§§ 1º e 2º' (census #7); no separate citation."
+  },
+  {
+   "article": "50",
+   "path": "p4",
+   "at": 94,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #8)."
+  },
+  {
+   "article": "59",
+   "path": "pu",
+   "at": 62,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'incisos I e II' (census #9)."
+  },
+  {
+   "article": "61",
+   "path": "p1",
+   "at": 142,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "61",
+   "path": "p2",
+   "at": 151,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "119",
+   "path": "pu",
+   "at": 157,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "228",
+   "path": "p1",
+   "at": 110,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "263",
+   "path": "p1",
+   "at": 34,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "320",
+   "path": "pu",
+   "at": 44,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "333",
+   "path": "pu",
+   "at": 16,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "441",
+   "path": "pu",
+   "at": 31,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "497",
+   "path": "pu",
+   "at": 20,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "498",
+   "path": "",
+   "at": 230,
+   "verdict": "missed",
+   "targets": [
+    {
+     "article": "497",
+     "path": "III"
+    }
+   ],
+   "note": "'no referido inciso' is an anaphoric citation of inciso III do artigo antecedente (497 III), already cited earlier in the same sentence (census #38); missed as a second occurrence."
+  },
+  {
+   "article": "576",
+   "path": "p1",
+   "at": 32,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "606",
+   "path": "pu",
+   "at": 36,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'a segunda parte deste artigo' - self-reference to part of art. 606's own caput (second sentence); borderline, no subdivision beyond the article itself."
+  },
+  {
+   "article": "618",
+   "path": "pu",
+   "at": 36,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "621",
+   "path": "pu",
+   "at": 18,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "648",
+   "path": "pu",
+   "at": 21,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "698",
+   "path": "pu",
+   "at": 50,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #58)."
+  },
+  {
+   "article": "740",
+   "path": "p3",
+   "at": 30,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "813",
+   "path": "pu",
+   "at": 25,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "814",
+   "path": "p2",
+   "at": 25,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "824",
+   "path": "pu",
+   "at": 29,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "827",
+   "path": "pu",
+   "at": 63,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "853-A",
+   "path": "p7",
+   "at": 44,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "853-A",
+   "path": "p8",
+   "at": 26,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured '§ 7º' (census #61)."
+  },
+  {
+   "article": "869",
+   "path": "p2",
+   "at": 24,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "872",
+   "path": "pu",
+   "at": 23,
+   "verdict": "missed",
+   "targets": [
+    {
+     "article": "871",
+     "path": ""
+    }
+   ],
+   "note": "'neste artigo e no antecedente' = 'e no [artigo] antecedente', an elliptical citation of art. 871; missed. ('neste artigo' itself is a self-reference.)"
+  },
+  {
+   "article": "875",
+   "path": "pu",
+   "at": 14,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "883",
+   "path": "pu",
+   "at": 14,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "889",
+   "path": "p3",
+   "at": 194,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "891",
+   "path": "pu",
+   "at": 45,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "909",
+   "path": "pu",
+   "at": 63,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "928",
+   "path": "pu",
+   "at": 29,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "968",
+   "path": "p1",
+   "at": 38,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "971",
+   "path": "pu",
+   "at": 36,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #87)."
+  },
+  {
+   "article": "974",
+   "path": "p1",
+   "at": 16,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.038",
+   "path": "p1/I",
+   "at": 36,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.069",
+   "path": "II",
+   "at": 106,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'inciso I' (census #114)."
+  },
+  {
+   "article": "1.069",
+   "path": "VI",
+   "at": 85,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.078",
+   "path": "p1",
+   "at": 99,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'inciso I' (census #123)."
+  },
+  {
+   "article": "1.122",
+   "path": "p3",
+   "at": 26,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.141",
+   "path": "p1",
+   "at": 26,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.147",
+   "path": "pu",
+   "at": 83,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.151",
+   "path": "p2",
+   "at": 39,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.152",
+   "path": "",
+   "at": 127,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'nos parágrafos deste artigo' with no number - generic self-reference."
+  },
+  {
+   "article": "1.152",
+   "path": "",
+   "at": 144,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'deste artigo' - self-reference."
+  },
+  {
+   "article": "1.157",
+   "path": "pu",
+   "at": 172,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.166",
+   "path": "pu",
+   "at": 21,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.179",
+   "path": "p2",
+   "at": 34,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.187",
+   "path": "II",
+   "at": 98,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'artigos da indústria ou comércio' - the noun 'artigos' meaning goods."
+  },
+  {
+   "article": "1.198",
+   "path": "pu",
+   "at": 62,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.238",
+   "path": "pu",
+   "at": 27,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.241",
+   "path": "pu",
+   "at": 35,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.242",
+   "path": "pu",
+   "at": 42,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.258",
+   "path": "pu",
+   "at": 53,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.276",
+   "path": "p2",
+   "at": 63,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.301",
+   "path": "p2",
+   "at": 21,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.313",
+   "path": "p1",
+   "at": 17,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.313",
+   "path": "p3",
+   "at": 44,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.334",
+   "path": "p2",
+   "at": 54,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.339",
+   "path": "p1",
+   "at": 16,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.358-M",
+   "path": "p2",
+   "at": 126,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'inciso IV do § 1º' (census #183)."
+  },
+  {
+   "article": "1.358-N",
+   "path": "p1",
+   "at": 45,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #184)."
+  },
+  {
+   "article": "1.358-N",
+   "path": "p2",
+   "at": 61,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #185)."
+  },
+  {
+   "article": "1.358-O",
+   "path": "pu",
+   "at": 44,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'inciso I do caput' (census #187)."
+  },
+  {
+   "article": "1.358-O",
+   "path": "pu",
+   "at": 218,
+   "verdict": "missed",
+   "targets": [
+    {
+     "external": "Lei nº 4.591, de 16 de dezembro de 1964",
+     "article": "31",
+     "path": "a, b, c"
+    }
+   ],
+   "note": "External citation 'alíneas a, b e c ... do art. 31 da Lei nº 4.591/1964' (not a CC unit); program read only the '§ 1º do art. 31' part (census #186) and dropped the alíneas."
+  },
+  {
+   "article": "1.358-R",
+   "path": "p2",
+   "at": 54,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #192)."
+  },
+  {
+   "article": "1.358-T",
+   "path": "pu",
+   "at": 38,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #193)."
+  },
+  {
+   "article": "1.368-C",
+   "path": "p2",
+   "at": 82,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #196)."
+  },
+  {
+   "article": "1.368-D",
+   "path": "p3",
+   "at": 61,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'inciso III do caput' (census #198)."
+  },
+  {
+   "article": "1.368-E",
+   "path": "p3",
+   "at": 184,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.422",
+   "path": "pu",
+   "at": 40,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.446",
+   "path": "pu",
+   "at": 41,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.473",
+   "path": "p2",
+   "at": 84,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'incisos IX e X do caput' (census #217)."
+  },
+  {
+   "article": "1.487",
+   "path": "p1",
+   "at": 16,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.487-A",
+   "path": "p3",
+   "at": 187,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured '§ 2º' (census #218)."
+  },
+  {
+   "article": "1.510-E",
+   "path": "pu",
+   "at": 17,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.523",
+   "path": "pu",
+   "at": 134,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'incisos I, III e IV' (census #225)."
+  },
+  {
+   "article": "1.538",
+   "path": "pu",
+   "at": 53,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.555",
+   "path": "p1",
+   "at": 27,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.579",
+   "path": "pu",
+   "at": 120,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.636",
+   "path": "pu",
+   "at": 37,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.691",
+   "path": "pu",
+   "at": 65,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.715",
+   "path": "pu",
+   "at": 50,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.765",
+   "path": "pu",
+   "at": 76,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.775",
+   "path": "p3",
+   "at": 39,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.783-A",
+   "path": "p2",
+   "at": 165,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "Container of captured 'caput' (census #280)."
+  },
+  {
+   "article": "1.902",
+   "path": "pu",
+   "at": 16,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.922",
+   "path": "pu",
+   "at": 31,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "1.934",
+   "path": "pu",
+   "at": 29,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "2.031",
+   "path": "pu",
+   "at": 17,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  },
+  {
+   "article": "2.038",
+   "path": "p1",
+   "at": 37,
+   "verdict": "notACitation",
+   "targets": [],
+   "note": "'neste/deste/este artigo' - self-reference to the citing article, no subdivision."
+  }
+ ],
+ "summary": {
+  "right": 309,
+  "wrong": 0,
+  "partial": 19,
+  "missed": 3,
+  "notACitation": 96
+ }
+}

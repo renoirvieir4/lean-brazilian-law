@@ -1,0 +1,66 @@
+{
+ "art": "1.460",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "devedor do título empenhado",
+     "what": "O devedor do título empenhado não pode pagar ao seu credor depois de receber a intimação do art. 1.459, III, ou de se dar por ciente do penhor.",
+     "cond": [
+      "recebe a intimação do art. 1.459, III, ou se dá por ciente do penhor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.459",
+       "path": "III"
+      }
+     ],
+     "quote": "não poderá pagar ao seu credor."
+    },
+    {
+     "kind": "duty",
+     "who": "devedor do título empenhado",
+     "what": "Se o devedor do título empenhado pagar ao seu credor apesar da proibição, responde solidariamente por ele, por perdas e danos, perante o credor pignoratício.",
+     "cond": [
+      "pagamento feito apesar da proibição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o fizer, responderá solidariamente por este, por perdas e danos, perante o credor pignoratício."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "credor pignoratício",
+     "what": "Se o credor der quitação ao devedor do título empenhado, deve saldar imediatamente a dívida em cuja garantia se constituiu o penhor.",
+     "cond": [
+      "quitação dada ao devedor do título empenhado"
+     ],
+     "exc": [],
+     "when": "imediatamente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o credor der quitação ao devedor do título empenhado, deverá saldar imediatamente a dívida, em cuja garantia se constituiu o penhor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

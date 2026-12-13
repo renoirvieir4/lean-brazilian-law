@@ -1,0 +1,59 @@
+{
+  "art": "1.178",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "preponentes",
+          "what": "Os preponentes respondem pelos atos de quaisquer prepostos praticados nos seus estabelecimentos e relativos à atividade da empresa, ainda que não autorizados por escrito.",
+          "cond": [
+            "atos praticados nos estabelecimentos e relativos à atividade da empresa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os preponentes são responsáveis pelos atos de quaisquer prepostos, praticados nos seus estabelecimentos e relativos à atividade da empresa, ainda que não autorizados por escrito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "preponente",
+          "what": "Quando os atos dos prepostos forem praticados fora do estabelecimento, obrigam o preponente somente nos limites dos poderes conferidos por escrito.",
+          "cond": [
+            "atos praticados fora do estabelecimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "somente obrigarão o preponente nos limites dos poderes conferidos por escrito"
+        },
+        {
+          "kind": "permission",
+          "who": "preponente",
+          "what": "O instrumento escrito dos poderes pode ser suprido pela certidão ou cópia autêntica do seu teor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cujo instrumento pode ser suprido pela certidão ou cópia autêntica do seu teor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "858",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "executores simultâneos",
+          "what": "Sendo simultânea a execução, cada executor tem quinhão igual na recompensa.",
+          "cond": [
+            "execução simultânea"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "quinhão igual para cada executor",
+          "scope": "",
+          "refs": [],
+          "quote": "a cada um tocará quinhão igual na recompensa"
+        },
+        {
+          "kind": "procedure",
+          "who": "executores simultâneos",
+          "what": "Se a recompensa não for divisível, ela é conferida por sorteio, e quem obtiver a coisa dá ao outro o valor do quinhão deste.",
+          "cond": [
+            "recompensa indivisível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se esta não for divisível, conferir-se-á por sorteio, e o que obtiver a coisa dará ao outro o valor de seu quinhão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

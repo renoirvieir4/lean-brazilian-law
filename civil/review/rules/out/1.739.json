@@ -1,0 +1,40 @@
+{
+  "art": "1.739",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "nomeado tutor",
+          "what": "Se o juiz não admitir a escusa, o nomeado exerce a tutela enquanto o recurso interposto não tiver provimento.",
+          "cond": [
+            "juiz não admite a escusa"
+          ],
+          "exc": [],
+          "when": "enquanto o recurso interposto não tiver provimento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercerá o nomeado a tutela, enquanto o recurso interposto não tiver provimento"
+        },
+        {
+          "kind": "duty",
+          "who": "nomeado tutor",
+          "what": "Se o juiz não admitir a escusa, o nomeado responde desde logo pelas perdas e danos que o menor venha a sofrer.",
+          "cond": [
+            "juiz não admite a escusa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "responderá desde logo pelas perdas e danos que o menor venha a sofrer"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

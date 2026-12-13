@@ -1,0 +1,54 @@
+{
+  "art": "1.082",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: a sociedade pode reduzir o capital, mediante modificação do contrato, nos casos dos incisos I e II"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade",
+          "what": "A sociedade pode reduzir o capital, mediante modificação do contrato, depois de integralizado, se houver perdas irreparáveis.",
+          "cond": [
+            "capital integralizado",
+            "perdas irreparáveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "depois de integralizado, se houver perdas irreparáveis;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade",
+          "what": "A sociedade pode reduzir o capital, mediante modificação do contrato, se excessivo em relação ao objeto da sociedade.",
+          "cond": [
+            "capital excessivo em relação ao objeto da sociedade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se excessivo em relação ao objeto da sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

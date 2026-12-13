@@ -1,0 +1,202 @@
+{
+  "art": "968",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: o requerimento de inscrição do empresário contém os itens dos incisos I a IV"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário",
+          "what": "O requerimento de inscrição do empresário deve conter o seu nome, nacionalidade, domicílio, estado civil e, se casado, o regime de bens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o seu nome, nacionalidade, domicílio, estado civil e, se casado, o regime de bens;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário",
+          "what": "O requerimento de inscrição deve conter a firma, com assinatura autógrafa que pode ser substituída por assinatura autenticada com certificação digital ou meio equivalente que comprove a sua autenticidade.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no inciso I do § 1º do art. 4º da Lei Complementar nº 123, de 14 de dezembro de 2006"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a firma, com a respectiva assinatura autógrafa que poderá ser substituída pela assinatura autenticada com certificação digital ou meio equivalente que comprove a sua autenticidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário",
+          "what": "O requerimento de inscrição deve conter o capital.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o capital;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário",
+          "what": "O requerimento de inscrição deve conter o objeto e a sede da empresa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o objeto e a sede da empresa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Registro Público de Empresas Mercantis",
+          "what": "Com as indicações do artigo, a inscrição é tomada por termo no livro próprio do Registro Público de Empresas Mercantis, com número de ordem contínuo para todos os empresários inscritos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Com as indicações estabelecidas neste artigo, a inscrição será tomada por termo no livro próprio do Registro Público de Empresas Mercantis, e obedecerá a número de ordem contínuo para todos os empresários inscritos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "empresário",
+          "what": "Quaisquer modificações da inscrição são averbadas à margem dela, com as mesmas formalidades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "À margem da inscrição, e com as mesmas formalidades, serão averbadas quaisquer modificações nela ocorrentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "empresário individual",
+          "what": "Caso admita sócios, o empresário individual pode solicitar ao Registro Público de Empresas Mercantis a transformação de seu registro em registro de sociedade empresária, observados, no que couber, os arts. 1.113 a 1.115.",
+          "cond": [
+            "admissão de sócios pelo empresário individual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.113",
+              "path": ""
+            },
+            {
+              "art": "1.115",
+              "path": ""
+            }
+          ],
+          "quote": "Caso venha a admitir sócios, o empresário individual poderá solicitar ao Registro Público de Empresas Mercantis a transformação de seu registro de empresário para registro de sociedade empresária, observado, no que couber, o disposto nos arts. 1.113 a 1.115 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "microempreendedor individual",
+          "what": "A abertura, o registro, a alteração e a baixa do microempreendedor individual, e qualquer exigência para o início de seu funcionamento, têm trâmite especial e simplificado, preferentemente eletrônico e opcional para o empreendedor, na forma disciplinada pelo CGSIM.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deverão ter trâmite especial e simplificado, preferentemente eletrônico, opcional para o empreendedor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "microempreendedor individual",
+          "what": "Para os fins do § 4º, podem ser dispensados o uso da firma com assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações sobre nacionalidade, estado civil e regime de bens, bem como a remessa de documentos, na forma estabelecida pelo CGSIM.",
+          "cond": [
+            "para os fins do § 4º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "968",
+              "path": "p4"
+            }
+          ],
+          "quote": "Para fins do disposto no § 4º, poderão ser dispensados o uso da firma, com a respectiva assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações relativas à nacionalidade, estado civil e regime de bens, bem como remessa de documentos, na forma estabelecida pelo CGSIM."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "art": "LVI.59",
+  "faults": [
+    {
+      "path": "p1",
+      "kind": "conflictingDefinition",
+      "quote": "As autoridades judiciárias e os usuários internos terão acesso",
+      "other": [
+        {
+          "art": "LVI.52",
+          "path": "XVI"
+        },
+        {
+          "art": "LVI.59",
+          "path": "p2"
+        }
+      ],
+      "why": "LVI.52, XVI defines 'usuários externos' to include 'membros do Poder Judiciário, autoridades', yet this unit treats 'autoridades judiciárias' as a class apart from external users; §2 then limits external users to authenticity checks without signature, so the same judicial authorities fall under two incompatible access regimes."
+    },
+    {
+      "path": "p4",
+      "kind": "missingWord",
+      "quote": "Colégio Notarial Brasil-CF",
+      "other": [
+        {
+          "art": "LVI.58",
+          "path": ""
+        }
+      ],
+      "why": "The institution is 'Colégio Notarial do Brasil - Conselho Federal' (LVI.58 caput, and LVI.59 §5 in full); the 'do' is missing and the defined acronym CNB-CF is not used."
+    },
+    {
+      "path": "p5",
+      "kind": "contradiction",
+      "quote": "utilizar e oferecer outros meios de comprovação da autoria e integridade de documentos em forma eletrônica",
+      "other": [
+        {
+          "art": "LVI.59",
+          "path": "p3"
+        },
+        {
+          "art": "LVI.53",
+          "path": "IV"
+        }
+      ],
+      "why": "§3 makes the notary's signature with an ICP certificate 'imprescindível' and LVI.53, IV requires a certificado digital ICP-Brasil, but this unit lets notaries use other means of proof of authorship as an alternative to ICP, so the notary's signature cannot be both ICP-based and not."
+    }
+  ]
+}

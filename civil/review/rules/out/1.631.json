@@ -1,0 +1,61 @@
+{
+  "art": "1.631",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "pais",
+          "what": "Durante o casamento e a união estável, compete o poder familiar aos pais.",
+          "cond": [
+            "casamento ou união estável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Durante o casamento e a união estável, compete o poder familiar aos pais"
+        },
+        {
+          "kind": "effect",
+          "who": "outro dos pais",
+          "what": "Na falta ou impedimento de um dos pais, o outro exerce o poder familiar com exclusividade.",
+          "cond": [
+            "falta ou impedimento de um dos pais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na falta ou impedimento de um deles, o outro o exercerá com exclusividade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "qualquer dos pais",
+          "what": "Havendo divergência dos pais quanto ao exercício do poder familiar, cada um tem direito de recorrer ao juiz para a solução do desacordo.",
+          "cond": [
+            "divergência dos pais quanto ao exercício do poder familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Divergindo os pais quanto ao exercício do poder familiar, é assegurado a qualquer deles recorrer ao juiz para solução do desacordo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

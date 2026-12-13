@@ -1,0 +1,76 @@
+{
+  "art": "1.814",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera as hipóteses em que herdeiros ou legatários são excluídos da sucessão; cada inciso traz a regra completa"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros ou legatários autores de homicídio doloso",
+          "what": "São excluídos da sucessão os herdeiros ou legatários que tenham sido autores, co-autores ou partícipes de homicídio doloso, ou de tentativa deste, contra a pessoa de cuja sucessão se trata, seu cônjuge, companheiro, ascendente ou descendente.",
+          "cond": [
+            "autoria, coautoria ou participação em homicídio doloso ou tentativa",
+            "vítima: autor da herança, cônjuge, companheiro, ascendente ou descendente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que houverem sido autores, co-autores ou partícipes de homicídio doloso, ou tentativa deste, contra a pessoa de cuja sucessão se tratar, seu cônjuge, companheiro, ascendente ou descendente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros ou legatários caluniadores ou criminosos contra a honra",
+          "what": "São excluídos da sucessão os herdeiros ou legatários que tenham acusado caluniosamente em juízo o autor da herança, ou que tenham incorrido em crime contra a honra dele ou de seu cônjuge ou companheiro.",
+          "cond": [
+            "acusação caluniosa em juízo contra o autor da herança",
+            "crime contra a honra do autor da herança, de seu cônjuge ou companheiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que houverem acusado caluniosamente em juízo o autor da herança ou incorrerem em crime contra a sua honra, ou de seu cônjuge ou companheiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros ou legatários que obstaram a liberdade de testar",
+          "what": "São excluídos da sucessão os herdeiros ou legatários que, por violência ou meios fraudulentos, inibirem ou obstarem o autor da herança de dispor livremente de seus bens por ato de última vontade.",
+          "cond": [
+            "violência ou meios fraudulentos contra a liberdade de testar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que, por violência ou meios fraudulentos, inibirem ou obstarem o autor da herança de dispor livremente de seus bens por ato de última vontade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

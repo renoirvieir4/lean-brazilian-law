@@ -1,0 +1,61 @@
+{
+  "art": "1.559",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuge que incidiu em erro ou sofreu coação",
+          "what": "Só o cônjuge que incidiu em erro ou sofreu coação pode pedir a anulação do casamento.",
+          "cond": [
+            "erro ou coação do cônjuge"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.556",
+              "path": ""
+            },
+            {
+              "art": "1.558",
+              "path": ""
+            }
+          ],
+          "quote": "Somente o cônjuge que incidiu em erro, ou sofreu coação, pode demandar a anulação do casamento"
+        },
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "A coabitação dos cônjuges, havendo ciência do vício, valida o casamento, salvo nas hipóteses dos incisos III e IV do art. 1.557.",
+          "cond": [
+            "coabitação",
+            "ciência do vício"
+          ],
+          "exc": [
+            "hipóteses dos incisos III e IV do art. 1.557"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.557",
+              "path": "III"
+            },
+            {
+              "art": "1.557",
+              "path": "IV"
+            }
+          ],
+          "quote": "a coabitação, havendo ciência do vício, valida o ato, ressalvadas as hipóteses dos incisos III e IV do art. 1.557"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

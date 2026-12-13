@@ -1,0 +1,82 @@
+{
+  "art": "1.723",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "homem e mulher (companheiros)",
+          "what": "É entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "entidade familiar",
+          "refs": [],
+          "quote": "É reconhecida como entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "pessoas impedidas de casar",
+          "what": "A união estável não se constitui se ocorrerem os impedimentos do art. 1.521, salvo quanto ao inciso VI quando a pessoa casada estiver separada de fato ou judicialmente.",
+          "cond": [
+            "ocorrência dos impedimentos do art. 1.521"
+          ],
+          "exc": [
+            "inciso VI do art. 1.521, quando a pessoa casada estiver separada de fato ou judicialmente"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.521",
+              "path": ""
+            },
+            {
+              "art": "1.521",
+              "path": "VI"
+            }
+          ],
+          "quote": "A união estável não se constituirá se ocorrerem os impedimentos do art. 1.521; não se aplicando a incidência do inciso VI no caso de a pessoa casada se achar separada de fato ou judicialmente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "companheiros",
+          "what": "As causas suspensivas do art. 1.523 não impedem a caracterização da união estável.",
+          "cond": [
+            "causas suspensivas do art. 1.523"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.523",
+              "path": ""
+            }
+          ],
+          "quote": "As causas suspensivas do art. 1.523 não impedirão a caracterização da união estável."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

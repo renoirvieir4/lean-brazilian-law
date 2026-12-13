@@ -1,0 +1,38 @@
+{
+  "art": "1.146",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "adquirente do estabelecimento",
+          "what": "O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência.",
+          "cond": [
+            "débitos regularmente contabilizados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência, desde que regularmente contabilizados"
+        },
+        {
+          "kind": "duty",
+          "who": "devedor primitivo (alienante)",
+          "what": "O devedor primitivo continua solidariamente obrigado pelo prazo de um ano, contado, quanto aos créditos vencidos, da publicação, e, quanto aos demais, da data do vencimento.",
+          "cond": [],
+          "exc": [],
+          "when": "um ano, contado da publicação (créditos vencidos) ou do vencimento (demais)",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "continuando o devedor primitivo solidariamente obrigado pelo prazo de um ano, a partir, quanto aos créditos vencidos, da publicação, e, quanto aos outros, da data do vencimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

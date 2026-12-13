@@ -1,0 +1,43 @@
+{
+  "art": "2.029",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "possuidores (usucapião)",
+          "what": "Regra transitória: até dois anos após a entrada em vigor deste Código, os prazos dos parágrafos únicos dos arts. 1.238 e 1.242 são acrescidos de dois anos, qualquer que seja o tempo transcorrido na lei anterior.",
+          "cond": [
+            "até dois anos após a entrada em vigor deste Código"
+          ],
+          "exc": [],
+          "when": "até dois anos após a entrada em vigor deste Código",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.238",
+              "path": "pu"
+            },
+            {
+              "art": "1.242",
+              "path": "pu"
+            }
+          ],
+          "quote": "os prazos estabelecidos no parágrafo único do art. 1.238 e no parágrafo único do art. 1.242 serão acrescidos de dois anos, qualquer que seja o tempo transcorrido na vigência do anterior"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "expired",
+          "quote": "Até dois anos após a entrada em vigor deste Código",
+          "other": [],
+          "why": "The Code entered into force in January 2003 (art. 2.044: one year after publication on 11 January 2002), so the two-year window in which the periods of arts. 1.238, pu, and 1.242, pu, are increased closed in January 2005; the words still state it as live ('serão acrescidos').",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

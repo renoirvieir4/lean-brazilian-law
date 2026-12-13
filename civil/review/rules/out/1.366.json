@@ -1,0 +1,26 @@
+{
+  "art": "1.366",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "Se o produto da venda não bastar para pagar a dívida e as despesas de cobrança, o devedor continua obrigado pelo restante.",
+          "cond": [
+            "produto da venda insuficiente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando, vendida a coisa, o produto não bastar para o pagamento da dívida e das despesas de cobrança, continuará o devedor obrigado pelo restante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

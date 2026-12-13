@@ -1,0 +1,63 @@
+{
+  "art": "658",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "mandante; mandatário",
+          "what": "Presume-se gratuito o mandato sem retribuição estipulada.",
+          "cond": [
+            "não estipulada retribuição"
+          ],
+          "exc": [
+            "objeto que corresponde aos negócios que o mandatário trata por ofício ou profissão lucrativa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O mandato presume-se gratuito quando não houver sido estipulada retribuição, exceto se o seu objeto corresponder ao daqueles que o mandatário trata por ofício ou profissão lucrativa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "mandatário",
+          "what": "Sendo oneroso o mandato, o mandatário tem direito à retribuição prevista em lei ou no contrato.",
+          "cond": [
+            "mandato oneroso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o mandato for oneroso, caberá ao mandatário a retribuição prevista em lei ou no contrato."
+        },
+        {
+          "kind": "procedure",
+          "who": "mandante; mandatário",
+          "what": "Se a lei e o contrato forem omissos, a retribuição é determinada pelos usos do lugar ou, na falta destes, por arbitramento.",
+          "cond": [
+            "lei e contrato omissos quanto à retribuição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo estes omissos, será ela determinada pelos usos do lugar, ou, na falta destes, por arbitramento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

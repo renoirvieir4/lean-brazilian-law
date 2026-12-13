@@ -1,0 +1,89 @@
+{
+  "art": "844",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "transigentes; terceiros",
+          "what": "A transação não aproveita nem prejudica senão os que nela intervierem, ainda que sobre coisa indivisível.",
+          "cond": [
+            "intervenção na transação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transação não aproveita, nem prejudica senão aos que nela intervierem, ainda que diga respeito a coisa indivisível"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "fiador",
+          "what": "Se a transação for concluída entre o credor e o devedor, o fiador fica desobrigado.",
+          "cond": [
+            "transação entre credor e devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se for concluída entre o credor e o devedor, desobrigará o fiador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor; demais credores solidários",
+          "what": "Transação entre um dos credores solidários e o devedor extingue a obrigação deste para com os outros credores.",
+          "cond": [
+            "transação entre um dos credores solidários e o devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se entre um dos credores solidários e o devedor, extingue a obrigação deste para com os outros credores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "codevedores solidários",
+          "what": "Transação entre um dos devedores solidários e seu credor extingue a dívida em relação aos codevedores.",
+          "cond": [
+            "transação entre um dos devedores solidários e seu credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se entre um dos devedores solidários e seu credor, extingue a dívida em relação aos co-devedores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

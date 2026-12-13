@@ -1,0 +1,38 @@
+{
+ "art": "1.466",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "credor; devedor",
+     "what": "O penhor de veículos não pode ser convencionado por prazo superior a dois anos, prorrogável até o limite de igual tempo.",
+     "cond": [],
+     "exc": [],
+     "when": "prazo máximo de dois anos, prorrogável até o limite de igual tempo",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O penhor de veículos só se pode convencionar pelo prazo máximo de dois anos, prorrogável até o limite de igual tempo,"
+    },
+    {
+     "kind": "procedure",
+     "who": "credor; devedor",
+     "what": "A prorrogação do penhor de veículo deve ser averbada à margem do registro respectivo.",
+     "cond": [
+      "prorrogação do prazo do penhor de veículo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "averbada a prorrogação à margem do registro respectivo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

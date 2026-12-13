@@ -1,0 +1,77 @@
+{
+  "art": "592",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Não se tendo convencionado expressamente, o prazo do mútuo será:\" introduces incisos I to III; each inciso carries the rule."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário",
+          "what": "Não convencionado expressamente o prazo, o mútuo de produtos agrícolas, para consumo ou semeadura, vence até a próxima colheita.",
+          "cond": [
+            "prazo não convencionado expressamente",
+            "mútuo de produtos agrícolas, para consumo ou semeadura"
+          ],
+          "exc": [],
+          "when": "até a próxima colheita",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "até a próxima colheita, se o mútuo for de produtos agrícolas, assim para o consumo, como para semeadura;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário",
+          "what": "Não convencionado expressamente o prazo, o mútuo de dinheiro tem prazo de trinta dias, pelo menos.",
+          "cond": [
+            "prazo não convencionado expressamente",
+            "mútuo de dinheiro"
+          ],
+          "exc": [],
+          "when": "de trinta dias, pelo menos",
+          "amt": "trinta dias, pelo menos",
+          "scope": "",
+          "refs": [],
+          "quote": "de trinta dias, pelo menos, se for de dinheiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário",
+          "what": "Não convencionado expressamente o prazo, o mútuo de qualquer outra coisa fungível tem o prazo que declarar o mutuante.",
+          "cond": [
+            "prazo não convencionado expressamente",
+            "mútuo de outra coisa fungível"
+          ],
+          "exc": [],
+          "when": "o espaço de tempo que declarar o mutuante",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do espaço de tempo que declarar o mutuante, se for de qualquer outra coisa fungível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

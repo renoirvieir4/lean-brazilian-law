@@ -1,0 +1,217 @@
+{
+  "art": "1.103",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: introduz o rol de deveres do liquidante nos incisos I a IX."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Constitui dever do liquidante averbar e publicar a ata, sentença ou instrumento de dissolução da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "averbar e publicar a ata, sentença ou instrumento de dissolução da sociedade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Constitui dever do liquidante arrecadar os bens, livros e documentos da sociedade, onde quer que estejam.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "arrecadar os bens, livros e documentos da sociedade, onde quer que estejam;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante; administradores",
+          "what": "Constitui dever do liquidante proceder, nos quinze dias seguintes à sua investidura e, sempre que possível, com a assistência dos administradores, à elaboração do inventário e do balanço geral do ativo e do passivo.",
+          "cond": [
+            "sempre que possível, com assistência dos administradores"
+          ],
+          "exc": [],
+          "when": "quinze dias seguintes à investidura",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proceder, nos quinze dias seguintes ao da sua investidura e com a assistência, sempre que possível, dos administradores, à elaboração do inventário e do balanço geral do ativo e do passivo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Constitui dever do liquidante ultimar os negócios da sociedade, realizar o ativo, pagar o passivo e partilhar o remanescente entre os sócios ou acionistas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ultimar os negócios da sociedade, realizar o ativo, pagar o passivo e partilhar o remanescente entre os sócios ou acionistas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante; quotistas",
+          "what": "Constitui dever do liquidante, quando insuficiente o ativo para o passivo, exigir dos quotistas a integralização de suas quotas e, se for o caso, as quantias necessárias, nos limites da responsabilidade de cada um e proporcionalmente à participação nas perdas, repartindo-se o devido pelo insolvente entre os sócios solventes na mesma proporção.",
+          "cond": [
+            "ativo insuficiente para o passivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "proporcional à participação de cada quotista nas perdas",
+          "scope": "",
+          "refs": [],
+          "quote": "exigir dos quotistas, quando insuficiente o ativo à solução do passivo, a integralização de suas quotas e, se for o caso, as quantias necessárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Constitui dever do liquidante convocar assembleia dos quotistas, a cada seis meses, para apresentar relatório e balanço do estado da liquidação e prestar contas dos atos praticados no semestre, ou sempre que necessário.",
+          "cond": [],
+          "exc": [],
+          "when": "a cada seis meses, ou sempre que necessário",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "convocar assembléia dos quotistas, cada seis meses, para apresentar relatório e balanço do estado da liquidação, prestando conta dos atos praticados durante o semestre, ou sempre que necessário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Constitui dever do liquidante confessar a falência da sociedade e pedir concordata, observadas as formalidades do tipo da sociedade liquidanda.",
+          "cond": [
+            "sociedade em liquidação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "confessar a falência da sociedade e pedir concordata, de acordo com as formalidades prescritas para o tipo de sociedade liquidanda;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "confessar a falência da sociedade e pedir concordata",
+          "other": [],
+          "why": "A concordata foi extinta pela Lei nº 11.101/2005, que a substituiu pela recuperação judicial e extrajudicial; o inciso ainda nomeia o instituto extinto.",
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Finda a liquidação, o liquidante deve apresentar aos sócios o relatório da liquidação e as suas contas finais.",
+          "cond": [
+            "liquidação finda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "finda a liquidação, apresentar aos sócios o relatório da liquidação e as suas contas finais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Constitui dever do liquidante averbar a ata da reunião ou assembleia, ou o instrumento firmado pelos sócios, que considerar encerrada a liquidação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "averbar a ata da reunião ou da assembléia, ou o instrumento firmado pelos sócios, que considerar encerrada a liquidação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Em todos os atos, documentos ou publicações, o liquidante deve empregar a firma ou denominação social seguida da cláusula « em liquidação » e de sua assinatura individual, com a declaração de sua qualidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em todos os atos, documentos ou publicações, o liquidante empregará a firma ou denominação social sempre seguida da cláusula \"em liquidação\" e de sua assinatura individual, com a declaração de sua qualidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

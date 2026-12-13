@@ -1,0 +1,64 @@
+{
+  "art": "1.062",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "administrador designado em ato separado",
+          "what": "O administrador designado em ato separado investe-se no cargo mediante termo de posse no livro de atas da administração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante termo de posse no livro de atas da administração"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "designação",
+          "what": "Se o termo de posse não for assinado nos trinta dias seguintes à designação, a designação torna-se sem efeito.",
+          "cond": [
+            "termo de posse não assinado"
+          ],
+          "exc": [],
+          "when": "nos trinta dias seguintes à designação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o termo não for assinado nos trinta dias seguintes à designação, esta se tornará sem efeito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administrador",
+          "what": "Nos dez dias seguintes à investidura, o administrador deve requerer a averbação de sua nomeação no registro competente, com seus dados, o ato e a data da nomeação e o prazo de gestão.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez dias seguintes ao da investidura",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos dez dias seguintes ao da investidura, deve o administrador requerer seja averbada sua nomeação no registro competente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

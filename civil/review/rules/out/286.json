@@ -1,0 +1,41 @@
+{
+  "art": "286",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor",
+          "what": "O credor pode ceder o seu crédito, salvo se a isso se opuser a natureza da obrigação, a lei ou a convenção com o devedor.",
+          "cond": [
+            "natureza da obrigação, lei ou convenção com o devedor não se opõem à cessão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor pode ceder o seu crédito, se a isso não se opuser a natureza da obrigação, a lei, ou a convenção com o devedor; a cláusula proibitiva da cessão não poderá ser oposta ao cessionário de boa-fé, se não constar do instrumento da obrigação."
+        },
+        {
+          "kind": "prohibition",
+          "who": "devedor",
+          "what": "A cláusula proibitiva da cessão não pode ser oposta ao cessionário de boa-fé, se não constar do instrumento da obrigação.",
+          "cond": [
+            "cessionário de boa-fé",
+            "cláusula proibitiva não consta do instrumento da obrigação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor pode ceder o seu crédito, se a isso não se opuser a natureza da obrigação, a lei, ou a convenção com o devedor; a cláusula proibitiva da cessão não poderá ser oposta ao cessionário de boa-fé, se não constar do instrumento da obrigação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

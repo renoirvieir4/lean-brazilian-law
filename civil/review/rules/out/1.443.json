@@ -1,0 +1,62 @@
+{
+ "art": "1.443",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor; devedor",
+     "what": "O penhor agrícola sobre colheita pendente ou em via de formação abrange a colheita imediatamente seguinte, se a que se deu em garantia frustrar-se ou for insuficiente.",
+     "cond": [
+      "colheita pendente ou em via de formação dada em garantia",
+      "frustração ou insuficiência dessa colheita"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O penhor agrícola que recai sobre colheita pendente, ou em via de formação, abrange a imediatamente seguinte, no caso de frustrar-se ou ser insuficiente a que se deu em garantia."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor",
+     "what": "Se o credor não financiar a nova safra, o devedor pode constituir com outrem novo penhor, em quantia máxima equivalente à do primeiro.",
+     "cond": [
+      "credor não financia a nova safra"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "quantia máxima equivalente à do primeiro penhor",
+     "scope": "",
+     "refs": [],
+     "quote": "poderá o devedor constituir com outrem novo penhor, em quantia máxima equivalente à do primeiro;"
+    },
+    {
+     "kind": "effect",
+     "who": "segundo credor; primeiro credor",
+     "what": "O segundo penhor tem preferência sobre o primeiro, que abrange apenas o excesso apurado na colheita seguinte.",
+     "cond": [
+      "segundo penhor constituído com outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o segundo penhor terá preferência sobre o primeiro, abrangendo este apenas o excesso apurado na colheita seguinte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "292",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "devedor",
+          "what": "Fica desobrigado o devedor que, antes de conhecer a cessão, paga ao credor primitivo, ou que, havendo mais de uma cessão notificada, paga ao cessionário que lhe apresenta o título de cessão com o da obrigação cedida.",
+          "cond": [
+            "pagamento antes de conhecer a cessão, ou a cessionário que apresenta o título, havendo mais de uma cessão notificada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica desobrigado o devedor que, antes de ter conhecimento da cessão, paga ao credor primitivo"
+        },
+        {
+          "kind": "effect",
+          "who": "cessionários",
+          "what": "Quando o crédito constar de escritura pública, prevalece a prioridade da notificação.",
+          "cond": [
+            "crédito constante de escritura pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando o crédito constar de escritura pública, prevalecerá a prioridade da notificação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

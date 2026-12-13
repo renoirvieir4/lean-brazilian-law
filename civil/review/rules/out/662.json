@@ -1,0 +1,59 @@
+{
+  "art": "662",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "suposto mandante",
+          "what": "Os atos de quem não tem mandato, ou o tem sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados.",
+          "cond": [
+            "ato praticado sem mandato ou com poderes insuficientes"
+          ],
+          "exc": [
+            "ratificação pelo suposto mandante"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "suposto mandante",
+          "what": "A ratificação deve ser expressa ou resultar de ato inequívoco.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ratificação há de ser expressa, ou resultar de ato inequívoco"
+        },
+        {
+          "kind": "effect",
+          "who": "suposto mandante",
+          "what": "A ratificação retroage à data do ato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e retroagirá à data do ato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

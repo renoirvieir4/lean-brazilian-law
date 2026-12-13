@@ -1,0 +1,66 @@
+{
+  "art": "1.649",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "ato praticado sem autorização",
+          "what": "A falta de autorização, não suprida pelo juiz quando necessária (art. 1.647), torna anulável o ato praticado.",
+          "cond": [
+            "falta de autorização necessária não suprida pelo juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.647",
+              "path": ""
+            }
+          ],
+          "quote": "tornará anulável o ato praticado"
+        },
+        {
+          "kind": "permission",
+          "who": "cônjuge",
+          "what": "O outro cônjuge pode pleitear a anulação do ato até dois anos depois de terminada a sociedade conjugal.",
+          "cond": [
+            "falta de autorização necessária não suprida pelo juiz"
+          ],
+          "exc": [],
+          "when": "até dois anos depois de terminada a sociedade conjugal",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo o outro cônjuge pleitear-lhe a anulação, até dois anos depois de terminada a sociedade conjugal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ato praticado",
+          "what": "A aprovação torna válido o ato, desde que feita por instrumento público ou particular autenticado.",
+          "cond": [
+            "aprovação feita por instrumento público ou particular autenticado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aprovação torna válido o ato, desde que feita por instrumento público, ou particular, autenticado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

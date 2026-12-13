@@ -1,0 +1,123 @@
+{
+  "art": "1.939",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: the caput (\"Caducará o legado:\") introduces the five cases of caducidade, each in its inciso"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "O legado caduca se, depois do testamento, o testador modificar a coisa legada ao ponto de ela já não ter a forma nem a denominação que possuía.",
+          "cond": [
+            "depois do testamento, o testador modifica a coisa legada",
+            "coisa já não tem a forma nem a denominação que possuía"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se, depois do testamento, o testador modificar a coisa legada, ao ponto de já não ter a forma nem lhe caber a denominação que possuía;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "O legado caduca, até onde a coisa deixou de pertencer ao testador, se ele a alienar no todo ou em parte, por qualquer título.",
+          "cond": [
+            "testador aliena a coisa legada no todo ou em parte, por qualquer título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o testador, por qualquer título, alienar no todo ou em parte a coisa legada; nesse caso, caducará até onde ela deixou de pertencer ao testador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "O legado caduca se a coisa perecer ou for evicta, vivo ou morto o testador, sem culpa do herdeiro ou legatário incumbido do seu cumprimento.",
+          "cond": [
+            "perecimento ou evicção da coisa legada",
+            "sem culpa do herdeiro ou legatário incumbido do cumprimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a coisa perecer ou for evicta, vivo ou morto o testador, sem culpa do herdeiro ou legatário incumbido do seu cumprimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "O legado caduca se o legatário for excluído da sucessão nos termos do art. 1.815.",
+          "cond": [
+            "legatário excluído da sucessão (art. 1.815)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.815",
+              "path": ""
+            }
+          ],
+          "quote": "se o legatário for excluído da sucessão, nos termos do art. 1.815;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "O legado caduca se o legatário falecer antes do testador.",
+          "cond": [
+            "legatário morre antes do testador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o legatário falecer antes do testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

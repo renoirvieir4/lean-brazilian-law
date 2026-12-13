@@ -1,0 +1,76 @@
+{
+  "art": "654",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoas capazes",
+          "what": "Pessoas capazes podem outorgar procuração por instrumento particular.",
+          "cond": [
+            "outorgante capaz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todas as pessoas capazes são aptas para dar procuração mediante instrumento particular"
+        },
+        {
+          "kind": "procedure",
+          "who": "outorgante",
+          "what": "A procuração por instrumento particular só vale se tiver a assinatura do outorgante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que valerá desde que tenha a assinatura do outorgante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "outorgante; outorgado",
+          "what": "O instrumento particular de procuração deve conter o lugar em que foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga, com a designação e a extensão dos poderes conferidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O instrumento particular deve conter a indicação do lugar onde foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão dos poderes conferidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "terceiro; mandatário",
+          "what": "O terceiro com quem o mandatário trata pode exigir que a procuração traga firma reconhecida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O terceiro com quem o mandatário tratar poderá exigir que a procuração traga a firma reconhecida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

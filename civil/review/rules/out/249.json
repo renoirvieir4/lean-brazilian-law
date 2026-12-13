@@ -1,0 +1,50 @@
+{
+  "art": "249",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor",
+          "what": "Se o fato puder ser executado por terceiro, o credor pode mandar executá-lo à custa do devedor, havendo recusa ou mora deste.",
+          "cond": [
+            "fato executável por terceiro",
+            "recusa ou mora do devedor"
+          ],
+          "exc": [
+            "sem prejuízo da indenização cabível"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o fato puder ser executado por terceiro, será livre ao credor mandá-lo executar à custa do devedor, havendo recusa ou mora deste, sem prejuízo da indenização cabível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor",
+          "what": "Em caso de urgência, o credor pode executar ou mandar executar o fato, independentemente de autorização judicial, sendo depois ressarcido.",
+          "cond": [
+            "caso de urgência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em caso de urgência, pode o credor, independentemente de autorização judicial, executar ou mandar executar o fato, sendo depois ressarcido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

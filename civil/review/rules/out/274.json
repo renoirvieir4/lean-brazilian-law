@@ -1,0 +1,42 @@
+{
+  "art": "274",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credores solidários",
+          "what": "O julgamento contrário a um dos credores solidários não atinge os demais.",
+          "cond": [
+            "julgamento contrário a um credor solidário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O julgamento contrário a um dos credores solidários não atinge os demais, mas o julgamento favorável aproveita-lhes, sem prejuízo de exceção pessoal que o devedor tenha direito de invocar em relação a qualquer deles."
+        },
+        {
+          "kind": "effect",
+          "who": "demais credores solidários",
+          "what": "O julgamento favorável a um dos credores solidários aproveita aos demais.",
+          "cond": [
+            "julgamento favorável a um credor solidário"
+          ],
+          "exc": [
+            "exceção pessoal que o devedor tenha direito de invocar em relação a qualquer deles"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O julgamento contrário a um dos credores solidários não atinge os demais, mas o julgamento favorável aproveita-lhes, sem prejuízo de exceção pessoal que o devedor tenha direito de invocar em relação a qualquer deles."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

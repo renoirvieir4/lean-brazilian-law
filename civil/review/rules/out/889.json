@@ -1,0 +1,90 @@
+{
+  "art": "889",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "emitente",
+          "what": "O título de crédito deve conter a data da emissão, a indicação precisa dos direitos que confere e a assinatura do emitente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Deve o título de crédito conter a data da emissão, a indicação precisa dos direitos que confere, e a assinatura do emitente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "portador",
+          "what": "Considera-se à vista o título de crédito que não contenha indicação de vencimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É à vista o título de crédito que não contenha indicação de vencimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "emitente",
+          "what": "Considera-se lugar de emissão e de pagamento, na falta de indicação no título, o domicílio do emitente.",
+          "cond": [
+            "lugar não indicado no título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se lugar de emissão e de pagamento, quando não indicado no título, o domicílio do emitente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "emitente",
+          "what": "O título pode ser emitido a partir de caracteres criados em computador ou meio técnico equivalente que constem da escrituração do emitente, observados os requisitos mínimos do art. 889.",
+          "cond": [
+            "caracteres constantes da escrituração do emitente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "889",
+              "path": ""
+            }
+          ],
+          "quote": "O título poderá ser emitido a partir dos caracteres criados em computador ou meio técnico equivalente e que constem da escrituração do emitente, observados os requisitos mínimos previstos neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

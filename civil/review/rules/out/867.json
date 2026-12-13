@@ -1,0 +1,61 @@
+{
+  "art": "867",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "gestor",
+          "what": "Se o gestor se fizer substituir por outrem, responde pelas faltas do substituto, ainda que seja pessoa idônea.",
+          "cond": [
+            "gestor se faz substituir por outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o gestor se fizer substituir por outrem, responderá pelas faltas do substituto, ainda que seja pessoa idônea"
+        },
+        {
+          "kind": "right",
+          "who": "gestor; dono do negócio",
+          "what": "Não se prejudica a ação que caiba ao gestor ou ao dono do negócio contra o substituto.",
+          "cond": [
+            "substituição do gestor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem prejuízo da ação que a ele, ou ao dono do negócio, contra ela possa caber"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "gestores",
+          "what": "Havendo mais de um gestor, a responsabilidade é solidária.",
+          "cond": [
+            "mais de um gestor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Havendo mais de um gestor, solidária será a sua responsabilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "art": "666",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "maior de dezesseis e menor de dezoito anos",
+          "what": "O maior de dezesseis e menor de dezoito anos, não emancipado, pode ser mandatário.",
+          "cond": [
+            "idade entre dezesseis e dezoito anos",
+            "não emancipado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário"
+        },
+        {
+          "kind": "exemption",
+          "who": "mandatário menor; mandante",
+          "what": "O mandante não tem ação contra o mandatário menor senão nos termos das regras gerais aplicáveis às obrigações contraídas por menores.",
+          "cond": [
+            "mandatário menor de dezoito anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

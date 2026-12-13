@@ -1,0 +1,27 @@
+{
+  "art": "452",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente",
+          "what": "Se o adquirente auferiu vantagens das deteriorações e não foi condenado a indenizá-las, o valor dessas vantagens é deduzido da quantia que o alienante deve pagar-lhe.",
+          "cond": [
+            "adquirente auferiu vantagens das deteriorações",
+            "adquirente não foi condenado a indenizá-las"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o adquirente tiver auferido vantagens das deteriorações, e não tiver sido condenado a indenizá-las, o valor das vantagens será deduzido da quantia que lhe houver de dar o alienante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "art": "1.072",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios; administradores",
+          "what": "As deliberações dos sócios, obedecido o art. 1.010, são tomadas em reunião ou assembleia conforme o contrato social, devendo ser convocadas pelos administradores nos casos previstos em lei ou no contrato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.010",
+              "path": ""
+            }
+          ],
+          "quote": "serão tomadas em reunião ou em assembléia, conforme previsto no contrato social, devendo ser convocadas pelos administradores nos casos previstos em lei ou no contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "A deliberação em assembleia é obrigatória quando o número de sócios for superior a dez.",
+          "cond": [
+            "número de sócios superior a dez"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais de dez sócios",
+          "scope": "",
+          "refs": [],
+          "quote": "A deliberação em assembléia será obrigatória se o número dos sócios for superior a dez."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "sócios",
+          "what": "Dispensam-se as formalidades de convocação quando todos os sócios comparecerem ou se declararem, por escrito, cientes do local, data, hora e ordem do dia.",
+          "cond": [
+            "todos os sócios comparecem ou se declaram cientes por escrito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.152",
+              "path": "p3"
+            }
+          ],
+          "quote": "Dispensam-se as formalidades de convocação previstas no § 3 o do art. 1.152, quando todos os sócios comparecerem ou se declararem, por escrito, cientes do local, data, hora e ordem do dia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "sócios",
+          "what": "A reunião ou a assembleia tornam-se dispensáveis quando todos os sócios decidirem, por escrito, sobre a matéria que seria objeto delas.",
+          "cond": [
+            "todos os sócios decidem por escrito sobre a matéria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A reunião ou a assembléia tornam-se dispensáveis quando todos os sócios decidirem, por escrito, sobre a matéria que seria objeto delas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "administradores",
+          "what": "No caso do inciso VIII do art. 1.071, havendo urgência e com autorização de titulares de mais da metade do capital social, os administradores podem requerer concordata preventiva.",
+          "cond": [
+            "urgência",
+            "autorização de titulares de mais da metade do capital social"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais da metade do capital social",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.071",
+              "path": "VIII"
+            }
+          ],
+          "quote": "os administradores, se houver urgência e com autorização de titulares de mais da metade do capital social, podem requerer concordata preventiva."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "concordata preventiva",
+          "why": "'Concordata' no longer exists under that name: Lei nº 11.101/2005 revoked the Decreto-Lei nº 7.661/1945 (art. 200) and replaced concordata with recuperação judicial/extrajudicial; since its vigência (9 June 2005) no concordata can be requested (art. 192 only keeps cases filed before), so the words name a defunct institution.",
+          "other": [
+            {
+              "art": "1.071",
+              "path": "VIII"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócios ausentes ou dissidentes",
+          "what": "As deliberações tomadas de conformidade com a lei e o contrato vinculam todos os sócios, ainda que ausentes ou dissidentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As deliberações tomadas de conformidade com a lei e o contrato vinculam todos os sócios, ainda que ausentes ou dissidentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sócios",
+          "what": "Nos casos omissos no contrato, aplica-se às reuniões dos sócios o disposto na Seção sobre a assembleia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.071",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se às reuniões dos sócios, nos casos omissos no contrato, o disposto na presente Seção sobre a assembléia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

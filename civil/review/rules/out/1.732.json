@@ -1,0 +1,74 @@
+{
+  "art": "1.732",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: o juiz nomeia tutor idôneo e residente no domicílio do menor nas hipóteses dos incisos"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; menor",
+          "what": "O juiz nomeia tutor idôneo e residente no domicílio do menor na falta de tutor testamentário ou legítimo.",
+          "cond": [
+            "falta de tutor testamentário ou legítimo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na falta de tutor testamentário ou legítimo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; menor",
+          "what": "O juiz nomeia tutor idôneo e residente no domicílio do menor quando o tutor legítimo e o testamentário forem excluídos ou escusados da tutela.",
+          "cond": [
+            "tutores testamentário e legítimo excluídos ou escusados da tutela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando estes forem excluídos ou escusados da tutela;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; menor",
+          "what": "O juiz nomeia tutor idôneo e residente no domicílio do menor quando o tutor legítimo e o testamentário forem removidos por não idôneos.",
+          "cond": [
+            "tutores legítimo e testamentário removidos por não idôneos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando removidos por não idôneos o tutor legítimo e o testamentário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

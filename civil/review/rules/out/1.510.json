@@ -1,0 +1,40 @@
+{
+ "art": "1.510",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "adquirente dos bens dados em anticrese",
+     "what": "O adquirente dos bens dados em anticrese pode remi-los antes do vencimento da dívida, pagando a totalidade à data do pedido de remição.",
+     "cond": [
+      "antes do vencimento da dívida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O adquirente dos bens dados em anticrese poderá remi-los, antes do vencimento da dívida, pagando a sua totalidade à data do pedido de remição"
+    },
+    {
+     "kind": "effect",
+     "who": "adquirente dos bens dados em anticrese",
+     "what": "Quando for o caso, o adquirente que remir os bens se imite na posse deles.",
+     "cond": [
+      "remição feita pelo adquirente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e imitir-se-á, se for o caso, na sua posse."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

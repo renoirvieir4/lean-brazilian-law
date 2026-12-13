@@ -1,0 +1,53 @@
+{
+  "art": "619",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empreiteiro",
+          "what": "Salvo estipulação em contrário, o empreiteiro que executa obra segundo plano aceito pelo dono não pode exigir acréscimo no preço, ainda que haja modificações no projeto.",
+          "cond": [
+            "obra executada segundo plano aceito por quem a encomendou",
+            "modificações introduzidas no projeto"
+          ],
+          "exc": [
+            "estipulação em contrário",
+            "modificações resultantes de instruções escritas do dono da obra"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Salvo estipulação em contrário, o empreiteiro que se incumbir de executar uma obra, segundo plano aceito por quem a encomendou, não terá direito a exigir acréscimo no preço, ainda que sejam introduzidas modificações no projeto, a não ser que estas resultem de instruções escritas do dono da obra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono da obra",
+          "what": "Ainda que não haja autorização escrita, o dono da obra deve pagar ao empreiteiro os aumentos e acréscimos arbitrados, se, presente à obra por continuadas visitas, não podia ignorar o que se passava e nunca protestou.",
+          "cond": [
+            "dono presente à obra por continuadas visitas",
+            "não podia ignorar o que se passava",
+            "nunca protestou"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "aumentos e acréscimos, segundo o arbitrado",
+          "scope": "",
+          "refs": [],
+          "quote": "Ainda que não tenha havido autorização escrita, o dono da obra é obrigado a pagar ao empreiteiro os aumentos e acréscimos, segundo o que for arbitrado, se, sempre presente à obra, por continuadas visitas, não podia ignorar o que se estava passando, e nunca protestou."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

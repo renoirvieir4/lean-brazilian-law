@@ -1,0 +1,55 @@
+{
+  "art": "710",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "agente; proponente",
+          "what": "Contrato de agência é aquele em que uma pessoa, em caráter não eventual e sem vínculo de dependência, assume a obrigação de promover, à conta de outra e mediante retribuição, certos negócios em zona determinada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pelo contrato de agência, uma pessoa assume, em caráter não eventual e sem vínculos de dependência, a obrigação de promover, à conta de outra, mediante retribuição, a realização de certos negócios, em zona determinada"
+        },
+        {
+          "kind": "definition",
+          "who": "agente; distribuidor",
+          "what": "Caracteriza-se a distribuição quando o agente tem à sua disposição a coisa a ser negociada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caracterizando-se a distribuição quando o agente tiver à sua disposição a coisa a ser negociada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "proponente",
+          "what": "O proponente pode conferir poderes ao agente para que este o represente na conclusão dos contratos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proponente pode conferir poderes ao agente para que este o represente na conclusão dos contratos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

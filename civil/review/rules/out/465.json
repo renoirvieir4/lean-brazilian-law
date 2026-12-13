@@ -1,0 +1,43 @@
+{
+  "art": "465",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "outra parte",
+          "what": "Se a parte obrigada pelo contrato preliminar não lhe der execução, a outra parte pode considerá-lo desfeito e pedir perdas e danos.",
+          "cond": [
+            "não execução do contrato preliminar pela parte obrigada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o estipulante não der execução ao contrato preliminar, poderá a outra parte considerá-lo desfeito, e pedir perdas e danos."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "Se o estipulante não der execução ao contrato preliminar",
+          "other": [
+            {
+              "art": "436",
+              "path": ""
+            },
+            {
+              "art": "463",
+              "path": ""
+            }
+          ],
+          "why": "\"Estipulante\" is used elsewhere in the Code only for the one who stipulates in favour of a third party (arts. 436 to 438); here there is no third party, and since either party may be bound by the preliminary contract (art. 463, 'qualquer das partes'), the defaulting party is meant. The meaning is clear, but the word is misapplied.",
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

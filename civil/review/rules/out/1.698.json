@@ -1,0 +1,54 @@
+{
+  "art": "1.698",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "parentes de grau imediato",
+          "what": "Se o parente obrigado em primeiro lugar não puder suportar totalmente o encargo, são chamados a concorrer os de grau imediato.",
+          "cond": [
+            "parente obrigado em primeiro lugar não pode suportar totalmente o encargo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o parente, que deve alimentos em primeiro lugar, não estiver em condições de suportar totalmente o encargo, serão chamados a concorrer os de grau imediato"
+        },
+        {
+          "kind": "duty",
+          "who": "pessoas obrigadas a alimentos",
+          "what": "Havendo várias pessoas obrigadas a prestar alimentos, todas devem concorrer na proporção dos respectivos recursos.",
+          "cond": [
+            "várias pessoas obrigadas a prestar alimentos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo várias as pessoas obrigadas a prestar alimentos, todas devem concorrer na proporção dos respectivos recursos"
+        },
+        {
+          "kind": "permission",
+          "who": "demais pessoas obrigadas",
+          "what": "Intentada ação contra uma das pessoas obrigadas, as demais podem ser chamadas a integrar a lide.",
+          "cond": [
+            "ação intentada contra uma das pessoas obrigadas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "intentada ação contra uma delas, poderão as demais ser chamadas a integrar a lide."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

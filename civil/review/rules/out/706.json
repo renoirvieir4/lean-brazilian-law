@@ -1,0 +1,40 @@
+{
+  "art": "706",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comitente",
+          "what": "O comitente deve pagar juros ao comissário pelo que este adiantou para cumprimento das ordens recebidas.",
+          "cond": [
+            "adiantamento do comissário para cumprir as ordens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "juros",
+          "scope": "",
+          "refs": [],
+          "quote": "o primeiro pelo que o comissário houver adiantado para cumprimento de suas ordens"
+        },
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "O comissário deve pagar juros ao comitente pela mora na entrega dos fundos que pertencem a este.",
+          "cond": [
+            "mora na entrega dos fundos do comitente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "juros",
+          "scope": "",
+          "refs": [],
+          "quote": "e o segundo pela mora na entrega dos fundos que pertencerem ao comitente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "art": "1.637",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; parente; Ministério Público",
+          "what": "Se o pai ou a mãe abusar de sua autoridade, faltar aos deveres inerentes ao poder familiar ou arruinar os bens dos filhos, o juiz, a requerimento de algum parente ou do Ministério Público, adota a medida reclamada pela segurança do menor e de seus haveres, podendo suspender o poder familiar.",
+          "cond": [
+            "abuso de autoridade, falta de deveres ou ruína dos bens dos filhos pelo pai ou pela mãe",
+            "requerimento de algum parente ou do Ministério Público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabe ao juiz, requerendo algum parente, ou o Ministério Público, adotar a medida que lhe pareça reclamada pela segurança do menor e seus haveres, até suspendendo o poder familiar, quando convenha."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pai ou mãe condenado",
+          "what": "Suspende-se o exercício do poder familiar do pai ou da mãe condenados por sentença irrecorrível por crime cuja pena exceda a dois anos de prisão.",
+          "cond": [
+            "sentença irrecorrível",
+            "crime cuja pena exceda a dois anos de prisão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Suspende-se igualmente o exercício do poder familiar ao pai ou à mãe condenados por sentença irrecorrível, em virtude de crime cuja pena exceda a dois anos de prisão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

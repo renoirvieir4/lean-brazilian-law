@@ -1,0 +1,80 @@
+{
+  "art": "198",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Também não corre a prescrição:' antecede os incisos I a III; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "incapazes do art. 3º",
+          "what": "Também não corre a prescrição contra os incapazes de que trata o art. 3º.",
+          "cond": [
+            "incapacidade de que trata o art. 3º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "3",
+              "path": ""
+            }
+          ],
+          "quote": "contra os incapazes de que trata o art. 3 o;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ausentes do País",
+          "what": "Também não corre a prescrição contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios.",
+          "cond": [
+            "ausência do País em serviço público da União, dos Estados ou dos Municípios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "militares nas Forças Armadas",
+          "what": "Também não corre a prescrição contra os que se acharem servindo nas Forças Armadas em tempo de guerra.",
+          "cond": [
+            "servindo nas Forças Armadas",
+            "em tempo de guerra"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contra os que se acharem servindo nas Forças Armadas, em tempo de guerra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

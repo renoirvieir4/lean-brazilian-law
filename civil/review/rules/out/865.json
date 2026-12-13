@@ -1,0 +1,40 @@
+{
+  "art": "865",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "gestor",
+          "what": "Enquanto o dono não providenciar, o gestor deve velar pelo negócio até levá-lo a cabo.",
+          "cond": [
+            "dono não providenciou"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Enquanto o dono não providenciar, velará o gestor pelo negócio, até o levar a cabo"
+        },
+        {
+          "kind": "duty",
+          "who": "gestor",
+          "what": "Se o dono falecer durante a gestão, o gestor deve aguardar as instruções dos herdeiros, sem descuidar das medidas que o caso reclame.",
+          "cond": [
+            "morte do dono durante a gestão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "esperando, se aquele falecer durante a gestão, as instruções dos herdeiros, sem se descuidar, entretanto, das medidas que o caso reclame"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

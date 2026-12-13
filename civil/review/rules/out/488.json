@@ -1,0 +1,49 @@
+{
+  "art": "488",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "partes; vendedor",
+          "what": "Na venda sem fixação de preço ou de critérios para sua determinação, e sem tabelamento oficial, presume-se que as partes se sujeitaram ao preço corrente nas vendas habituais do vendedor.",
+          "cond": [
+            "venda sem fixação de preço ou de critérios para sua determinação",
+            "não haver tabelamento oficial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Convencionada a venda sem fixação de preço ou de critérios para a sua determinação, se não houver tabelamento oficial, entende-se que as partes se sujeitaram ao preço corrente nas vendas habituais do vendedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "partes",
+          "what": "Na falta de acordo, havendo diversidade de preço, prevalece o termo médio.",
+          "cond": [
+            "falta de acordo",
+            "diversidade de preço"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "termo médio",
+          "scope": "",
+          "refs": [],
+          "quote": "Na falta de acordo, por ter havido diversidade de preço, prevalecerá o termo médio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "art": "753",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "Se o transporte não puder ser feito ou sofrer longa interrupção, o transportador deve solicitar de imediato instruções ao remetente e zelar pela coisa.",
+          "cond": [
+            "transporte impossível ou longamente interrompido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o transportador solicitará, incontinenti, instruções ao remetente, e zelará pela coisa"
+        },
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "O transportador responde pelo perecimento ou deterioração da coisa, salvo força maior.",
+          "cond": [
+            "transporte impossível ou longamente interrompido"
+          ],
+          "exc": [
+            "força maior"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por cujo perecimento ou deterioração responderá, salvo força maior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "transportador",
+          "what": "Persistindo o impedimento, sem motivo imputável ao transportador e sem manifestação do remetente, o transportador pode depositar a coisa em juízo ou vendê-la, observados os preceitos legais e regulamentares ou os usos locais, depositando o valor.",
+          "cond": [
+            "impedimento persistente",
+            "sem motivo imputável ao transportador",
+            "sem manifestação do remetente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Perdurando o impedimento, sem motivo imputável ao transportador e sem manifestação do remetente, poderá aquele depositar a coisa em juízo, ou vendê-la, obedecidos os preceitos legais e regulamentares, ou os usos locais, depositando o valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "transportador",
+          "what": "Se o impedimento for imputável ao transportador, este pode depositar a coisa por sua conta e risco.",
+          "cond": [
+            "impedimento imputável ao transportador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o impedimento for responsabilidade do transportador, este poderá depositar a coisa, por sua conta e risco"
+        },
+        {
+          "kind": "prohibition",
+          "who": "transportador",
+          "what": "Sendo o impedimento imputável ao transportador, este não pode vender a coisa, salvo se perecível.",
+          "cond": [
+            "impedimento imputável ao transportador",
+            "coisa não perecível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas só poderá vendê-la se perecível"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "Em ambos os casos de depósito ou venda, o transportador deve informar o remetente de sua efetivação.",
+          "cond": [
+            "depósito ou venda nos casos dos §§ 1º e 2º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "753",
+              "path": "p1"
+            },
+            {
+              "art": "753",
+              "path": "p2"
+            }
+          ],
+          "quote": "Em ambos os casos, o transportador deve informar o remetente da efetivação do depósito ou da venda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "Se mantém a coisa depositada em seus próprios armazéns, o transportador continua responsável pela sua guarda e conservação.",
+          "cond": [
+            "coisa depositada nos próprios armazéns do transportador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "continuará a responder pela sua guarda e conservação"
+        },
+        {
+          "kind": "right",
+          "who": "transportador",
+          "what": "O transportador tem direito a remuneração pela custódia, ajustada por contrato ou conforme os usos de cada sistema de transporte.",
+          "cond": [
+            "coisa depositada nos próprios armazéns do transportador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo-lhe devida, porém, uma remuneração pela custódia, a qual poderá ser contratualmente ajustada ou se conformará aos usos adotados em cada sistema de transporte"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

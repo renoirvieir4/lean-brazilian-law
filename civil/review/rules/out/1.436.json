@@ -1,0 +1,148 @@
+{
+ "art": "1.436",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera as causas de extinção do penhor; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O penhor extingue-se com a extinção da obrigação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "extinguindo-se a obrigação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O penhor extingue-se com o perecimento da coisa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "perecendo a coisa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "O penhor extingue-se com a renúncia do credor.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "renunciando o credor;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "O penhor extingue-se quando se confundem na mesma pessoa as qualidades de credor e de dono da coisa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "confundindo-se na mesma pessoa as qualidades de credor e de dono da coisa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "O penhor extingue-se com a adjudicação judicial, a remissão ou a venda da coisa empenhada feita pelo credor ou por ele autorizada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "dando-se a adjudicação judicial, a remissão ou a venda da coisa empenhada, feita pelo credor ou por ele autorizada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "presumption",
+     "who": "credor",
+     "what": "Presume-se a renúncia do credor quando ele consente na venda particular do penhor sem reserva de preço, quando restitui a posse ao devedor ou quando anui à substituição por outra garantia.",
+     "cond": [
+      "credor consente na venda particular do penhor sem reserva de preço, restitui a posse ao devedor ou anui à substituição por outra garantia"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Presume-se a renúncia do credor quando consentir na venda particular do penhor sem reserva de preço, quando restituir a sua posse ao devedor, ou quando anuir à sua substituição por outra garantia."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "Se a confusão ocorrer só quanto a parte da dívida pignoratícia, subsiste inteiro o penhor quanto ao restante.",
+     "cond": [
+      "confusão apenas quanto a parte da dívida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Operando-se a confusão tão-somente quanto a parte da dívida pignoratícia, subsistirá inteiro o penhor quanto ao resto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

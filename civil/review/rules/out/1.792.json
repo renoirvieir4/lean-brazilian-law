@@ -1,0 +1,50 @@
+{
+  "art": "1.792",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "herdeiro",
+          "what": "O herdeiro não responde por encargos superiores às forças da herança.",
+          "cond": [
+            "encargos superiores às forças da herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O herdeiro não responde por encargos superiores às forças da herança"
+        },
+        {
+          "kind": "duty",
+          "who": "herdeiro",
+          "what": "Cabe ao herdeiro a prova do excesso dos encargos, salvo se houver inventário que a escuse, demonstrando o valor dos bens herdados.",
+          "cond": [
+            "encargos superiores às forças da herança"
+          ],
+          "exc": [
+            "inventário que demonstre o valor dos bens herdados e escuse o herdeiro"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "incumbe-lhe, porém, a prova do excesso, salvo se houver inventário que a escuse, demostrando o valor dos bens herdados"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "why": "The official text reads 'demostrando', a misspelling of 'demonstrando' (Spanish-like form, not standard Portuguese); the meaning, that the inventory shows the value of the inherited goods, is clear.",
+          "quote": "demostrando o valor dos bens herdados",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

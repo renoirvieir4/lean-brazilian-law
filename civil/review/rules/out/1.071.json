@@ -1,0 +1,176 @@
+{
+  "art": "1.071",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: dependem da deliberação dos sócios as matérias dos incisos I a VIII, além de outras indicadas na lei ou no contrato"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios a aprovação das contas da administração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a aprovação das contas da administração;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios a designação dos administradores, quando feita em ato separado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a designação dos administradores, quando feita em ato separado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios a destituição dos administradores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a destituição dos administradores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios o modo de remuneração dos administradores, quando não estabelecido no contrato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o modo de sua remuneração, quando não estabelecido no contrato;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios a modificação do contrato social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a modificação do contrato social;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios a incorporação, a fusão e a dissolução da sociedade, ou a cessação do estado de liquidação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a incorporação, a fusão e a dissolução da sociedade, ou a cessação do estado de liquidação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios a nomeação e destituição dos liquidantes e o julgamento das suas contas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a nomeação e destituição dos liquidantes e o julgamento das suas contas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Depende da deliberação dos sócios o pedido de concordata.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o pedido de concordata."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "o pedido de concordata.",
+          "why": "'Concordata' no longer exists under that name: Lei nº 11.101/2005 revoked the Decreto-Lei nº 7.661/1945 (art. 200) and replaced concordata with recuperação judicial/extrajudicial; since its vigência (9 June 2005) no concordata can be requested (art. 192 only keeps cases filed before), so the words name a defunct institution.",
+          "other": [
+            {
+              "art": "1.072",
+              "path": "p4"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

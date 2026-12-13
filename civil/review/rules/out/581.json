@@ -1,0 +1,42 @@
+{
+  "art": "581",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "-",
+          "what": "Se o comodato não tiver prazo convencional, presume-se o prazo necessário para o uso concedido.",
+          "cond": [
+            "comodato sem prazo convencional"
+          ],
+          "exc": [],
+          "when": "o necessário para o uso concedido",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "presumir-se-lhe-á o necessário para o uso concedido;"
+        },
+        {
+          "kind": "prohibition",
+          "who": "comodante",
+          "what": "Antes de findo o prazo convencional, ou o que se determine pelo uso outorgado, o comodante não pode suspender o uso e gozo da coisa emprestada.",
+          "cond": [
+            "prazo convencional não findo, ou prazo determinado pelo uso"
+          ],
+          "exc": [
+            "necessidade imprevista e urgente, reconhecida pelo juiz"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não podendo o comodante, salvo necessidade imprevista e urgente, reconhecida pelo juiz, suspender o uso e gozo da coisa emprestada, antes de findo o prazo convencional, ou o que se determine pelo uso outorgado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "art": "884",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "enriquecido",
+          "what": "Quem, sem justa causa, se enriquece à custa de outrem deve restituir o indevidamente auferido, com atualização dos valores monetários.",
+          "cond": [
+            "enriquecimento sem justa causa à custa de outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que, sem justa causa, se enriquecer à custa de outrem, será obrigado a restituir o indevidamente auferido, feita a atualização dos valores monetários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "quem recebeu coisa determinada",
+          "what": "Se o enriquecimento tem por objeto coisa determinada, quem a recebeu deve restituí-la; se a coisa não mais subsistir, a restituição se faz pelo valor do bem na época em que foi exigido.",
+          "cond": [
+            "enriquecimento por coisa determinada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quem a recebeu é obrigado a restituí-la, e, se a coisa não mais subsistir, a restituição se fará pelo valor do bem na época em que foi exigido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

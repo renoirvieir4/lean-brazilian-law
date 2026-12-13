@@ -1,0 +1,54 @@
+{
+ "art": "1.517",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "homem e mulher com dezesseis anos",
+     "what": "O homem e a mulher com dezesseis anos podem casar, com autorização de ambos os pais ou de seus representantes legais, enquanto não atingida a maioridade civil.",
+     "cond": [
+      "dezesseis anos",
+      "autorização de ambos os pais ou representantes legais",
+      "maioridade civil não atingida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O homem e a mulher com dezesseis anos podem casar, exigindo-se autorização de ambos os pais, ou de seus representantes legais, enquanto não atingida a maioridade civil."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "pais; juiz",
+     "what": "Havendo divergência entre os pais quanto à autorização, aplica-se o disposto no parágrafo único do art. 1.631.",
+     "cond": [
+      "divergência entre os pais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "1.631",
+       "path": "pu"
+      }
+     ],
+     "quote": "Se houver divergência entre os pais, aplica-se o disposto no parágrafo único do art. 1.631."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

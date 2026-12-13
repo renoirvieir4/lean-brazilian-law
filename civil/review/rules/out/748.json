@@ -1,0 +1,40 @@
+{
+  "art": "748",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "remetente",
+          "what": "Até a entrega, o remetente pode desistir do transporte e pedir a coisa de volta, ou ordenar que seja entregue a outro destinatário.",
+          "cond": [
+            "coisa ainda não entregue"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode o remetente desistir do transporte e pedi-la de volta, ou ordenar seja entregue a outro destinatário"
+        },
+        {
+          "kind": "duty",
+          "who": "remetente",
+          "what": "Em qualquer dos casos, o remetente deve pagar os acréscimos de despesa decorrentes da contra-ordem, mais as perdas e danos que houver.",
+          "cond": [
+            "contra-ordem do remetente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pagando, em ambos os casos, os acréscimos de despesa decorrentes da contra-ordem, mais as perdas e danos que houver"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

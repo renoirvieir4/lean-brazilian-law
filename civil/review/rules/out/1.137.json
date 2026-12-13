@@ -1,0 +1,58 @@
+{
+  "art": "1.137",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedade estrangeira autorizada",
+          "what": "A sociedade estrangeira autorizada fica sujeita às leis e aos tribunais brasileiros quanto aos atos ou operações praticados no Brasil.",
+          "cond": [
+            "sociedade estrangeira autorizada a funcionar",
+            "atos ou operações praticados no Brasil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade estrangeira autorizada a funcionar ficará sujeita às leis e aos tribunais brasileiros, quanto aos atos ou operações praticados no Brasil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade estrangeira",
+          "what": "A sociedade estrangeira funciona no território nacional com o nome que tiver em seu país de origem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade estrangeira funcionará no território nacional com o nome que tiver em seu país de origem"
+        },
+        {
+          "kind": "permission",
+          "who": "sociedade estrangeira",
+          "what": "A sociedade estrangeira pode acrescentar ao nome as palavras « do Brasil » ou « para o Brasil ».",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo acrescentar as palavras \"do Brasil\" ou \"para o Brasil\""
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

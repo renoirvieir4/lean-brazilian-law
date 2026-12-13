@@ -1,0 +1,85 @@
+{
+  "art": "698",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comissário",
+          "what": "Havendo cláusula del credere no contrato de comissão, o comissário responde solidariamente com as pessoas com quem tratou à conta do comitente.",
+          "cond": [
+            "cláusula del credere constante do contrato de comissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "responderá o comissário solidariamente com as pessoas com que houver tratado em nome do comitente"
+        },
+        {
+          "kind": "right",
+          "who": "comissário",
+          "what": "Havendo cláusula del credere, o comissário tem direito a remuneração mais elevada, para compensar o ônus assumido.",
+          "cond": [
+            "cláusula del credere"
+          ],
+          "exc": [
+            "estipulação em contrário"
+          ],
+          "when": "",
+          "amt": "remuneração mais elevada",
+          "scope": "",
+          "refs": [],
+          "quote": "salvo estipulação em contrário, o comissário tem direito a remuneração mais elevada, para compensar o ônus assumido"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "com as pessoas com que houver tratado em nome do comitente",
+          "other": [
+            {
+              "art": "693",
+              "path": ""
+            },
+            {
+              "art": "694",
+              "path": ""
+            }
+          ],
+          "why": "The comissário contracts \"em seu próprio nome, à conta do comitente\" (art. 693), and the persons he deals with have no action against the comitente (art. 694); he never deals \"em nome do comitente\", so read literally the del credere clause would never apply. \"Em nome do\" stands for \"à conta do\" comitente.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "comissário; comitente",
+          "what": "A cláusula del credere pode ser parcial.",
+          "cond": [
+            "cláusula del credere"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "698",
+              "path": ""
+            }
+          ],
+          "quote": "A cláusula del credere de que trata o caput deste artigo poderá ser parcial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

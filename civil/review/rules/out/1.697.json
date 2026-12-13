@@ -1,0 +1,46 @@
+{
+  "art": "1.697",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "descendentes",
+          "what": "Na falta de ascendentes, a obrigação alimentar cabe aos descendentes, guardada a ordem de sucessão.",
+          "cond": [
+            "falta de ascendentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.829",
+              "path": ""
+            }
+          ],
+          "quote": "Na falta dos ascendentes cabe a obrigação aos descendentes, guardada a ordem de sucessão"
+        },
+        {
+          "kind": "duty",
+          "who": "irmãos germanos e unilaterais",
+          "what": "Na falta de ascendentes e de descendentes, a obrigação alimentar cabe aos irmãos, assim germanos como unilaterais.",
+          "cond": [
+            "falta de ascendentes",
+            "falta de descendentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "faltando estes, aos irmãos, assim germanos como unilaterais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

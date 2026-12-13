@@ -1,0 +1,71 @@
+{
+  "art": "1.943",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "co-herdeiros ou co-legatários",
+          "what": "Se um co-herdeiro ou co-legatário, nas condições dos arts. 1.941 e 1.942, morre antes do testador, renuncia, é excluído ou não se verifica a condição de sua instituição, seu quinhão acresce, salvo o direito do substituto, aos co-herdeiros ou co-legatários conjuntos.",
+          "cond": [
+            "morte antes do testador, renúncia, exclusão ou não verificação da condição de instituição"
+          ],
+          "exc": [
+            "direito do substituto"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.942",
+              "path": ""
+            },
+            {
+              "art": "1.941",
+              "path": ""
+            }
+          ],
+          "quote": "acrescerá o seu quinhão, salvo o direito do substituto, à parte dos co-herdeiros ou co-legatários conjuntos"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongReference",
+          "quote": "nas condições do artigo antecedente",
+          "other": [
+            {
+              "art": "1.941",
+              "path": ""
+            }
+          ],
+          "why": "The clause applies to 'co-herdeiros ou co-legatários' 'nas condições do artigo antecedente', but the antecedent article (1.942) sets only the conditions for co-legatários; the conditions for conjoint co-herdeiros are in art. 1.941, so the singular reference cannot be the whole provision meant (it should read 'artigos antecedentes').",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "co-herdeiros ou co-legatários favorecidos pelo acréscimo",
+          "what": "Os que recebem o quinhão acrescido ficam sujeitos às obrigações ou encargos que o oneravam.",
+          "cond": [
+            "recebimento de quinhão acrescido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os co-herdeiros ou co-legatários, aos quais acresceu o quinhão daquele que não quis ou não pôde suceder, ficam sujeitos às obrigações ou encargos que o oneravam."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

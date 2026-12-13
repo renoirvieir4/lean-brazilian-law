@@ -1,0 +1,80 @@
+{
+ "art": "1.506",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor ou outrem por ele",
+     "what": "Com a entrega do imóvel ao credor, o devedor, ou outrem por ele, pode ceder-lhe o direito de perceber os frutos e rendimentos em compensação da dívida.",
+     "cond": [
+      "entrega do imóvel ao credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Pode o devedor ou outrem por ele, com a entrega do imóvel ao credor, ceder-lhe o direito de perceber, em compensação da dívida, os frutos e rendimentos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "partes",
+     "what": "É permitido estipular que os frutos e rendimentos do imóvel sejam percebidos pelo credor à conta de juros.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É permitido estipular que os frutos e rendimentos do imóvel sejam percebidos pelo credor à conta de juros,"
+    },
+    {
+     "kind": "effect",
+     "who": "credor",
+     "what": "Se o valor dos frutos ultrapassar a taxa máxima permitida em lei para as operações financeiras, o remanescente é imputado ao capital.",
+     "cond": [
+      "valor dos frutos ultrapassa a taxa máxima permitida em lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas se o seu valor ultrapassar a taxa máxima permitida em lei para as operações financeiras, o remanescente será imputado ao capital."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor; credor anticrético; terceiros",
+     "what": "Na anticrese sobre bem imóvel, o imóvel pode ser hipotecado pelo devedor ao credor anticrético ou a terceiros, e o imóvel hipotecado pode ser dado em anticrese.",
+     "cond": [
+      "anticrese sobre bem imóvel"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando a anticrese recair sobre bem imóvel, este poderá ser hipotecado pelo devedor ao credor anticrético, ou a terceiros, assim como o imóvel hipotecado poderá ser dado em anticrese."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "art": "983",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade empresária",
+          "what": "A sociedade empresária deve constituir-se segundo um dos tipos regulados nos arts. 1.039 a 1.092.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.039",
+              "path": ""
+            },
+            {
+              "art": "1.092",
+              "path": ""
+            }
+          ],
+          "quote": "A sociedade empresária deve constituir-se segundo um dos tipos regulados nos arts. 1.039 a 1.092"
+        },
+        {
+          "kind": "permission",
+          "who": "sociedade simples",
+          "what": "A sociedade simples pode constituir-se segundo um dos tipos dos arts. 1.039 a 1.092.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.039",
+              "path": ""
+            },
+            {
+              "art": "1.092",
+              "path": ""
+            }
+          ],
+          "quote": "a sociedade simples pode constituir-se de conformidade com um desses tipos"
+        },
+        {
+          "kind": "effect",
+          "who": "sociedade simples",
+          "what": "A sociedade simples que não se constitua segundo um desses tipos subordina-se às normas que lhe são próprias.",
+          "cond": [
+            "não constituída segundo um dos tipos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e, não o fazendo, subordina-se às normas que lhe são próprias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "sociedade em conta de participação; cooperativa; sociedades de leis especiais",
+          "what": "Ficam ressalvadas da regra do caput as disposições sobre a sociedade em conta de participação e a cooperativa, bem como as leis especiais que imponham tipo societário determinado para certas atividades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "991",
+              "path": ""
+            },
+            {
+              "art": "1.093",
+              "path": ""
+            }
+          ],
+          "quote": "Ressalvam-se as disposições concernentes à sociedade em conta de participação e à cooperativa, bem como as constantes de leis especiais que, para o exercício de certas atividades, imponham a constituição da sociedade segundo determinado tipo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

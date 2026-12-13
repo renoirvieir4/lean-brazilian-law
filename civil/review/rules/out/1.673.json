@@ -1,0 +1,57 @@
+{
+  "art": "1.673",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "cônjuges",
+          "what": "Integram o patrimônio próprio de cada cônjuge os bens que possuía ao casar e os que adquirir, a qualquer título, na constância do casamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "patrimônio próprio no regime de participação final nos aquestos",
+          "refs": [],
+          "quote": "Integram o patrimônio próprio os bens que cada cônjuge possuía ao casar e os por ele adquiridos, a qualquer título, na constância do casamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuge",
+          "what": "A administração dos bens do patrimônio próprio é exclusiva de cada cônjuge.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A administração desses bens é exclusiva de cada cônjuge"
+        },
+        {
+          "kind": "permission",
+          "who": "cônjuge",
+          "what": "Cada cônjuge pode alienar livremente os bens móveis do seu patrimônio próprio.",
+          "cond": [
+            "bens móveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que os poderá livremente alienar, se forem móveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

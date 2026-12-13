@@ -1,0 +1,45 @@
+{
+  "art": "1.349",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "assembleia especialmente convocada",
+          "what": "A assembleia especialmente convocada pode, por maioria absoluta de seus membros, destituir o síndico que pratique irregularidades, não preste contas ou não administre convenientemente o condomínio.",
+          "cond": [
+            "assembleia especialmente convocada",
+            "síndico pratica irregularidades, não presta contas ou não administra convenientemente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta de seus membros",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.348",
+              "path": "p2"
+            }
+          ],
+          "quote": "poderá, pelo voto da maioria absoluta de seus membros, destituir o síndico que praticar irregularidades, não prestar contas, ou não administrar convenientemente o condomínio"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongReference",
+          "quote": "especialmente convocada para o fim estabelecido no § 2 o do artigo antecedente",
+          "why": "Art. 1.348, § 2º only lets the síndico transfer his powers of representation or administrative functions with the assembly's approval; it sets no purpose connected with removal. Read as written, a síndico who commits irregularities, fails to render accounts or mismanages could be removed only by an assembly called to approve a delegation he himself proposes, which cannot be what is meant; the special purpose meant is the removal itself, which no paragraph of art. 1.348 deals with.",
+          "other": [
+            {
+              "art": "1.348",
+              "path": "p2"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

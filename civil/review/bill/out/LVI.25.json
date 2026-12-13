@@ -1,0 +1,33 @@
+{
+ "art": "LVI.25",
+ "faults": [
+  {
+   "path": "p3/VII",
+   "kind": "punctuation",
+   "quote": "compromissos referidos no caput deste artigo.",
+   "other": [
+    {
+     "art": "LVI.25",
+     "path": "p3/VIII"
+    }
+   ],
+   "why": "Item VII closes with a full stop, while items I to VI close with ';'. The list of contents required in the report then appears to end before item VIII, which continues it."
+  },
+  {
+   "path": "p7",
+   "kind": "wrongReference",
+   "quote": "referidos nos §§ 4º e 6º deste artigo",
+   "other": [
+    {
+     "art": "LVI.25",
+     "path": "p3"
+    },
+    {
+     "art": "LVI.25",
+     "path": "p5"
+    }
+   ],
+   "why": "The 'relatório da auditoria' is defined in § 3º and the 'relatório da implementação de auditoria' in § 5º. § 4º (measures) and § 6º (confidentiality) define neither report."
+  }
+ ]
+}

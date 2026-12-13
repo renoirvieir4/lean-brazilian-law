@@ -1,0 +1,53 @@
+{
+  "art": "959",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: credores hipotecários ou privilegiados conservam seus direitos nos casos dos incisos I e II"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credores hipotecários ou privilegiados",
+          "what": "Os credores hipotecários ou privilegiados conservam seus direitos sobre o preço do seguro da coisa gravada, ou sobre a indenização devida pelo responsável pela perda ou danificação dela.",
+          "cond": [
+            "perda ou danificação da coisa gravada com hipoteca ou privilégio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sobre o preço do seguro da coisa gravada com hipoteca ou privilégio, ou sobre a indenização devida, havendo responsável pela perda ou danificação da coisa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credores hipotecários ou privilegiados",
+          "what": "Os credores hipotecários ou privilegiados conservam seus direitos sobre o valor da indenização, se a coisa gravada for desapropriada.",
+          "cond": [
+            "coisa obrigada a hipoteca ou privilégio desapropriada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sobre o valor da indenização, se a coisa obrigada a hipoteca ou privilégio for desapropriada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

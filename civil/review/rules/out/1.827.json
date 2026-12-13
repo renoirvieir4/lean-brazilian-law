@@ -1,0 +1,62 @@
+{
+  "art": "1.827",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "herdeiro",
+          "what": "O herdeiro pode demandar os bens da herança mesmo em poder de terceiros.",
+          "cond": [
+            "bens da herança em poder de terceiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O herdeiro pode demandar os bens da herança, mesmo em poder de terceiros"
+        },
+        {
+          "kind": "effect",
+          "who": "possuidor originário",
+          "what": "Sem prejuízo do direito do herdeiro de demandar os bens, o possuidor originário responde pelo valor dos bens alienados.",
+          "cond": [
+            "alienação dos bens da herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem prejuízo da responsabilidade do possuidor originário pelo valor dos bens alienados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiro aparente; terceiro de boa-fé",
+          "what": "São eficazes as alienações onerosas feitas pelo herdeiro aparente a terceiro de boa-fé.",
+          "cond": [
+            "alienação a título oneroso pelo herdeiro aparente",
+            "terceiro de boa-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São eficazes as alienações feitas, a título oneroso, pelo herdeiro aparente a terceiro de boa-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "art": "630",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "depositário",
+          "what": "Se o depósito foi entregue fechado, colado, selado ou lacrado, deve ser mantido nesse mesmo estado.",
+          "cond": [
+            "depósito entregue fechado, colado, selado ou lacrado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o depósito se entregou fechado, colado, selado, ou lacrado, nesse mesmo estado se manterá."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

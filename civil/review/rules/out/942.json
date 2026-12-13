@@ -1,0 +1,66 @@
+{
+  "art": "942",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "responsável pela ofensa",
+          "what": "Os bens do responsável pela ofensa ou violação do direito de outrem ficam sujeitos à reparação do dano causado.",
+          "cond": [
+            "ofensa ou violação do direito de outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os bens do responsável pela ofensa ou violação do direito de outrem ficam sujeitos à reparação do dano causado"
+        },
+        {
+          "kind": "duty",
+          "who": "autores da ofensa",
+          "what": "Havendo mais de um autor da ofensa, todos respondem solidariamente pela reparação.",
+          "cond": [
+            "ofensa com mais de um autor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "todos responderão solidariamente pela reparação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "co-autores; pessoas do art. 932",
+          "what": "São solidariamente responsáveis com os autores os co-autores e as pessoas designadas no art. 932.",
+          "cond": [
+            "ofensa com autores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "932",
+              "path": ""
+            }
+          ],
+          "quote": "São solidariamente responsáveis com os autores os co-autores e as pessoas designadas no art. 932."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

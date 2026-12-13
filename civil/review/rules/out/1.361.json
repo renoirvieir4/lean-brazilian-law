@@ -1,0 +1,83 @@
+{
+  "art": "1.361",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Propriedade fiduciária é a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "devedor e credor",
+          "what": "A propriedade fiduciária constitui-se com o registro do contrato no Registro de Títulos e Documentos do domicílio do devedor ou, para veículos, na repartição de licenciamento, com anotação no certificado.",
+          "cond": [
+            "contrato celebrado por instrumento público ou particular"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constitui-se a propriedade fiduciária com o registro do contrato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Com a constituição da propriedade fiduciária, o devedor torna-se possuidor direto da coisa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Com a constituição da propriedade fiduciária, dá-se o desdobramento da posse, tornando-se o devedor possuidor direto da coisa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "A propriedade superveniente adquirida pelo devedor torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A propriedade superveniente, adquirida pelo devedor, torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

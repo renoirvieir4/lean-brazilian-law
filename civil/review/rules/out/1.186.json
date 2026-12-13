@@ -1,0 +1,49 @@
+{
+  "art": "1.186",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o livro Balancetes Diários e Balanços deve registrar o que enumeram os incisos I e II."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "O livro Balancetes Diários e Balanços deve registrar a posição diária de cada conta ou título contábil, pelo respectivo saldo, em forma de balancetes diários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a posição diária de cada uma das contas ou títulos contábeis, pelo respectivo saldo, em forma de balancetes diários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresário; sociedade empresária",
+          "what": "O livro Balancetes Diários e Balanços deve registrar o balanço patrimonial e o de resultado econômico, no encerramento do exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "encerramento do exercício",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o balanço patrimonial e o de resultado econômico, no encerramento do exercício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

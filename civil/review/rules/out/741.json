@@ -1,0 +1,40 @@
+{
+  "art": "741",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "Interrompida a viagem por motivo alheio à vontade do transportador, ainda que por evento imprevisível, este deve concluir o transporte em outro veículo da mesma categoria, ou, com a anuência do passageiro, por modalidade diferente, à sua custa.",
+          "cond": [
+            "viagem interrompida por motivo alheio à vontade do transportador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fica ele obrigado a concluir o transporte contratado em outro veículo da mesma categoria, ou, com a anuência do passageiro, por modalidade diferente, à sua custa"
+        },
+        {
+          "kind": "duty",
+          "who": "transportador",
+          "what": "Durante a espera de novo transporte, correm por conta do transportador as despesas de estada e alimentação do usuário.",
+          "cond": [
+            "viagem interrompida por motivo alheio à vontade do transportador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "correndo também por sua conta as despesas de estada e alimentação do usuário, durante a espera de novo transporte"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

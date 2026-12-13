@@ -1,0 +1,59 @@
+{
+  "art": "275",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "O credor tem direito de exigir e receber de um ou de alguns dos devedores, parcial ou totalmente, a dívida comum.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor tem direito a exigir e receber de um ou de alguns dos devedores, parcial ou totalmente, a dívida comum; se o pagamento tiver sido parcial, todos os demais devedores continuam obrigados solidariamente pelo resto."
+        },
+        {
+          "kind": "effect",
+          "who": "demais devedores",
+          "what": "Se o pagamento for parcial, todos os demais devedores continuam obrigados solidariamente pelo resto.",
+          "cond": [
+            "pagamento parcial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor tem direito a exigir e receber de um ou de alguns dos devedores, parcial ou totalmente, a dívida comum; se o pagamento tiver sido parcial, todos os demais devedores continuam obrigados solidariamente pelo resto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A propositura de ação contra um ou alguns dos devedores não importa renúncia da solidariedade.",
+          "cond": [
+            "ação contra um ou alguns dos devedores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não importará renúncia da solidariedade a propositura de ação pelo credor contra um ou alguns dos devedores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

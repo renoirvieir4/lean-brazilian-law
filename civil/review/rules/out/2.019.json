@@ -1,0 +1,72 @@
+{
+  "art": "2.019",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; herdeiros",
+          "what": "Os bens insuscetíveis de divisão cômoda, que não couberem na meação do cônjuge sobrevivente ou no quinhão de um só herdeiro, são vendidos judicialmente, partilhando-se o valor apurado.",
+          "cond": [
+            "bens insuscetíveis de divisão cômoda",
+            "não couberem na meação do cônjuge ou no quinhão de um só herdeiro"
+          ],
+          "exc": [
+            "acordo para serem adjudicados a todos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão vendidos judicialmente, partilhando-se o valor apurado, a não ser que haja acordo para serem adjudicados a todos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuge sobrevivente ou herdeiro",
+          "what": "O cônjuge sobrevivente ou um ou mais herdeiros podem requerer a adjudicação do bem, repondo aos outros, em dinheiro, a diferença apurada em avaliação atualizada, o que afasta a venda judicial.",
+          "cond": [
+            "requerimento de adjudicação pelo cônjuge ou por herdeiros",
+            "reposição da diferença em dinheiro após avaliação atualizada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se fará a venda judicial se o cônjuge sobrevivente ou um ou mais herdeiros requererem lhes seja adjudicado o bem, repondo aos outros, em dinheiro, a diferença, após avaliação atualizada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiros requerentes",
+          "what": "Se a adjudicação for requerida por mais de um herdeiro, observa-se o processo de licitação.",
+          "cond": [
+            "adjudicação requerida por mais de um herdeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a adjudicação for requerida por mais de um herdeiro, observar-se-á o processo da licitação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

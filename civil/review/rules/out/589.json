@@ -1,0 +1,156 @@
+{
+  "art": "589",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Cessa a disposição do artigo antecedente:\" introduces incisos I to V; each inciso carries the rule."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário menor e seus fiadores",
+          "what": "Cessa a proteção do art. 588 se a pessoa cuja autorização era necessária para o empréstimo o ratificar posteriormente.",
+          "cond": [
+            "ratificação posterior do empréstimo por quem deveria autorizá-lo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "588",
+              "path": ""
+            }
+          ],
+          "quote": "se a pessoa, de cuja autorização necessitava o mutuário para contrair o empréstimo, o ratificar posteriormente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário menor e seus fiadores",
+          "what": "Cessa a proteção do art. 588 se o menor, estando ausente essa pessoa, se viu obrigado a contrair o empréstimo para seus alimentos habituais.",
+          "cond": [
+            "ausência da pessoa cuja autorização era necessária",
+            "empréstimo para alimentos habituais do menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "588",
+              "path": ""
+            }
+          ],
+          "quote": "se o menor, estando ausente essa pessoa, se viu obrigado a contrair o empréstimo para os seus alimentos habituais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário menor e seus fiadores",
+          "what": "Cessa a proteção do art. 588 se o menor tiver bens ganhos com o seu trabalho.",
+          "cond": [
+            "menor tem bens ganhos com o seu trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "588",
+              "path": ""
+            }
+          ],
+          "quote": "se o menor tiver bens ganhos com o seu trabalho."
+        },
+        {
+          "kind": "prohibition",
+          "who": "credor",
+          "what": "Nesse caso, a execução do credor não pode ultrapassar as forças dos bens do menor ganhos com o seu trabalho.",
+          "cond": [
+            "menor tem bens ganhos com o seu trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mas, em tal caso, a execução do credor não lhes poderá ultrapassar as forças;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário menor e seus fiadores",
+          "what": "Cessa a proteção do art. 588 se o empréstimo reverteu em benefício do menor.",
+          "cond": [
+            "empréstimo reverteu em benefício do menor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "588",
+              "path": ""
+            }
+          ],
+          "quote": "se o empréstimo reverteu em benefício do menor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mutuário menor e seus fiadores",
+          "what": "Cessa a proteção do art. 588 se o menor obteve o empréstimo maliciosamente.",
+          "cond": [
+            "menor obteve o empréstimo maliciosamente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "588",
+              "path": ""
+            }
+          ],
+          "quote": "se o menor obteve o empréstimo maliciosamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

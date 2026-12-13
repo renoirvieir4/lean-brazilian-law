@@ -1,0 +1,59 @@
+{
+  "art": "1.888",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa em viagem a bordo de navio nacional",
+          "what": "Quem estiver em viagem a bordo de navio nacional, de guerra ou mercante, pode testar perante o comandante.",
+          "cond": [
+            "viagem a bordo de navio nacional, de guerra ou mercante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode testar perante o comandante"
+        },
+        {
+          "kind": "procedure",
+          "who": "comandante; testemunhas",
+          "what": "O testamento é feito em presença de duas testemunhas, por forma que corresponda ao testamento público ou ao cerrado.",
+          "cond": [
+            "viagem a bordo de navio nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em presença de duas testemunhas, por forma que corresponda ao testamento público ou ao cerrado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "comandante",
+          "what": "O registro do testamento é feito no diário de bordo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O registro do testamento será feito no diário de bordo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

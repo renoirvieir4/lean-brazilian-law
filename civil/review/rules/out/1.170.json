@@ -1,0 +1,42 @@
+{
+  "art": "1.170",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "preposto",
+          "what": "O preposto não pode negociar por conta própria ou de terceiro, nem participar, ainda que indiretamente, de operação do mesmo gênero da que lhe foi cometida.",
+          "cond": [
+            "operação do mesmo gênero da que lhe foi cometida"
+          ],
+          "exc": [
+            "autorização expressa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O preposto, salvo autorização expressa, não pode negociar por conta própria ou de terceiro, nem participar, embora indiretamente, de operação do mesmo gênero da que lhe foi cometida"
+        },
+        {
+          "kind": "right",
+          "who": "preponente",
+          "what": "Pela infração da proibição, o preposto responde por perdas e danos e o preponente pode reter os lucros da operação.",
+          "cond": [
+            "infração da proibição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de responder por perdas e danos e de serem retidos pelo preponente os lucros da operação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

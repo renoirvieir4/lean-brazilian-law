@@ -1,0 +1,116 @@
+{
+  "art": "335",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'A consignação tem lugar:' antecede os incisos I a V; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "O devedor pode consignar se o credor não puder, ou, sem justa causa, recusar receber o pagamento ou dar quitação na devida forma.",
+          "cond": [
+            "credor não pode, ou sem justa causa recusa, receber o pagamento ou dar quitação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o credor não puder, ou, sem justa causa, recusar receber o pagamento, ou dar quitação na devida forma;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "O devedor pode consignar se o credor não for, nem mandar receber a coisa no lugar, tempo e condição devidos.",
+          "cond": [
+            "credor não vai nem manda receber no lugar, tempo e condição devidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o credor não for, nem mandar receber a coisa no lugar, tempo e condição devidos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "O devedor pode consignar se o credor for incapaz de receber, for desconhecido, declarado ausente, ou residir em lugar incerto ou de acesso perigoso ou difícil.",
+          "cond": [
+            "credor incapaz, desconhecido, ausente, em lugar incerto ou de acesso perigoso ou difícil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o credor for incapaz de receber, for desconhecido, declarado ausente, ou residir em lugar incerto ou de acesso perigoso ou difícil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "O devedor pode consignar se ocorrer dúvida sobre quem deva legitimamente receber o objeto do pagamento.",
+          "cond": [
+            "dúvida sobre quem deva legitimamente receber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se ocorrer dúvida sobre quem deva legitimamente receber o objeto do pagamento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "O devedor pode consignar se pender litígio sobre o objeto do pagamento.",
+          "cond": [
+            "litígio pendente sobre o objeto do pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se pender litígio sobre o objeto do pagamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

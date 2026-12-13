@@ -1,0 +1,24 @@
+{
+ "art": "LVI.49",
+ "faults": [
+  {
+   "path": "II",
+   "kind": "wrongWord",
+   "quote": "chave pública brasileira Ideal Customer Profile-Brasil-ICP-Brasil",
+   "other": [],
+   "why": "The infrastructure is the 'Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil)'. 'Ideal Customer Profile' is an inserted phrase that corrupts the name."
+  },
+  {
+   "path": "p1",
+   "kind": "wrongWord",
+   "quote": "A assinatura digital qualificada",
+   "other": [
+    {
+     "art": "LVI.49",
+     "path": "III"
+    }
+   ],
+   "why": "The defined term in item III is 'assinatura eletrônica qualificada'. § 1º uses 'assinatura digital qualificada', which the article does not define."
+  }
+ ]
+}

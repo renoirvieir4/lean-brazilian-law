@@ -1,0 +1,39 @@
+{
+  "art": "1.304",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "dono de terreno em cidade, vila ou povoado com edificação em alinhamento",
+          "what": "Pode edificar apoiando vigas na parede divisória do prédio contíguo, se ela suportar a nova construção.",
+          "cond": [
+            "cidades, vilas e povoados com edificação adstrita a alinhamento",
+            "parede divisória suporta a nova construção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o dono de um terreno pode nele edificar, madeirando na parede divisória do prédio contíguo, se ela suportar a nova construção"
+        },
+        {
+          "kind": "duty",
+          "who": "dono de terreno que edifica",
+          "what": "Deve pagar ao vizinho metade do valor da parede e do chão correspondentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "metade do valor da parede e do chão correspondentes",
+          "scope": "",
+          "refs": [],
+          "quote": "terá de embolsar ao vizinho metade do valor da parede e do chão correspondentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

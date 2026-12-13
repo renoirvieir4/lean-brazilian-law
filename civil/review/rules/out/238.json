@@ -1,0 +1,29 @@
+{
+  "art": "238",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor",
+          "what": "Se a obrigação for de restituir coisa certa e a coisa se perder, sem culpa do devedor, antes da tradição, o credor sofre a perda e a obrigação se resolve.",
+          "cond": [
+            "obrigação de restituir coisa certa",
+            "perda sem culpa do devedor antes da tradição"
+          ],
+          "exc": [
+            "ressalvados os direitos do credor até o dia da perda"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a obrigação for de restituir coisa certa, e esta, sem culpa do devedor, se perder antes da tradição, sofrerá o credor a perda, e a obrigação se resolverá, ressalvados os seus direitos até o dia da perda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

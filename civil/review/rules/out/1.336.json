@@ -1,0 +1,175 @@
+{
+  "art": "1.336",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera os deveres do condômino (incisos I a IV) e as consequências do descumprimento (parágrafos)."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condômino",
+          "what": "Deve contribuir para as despesas do condomínio na proporção de suas frações ideais, salvo disposição em contrário na convenção.",
+          "cond": [],
+          "exc": [
+            "disposição em contrário na convenção"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contribuir para as despesas do condomínio na proporção das suas frações ideais, salvo disposição em contrário na convenção"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condômino",
+          "what": "Não pode realizar obras que comprometam a segurança da edificação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não realizar obras que comprometam a segurança da edificação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condômino",
+          "what": "Não pode alterar a forma e a cor da fachada, das partes e esquadrias externas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não alterar a forma e a cor da fachada, das partes e esquadrias externas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condômino",
+          "what": "Deve dar às suas partes a mesma destinação que tem a edificação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dar às suas partes a mesma destinação que tem a edificação"
+        },
+        {
+          "kind": "prohibition",
+          "who": "condômino",
+          "what": "Não pode utilizar as partes de maneira prejudicial ao sossego, à salubridade e à segurança dos possuidores, ou aos bons costumes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não as utilizar de maneira prejudicial ao sossego, salubridade e segurança dos possuidores, ou aos bons costumes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condômino inadimplente",
+          "what": "O condômino que não paga a contribuição fica sujeito à correção monetária e aos juros moratórios convencionados ou, não havendo previsão, aos juros do art. 406, além de multa de até 2% sobre o débito.",
+          "cond": [
+            "não pagamento da contribuição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "multa de até 2% (dois por cento) sobre o débito",
+          "scope": "",
+          "refs": [
+            {
+              "art": "406",
+              "path": ""
+            }
+          ],
+          "quote": "ficará sujeito à correção monetária e aos juros moratórios convencionados ou, não sendo previstos, aos juros estabelecidos no art. 406 deste Código, bem como à multa de até 2% (dois por cento) sobre o débito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condômino que descumpre os deveres dos incisos II a IV",
+          "what": "Deve pagar a multa prevista no ato constitutivo ou na convenção, não superior a cinco vezes a contribuição mensal, sem prejuízo das perdas e danos.",
+          "cond": [
+            "descumprimento de qualquer dos deveres dos incisos II a IV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "não superior a cinco vezes o valor das contribuições mensais",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.336",
+              "path": "II"
+            },
+            {
+              "art": "1.336",
+              "path": "III"
+            },
+            {
+              "art": "1.336",
+              "path": "IV"
+            }
+          ],
+          "quote": "pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais"
+        },
+        {
+          "kind": "power",
+          "who": "assembleia geral",
+          "what": "Não havendo disposição expressa, a assembleia geral, por dois terços no mínimo dos condôminos restantes, delibera sobre a cobrança da multa.",
+          "cond": [
+            "não havendo disposição expressa sobre a multa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços no mínimo dos condôminos restantes",
+          "scope": "",
+          "refs": [],
+          "quote": "caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

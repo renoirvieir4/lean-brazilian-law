@@ -1,0 +1,84 @@
+{
+  "art": "1.740",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera os deveres do tutor quanto à pessoa do menor"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "Quanto à pessoa do menor, o tutor deve dirigir a educação dele, defendê-lo e prestar-lhe alimentos, conforme os haveres e a condição do menor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dirigir-lhe a educação, defendê-lo e prestar-lhe alimentos, conforme os seus haveres e condição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "Quanto à pessoa do menor, o tutor deve reclamar do juiz que providencie, como julgar conveniente, quando o menor precisar de correção.",
+          "cond": [
+            "menor precisa de correção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reclamar do juiz que providencie, como houver por bem, quando o menor haja mister correção;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "Quanto à pessoa do menor, o tutor deve cumprir os demais deveres que normalmente cabem aos pais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "adimplir os demais deveres que normalmente cabem aos pais"
+        },
+        {
+          "kind": "duty",
+          "who": "tutor",
+          "what": "Quanto à pessoa do menor, o tutor deve ouvir a opinião do menor, ao cumprir os deveres dos pais, quando o menor já contar doze anos de idade.",
+          "cond": [
+            "menor com doze anos de idade ou mais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ouvida a opinião do menor, se este já contar doze anos de idade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

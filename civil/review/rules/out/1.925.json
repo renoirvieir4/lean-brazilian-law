@@ -1,0 +1,27 @@
+{
+  "art": "1.925",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa obrigada a prestar o legado em dinheiro",
+          "what": "O legado em dinheiro só vence juros desde o dia em que o obrigado se constitui em mora.",
+          "cond": [
+            "legado em dinheiro",
+            "mora do obrigado"
+          ],
+          "exc": [],
+          "when": "desde o dia da constituição em mora",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O legado em dinheiro só vence juros desde o dia em que se constituir em mora a pessoa obrigada a prestá-lo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "836",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herdeiros do fiador",
+          "what": "A obrigação do fiador passa aos herdeiros.",
+          "cond": [
+            "morte do fiador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A obrigação do fiador passa aos herdeiros"
+        },
+        {
+          "kind": "exemption",
+          "who": "herdeiros do fiador",
+          "what": "A responsabilidade da fiança transmitida aos herdeiros limita-se ao tempo decorrido até a morte do fiador e não ultrapassa as forças da herança.",
+          "cond": [
+            "morte do fiador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas a responsabilidade da fiança se limita ao tempo decorrido até a morte do fiador, e não pode ultrapassar as forças da herança"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "663",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "mandante",
+          "what": "Quando o mandatário estipula negócios expressamente em nome do mandante, só este responde por eles.",
+          "cond": [
+            "negócio estipulado expressamente em nome do mandante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será este o único responsável"
+        },
+        {
+          "kind": "duty",
+          "who": "mandatário",
+          "what": "Se o mandatário age em nome próprio, fica pessoalmente obrigado, ainda que o negócio seja de conta do mandante.",
+          "cond": [
+            "mandatário age em nome próprio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará, porém, o mandatário pessoalmente obrigado, se agir no seu próprio nome, ainda que o negócio seja de conta do mandante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

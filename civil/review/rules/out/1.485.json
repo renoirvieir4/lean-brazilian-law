@@ -1,0 +1,52 @@
+{
+ "art": "1.485",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "ambas as partes",
+     "what": "Mediante simples averbação requerida por ambas as partes, a hipoteca pode ser prorrogada até trinta anos da data do contrato.",
+     "cond": [
+      "averbação requerida por ambas as partes"
+     ],
+     "exc": [],
+     "when": "até 30 (trinta) anos da data do contrato",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Mediante simples averbação, requerida por ambas as partes, poderá prorrogar-se a hipoteca, até 30 (trinta) anos da data do contrato."
+    },
+    {
+     "kind": "procedure",
+     "who": "credor; devedor",
+     "what": "Decorrido o prazo de trinta anos, a hipoteca só subsiste se reconstituída por novo título e novo registro.",
+     "cond": [],
+     "exc": [],
+     "when": "após trinta anos da data do contrato",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Desde que perfaça esse prazo, só poderá subsistir o contrato de hipoteca reconstituindo-se por novo título e novo registro;"
+    },
+    {
+     "kind": "effect",
+     "who": "credor hipotecário",
+     "what": "Na hipoteca reconstituída, mantém-se a precedência que então lhe competir.",
+     "cond": [
+      "hipoteca reconstituída por novo título e novo registro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e, nesse caso, lhe será mantida a precedência, que então lhe competir."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

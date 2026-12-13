@@ -1,0 +1,40 @@
+{
+  "art": "688",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "mandatário",
+          "what": "A renúncia do mandato deve ser comunicada ao mandante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A renúncia do mandato será comunicada ao mandante"
+        },
+        {
+          "kind": "duty",
+          "who": "mandatário",
+          "what": "O mandatário que renuncia deve indenizar o mandante prejudicado pela inoportunidade ou pela falta de tempo para prover a substituição do procurador.",
+          "cond": [
+            "mandante prejudicado pela inoportunidade ou falta de tempo para prover a substituição"
+          ],
+          "exc": [
+            "mandatário prova que não podia continuar no mandato sem prejuízo considerável e que não lhe era dado substabelecer"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que, se for prejudicado pela sua inoportunidade, ou pela falta de tempo, a fim de prover à substituição do procurador, será indenizado pelo mandatário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "art": "1.583",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A guarda dos filhos é unilateral ou compartilhada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "forma de guarda dos filhos",
+          "refs": [],
+          "quote": "A guarda será unilateral ou compartilhada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Guarda unilateral é a atribuída a um só dos genitores ou a alguém que o substitua.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "guarda unilateral",
+          "refs": [
+            {
+              "art": "1.584",
+              "path": "p5"
+            }
+          ],
+          "quote": "Compreende-se por guarda unilateral a atribuída a um só dos genitores ou a alguém que o substitua (art. 1.584, § 5 o )"
+        },
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Guarda compartilhada é a responsabilização conjunta e o exercício de direitos e deveres do pai e da mãe que não vivam sob o mesmo teto, concernentes ao poder familiar dos filhos comuns.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "guarda compartilhada",
+          "refs": [],
+          "quote": "e, por guarda compartilhada a responsabilização conjunta e o exercício de direitos e deveres do pai e da mãe que não vivam sob o mesmo teto, concernentes ao poder familiar dos filhos comuns."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pai e mãe",
+          "what": "Na guarda compartilhada, o tempo de convívio com os filhos deve ser dividido de forma equilibrada entre o pai e a mãe, considerando as condições fáticas e os interesses dos filhos.",
+          "cond": [
+            "guarda compartilhada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na guarda compartilhada, o tempo de convívio com os filhos deve ser dividido de forma equilibrada com a mãe e com o pai, sempre tendo em vista as condições fáticas e os interesses dos filhos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Na guarda compartilhada, a cidade base de moradia dos filhos é a que melhor atender aos seus interesses.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "guarda compartilhada",
+          "refs": [],
+          "quote": "Na guarda compartilhada, a cidade considerada base de moradia dos filhos será aquela que melhor atender aos interesses dos filhos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pai ou mãe que não detém a guarda unilateral",
+          "what": "A guarda unilateral obriga o pai ou a mãe que não a detém a supervisionar os interesses dos filhos.",
+          "cond": [
+            "guarda unilateral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A guarda unilateral obriga o pai ou a mãe que não a detenha a supervisionar os interesses dos filhos"
+        },
+        {
+          "kind": "right",
+          "who": "qualquer dos genitores",
+          "what": "Qualquer dos genitores é parte legítima para solicitar informações e/ou prestação de contas, objetivas ou subjetivas, sobre assuntos que afetem a saúde física e psicológica e a educação dos filhos, para possibilitar a supervisão.",
+          "cond": [
+            "supervisão decorrente da guarda unilateral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "qualquer dos genitores sempre será parte legítima para solicitar informações e/ou prestação de contas, objetivas ou subjetivas, em assuntos ou situações que direta ou indiretamente afetem a saúde física e psicológica e a educação de seus filhos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

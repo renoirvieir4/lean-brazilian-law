@@ -1,0 +1,26 @@
+{
+  "art": "256",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor e credor",
+          "what": "Se todas as prestações se tornarem impossíveis sem culpa do devedor, extingue-se a obrigação.",
+          "cond": [
+            "todas as prestações impossíveis sem culpa do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se todas as prestações se tornarem impossíveis sem culpa do devedor, extinguir-se-á a obrigação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

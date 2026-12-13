@@ -1,0 +1,69 @@
+{
+  "art": "928",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "incapaz",
+          "what": "O incapaz responde pelos prejuízos que causar.",
+          "cond": [
+            "pessoas por ele responsáveis sem obrigação de indenizar ou sem meios suficientes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; incapaz",
+          "what": "A indenização devida pelo incapaz, prevista no art. 928, deve ser equitativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "928",
+              "path": ""
+            }
+          ],
+          "quote": "que deverá ser eqüitativa"
+        },
+        {
+          "kind": "exemption",
+          "who": "incapaz",
+          "what": "A indenização devida pelo incapaz não tem lugar se privar do necessário o incapaz ou as pessoas que dele dependem.",
+          "cond": [
+            "privação do necessário ao incapaz ou às pessoas que dele dependem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "928",
+              "path": ""
+            }
+          ],
+          "quote": "não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

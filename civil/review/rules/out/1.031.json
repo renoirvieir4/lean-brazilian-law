@@ -1,0 +1,72 @@
+{
+  "art": "1.031",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade; sócio que se retira ou é excluído",
+          "what": "Nos casos de resolução da sociedade em relação a um sócio, a quota é liquidada pelo montante efetivamente realizado, com base na situação patrimonial da sociedade na data da resolução, verificada em balanço especialmente levantado.",
+          "cond": [
+            "resolução da sociedade em relação a um sócio"
+          ],
+          "exc": [
+            "disposição contratual em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "liquidar-se-á, salvo disposição contratual em contrário, com base na situação patrimonial da sociedade, à data da resolução, verificada em balanço especialmente levantado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "capital social",
+          "what": "O capital social sofre a correspondente redução na liquidação da quota.",
+          "cond": [
+            "liquidação de quota"
+          ],
+          "exc": [
+            "demais sócios suprirem o valor da quota"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O capital social sofrerá a correspondente redução, salvo se os demais sócios suprirem o valor da quota."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade",
+          "what": "A quota liquidada é paga em dinheiro, no prazo de noventa dias a partir da liquidação.",
+          "cond": [],
+          "exc": [
+            "acordo ou estipulação contratual em contrário"
+          ],
+          "when": "no prazo de noventa dias, a partir da liquidação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A quota liquidada será paga em dinheiro, no prazo de noventa dias, a partir da liquidação, salvo acordo, ou estipulação contratual em contrário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "art": "359",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor",
+          "what": "Se o credor for evicto da coisa recebida em pagamento, restabelece-se a obrigação primitiva e fica sem efeito a quitação dada.",
+          "cond": [
+            "credor evicto da coisa recebida em pagamento"
+          ],
+          "exc": [
+            "direitos de terceiros"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o credor for evicto da coisa recebida em pagamento, restabelecer-se-á a obrigação primitiva, ficando sem efeito a quitação dada, ressalvados os direitos de terceiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "art": "1.039",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoas físicas",
+          "what": "Somente pessoas físicas podem tomar parte na sociedade em nome coletivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Somente pessoas físicas podem tomar parte na sociedade em nome coletivo"
+        },
+        {
+          "kind": "duty",
+          "who": "todos os sócios",
+          "what": "Todos os sócios da sociedade em nome coletivo respondem solidária e ilimitadamente pelas obrigações sociais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "respondendo todos os sócios, solidária e ilimitadamente, pelas obrigações sociais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sócios",
+          "what": "Os sócios podem, no ato constitutivo ou por unânime convenção posterior, limitar entre si a responsabilidade de cada um.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da responsabilidade perante terceiros"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sem prejuízo da responsabilidade perante terceiros, podem os sócios, no ato constitutivo, ou por unânime convenção posterior, limitar entre si a responsabilidade de cada um."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

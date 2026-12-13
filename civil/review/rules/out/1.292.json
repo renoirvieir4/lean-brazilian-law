@@ -1,0 +1,38 @@
+{
+  "art": "1.292",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "proprietário do prédio",
+          "what": "Pode construir barragens, açudes ou outras obras para represar água em seu prédio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O proprietário tem direito de construir barragens, açudes, ou outras obras para represamento de água em seu prédio"
+        },
+        {
+          "kind": "right",
+          "who": "proprietário do prédio invadido pelas águas represadas",
+          "what": "Se as águas represadas invadirem prédio alheio, seu proprietário é indenizado pelo dano sofrido, deduzido o valor do benefício obtido.",
+          "cond": [
+            "águas represadas invadem prédio alheio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dano sofrido, deduzido o valor do benefício obtido",
+          "scope": "",
+          "refs": [],
+          "quote": "se as águas represadas invadirem prédio alheio, será o seu proprietário indenizado pelo dano sofrido, deduzido o valor do benefício obtido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

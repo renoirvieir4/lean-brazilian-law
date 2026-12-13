@@ -1,0 +1,38 @@
+{
+  "art": "325",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "devedor",
+          "what": "Presumem-se a cargo do devedor as despesas com o pagamento e a quitação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Presumem-se a cargo do devedor as despesas com o pagamento e a quitação; se ocorrer aumento por fato do credor, suportará este a despesa acrescida."
+        },
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "Se ocorrer aumento dessas despesas por fato do credor, este suporta a despesa acrescida.",
+          "cond": [
+            "aumento de despesa por fato do credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a despesa acrescida",
+          "scope": "",
+          "refs": [],
+          "quote": "Presumem-se a cargo do devedor as despesas com o pagamento e a quitação; se ocorrer aumento por fato do credor, suportará este a despesa acrescida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

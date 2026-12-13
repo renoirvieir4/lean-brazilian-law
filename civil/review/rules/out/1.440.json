@@ -1,0 +1,40 @@
+{
+ "art": "1.440",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "devedor",
+     "what": "Se o prédio estiver hipotecado, o penhor rural pode constituir-se sem a anuência do credor hipotecário.",
+     "cond": [
+      "prédio hipotecado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o penhor rural poderá constituir-se independentemente da anuência do credor hipotecário,"
+    },
+    {
+     "kind": "effect",
+     "who": "credor hipotecário",
+     "what": "O penhor rural não prejudica o direito de preferência do credor hipotecário nem restringe a extensão da hipoteca quando executada.",
+     "cond": [
+      "penhor rural constituído sobre prédio hipotecado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas não lhe prejudica o direito de preferência, nem restringe a extensão da hipoteca, ao ser executada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

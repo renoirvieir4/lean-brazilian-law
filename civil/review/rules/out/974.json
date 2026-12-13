@@ -1,0 +1,178 @@
+{
+  "art": "974",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "incapaz",
+          "what": "O incapaz, representado ou devidamente assistido, pode continuar a empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor da herança.",
+          "cond": [
+            "empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor de herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderá o incapaz, por meio de representante ou devidamente assistido, continuar a empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor de herança."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "incapaz; representante; assistente",
+          "what": "Nos casos deste artigo, precede a autorização judicial, após exame das circunstâncias e dos riscos da empresa, bem como da conveniência em continuá-la.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "precederá autorização judicial, após exame das circunstâncias e dos riscos da empresa, bem como da conveniência em continuá-la"
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz pode revogar a autorização, ouvidos os pais, tutores ou representantes legais do menor ou do interdito.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo dos direitos adquiridos por terceiros"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo a autorização ser revogada pelo juiz, ouvidos os pais, tutores ou representantes legais do menor ou do interdito, sem prejuízo dos direitos adquiridos por terceiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "incapaz",
+          "what": "Os bens que o incapaz já possuía ao tempo da sucessão ou da interdição não ficam sujeitos ao resultado da empresa.",
+          "cond": [
+            "bens já possuídos ao tempo da sucessão ou da interdição",
+            "bens estranhos ao acervo da empresa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não ficam sujeitos ao resultado da empresa os bens que o incapaz já possuía, ao tempo da sucessão ou da interdição, desde que estranhos ao acervo daquela"
+        },
+        {
+          "kind": "procedure",
+          "who": "juiz; incapaz",
+          "what": "Esses fatos devem constar do alvará que conceder a autorização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo tais fatos constar do alvará que conceder a autorização"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Registro Público de Empresas Mercantis (Juntas Comerciais)",
+          "what": "O Registro Público de Empresas Mercantis a cargo das Juntas Comerciais deve registrar contratos ou alterações contratuais de sociedade que envolva sócio incapaz, desde que atendidos, de forma conjunta, os pressupostos dos incisos I a III.",
+          "cond": [
+            "sociedade que envolva sócio incapaz",
+            "atendimento conjunto dos pressupostos dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Registro Público de Empresas Mercantis a cargo das Juntas Comerciais deverá registrar contratos ou alterações contratuais de sociedade que envolva sócio incapaz, desde que atendidos, de forma conjunta, os seguintes pressupostos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sócio incapaz",
+          "what": "Para o registro de contrato de sociedade com sócio incapaz, o sócio incapaz não pode exercer a administração da sociedade.",
+          "cond": [
+            "registro de contrato ou alteração de sociedade com sócio incapaz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o sócio incapaz não pode exercer a administração da sociedade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade com sócio incapaz",
+          "what": "Para o registro de contrato de sociedade com sócio incapaz, o capital social deve ser totalmente integralizado.",
+          "cond": [
+            "registro de contrato ou alteração de sociedade com sócio incapaz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o capital social deve ser totalmente integralizado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sócio incapaz; representantes legais",
+          "what": "Para o registro de contrato de sociedade com sócio incapaz, o sócio relativamente incapaz deve ser assistido e o absolutamente incapaz deve ser representado por seus representantes legais.",
+          "cond": [
+            "registro de contrato ou alteração de sociedade com sócio incapaz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o sócio relativamente incapaz deve ser assistido e o absolutamente incapaz deve ser representado por seus representantes legais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

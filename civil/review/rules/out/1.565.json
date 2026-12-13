@@ -1,0 +1,90 @@
+{
+  "art": "1.565",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "homem e mulher (nubentes)",
+          "what": "Pelo casamento, homem e mulher assumem mutuamente a condição de consortes, companheiros e responsáveis pelos encargos da família.",
+          "cond": [
+            "casamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pelo casamento, homem e mulher assumem mutuamente a condição de consortes, companheiros e responsáveis pelos encargos da família."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "nubentes",
+          "what": "Qualquer dos nubentes pode, se quiser, acrescer ao seu o sobrenome do outro.",
+          "cond": [
+            "vontade de qualquer dos nubentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer dos nubentes, querendo, poderá acrescer ao seu o sobrenome do outro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "casal",
+          "what": "O planejamento familiar é de livre decisão do casal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O planejamento familiar é de livre decisão do casal"
+        },
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "Compete ao Estado propiciar recursos educacionais e financeiros para o exercício do direito ao planejamento familiar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competindo ao Estado propiciar recursos educacionais e financeiros para o exercício desse direito"
+        },
+        {
+          "kind": "prohibition",
+          "who": "instituições privadas e públicas",
+          "what": "É vedado a instituições privadas ou públicas qualquer tipo de coerção no exercício do planejamento familiar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedado qualquer tipo de coerção por parte de instituições privadas ou públicas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

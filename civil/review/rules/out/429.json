@@ -1,0 +1,49 @@
+{
+  "art": "429",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A oferta ao público vale como proposta quando contém os requisitos essenciais do contrato, salvo se as circunstâncias ou os usos indicarem o contrário.",
+          "cond": [
+            "oferta ao público que encerra os requisitos essenciais do contrato"
+          ],
+          "exc": [
+            "o contrário resultar das circunstâncias ou dos usos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A oferta ao público equivale a proposta quando encerra os requisitos essenciais ao contrato, salvo se o contrário resultar das circunstâncias ou dos usos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ofertante",
+          "what": "O ofertante pode revogar a oferta pela mesma via de sua divulgação, desde que tenha ressalvado essa faculdade na oferta realizada.",
+          "cond": [
+            "faculdade de revogação ressalvada na oferta realizada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pode revogar-se a oferta pela mesma via de sua divulgação, desde que ressalvada esta faculdade na oferta realizada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "art": "670",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "mandatário",
+          "what": "O mandatário que emprega em proveito próprio somas devidas ao mandante ou recebidas para despesa deve pagar juros desde o momento em que abusou.",
+          "cond": [
+            "somas devidas ao mandante ou recebidas para despesa",
+            "emprego em proveito próprio"
+          ],
+          "exc": [],
+          "when": "desde o momento em que abusou",
+          "amt": "juros",
+          "scope": "",
+          "refs": [],
+          "quote": "Pelas somas que devia entregar ao mandante ou recebeu para despesa, mas empregou em proveito seu, pagará o mandatário juros, desde o momento em que abusou."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

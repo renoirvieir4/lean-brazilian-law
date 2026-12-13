@@ -1,0 +1,41 @@
+{
+  "art": "700",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "comitente",
+          "what": "O comitente pode exigir que o comissário pague de imediato ou responda pelas consequências da dilação concedida, se houver instruções que proíbam a prorrogação de prazos ou se esta não for conforme os usos locais.",
+          "cond": [
+            "instruções do comitente proibindo a prorrogação de prazos",
+            "prorrogação não conforme os usos locais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá o comitente exigir que o comissário pague incontinenti ou responda pelas conseqüências da dilação concedida"
+        },
+        {
+          "kind": "right",
+          "who": "comitente",
+          "what": "O comitente tem o mesmo direito se o comissário não lhe der ciência dos prazos concedidos e de quem é seu beneficiário.",
+          "cond": [
+            "comissário não dá ciência dos prazos concedidos e de seu beneficiário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "procedendo-se de igual modo se o comissário não der ciência ao comitente dos prazos concedidos e de quem é seu beneficiário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

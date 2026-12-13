@@ -1,0 +1,66 @@
+{
+  "art": "1.918",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "legatário de crédito ou de quitação de dívida",
+          "what": "O legado de crédito, ou de quitação de dívida, tem eficácia somente até a importância desta, ou daquele, ao tempo da morte do testador.",
+          "cond": [
+            "legado de crédito ou de quitação de dívida"
+          ],
+          "exc": [],
+          "when": "ao tempo da morte do testador",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O legado de crédito, ou de quitação de dívida, terá eficácia somente até a importância desta, ou daquele, ao tempo da morte do testador."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "herdeiro",
+          "what": "O legado de crédito ou de quitação cumpre-se com a entrega, pelo herdeiro ao legatário, do título respectivo.",
+          "cond": [
+            "legado de crédito ou de quitação de dívida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cumpre-se o legado, entregando o herdeiro ao legatário o título respectivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "O legado de crédito ou de quitação de dívida não compreende as dívidas posteriores à data do testamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "legado de crédito ou de quitação de dívida",
+          "refs": [],
+          "quote": "Este legado não compreende as dívidas posteriores à data do testamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

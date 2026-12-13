@@ -1,0 +1,85 @@
+{
+  "art": "869",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono do negócio",
+          "what": "Se o negócio for utilmente administrado, cabe ao dono cumprir as obrigações contraídas em seu nome e reembolsar ao gestor as despesas necessárias ou úteis, com juros legais desde o desembolso.",
+          "cond": [
+            "negócio utilmente administrado"
+          ],
+          "exc": [],
+          "when": "desde o desembolso",
+          "amt": "juros legais",
+          "scope": "",
+          "refs": [],
+          "quote": "cumprirá ao dono as obrigações contraídas em seu nome, reembolsando ao gestor as despesas necessárias ou úteis que houver feito, com os juros legais, desde o desembolso"
+        },
+        {
+          "kind": "duty",
+          "who": "dono do negócio",
+          "what": "Se o negócio for utilmente administrado, o dono responde ainda pelos prejuízos que o gestor sofrer por causa da gestão.",
+          "cond": [
+            "negócio utilmente administrado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "respondendo ainda pelos prejuízos que este houver sofrido por causa da gestão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "dono do negócio; gestor",
+          "what": "A utilidade ou a necessidade da despesa apreciam-se segundo as circunstâncias da ocasião em que foi feita, e não pelo resultado obtido.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A utilidade, ou necessidade, da despesa, apreciar-se-á não pelo resultado obtido, mas segundo as circunstâncias da ocasião em que se fizerem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "dono do negócio; gestor",
+          "what": "O disposto no caput vigora mesmo quando o gestor, em erro quanto ao dono, presta contas da gestão a outra pessoa.",
+          "cond": [
+            "gestor em erro quanto ao dono presta contas a outra pessoa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "869",
+              "path": ""
+            }
+          ],
+          "quote": "Vigora o disposto neste artigo, ainda quando o gestor, em erro quanto ao dono do negócio, der a outra pessoa as contas da gestão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

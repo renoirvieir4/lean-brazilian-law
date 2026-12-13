@@ -1,0 +1,41 @@
+{
+  "art": "295",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "cedente",
+          "what": "Na cessão por título oneroso, o cedente responde ao cessionário pela existência do crédito ao tempo em que o cedeu, ainda que não se responsabilize.",
+          "cond": [
+            "cessão por título oneroso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na cessão por título oneroso, o cedente, ainda que não se responsabilize, fica responsável ao cessionário pela existência do crédito ao tempo em que lhe cedeu; a mesma responsabilidade lhe cabe nas cessões por título gratuito, se tiver procedido de má-fé."
+        },
+        {
+          "kind": "duty",
+          "who": "cedente",
+          "what": "Na cessão por título gratuito, o cedente tem a mesma responsabilidade se tiver procedido de má-fé.",
+          "cond": [
+            "cessão por título gratuito",
+            "cedente de má-fé"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na cessão por título oneroso, o cedente, ainda que não se responsabilize, fica responsável ao cessionário pela existência do crédito ao tempo em que lhe cedeu; a mesma responsabilidade lhe cabe nas cessões por título gratuito, se tiver procedido de má-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

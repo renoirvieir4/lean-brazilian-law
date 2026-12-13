@@ -1,0 +1,36 @@
+{
+  "art": "1.762",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "alcance do tutor; saldo contra o tutelado",
+          "what": "O alcance do tutor e o saldo contra o tutelado são dívidas de valor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O alcance do tutor, bem como o saldo contra o tutelado, são dívidas de valor"
+        },
+        {
+          "kind": "effect",
+          "who": "tutor; tutelado",
+          "what": "Essas dívidas vencem juros desde o julgamento definitivo das contas.",
+          "cond": [],
+          "exc": [],
+          "when": "desde o julgamento definitivo das contas",
+          "amt": "juros",
+          "scope": "",
+          "refs": [],
+          "quote": "vencem juros desde o julgamento definitivo das contas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

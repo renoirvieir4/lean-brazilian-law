@@ -1,0 +1,40 @@
+{
+ "art": "1.457",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "titular do crédito empenhado",
+     "what": "O titular do crédito empenhado não pode receber o pagamento sem a anuência, por escrito, do credor pignoratício.",
+     "cond": [],
+     "exc": [
+      "recebimento com anuência escrita do credor pignoratício"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O titular do crédito empenhado só pode receber o pagamento com a anuência, por escrito, do credor pignoratício,"
+    },
+    {
+     "kind": "effect",
+     "who": "credor pignoratício",
+     "what": "Havendo recebimento com anuência escrita do credor pignoratício, o penhor se extingue.",
+     "cond": [
+      "recebimento com anuência escrita do credor pignoratício"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "caso em que o penhor se extinguirá."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

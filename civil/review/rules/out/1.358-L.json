@@ -1,0 +1,83 @@
+{
+  "art": "1.358-L",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "alienante e adquirente da multipropriedade",
+          "what": "A transferência do direito de multipropriedade e a sua eficácia perante terceiros dão-se na forma da lei civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transferência do direito de multipropriedade e a sua produção de efeitos perante terceiros dar-se-ão na forma da lei civil"
+        },
+        {
+          "kind": "exemption",
+          "who": "multiproprietários",
+          "what": "A transferência não depende de anuência nem de cientificação dos demais multiproprietários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não dependerão da anuência ou cientificação dos demais multiproprietários"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "multiproprietários e instituidor",
+          "what": "Não há direito de preferência na alienação de fração de tempo, salvo se previsto no instrumento ou na convenção em favor dos demais multiproprietários ou do instituidor.",
+          "cond": [],
+          "exc": [
+            "previsão no instrumento ou na convenção em favor dos demais multiproprietários ou do instituidor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não haverá direito de preferência na alienação de fração de tempo, salvo se estabelecido no instrumento de instituição ou na convenção do condomínio em multipropriedade em favor dos demais multiproprietários ou do instituidor do condomínio em multipropriedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "adquirente da fração de tempo",
+          "what": "O adquirente responde solidariamente com o alienante pelas obrigações do § 5º do art. 1.358-J se não obtiver declaração de inexistência de débitos no momento da aquisição.",
+          "cond": [
+            "não obtenção da declaração de inexistência de débitos no momento da aquisição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.358-J",
+              "path": "p5"
+            }
+          ],
+          "quote": "será solidariamente responsável com o alienante pelas obrigações de que trata o § 5º do art. 1.358-J deste Código caso não obtenha a declaração de inexistência de débitos referente à fração de tempo no momento de sua aquisição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

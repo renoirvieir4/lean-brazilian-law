@@ -1,0 +1,30 @@
+{
+  "art": "399",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor em mora",
+          "what": "O devedor em mora responde pela impossibilidade da prestação, ainda que resulte de caso fortuito ou força maior ocorrido durante o atraso.",
+          "cond": [
+            "devedor em mora",
+            "caso fortuito ou força maior durante o atraso"
+          ],
+          "exc": [
+            "prova de isenção de culpa",
+            "dano que sobreviria ainda que a obrigação fosse oportunamente desempenhada"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor em mora responde pela impossibilidade da prestação, embora essa impossibilidade resulte de caso fortuito ou de força maior, se estes ocorrerem durante o atraso; salvo se provar isenção de culpa, ou que o dano sobreviria ainda quando a obrigação fosse oportunamente desempenhada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

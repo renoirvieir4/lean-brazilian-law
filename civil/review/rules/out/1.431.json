@@ -1,0 +1,49 @@
+{
+ "art": "1.431",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "devedor ou alguém por ele; credor",
+     "what": "O penhor constitui-se pela transferência efetiva da posse de coisa móvel suscetível de alienação, feita em garantia do débito ao credor ou a quem o represente.",
+     "cond": [
+      "coisa móvel suscetível de alienação"
+     ],
+     "exc": [
+      "penhor rural, industrial, mercantil e de veículos (parágrafo único)"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constitui-se o penhor pela transferência efetiva da posse que, em garantia do débito ao credor ou a quem o represente, faz o devedor, ou alguém por ele, de uma coisa móvel, suscetível de alienação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "devedor",
+     "what": "No penhor rural, industrial, mercantil e de veículos, as coisas empenhadas continuam em poder do devedor, que deve guardá-las e conservá-las.",
+     "cond": [
+      "penhor rural, industrial, mercantil ou de veículos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "No penhor rural, industrial, mercantil e de veículos, as coisas empenhadas continuam em poder do devedor, que as deve guardar e conservar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "art": "1.477",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "credor da segunda hipoteca",
+     "what": "O credor da segunda hipoteca não pode executar o imóvel antes de vencida a primeira, ainda que a sua dívida esteja vencida.",
+     "cond": [
+      "segunda hipoteca vencida",
+      "primeira hipoteca ainda não vencida"
+     ],
+     "exc": [
+      "insolvência do devedor"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Salvo o caso de insolvência do devedor, o credor da segunda hipoteca, embora vencida, não poderá executar o imóvel antes de vencida a primeira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "devedor",
+     "what": "Não se considera insolvente o devedor que falte ao pagamento das obrigações garantidas por hipotecas posteriores à primeira.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "insolvência para o art. 1.477, caput",
+     "refs": [],
+     "quote": "Não se considera insolvente o devedor por faltar ao pagamento das obrigações garantidas por hipotecas posteriores à primeira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "credor",
+     "what": "O inadimplemento da obrigação garantida por hipoteca permite ao credor declarar vencidas as demais obrigações de que for titular garantidas pelo mesmo imóvel.",
+     "cond": [
+      "inadimplemento de obrigação garantida por hipoteca"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O inadimplemento da obrigação garantida por hipoteca faculta ao credor declarar vencidas as demais obrigações de que for titular garantidas pelo mesmo imóvel."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

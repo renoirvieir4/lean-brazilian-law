@@ -1,0 +1,92 @@
+{
+ "art": "1.420",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "quem não pode alienar",
+     "what": "Quem não pode alienar um bem não pode empenhá-lo, hipotecá-lo ou dá-lo em anticrese.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Só aquele que pode alienar poderá empenhar, hipotecar ou dar em anticrese;"
+    },
+    {
+     "kind": "prohibition",
+     "who": "-",
+     "what": "Bens que não podem ser alienados não podem ser dados em penhor, anticrese ou hipoteca.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "só os bens que se podem alienar poderão ser dados em penhor, anticrese ou hipoteca."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "devedor não proprietário; credor",
+     "what": "A propriedade superveniente torna eficazes, desde o registro, as garantias reais estabelecidas por quem não era dono.",
+     "cond": [
+      "propriedade superveniente de quem prestou a garantia"
+     ],
+     "exc": [],
+     "when": "desde o registro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A propriedade superveniente torna eficaz, desde o registro, as garantias reais estabelecidas por quem não era dono."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "coproprietários",
+     "what": "A coisa comum a dois ou mais proprietários não pode ser dada em garantia real na sua totalidade sem o consentimento de todos.",
+     "cond": [
+      "coisa comum a dois ou mais proprietários"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A coisa comum a dois ou mais proprietários não pode ser dada em garantia real, na sua totalidade, sem o consentimento de todos;"
+    },
+    {
+     "kind": "permission",
+     "who": "coproprietário",
+     "what": "Cada coproprietário pode dar em garantia real individualmente a parte que tiver.",
+     "cond": [
+      "coisa comum a dois ou mais proprietários"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cada um pode individualmente dar em garantia real a parte que tiver."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

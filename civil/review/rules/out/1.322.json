@@ -1,0 +1,63 @@
+{
+  "art": "1.322",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condôminos (coisa indivisível)",
+          "what": "Sendo a coisa indivisível e não adjudicada a um só condômino com indenização dos outros, ela é vendida e repartido o apurado.",
+          "cond": [
+            "coisa indivisível",
+            "não adjudicada a um condômino com indenização aos outros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será vendida e repartido o apurado"
+        },
+        {
+          "kind": "right",
+          "who": "condômino",
+          "what": "Na venda, em igualdade de oferta, o condômino tem preferência sobre o estranho; entre condôminos, prefere o que tiver benfeitorias mais valiosas e, não as havendo, o de quinhão maior.",
+          "cond": [
+            "condições iguais de oferta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "preferindo-se, na venda, em condições iguais de oferta, o condômino ao estranho, e entre os condôminos aquele que tiver na coisa benfeitorias mais valiosas, e, não as havendo, o de quinhão maior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condôminos e estranhos",
+          "what": "Se nenhum condômino tem benfeitorias e todos têm partes iguais, faz-se licitação entre estranhos e depois entre os condôminos, adjudicando-se a quem oferecer melhor lanço, com preferência do condômino em igualdade de condições.",
+          "cond": [
+            "nenhum condômino tem benfeitorias",
+            "todos os condôminos têm partes iguais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "realizar-se-á licitação entre estranhos e, antes de adjudicada a coisa àquele que ofereceu maior lanço, proceder-se-á à licitação entre os condôminos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

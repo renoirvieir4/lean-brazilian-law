@@ -1,0 +1,89 @@
+{
+  "art": "1.122",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor anterior prejudicado",
+          "what": "Até noventa dias após a publicação dos atos de incorporação, fusão ou cisão, o credor anterior prejudicado pode promover judicialmente a anulação deles.",
+          "cond": [
+            "credor anterior prejudicado pelo ato"
+          ],
+          "exc": [],
+          "when": "noventa dias após a publicação dos atos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até noventa dias após publicados os atos relativos à incorporação, fusão ou cisão, o credor anterior, por ela prejudicado, poderá promover judicialmente a anulação deles."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor anterior; sociedade",
+          "what": "A consignação em pagamento prejudica a anulação pleiteada.",
+          "cond": [
+            "consignação em pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A consignação em pagamento prejudicará a anulação pleiteada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sociedade",
+          "what": "Sendo ilíquida a dívida, a sociedade pode garantir-lhe a execução, e o processo de anulação fica suspenso.",
+          "cond": [
+            "dívida ilíquida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo ilíquida a dívida, a sociedade poderá garantir-lhe a execução, suspendendo-se o processo de anulação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "qualquer credor anterior",
+          "what": "Ocorrendo, no prazo do artigo, a falência da sociedade incorporadora, da sociedade nova ou da cindida, qualquer credor anterior tem direito a pedir a separação dos patrimônios, para que seus créditos sejam pagos pelos bens das respectivas massas.",
+          "cond": [
+            "falência da incorporadora, da sociedade nova ou da cindida no prazo do artigo"
+          ],
+          "exc": [],
+          "when": "prazo do caput (noventa dias)",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ocorrendo, no prazo deste artigo, a falência da sociedade incorporadora, da sociedade nova ou da cindida, qualquer credor anterior terá direito a pedir a separação dos patrimônios, para o fim de serem os créditos pagos pelos bens das respectivas massas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "art": "235",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor",
+          "what": "Deteriorada a coisa, sem culpa do devedor, o credor pode resolver a obrigação ou aceitar a coisa, com abatimento no preço do valor que ela perdeu.",
+          "cond": [
+            "coisa deteriorada",
+            "devedor não culpado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "abatimento no preço do valor que a coisa perdeu",
+          "scope": "",
+          "refs": [],
+          "quote": "Deteriorada a coisa, não sendo o devedor culpado, poderá o credor resolver a obrigação, ou aceitar a coisa, abatido de seu preço o valor que perdeu."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

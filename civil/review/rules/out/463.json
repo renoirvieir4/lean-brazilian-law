@@ -1,0 +1,51 @@
+{
+  "art": "463",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "qualquer das partes",
+          "what": "Concluído o contrato preliminar sem cláusula de arrependimento, qualquer das partes pode exigir a celebração do definitivo, assinando prazo à outra para que o efetive.",
+          "cond": [
+            "contrato preliminar concluído com observância do art. 462",
+            "ausência de cláusula de arrependimento no contrato preliminar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "462",
+              "path": ""
+            }
+          ],
+          "quote": "qualquer das partes terá o direito de exigir a celebração do definitivo, assinando prazo à outra para que o efetive."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contratantes",
+          "what": "O contrato preliminar deve ser levado ao registro competente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O contrato preliminar deverá ser levado ao registro competente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "art": "389",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "devedor",
+          "what": "Não cumprida a obrigação, o devedor responde por perdas e danos, mais juros, atualização monetária e honorários de advogado.",
+          "cond": [
+            "obrigação não cumprida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não cumprida a obrigação, responde o devedor por perdas e danos, mais juros, atualização monetária e honorários de advogado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Na falta de índice de atualização monetária convencionado ou previsto em lei específica, aplica-se a variação do IPCA, apurado pelo IBGE, ou do índice que vier a substituí-lo.",
+          "cond": [
+            "índice não convencionado nem previsto em lei específica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "variação do IPCA, ou do índice que o substituir",
+          "scope": "",
+          "refs": [],
+          "quote": "será aplicada a variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), apurado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE)"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

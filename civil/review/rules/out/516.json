@@ -1,0 +1,27 @@
+{
+  "art": "516",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titular do direito de preempção",
+          "what": "Não havendo prazo estipulado, o direito de preempção caduca se não for exercido em três dias, para coisa móvel, ou em sessenta dias, para imóvel, contados da notificação do vendedor pelo comprador.",
+          "cond": [
+            "inexistência de prazo estipulado",
+            "direito de preempção não exercido"
+          ],
+          "exc": [],
+          "when": "três dias (móvel) ou sessenta dias subsequentes à notificação do vendedor pelo comprador (imóvel)",
+          "amt": "três dias (móvel); sessenta dias (imóvel)",
+          "scope": "",
+          "refs": [],
+          "quote": "Inexistindo prazo estipulado, o direito de preempção caducará, se a coisa for móvel, não se exercendo nos três dias, e, se for imóvel, não se exercendo nos sessenta dias subseqüentes à data em que o comprador tiver notificado o vendedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "art": "1.412",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "usuário",
+     "what": "O usuário tem direito de usar a coisa e perceber os seus frutos, na medida exigida pelas necessidades suas e de sua família.",
+     "cond": [
+      "necessidades do usuário e de sua família"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O usuário usará da coisa e perceberá os seus frutos, quanto o exigirem as necessidades suas e de sua família."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "usuário",
+     "what": "As necessidades pessoais do usuário são avaliadas conforme a sua condição social e o lugar onde viver.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "necessidades pessoais do usuário",
+     "refs": [],
+     "quote": "Avaliar-se-ão as necessidades pessoais do usuário conforme a sua condição social e o lugar onde viver."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "As necessidades da família do usuário compreendem as de seu cônjuge, dos filhos solteiros e das pessoas de seu serviço doméstico.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "necessidades da família do usuário",
+     "refs": [],
+     "quote": "As necessidades da família do usuário compreendem as de seu cônjuge, dos filhos solteiros e das pessoas de seu serviço doméstico."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

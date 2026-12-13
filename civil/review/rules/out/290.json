@@ -1,0 +1,40 @@
+{
+  "art": "290",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "devedor",
+          "what": "A cessão do crédito não tem eficácia em relação ao devedor senão quando a este notificada.",
+          "cond": [
+            "cessão não notificada ao devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cessão do crédito não tem eficácia em relação ao devedor, senão quando a este notificada; mas por notificado se tem o devedor que, em escrito público ou particular, se declarou ciente da cessão feita."
+        },
+        {
+          "kind": "definition",
+          "who": "devedor",
+          "what": "Considera-se notificado o devedor que, em escrito público ou particular, se declarou ciente da cessão feita.",
+          "cond": [
+            "declaração escrita de ciência da cessão pelo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A cessão do crédito não tem eficácia em relação ao devedor, senão quando a este notificada; mas por notificado se tem o devedor que, em escrito público ou particular, se declarou ciente da cessão feita."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "art": "1.224",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor que não presenciou o esbulho",
+          "what": "Considera-se perdida a posse para quem não presenciou o esbulho quando, tendo notícia dele, se abstém de retornar a coisa ou, tentando recuperá-la, é violentamente repelido.",
+          "cond": [
+            "não presenciou o esbulho",
+            "notícia do esbulho",
+            "abstenção de retorno ou repulsa violenta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Só se considera perdida a posse para quem não presenciou o esbulho, quando, tendo notícia dele, se abstém de retornar a coisa, ou, tentando recuperá-la, é violentamente repelido."
+        }
+      ],
+      "faults": [
+        {
+          "quote": "se abstém de retornar a coisa",
+          "other": [],
+          "why": "\"retornar a coisa\" should read \"retomar a coisa\" (retake the thing), the wording of the source rule (Código Civil de 1916, art. 522); the parallel \"tentando recuperá-la\" shows the sense, which is still clear.",
+          "kind": "wrongWord",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

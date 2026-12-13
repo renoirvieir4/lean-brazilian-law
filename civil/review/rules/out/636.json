@@ -1,0 +1,42 @@
+{
+  "art": "636",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "depositário",
+          "what": "O depositário que, por força maior, perdeu a coisa depositada e recebeu outra em seu lugar deve entregar a segunda ao depositante.",
+          "cond": [
+            "coisa depositada perdida por força maior",
+            "outra coisa recebida em seu lugar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é obrigado a entregar a segunda ao depositante,"
+        },
+        {
+          "kind": "duty",
+          "who": "depositário",
+          "what": "O depositário deve ceder ao depositante as ações que tiver contra o terceiro responsável pela restituição da primeira coisa.",
+          "cond": [
+            "coisa depositada perdida por força maior",
+            "outra coisa recebida em seu lugar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e ceder-lhe as ações que no caso tiver contra o terceiro responsável pela restituição da primeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

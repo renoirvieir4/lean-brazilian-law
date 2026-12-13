@@ -1,0 +1,24 @@
+{
+  "art": "LVI.62",
+  "faults": [
+    {
+      "path": "p1/V",
+      "kind": "contradiction",
+      "quote": "conterá o número sequencial do ato notarial de forma crescente ao infinito",
+      "other": [],
+      "why": "The field is fixed at eight digits, which can hold at most 99,999,999 values, so a sequence that grows 'ao infinito' cannot be numbered within it."
+    },
+    {
+      "path": "p1/VI",
+      "kind": "conflictingDefinition",
+      "quote": "o sexto e último campo (DD)",
+      "other": [
+        {
+          "art": "LVI.62",
+          "path": "p1/IV"
+        }
+      ],
+      "why": "The symbol 'DD' names the day in the fourth field (p1/IV) and the check digits in the sixth field here; both apply to the same 24-digit number, so one notation denotes two different fields."
+    }
+  ]
+}

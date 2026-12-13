@@ -1,0 +1,188 @@
+{
+  "art": "1.136",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "sociedade autorizada",
+          "what": "A sociedade autorizada não pode iniciar sua atividade antes de inscrita no registro próprio do lugar em que se deva estabelecer.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sociedade autorizada não pode iniciar sua atividade antes de inscrita no registro próprio do lugar em que se deva estabelecer."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade autorizada requerente",
+          "what": "O requerimento de inscrição é instruído com exemplar da publicação exigida no parágrafo único do artigo antecedente e com documento do depósito, em estabelecimento bancário oficial, do capital ali mencionado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.135",
+              "path": "pu"
+            }
+          ],
+          "quote": "O requerimento de inscrição será instruído com exemplar da publicação exigida no parágrafo único do artigo antecedente, acompanhado de documento do depósito em dinheiro, em estabelecimento bancário oficial, do capital ali mencionado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira; registro próprio",
+          "what": "Arquivados os documentos, a inscrição é feita por termo em livro especial para as sociedades estrangeiras, com número de ordem contínuo para todas as sociedades inscritas, no qual constará o seguinte.",
+          "cond": [
+            "documentos arquivados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Arquivados esses documentos, a inscrição será feita por termo em livro especial para as sociedades estrangeiras, com número de ordem contínuo para todas as sociedades inscritas; no termo constarão:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira",
+          "what": "O termo de inscrição deve conter o nome, o objeto, a duração e a sede da sociedade no estrangeiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nome, objeto, duração e sede da sociedade no estrangeiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira",
+          "what": "O termo de inscrição deve conter o lugar da sucursal, filial ou agência, no País.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "lugar da sucursal, filial ou agência, no País;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira",
+          "what": "O termo de inscrição deve conter a data e o número do decreto de autorização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "data e número do decreto de autorização;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira",
+          "what": "O termo de inscrição deve conter o capital destinado às operações no País.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "capital destinado às operações no País;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade estrangeira",
+          "what": "O termo de inscrição deve conter a individuação do seu representante permanente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "individuação do seu representante permanente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sociedade estrangeira",
+          "what": "Inscrita a sociedade, promove-se a publicação determinada no parágrafo único do art. 1.131.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.131",
+              "path": "pu"
+            }
+          ],
+          "quote": "Inscrita a sociedade, promover-se-á a publicação determinada no parágrafo único do art. 1.131."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

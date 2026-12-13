@@ -1,0 +1,42 @@
+{
+  "art": "756",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "transportadores",
+          "what": "No transporte cumulativo, todos os transportadores respondem solidariamente perante o remetente pelo dano causado.",
+          "cond": [
+            "transporte cumulativo"
+          ],
+          "exc": [
+            "apuração final da responsabilidade entre eles"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "todos os transportadores respondem solidariamente pelo dano causado perante o remetente"
+        },
+        {
+          "kind": "effect",
+          "who": "transportadores",
+          "what": "Na apuração final entre os transportadores, o ressarcimento recai, por inteiro ou proporcionalmente, sobre aquele ou aqueles em cujo percurso ocorreu o dano.",
+          "cond": [
+            "transporte cumulativo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "de modo que o ressarcimento recaia, por inteiro, ou proporcionalmente, naquele ou naqueles em cujo percurso houver ocorrido o dano"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

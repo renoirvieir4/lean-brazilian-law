@@ -1,0 +1,71 @@
+{
+  "art": "1.987",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "testamenteiro que não seja herdeiro nem legatário",
+          "what": "Salvo disposição testamentária em contrário, o testamenteiro que não seja herdeiro ou legatário tem direito a um prêmio.",
+          "cond": [
+            "testamenteiro não é herdeiro nem legatário"
+          ],
+          "exc": [
+            "disposição testamentária em contrário"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o testamenteiro, que não seja herdeiro ou legatário, terá direito a um prêmio"
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Se o testador não fixou o prêmio do testamenteiro, o juiz o arbitra entre um e cinco por cento sobre a herança líquida, conforme a importância dela e a maior ou menor dificuldade na execução do testamento.",
+          "cond": [
+            "testador não fixou o prêmio"
+          ],
+          "exc": [
+            "disposição testamentária em contrário"
+          ],
+          "when": "",
+          "amt": "de um a cinco por cento sobre a herança líquida",
+          "scope": "",
+          "refs": [],
+          "quote": "se o testador não o houver fixado, será de um a cinco por cento, arbitrado pelo juiz, sobre a herança líquida, conforme a importância dela e maior ou menor dificuldade na execução do testamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "parte disponível",
+          "what": "O prêmio arbitrado é pago à conta da parte disponível quando houver herdeiro necessário.",
+          "cond": [
+            "houver herdeiro necessário",
+            "prêmio arbitrado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.987",
+              "path": ""
+            }
+          ],
+          "quote": "O prêmio arbitrado será pago à conta da parte disponível, quando houver herdeiro necessário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

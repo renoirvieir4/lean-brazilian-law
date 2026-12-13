@@ -1,0 +1,43 @@
+{
+  "art": "1.083",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade",
+          "what": "No caso do inciso I do art. 1.082, a redução do capital é realizada com a diminuição proporcional do valor nominal das quotas.",
+          "cond": [
+            "redução prevista no inciso I do art. 1.082"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.082",
+              "path": "I"
+            }
+          ],
+          "quote": "a redução do capital será realizada com a diminuição proporcional do valor nominal das quotas,"
+        },
+        {
+          "kind": "effect",
+          "who": "sociedade",
+          "what": "A redução torna-se efetiva a partir da averbação, no Registro Público de Empresas Mercantis, da ata da assembleia que a aprovou.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir da averbação da ata",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tornando-se efetiva a partir da averbação, no Registro Público de Empresas Mercantis, da ata da assembléia que a tenha aprovado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

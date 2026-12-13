@@ -1,0 +1,40 @@
+{
+  "art": "303",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "adquirente de imóvel hipotecado",
+          "what": "O adquirente de imóvel hipotecado pode tomar a seu cargo o pagamento do crédito garantido.",
+          "cond": [
+            "imóvel hipotecado adquirido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O adquirente de imóvel hipotecado pode tomar a seu cargo o pagamento do crédito garantido; se o credor, notificado, não impugnar em trinta dias a transferência do débito, entender-se-á dado o assentimento."
+        },
+        {
+          "kind": "presumption",
+          "who": "credor",
+          "what": "Se o credor, notificado, não impugnar em trinta dias a transferência do débito, entende-se dado o assentimento.",
+          "cond": [
+            "credor notificado da transferência do débito"
+          ],
+          "exc": [],
+          "when": "trinta dias, após a notificação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O adquirente de imóvel hipotecado pode tomar a seu cargo o pagamento do crédito garantido; se o credor, notificado, não impugnar em trinta dias a transferência do débito, entender-se-á dado o assentimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

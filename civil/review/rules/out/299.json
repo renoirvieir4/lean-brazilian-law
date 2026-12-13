@@ -1,0 +1,75 @@
+{
+  "art": "299",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "terceiro",
+          "what": "Um terceiro pode assumir a obrigação do devedor, com o consentimento expresso do credor.",
+          "cond": [
+            "consentimento expresso do credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultado a terceiro assumir a obrigação do devedor, com o consentimento expresso do credor, ficando exonerado o devedor primitivo, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava."
+        },
+        {
+          "kind": "exemption",
+          "who": "devedor primitivo",
+          "what": "Com a assunção pelo terceiro, fica exonerado o devedor primitivo.",
+          "cond": [],
+          "exc": [
+            "terceiro era insolvente ao tempo da assunção e o credor o ignorava"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultado a terceiro assumir a obrigação do devedor, com o consentimento expresso do credor, ficando exonerado o devedor primitivo, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer das partes",
+          "what": "Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida.",
+          "cond": [
+            "prazo assinado ao credor para consentir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida, interpretando-se o seu silêncio como recusa."
+        },
+        {
+          "kind": "presumption",
+          "who": "credor",
+          "what": "O silêncio do credor diante do prazo interpreta-se como recusa.",
+          "cond": [
+            "credor silencia diante do prazo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida, interpretando-se o seu silêncio como recusa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "art": "1.902",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "juiz; herdeiros de disposição geral",
+          "what": "A disposição geral em favor dos pobres, de estabelecimentos particulares de caridade ou de assistência pública entende-se relativa aos pobres do lugar do domicílio do testador ao tempo de sua morte, ou aos estabelecimentos aí sitos.",
+          "cond": [
+            "disposição geral em favor dos pobres ou de estabelecimentos de caridade ou assistência"
+          ],
+          "exc": [
+            "manifesta intenção de beneficiar os de outra localidade"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entender-se-á relativa aos pobres do lugar do domicílio do testador ao tempo de sua morte"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "instituições particulares",
+          "what": "Nos casos do art. 1.902, as instituições particulares são sempre preferidas às públicas.",
+          "cond": [
+            "casos do art. 1.902"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.902",
+              "path": ""
+            }
+          ],
+          "quote": "Nos casos deste artigo, as instituições particulares preferirão sempre às públicas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "art": "1.569",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuges",
+          "what": "O domicílio do casal é escolhido por ambos os cônjuges.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O domicílio do casal será escolhido por ambos os cônjuges"
+        },
+        {
+          "kind": "permission",
+          "who": "cônjuges",
+          "what": "Cada cônjuge pode ausentar-se do domicílio conjugal para atender a encargos públicos, ao exercício de sua profissão ou a interesses particulares relevantes.",
+          "cond": [
+            "encargos públicos",
+            "exercício de profissão",
+            "interesses particulares relevantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podem ausentar-se do domicílio conjugal para atender a encargos públicos, ao exercício de sua profissão, ou a interesses particulares relevantes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

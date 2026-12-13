@@ -1,0 +1,28 @@
+{
+  "art": "339",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "devedor",
+          "what": "Julgado procedente o depósito, o devedor não pode levantá-lo, ainda que o credor consinta, salvo de acordo com os outros devedores e fiadores.",
+          "cond": [
+            "depósito julgado procedente"
+          ],
+          "exc": [
+            "acordo com os outros devedores e fiadores"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Julgado procedente o depósito, o devedor já não poderá levantá-lo, embora o credor consinta, senão de acordo com os outros devedores e fiadores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

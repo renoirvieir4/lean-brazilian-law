@@ -1,0 +1,70 @@
+{
+  "art": "1.073",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: a reunião ou assembleia pode ser convocada nos casos dos incisos I e II"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "sócio",
+          "what": "A reunião ou a assembleia dos sócios pode ser convocada por sócio quando os administradores retardarem a convocação, por mais de sessenta dias, nos casos previstos em lei ou no contrato.",
+          "cond": [
+            "administradores retardam a convocação, por mais de sessenta dias, nos casos previstos em lei ou no contrato"
+          ],
+          "exc": [],
+          "when": "por mais de sessenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por sócio, quando os administradores retardarem a convocação, por mais de sessenta dias, nos casos previstos em lei ou no contrato"
+        },
+        {
+          "kind": "permission",
+          "who": "titulares de mais de um quinto do capital",
+          "what": "A reunião ou a assembleia dos sócios pode ser convocada por titulares de mais de um quinto do capital quando não atendido, no prazo de oito dias, pedido de convocação fundamentado, com indicação das matérias a serem tratadas.",
+          "cond": [
+            "pedido de convocação fundamentado, com indicação das matérias, não atendido no prazo de oito dias"
+          ],
+          "exc": [],
+          "when": "no prazo de oito dias",
+          "amt": "mais de um quinto do capital",
+          "scope": "",
+          "refs": [],
+          "quote": "ou por titulares de mais de um quinto do capital, quando não atendido, no prazo de oito dias, pedido de convocação fundamentado, com indicação das matérias a serem tratadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "conselho fiscal",
+          "what": "A reunião ou assembleia pode ser convocada pelo conselho fiscal, se houver, nos casos do inciso V do art. 1.069.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.069",
+              "path": "V"
+            }
+          ],
+          "quote": "pelo conselho fiscal, se houver, nos casos a que se refere o inciso V do art. 1.069."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

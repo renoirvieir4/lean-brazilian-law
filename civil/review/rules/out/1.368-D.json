@@ -1,0 +1,153 @@
+{
+  "art": "1.368-D",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o regulamento do fundo de investimento pode, observada a regulamentação da CVM (art. 1.368-C, § 2º), estabelecer o conteúdo dos incisos I a III; cada inciso carrega a regra completa."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "regulamento do fundo de investimento",
+          "what": "O regulamento pode limitar a responsabilidade de cada investidor ao valor de suas cotas.",
+          "cond": [
+            "observado o disposto na regulamentação da CVM a que se refere o art. 1.368-C, § 2º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.368-C",
+              "path": "p2"
+            }
+          ],
+          "quote": "a limitação da responsabilidade de cada investidor ao valor de suas cotas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "regulamento do fundo de investimento",
+          "what": "O regulamento pode limitar a responsabilidade dos prestadores de serviço do fundo, perante o condomínio e entre si, ao cumprimento dos deveres particulares de cada um, sem solidariedade.",
+          "cond": [
+            "observado o disposto na regulamentação da CVM a que se refere o art. 1.368-C, § 2º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.368-C",
+              "path": "p2"
+            }
+          ],
+          "quote": "a limitação da responsabilidade, bem como parâmetros de sua aferição, dos prestadores de serviços do fundo de investimento, perante o condomínio e entre si, ao cumprimento dos deveres particulares de cada um, sem solidariedade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "regulamento do fundo de investimento",
+          "what": "O regulamento pode criar classes de cotas com direitos e obrigações distintos, com patrimônio segregado para cada classe.",
+          "cond": [
+            "observado o disposto na regulamentação da CVM a que se refere o art. 1.368-C, § 2º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.368-C",
+              "path": "p2"
+            }
+          ],
+          "quote": "classes de cotas com direitos e obrigações distintos, com possibilidade de constituir patrimônio segregado para cada classe"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fundo de investimento sem limitação de responsabilidade",
+          "what": "A responsabilidade limitada adotada por fundo que antes não a tinha só alcança fatos ocorridos após a mudança do regulamento.",
+          "cond": [
+            "mudança do regulamento para adotar responsabilidade limitada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A adoção da responsabilidade limitada por fundo de investimento constituído sem a limitação de responsabilidade somente abrangerá fatos ocorridos após a respectiva mudança em seu regulamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "avaliador da responsabilidade dos prestadores de serviço",
+          "what": "Deve levar em conta os riscos inerentes aos mercados de atuação do fundo e a natureza de obrigação de meio dos serviços.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A avaliação de responsabilidade dos prestadores de serviço deverá levar sempre em consideração os riscos inerentes às aplicações nos mercados de atuação do fundo de investimento e a natureza de obrigação de meio de seus serviços."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "patrimônio segregado de cada classe de cotas",
+          "what": "O patrimônio segregado de cada classe só responde por obrigações vinculadas à classe respectiva, nos termos do regulamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.368-D",
+              "path": "III"
+            }
+          ],
+          "quote": "O patrimônio segregado referido no inciso III do caput deste artigo só responderá por obrigações vinculadas à classe respectiva, nos termos do regulamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "art": "1.384",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "dono do prédio serviente",
+          "what": "Pode remover a servidão para outro local, à sua custa, se em nada diminuir as vantagens do prédio dominante.",
+          "cond": [
+            "remoção não diminui as vantagens do prédio dominante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A servidão pode ser removida, de um local para outro, pelo dono do prédio serviente e à sua custa, se em nada diminuir as vantagens do prédio dominante"
+        },
+        {
+          "kind": "permission",
+          "who": "dono do prédio dominante",
+          "what": "Pode remover a servidão para outro local, à sua custa, se houver considerável incremento da utilidade e não prejudicar o prédio serviente.",
+          "cond": [
+            "considerável incremento da utilidade",
+            "não prejudica o prédio serviente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ou pelo dono deste e à sua custa, se houver considerável incremento da utilidade e não prejudicar o prédio serviente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

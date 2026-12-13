@@ -1,0 +1,82 @@
+{
+  "art": "1.826",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "possuidor da herança",
+          "what": "O possuidor da herança deve restituir os bens do acervo, respondendo segundo a sua posse, observado o disposto nos arts. 1.214 a 1.222.",
+          "cond": [
+            "posse da herança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.214",
+              "path": ""
+            },
+            {
+              "art": "1.215",
+              "path": ""
+            },
+            {
+              "art": "1.216",
+              "path": ""
+            },
+            {
+              "art": "1.217",
+              "path": ""
+            },
+            {
+              "art": "1.218",
+              "path": ""
+            },
+            {
+              "art": "1.219",
+              "path": ""
+            },
+            {
+              "art": "1.220",
+              "path": ""
+            },
+            {
+              "art": "1.221",
+              "path": ""
+            },
+            {
+              "art": "1.222",
+              "path": ""
+            }
+          ],
+          "quote": "O possuidor da herança está obrigado à restituição dos bens do acervo, fixando-se-lhe a responsabilidade segundo a sua posse, observado o disposto nos arts. 1.214 a 1.222"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor da herança",
+          "what": "A partir da citação, a responsabilidade do possuidor deve aferir-se pelas regras da posse de má-fé e da mora.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir da citação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A partir da citação, a responsabilidade do possuidor se há de aferir pelas regras concernentes à posse de má-fé e à mora"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

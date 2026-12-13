@@ -1,0 +1,42 @@
+{
+  "art": "567",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "locatário",
+          "what": "Se a coisa alugada se deteriorar durante a locação, sem culpa do locatário, a este cabe pedir redução proporcional do aluguel.",
+          "cond": [
+            "deterioração da coisa alugada durante a locação",
+            "sem culpa do locatário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a este caberá pedir redução proporcional do aluguel,"
+        },
+        {
+          "kind": "right",
+          "who": "locatário",
+          "what": "Nas mesmas circunstâncias, o locatário pode resolver o contrato se a coisa já não servir ao fim a que se destinava.",
+          "cond": [
+            "deterioração da coisa alugada durante a locação, sem culpa do locatário",
+            "coisa já não serve ao fim a que se destinava"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ou resolver o contrato, caso já não sirva a coisa para o fim a que se destinava."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

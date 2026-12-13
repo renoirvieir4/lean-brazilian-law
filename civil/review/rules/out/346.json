@@ -1,0 +1,74 @@
+{
+  "art": "346",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'A sub-rogação opera-se, de pleno direito, em favor:' antecede os incisos I a III; cada inciso traz o beneficiário."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credor que paga a dívida do devedor comum",
+          "what": "A sub-rogação opera-se de pleno direito em favor do credor que paga a dívida do devedor comum.",
+          "cond": [
+            "pagamento da dívida do devedor comum pelo credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do credor que paga a dívida do devedor comum;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "adquirente de imóvel hipotecado; terceiro que paga para não perder direito sobre imóvel",
+          "what": "A sub-rogação opera-se de pleno direito em favor do adquirente do imóvel hipotecado que paga a credor hipotecário, e do terceiro que efetiva o pagamento para não ser privado de direito sobre imóvel.",
+          "cond": [
+            "adquirente do imóvel hipotecado paga a credor hipotecário, ou terceiro efetiva o pagamento para não ser privado de direito sobre imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do adquirente do imóvel hipotecado, que paga a credor hipotecário, bem como do terceiro que efetiva o pagamento para não ser privado de direito sobre imóvel;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "terceiro interessado",
+          "what": "A sub-rogação opera-se de pleno direito em favor do terceiro interessado que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte.",
+          "cond": [
+            "pagamento por terceiro interessado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do terceiro interessado, que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

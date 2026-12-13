@@ -1,0 +1,38 @@
+{
+ "art": "1.432",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "qualquer dos contratantes",
+     "what": "O instrumento do penhor deve ser levado a registro por qualquer dos contratantes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O instrumento do penhor deverá ser levado a registro, por qualquer dos contratantes;"
+    },
+    {
+     "kind": "procedure",
+     "who": "credor; devedor",
+     "what": "O penhor comum deve ser registrado no Cartório de Títulos e Documentos.",
+     "cond": [
+      "penhor comum"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o do penhor comum será registrado no Cartório de Títulos e Documentos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

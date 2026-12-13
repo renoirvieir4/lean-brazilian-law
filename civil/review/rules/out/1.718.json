@@ -1,0 +1,45 @@
+{
+  "art": "1.718",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "valores confiados à entidade administradora",
+          "what": "A liquidação da entidade administradora do bem de família, a que se refere o § 3º do art. 1.713, não atinge os valores a ela confiados.",
+          "cond": [
+            "liquidação da entidade administradora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.713",
+              "path": "p3"
+            }
+          ],
+          "quote": "Qualquer forma de liquidação da entidade administradora, a que se refere o § 3 o do art. 1.713, não atingirá os valores a ela confiados"
+        },
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "Liquidada a entidade administradora, o juiz ordena a transferência dos valores para outra instituição semelhante; no caso de falência, observa-se o disposto sobre pedido de restituição.",
+          "cond": [
+            "liquidação da entidade administradora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ordenando o juiz a sua transferência para outra instituição semelhante, obedecendo-se, no caso de falência, ao disposto sobre pedido de restituição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "art": "1.026",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credor particular de sócio",
+          "what": "O credor particular de sócio pode, na insuficiência de outros bens do devedor, fazer recair a execução sobre o que couber a este nos lucros da sociedade ou na parte que lhe tocar em liquidação.",
+          "cond": [
+            "insuficiência de outros bens do devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O credor particular de sócio pode, na insuficiência de outros bens do devedor, fazer recair a execução sobre o que a este couber nos lucros da sociedade, ou na parte que lhe tocar em liquidação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor particular de sócio",
+          "what": "Se a sociedade não estiver dissolvida, o credor pode requerer a liquidação da quota do devedor, apurada na forma do art. 1.031.",
+          "cond": [
+            "sociedade não dissolvida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.031",
+              "path": ""
+            }
+          ],
+          "quote": "pode o credor requerer a liquidação da quota do devedor"
+        },
+        {
+          "kind": "procedure",
+          "who": "juízo da execução",
+          "what": "O valor da quota liquidada é depositado em dinheiro, no juízo da execução, até noventa dias após aquela liquidação.",
+          "cond": [],
+          "exc": [],
+          "when": "até noventa dias após aquela liquidação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será depositado em dinheiro, no juízo da execução, até noventa dias após aquela liquidação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

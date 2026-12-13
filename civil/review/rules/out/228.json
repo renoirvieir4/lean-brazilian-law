@@ -1,0 +1,127 @@
+{
+  "art": "228",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Não podem ser admitidos como testemunhas:' antecede os incisos; o II e o III estão revogados no texto."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "menores de dezesseis anos",
+          "what": "Não podem ser admitidos como testemunhas os menores de dezesseis anos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os menores de dezesseis anos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "interessado no litígio; amigo íntimo ou inimigo capital das partes",
+          "what": "Não podem ser admitidos como testemunhas o interessado no litígio, o amigo íntimo ou o inimigo capital das partes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o interessado no litígio, o amigo íntimo ou o inimigo capital das partes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "cônjuges, ascendentes, descendentes e colaterais das partes",
+          "what": "Não podem ser admitidos como testemunhas os cônjuges, ascendentes, descendentes e colaterais até o terceiro grau de alguma das partes, por consanguinidade ou afinidade.",
+          "cond": [
+            "cônjuge, ascendente, descendente ou colateral até o terceiro grau de alguma das partes, por consanguinidade ou afinidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os cônjuges, os ascendentes, os descendentes e os colaterais, até o terceiro grau de alguma das partes, por consangüinidade, ou afinidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Para a prova de fatos que só elas conheçam, o juiz pode admitir o depoimento das pessoas referidas no caput.",
+          "cond": [
+            "fatos que só elas conheçam"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "228",
+              "path": ""
+            }
+          ],
+          "quote": "Para a prova de fatos que só elas conheçam, pode o juiz admitir o depoimento das pessoas a que se refere este artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa com deficiência",
+          "what": "A pessoa com deficiência pode testemunhar em igualdade de condições com as demais pessoas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa com deficiência poderá testemunhar em igualdade de condições com as demais pessoas, sendo-lhe assegurados todos os recursos de tecnologia assistiva."
+        },
+        {
+          "kind": "right",
+          "who": "pessoa com deficiência",
+          "what": "À pessoa com deficiência são assegurados todos os recursos de tecnologia assistiva para testemunhar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa com deficiência poderá testemunhar em igualdade de condições com as demais pessoas, sendo-lhe assegurados todos os recursos de tecnologia assistiva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

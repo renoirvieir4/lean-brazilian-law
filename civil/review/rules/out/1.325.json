@@ -1,0 +1,85 @@
+{
+  "art": "1.325",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "condôminos",
+          "what": "A maioria é calculada pelo valor dos quinhões.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "maioria nas deliberações sobre a coisa comum",
+          "refs": [],
+          "quote": "A maioria será calculada pelo valor dos quinhões."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condôminos",
+          "what": "As deliberações são obrigatórias e tomadas por maioria absoluta.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta",
+          "scope": "",
+          "refs": [],
+          "quote": "As deliberações serão obrigatórias, sendo tomadas por maioria absoluta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Não havendo maioria absoluta, o juiz decide, a requerimento de qualquer condômino, ouvidos os outros.",
+          "cond": [
+            "não se alcança maioria absoluta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não sendo possível alcançar maioria absoluta, decidirá o juiz, a requerimento de qualquer condômino, ouvidos os outros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condôminos",
+          "what": "Havendo dúvida sobre o valor do quinhão, ele é avaliado judicialmente.",
+          "cond": [
+            "dúvida quanto ao valor do quinhão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Havendo dúvida quanto ao valor do quinhão, será este avaliado judicialmente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

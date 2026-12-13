@@ -1,0 +1,101 @@
+{
+  "art": "1.293",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "qualquer pessoa",
+          "what": "Mediante prévia indenização aos proprietários prejudicados, qualquer pessoa pode construir canais através de prédios alheios para receber as águas a que tenha direito, indispensáveis às primeiras necessidades da vida.",
+          "cond": [
+            "prévia indenização aos proprietários prejudicados",
+            "águas a que tenha direito, indispensáveis às primeiras necessidades da vida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É permitido a quem quer que seja, mediante prévia indenização aos proprietários prejudicados, construir canais, através de prédios alheios, para receber as águas a que tenha direito, indispensáveis às primeiras necessidades da vida"
+        },
+        {
+          "kind": "permission",
+          "who": "qualquer pessoa",
+          "what": "Mediante prévia indenização aos proprietários prejudicados, qualquer pessoa pode também construir canais através de prédios alheios para o escoamento de águas supérfluas ou acumuladas ou para a drenagem de terrenos, desde que não cause prejuízo considerável à agricultura e à indústria.",
+          "cond": [
+            "prévia indenização aos proprietários prejudicados",
+            "não causar prejuízo considerável à agricultura e à indústria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "desde que não cause prejuízo considerável à agricultura e à indústria, bem como para o escoamento de águas supérfluas ou acumuladas, ou a drenagem de terrenos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário prejudicado pelos canais",
+          "what": "Tem direito a ressarcimento pelos danos futuros de infiltração ou irrupção das águas e pela deterioração das obras de canalização.",
+          "cond": [
+            "canais construídos nos termos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "também assiste direito a ressarcimento pelos danos que de futuro lhe advenham da infiltração ou irrupção das águas, bem como da deterioração das obras destinadas a canalizá-las"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário prejudicado pelos canais",
+          "what": "Pode exigir que seja subterrânea a canalização que atravessa áreas edificadas, pátios, hortas, jardins ou quintais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá exigir que seja subterrânea a canalização que atravessa áreas edificadas, pátios, hortas, jardins ou quintais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono do aqueduto",
+          "what": "O aqueduto deve ser construído com o menor prejuízo aos vizinhos, a expensas do seu dono, que também arca com a conservação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "construção e conservação a expensas do dono do aqueduto",
+          "scope": "",
+          "refs": [],
+          "quote": "O aqueduto será construído de maneira que cause o menor prejuízo aos proprietários dos imóveis vizinhos, e a expensas do seu dono, a quem incumbem também as despesas de conservação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

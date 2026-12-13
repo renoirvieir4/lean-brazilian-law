@@ -1,0 +1,64 @@
+{
+  "art": "975",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "representante ou assistente do incapaz impedido por lei",
+          "what": "Se o representante ou assistente do incapaz não puder exercer atividade de empresário por disposição de lei, deve nomear, com a aprovação do juiz, um ou mais gerentes.",
+          "cond": [
+            "representante ou assistente que, por lei, não pode exercer atividade de empresário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o representante ou assistente do incapaz for pessoa que, por disposição de lei, não puder exercer atividade de empresário, nomeará, com a aprovação do juiz, um ou mais gerentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz pode determinar a nomeação de gerente em todos os casos em que entender conveniente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Do mesmo modo será nomeado gerente em todos os casos em que o juiz entender ser conveniente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "representante ou assistente do incapaz",
+          "what": "O representante ou assistente continua responsável pelos atos dos gerentes nomeados, mesmo com a aprovação do juiz.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aprovação do juiz não exime o representante ou assistente do menor ou do interdito da responsabilidade pelos atos dos gerentes nomeados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

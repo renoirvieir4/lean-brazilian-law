@@ -1,0 +1,53 @@
+{
+  "art": "418",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: 'Na hipótese de inexecução do contrato, se esta se der:' antecede os incisos I e II; cada inciso traz a hipótese."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "parte que recebeu as arras",
+          "what": "Se a inexecução for por parte de quem deu as arras, a outra parte pode ter o contrato por desfeito, retendo-as.",
+          "cond": [
+            "inexecução por parte de quem deu as arras"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por parte de quem deu as arras, poderá a outra parte ter o contrato por desfeito, retendo-as;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "parte que deu as arras",
+          "what": "Se a inexecução for por parte de quem recebeu as arras, quem as deu pode haver o contrato por desfeito e exigir a devolução mais o equivalente, com atualização monetária, juros e honorários de advogado.",
+          "cond": [
+            "inexecução por parte de quem recebeu as arras"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "devolução mais o equivalente, com atualização monetária, juros e honorários",
+          "scope": "",
+          "refs": [],
+          "quote": "por parte de quem recebeu as arras, poderá quem as deu haver o contrato por desfeito e exigir a sua devolução mais o equivalente, com atualização monetária, juros e honorários de advogado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

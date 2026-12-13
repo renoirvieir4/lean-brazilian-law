@@ -1,0 +1,41 @@
+{
+  "art": "483",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "-",
+          "what": "A compra e venda pode ter por objeto coisa atual ou futura.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A compra e venda pode ter por objeto coisa atual ou futura."
+        },
+        {
+          "kind": "invalidity",
+          "who": "contratantes",
+          "what": "Se o objeto for coisa futura e esta não vier a existir, fica sem efeito o contrato de compra e venda, salvo se a intenção das partes era concluir contrato aleatório.",
+          "cond": [
+            "objeto é coisa futura",
+            "coisa futura não vier a existir"
+          ],
+          "exc": [
+            "intenção das partes de concluir contrato aleatório"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará sem efeito o contrato se esta não vier a existir, salvo se a intenção das partes era de concluir contrato aleatório."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "art": "1.736",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: enumera os que podem escusar-se da tutela (faculdade de recusa)"
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "mulheres casadas",
+          "what": "Podem escusar-se da tutela as mulheres casadas.",
+          "cond": [
+            "mulher casada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mulheres casadas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "maiores de sessenta anos",
+          "what": "Podem escusar-se da tutela os maiores de sessenta anos.",
+          "cond": [
+            "idade maior de sessenta anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "maiores de sessenta anos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "pessoas com mais de três filhos sob sua autoridade",
+          "what": "Podem escusar-se da tutela aqueles que tiverem sob sua autoridade mais de três filhos.",
+          "cond": [
+            "mais de três filhos sob sua autoridade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais de três filhos",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que tiverem sob sua autoridade mais de três filhos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "impossibilitados por enfermidade",
+          "what": "Podem escusar-se da tutela os impossibilitados por enfermidade.",
+          "cond": [
+            "impossibilidade por enfermidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os impossibilitados por enfermidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "pessoas que habitem longe do lugar da tutela",
+          "what": "Podem escusar-se da tutela aqueles que habitarem longe do lugar onde se haja de exercer a tutela.",
+          "cond": [
+            "domicílio longe do lugar onde se exercerá a tutela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que habitarem longe do lugar onde se haja de exercer a tutela;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "quem já exerce tutela ou curatela",
+          "what": "Podem escusar-se da tutela aqueles que já exercerem tutela ou curatela.",
+          "cond": [
+            "já exerce tutela ou curatela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aqueles que já exercerem tutela ou curatela;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "militares em serviço",
+          "what": "Podem escusar-se da tutela os militares em serviço.",
+          "cond": [
+            "militar em serviço"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "militares em serviço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

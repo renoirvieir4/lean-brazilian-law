@@ -1,0 +1,41 @@
+{
+  "art": "641",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa que assume a administração dos bens do depositário incapaz",
+          "what": "Se o depositário se tornar incapaz, quem lhe assumir a administração dos bens deve diligenciar imediatamente a restituição da coisa depositada.",
+          "cond": [
+            "depositário tornou-se incapaz"
+          ],
+          "exc": [],
+          "when": "imediatamente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "diligenciará imediatamente restituir a coisa depositada"
+        },
+        {
+          "kind": "duty",
+          "who": "pessoa que assume a administração dos bens do depositário incapaz",
+          "what": "Se o depositante não quiser ou não puder receber a coisa, quem administra os bens deve recolhê-la ao Depósito Público ou promover a nomeação de outro depositário.",
+          "cond": [
+            "depositário tornou-se incapaz",
+            "depositante não quer ou não pode receber a coisa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "recolhê-la-á ao Depósito Público ou promoverá nomeação de outro depositário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

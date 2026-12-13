@@ -1,0 +1,41 @@
+{
+  "art": "1.927",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "legatário",
+          "what": "Se o legado for de quantidades certas em prestações periódicas, o primeiro período começa na morte do testador.",
+          "cond": [
+            "legado de quantidades certas em prestações periódicas"
+          ],
+          "exc": [],
+          "when": "o primeiro período começa na morte do testador",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "datará da morte do testador o primeiro período"
+        },
+        {
+          "kind": "right",
+          "who": "legatário",
+          "what": "O legatário tem direito a cada prestação, uma vez iniciado cada período sucessivo, ainda que morra antes do termo dele.",
+          "cond": [
+            "legado de quantidades certas em prestações periódicas",
+            "período sucessivo iniciado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o legatário terá direito a cada prestação, uma vez encetado cada um dos períodos sucessivos, ainda que venha a falecer antes do termo dele"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

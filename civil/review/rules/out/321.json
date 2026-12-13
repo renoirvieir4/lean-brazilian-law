@@ -1,0 +1,27 @@
+{
+  "art": "321",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Quando a quitação consistir na devolução do título, e o título tiver desaparecido, o devedor pode exigir, retendo o pagamento, declaração do credor que inutilize o título desaparecido.",
+          "cond": [
+            "quitação consiste na devolução do título",
+            "título perdido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos débitos, cuja quitação consista na devolução do título, perdido este, poderá o devedor exigir, retendo o pagamento, declaração do credor que inutilize o título desaparecido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

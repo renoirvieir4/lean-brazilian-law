@@ -1,0 +1,48 @@
+{
+  "art": "1.779",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; nascituro",
+          "what": "Dá-se curador ao nascituro quando o pai falece estando a mulher grávida e ela não tem o poder familiar.",
+          "cond": [
+            "pai falecido com a mulher grávida",
+            "mulher sem poder familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Dar-se-á curador ao nascituro, se o pai falecer estando grávida a mulher, e não tendo o poder familiar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "curador da mulher interdita; nascituro",
+          "what": "Se a mulher gestante estiver interdita, o seu curador é também o curador do nascituro.",
+          "cond": [
+            "mulher gestante interdita"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a mulher estiver interdita, seu curador será o do nascituro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

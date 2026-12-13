@@ -1,0 +1,52 @@
+{
+  "art": "355",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Se o devedor não fizer a indicação do art. 352 e a quitação for omissa quanto à imputação, a imputação faz-se nas dívidas líquidas e vencidas em primeiro lugar.",
+          "cond": [
+            "devedor não indicou a imputação",
+            "quitação omissa quanto à imputação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "352",
+              "path": ""
+            }
+          ],
+          "quote": "Se o devedor não fizer a indicação do art. 352, e a quitação for omissa quanto à imputação, esta se fará nas dívidas líquidas e vencidas em primeiro lugar. Se as dívidas forem todas líquidas e vencidas ao mesmo tempo, a imputação far-se-á na mais onerosa."
+        },
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Se todas as dívidas forem líquidas e vencidas ao mesmo tempo, a imputação faz-se na mais onerosa.",
+          "cond": [
+            "devedor não fez a indicação do art. 352 e a quitação é omissa quanto à imputação",
+            "todas as dívidas líquidas e vencidas ao mesmo tempo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "352",
+              "path": ""
+            }
+          ],
+          "quote": "Se o devedor não fizer a indicação do art. 352, e a quitação for omissa quanto à imputação, esta se fará nas dívidas líquidas e vencidas em primeiro lugar. Se as dívidas forem todas líquidas e vencidas ao mesmo tempo, a imputação far-se-á na mais onerosa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

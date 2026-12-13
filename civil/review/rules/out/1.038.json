@@ -1,0 +1,115 @@
+{
+  "art": "1.038",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sócios",
+          "what": "Não designado no contrato social, o liquidante é eleito por deliberação dos sócios.",
+          "cond": [
+            "liquidante não designado no contrato social"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o liquidante será eleito por deliberação dos sócios"
+        },
+        {
+          "kind": "permission",
+          "who": "sócios",
+          "what": "A escolha do liquidante pode recair em pessoa estranha à sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo a escolha recair em pessoa estranha à sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: o liquidante pode ser destituído, a todo tempo, nos casos dos incisos I e II"
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "sócios",
+          "what": "O liquidante pode ser destituído, a todo tempo, mediante deliberação dos sócios, se eleito pela forma prevista no caput.",
+          "cond": [
+            "liquidante eleito pela forma prevista no caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se eleito pela forma prevista neste artigo, mediante deliberação dos sócios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; um ou mais sócios",
+          "what": "O liquidante pode ser destituído, a todo tempo, por via judicial, a requerimento de um ou mais sócios, havendo justa causa.",
+          "cond": [
+            "justa causa",
+            "requerimento de um ou mais sócios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em qualquer caso, por via judicial, a requerimento de um ou mais sócios, ocorrendo justa causa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "sociedade; liquidante",
+          "what": "A liquidação da sociedade se processa de conformidade com o Capítulo IX deste Subtítulo, sobre a liquidação da sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.102",
+              "path": ""
+            },
+            {
+              "art": "1.112",
+              "path": ""
+            }
+          ],
+          "quote": "A liquidação da sociedade se processa de conformidade com o disposto no Capítulo IX, deste Subtítulo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

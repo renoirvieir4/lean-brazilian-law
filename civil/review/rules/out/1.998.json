@@ -1,0 +1,38 @@
+{
+  "art": "1.998",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "monte da herança",
+          "what": "As despesas funerárias saem do monte da herança, haja ou não herdeiros legítimos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As despesas funerárias, haja ou não herdeiros legítimos, sairão do monte da herança"
+        },
+        {
+          "kind": "effect",
+          "who": "herança",
+          "what": "As despesas de sufrágios por alma do falecido só obrigam a herança quando ordenadas em testamento ou codicilo.",
+          "cond": [
+            "sufrágios ordenados em testamento ou codicilo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as de sufrágios por alma do falecido só obrigarão a herança quando ordenadas em testamento ou codicilo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

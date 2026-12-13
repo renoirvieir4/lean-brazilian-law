@@ -1,0 +1,40 @@
+{
+  "art": "1.675",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuges; herdeiros",
+          "what": "Na apuração do montante dos aquestos, computa-se o valor das doações feitas por um cônjuge sem a necessária autorização do outro.",
+          "cond": [
+            "doação feita por um cônjuge sem a necessária autorização do outro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "computar-se-á o valor das doações feitas por um dos cônjuges, sem a necessária autorização do outro"
+        },
+        {
+          "kind": "permission",
+          "who": "cônjuge prejudicado; herdeiros",
+          "what": "Nesse caso, o bem pode ser reivindicado pelo cônjuge prejudicado ou por seus herdeiros, ou declarado no monte partilhável, pelo valor da época da dissolução.",
+          "cond": [
+            "doação feita sem a necessária autorização do outro cônjuge"
+          ],
+          "exc": [],
+          "when": "valor equivalente ao da época da dissolução",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o bem poderá ser reivindicado pelo cônjuge prejudicado ou por seus herdeiros, ou declarado no monte partilhável, por valor equivalente ao da época da dissolução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

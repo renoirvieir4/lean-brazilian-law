@@ -1,0 +1,48 @@
+{
+  "art": "553",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "donatário",
+          "what": "O donatário deve cumprir os encargos da doação, quando forem a benefício do doador, de terceiro ou do interesse geral.",
+          "cond": [
+            "encargo a benefício do doador, de terceiro ou do interesse geral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O donatário é obrigado a cumprir os encargos da doação, caso forem a benefício do doador, de terceiro, ou do interesse geral."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério Público",
+          "what": "Se o encargo for de interesse geral, o Ministério Público pode exigir a sua execução depois da morte do doador, se este não a tiver exigido.",
+          "cond": [
+            "encargo de interesse geral",
+            "doador não exigiu a execução do encargo em vida"
+          ],
+          "exc": [],
+          "when": "depois da morte do doador",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se desta última espécie for o encargo, o Ministério Público poderá exigir sua execução, depois da morte do doador, se este não tiver feito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

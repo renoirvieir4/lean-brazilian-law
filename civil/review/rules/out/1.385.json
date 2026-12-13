@@ -1,0 +1,99 @@
+{
+  "art": "1.385",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono do prédio dominante",
+          "what": "O exercício da servidão restringe-se às necessidades do prédio dominante, evitando-se, quanto possível, agravar o encargo do serviente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Restringir-se-á o exercício da servidão às necessidades do prédio dominante, evitando-se, quanto possível, agravar o encargo ao prédio serviente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "dono do prédio dominante",
+          "what": "Servidão constituída para certo fim não pode ser ampliada a outro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constituída para certo fim, a servidão não se pode ampliar a outro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidões de trânsito",
+          "what": "Nas servidões de trânsito, a de maior ônus inclui a de menor ônus, e a de menor ônus exclui a mais onerosa.",
+          "cond": [
+            "servidões de trânsito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas servidões de trânsito, a de maior inclui a de menor ônus, e a menor exclui a mais onerosa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "dono do prédio serviente",
+          "what": "Se as necessidades da cultura ou da indústria do prédio dominante exigirem maior largueza, o dono do serviente deve sofrê-la.",
+          "cond": [
+            "necessidades da cultura ou da indústria do prédio dominante exigem maior largueza"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o dono do serviente é obrigado a sofrê-la"
+        },
+        {
+          "kind": "right",
+          "who": "dono do prédio serviente",
+          "what": "Tem direito a ser indenizado pelo excesso de largura imposto à servidão.",
+          "cond": [
+            "maior largueza imposta à servidão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "pelo excesso",
+          "scope": "",
+          "refs": [],
+          "quote": "tem direito a ser indenizado pelo excesso"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

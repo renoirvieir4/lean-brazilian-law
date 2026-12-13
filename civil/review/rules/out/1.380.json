@@ -1,0 +1,38 @@
+{
+  "art": "1.380",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "dono da servidão",
+          "what": "Pode fazer todas as obras necessárias à conservação e ao uso da servidão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pode fazer todas as obras necessárias à sua conservação e uso"
+        },
+        {
+          "kind": "effect",
+          "who": "donos dos prédios dominantes",
+          "what": "Se a servidão pertencer a mais de um prédio, as despesas são rateadas entre os respectivos donos.",
+          "cond": [
+            "servidão pertence a mais de um prédio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão as despesas rateadas entre os respectivos donos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

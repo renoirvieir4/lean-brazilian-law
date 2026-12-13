@@ -1,0 +1,40 @@
+{
+  "art": "609",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A alienação do prédio agrícola onde se presta o serviço não importa a rescisão do contrato.",
+          "cond": [
+            "alienação de prédio agrícola onde se presta o serviço"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A alienação do prédio agrícola, onde a prestação dos serviços se opera, não importa a rescisão do contrato,"
+        },
+        {
+          "kind": "right",
+          "who": "prestador de serviço",
+          "what": "O prestador pode optar entre continuar o contrato com o adquirente da propriedade ou com o primitivo contratante.",
+          "cond": [
+            "alienação de prédio agrícola onde se presta o serviço"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salvo ao prestador opção entre continuá-lo com o adquirente da propriedade ou com o primitivo contratante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

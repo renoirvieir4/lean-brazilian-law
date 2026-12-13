@@ -1,0 +1,27 @@
+{
+  "art": "1.108",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "liquidante",
+          "what": "Pago o passivo e partilhado o remanescente, o liquidante deve convocar assembleia dos sócios para a prestação final de contas.",
+          "cond": [
+            "passivo pago",
+            "remanescente partilhado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pago o passivo e partilhado o remanescente, convocará o liquidante assembléia dos sócios para a prestação final de contas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "art": "621",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "proprietário da obra",
+          "what": "Sem anuência do autor do projeto, o proprietário da obra não pode introduzir modificações no projeto aprovado, ainda que a execução seja confiada a terceiros.",
+          "cond": [
+            "ausência de anuência do autor do projeto"
+          ],
+          "exc": [
+            "motivos supervenientes ou razões de ordem técnica que comprovem a inconveniência ou a excessiva onerosidade do projeto em sua forma originária"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sem anuência de seu autor, não pode o proprietário da obra introduzir modificações no projeto por ele aprovado, ainda que a execução seja confiada a terceiros,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "proprietário da obra",
+          "what": "A proibição do art. 621 não abrange alterações de pouca monta, desde que se preserve a unidade estética da obra projetada.",
+          "cond": [
+            "alterações de pouca monta"
+          ],
+          "exc": [
+            "alteração que comprometa a unidade estética da obra projetada"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "621",
+              "path": ""
+            }
+          ],
+          "quote": "A proibição deste artigo não abrange alterações de pouca monta, ressalvada sempre a unidade estética da obra projetada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

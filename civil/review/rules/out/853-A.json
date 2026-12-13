@@ -1,0 +1,288 @@
+{
+  "art": "853-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agente de garantia; credores",
+          "what": "Qualquer garantia pode ser constituída, registrada, gerida e ter sua execução pleiteada por agente de garantia designado pelos credores, que atua em nome próprio e em benefício deles, inclusive em ações judiciais sobre a existência, a validade ou a eficácia do ato jurídico do crédito garantido.",
+          "cond": [
+            "agente de garantia designado pelos credores da obrigação garantida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer garantia poderá ser constituída, levada a registro, gerida e ter a sua execução pleiteada por agente de garantia"
+        },
+        {
+          "kind": "prohibition",
+          "who": "partes",
+          "what": "É vedada qualquer cláusula que afaste essa regra em desfavor do devedor ou do terceiro prestador da garantia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada qualquer cláusula que afaste essa regra em desfavor do devedor ou, se for o caso, do terceiro prestador da garantia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agente de garantia",
+          "what": "O agente de garantia pode valer-se da execução extrajudicial da garantia, quando houver previsão na legislação especial aplicável à modalidade de garantia.",
+          "cond": [
+            "previsão na legislação especial aplicável à modalidade de garantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O agente de garantia poderá valer-se da execução extrajudicial da garantia, quando houver previsão na legislação especial aplicável à modalidade de garantia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "agente de garantia",
+          "what": "O agente de garantia tem dever fiduciário em relação aos credores da obrigação garantida e responde perante eles por todos os seus atos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O agente de garantia terá dever fiduciário em relação aos credores da obrigação garantida e responderá perante os credores por todos os seus atos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "credor único; titulares dos créditos garantidos",
+          "what": "O agente de garantia pode ser substituído a qualquer tempo, por decisão do credor único ou dos titulares que representem a maioria simples dos créditos garantidos, reunidos em assembleia.",
+          "cond": [
+            "decisão do credor único ou da maioria simples dos créditos garantidos, reunidos em assembleia"
+          ],
+          "exc": [],
+          "when": "a qualquer tempo",
+          "amt": "maioria simples dos créditos garantidos",
+          "scope": "",
+          "refs": [],
+          "quote": "O agente de garantia poderá ser substituído, a qualquer tempo, por decisão do credor único ou dos titulares que representarem a maioria simples dos créditos garantidos, reunidos em assembleia"
+        },
+        {
+          "kind": "procedure",
+          "who": "agente de garantia; credores",
+          "what": "A substituição do agente de garantia só é eficaz depois de tornada pública pela mesma forma de publicidade dada à garantia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas a substituição do agente de garantia somente será eficaz após ter sido tornada pública pela mesma forma por meio da qual tenha sido dada publicidade à garantia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "titulares dos créditos garantidos; agente de garantia",
+          "what": "Os requisitos de convocação e instalação das assembleias dos titulares dos créditos garantidos serão previstos no ato de designação ou de contratação do agente de garantia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os requisitos de convocação e de instalação das assembleias dos titulares dos créditos garantidos estarão previstos em ato de designação ou de contratação do agente de garantia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente de garantia; credores garantidos",
+          "what": "O produto da realização da garantia, enquanto não transferido aos credores garantidos, constitui patrimônio separado do agente e não responde por suas obrigações.",
+          "cond": [
+            "produto da garantia não transferido aos credores garantidos"
+          ],
+          "exc": [],
+          "when": "pelo período de até 180 (cento e oitenta) dias, contado da data de recebimento do produto da garantia",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "constitui patrimônio separado daquele do agente de garantia e não poderá responder por suas obrigações pelo período de até 180 (cento e oitenta) dias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "agente de garantia",
+          "what": "Recebido o valor do produto da realização da garantia, o agente de garantia deve pagar os credores no prazo de dez dias úteis.",
+          "cond": [
+            "recebimento do valor do produto da realização da garantia"
+          ],
+          "exc": [],
+          "when": "10 (dez) dias úteis",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Após receber o valor do produto da realização da garantia, o agente de garantia disporá do prazo de 10 (dez) dias úteis para efetuar o pagamento aos credores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [],
+      "faults": [],
+      "note": "lead-in: the agente de garantia may keep contracts with the devedor for the purposes in the incisos; each inciso carries the rule"
+    },
+    {
+      "path": "p7/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agente de garantia; devedor",
+          "what": "Paralelamente ao contrato de agente de garantia, este pode manter contrato com o devedor para pesquisa de ofertas de crédito mais vantajosas entre os diversos fornecedores.",
+          "cond": [
+            "contrato paralelo ao de agente de garantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pesquisa de ofertas de crédito mais vantajosas entre os diversos fornecedores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agente de garantia; devedor",
+          "what": "Paralelamente ao contrato de agente de garantia, este pode manter contrato com o devedor para auxílio nos procedimentos necessários à formalização de contratos de operações de crédito e de garantias reais.",
+          "cond": [
+            "contrato paralelo ao de agente de garantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "auxílio nos procedimentos necessários à formalização de contratos de operações de crédito e de garantias reais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agente de garantia; devedor",
+          "what": "Paralelamente ao contrato de agente de garantia, este pode manter contrato com o devedor para intermediação na resolução de questões relativas aos contratos de operações de crédito ou às garantias reais.",
+          "cond": [
+            "contrato paralelo ao de agente de garantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "intermediação na resolução de questões relativas aos contratos de operações de crédito ou às garantias reais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7/IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agente de garantia; devedor",
+          "what": "Paralelamente ao contrato de agente de garantia, este pode manter contrato com o devedor para outros serviços não vedados em lei.",
+          "cond": [
+            "contrato paralelo ao de agente de garantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "outros serviços não vedados em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "agente de garantia",
+          "what": "Ao manter os contratos do § 7º com o devedor, o agente de garantia deve agir com estrita boa-fé perante ele.",
+          "cond": [
+            "contratos do § 7º com o devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "853-A",
+              "path": "p7"
+            }
+          ],
+          "quote": "Na hipótese do § 7º deste artigo, o agente de garantia deverá agir com estrita boa-fé perante o devedor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

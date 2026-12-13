@@ -1,0 +1,83 @@
+{
+  "art": "614",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "empreiteiro",
+          "what": "Se a obra constar de partes distintas, ou for de natureza das que se determinam por medida, o empreiteiro tem direito a que ela também seja verificada por medida ou segundo as partes em que se divide.",
+          "cond": [
+            "obra constar de partes distintas, ou ser de natureza das que se determinam por medida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o empreiteiro terá direito a que também se verifique por medida, ou segundo as partes em que se dividir,"
+        },
+        {
+          "kind": "right",
+          "who": "empreiteiro",
+          "what": "O empreiteiro pode exigir o pagamento na proporção da obra executada.",
+          "cond": [
+            "obra verificada por medida ou segundo suas partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo exigir o pagamento na proporção da obra executada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "-",
+          "what": "Presume-se verificado tudo o que se pagou.",
+          "cond": [
+            "pagamento feito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Tudo o que se pagou presume-se verificado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "dono da obra",
+          "what": "Presume-se verificado o que se mediu se, em trinta dias contados da medição, o dono da obra ou quem fiscaliza a obra não denunciar os vícios ou defeitos.",
+          "cond": [
+            "obra medida",
+            "não denúncia de vícios ou defeitos em trinta dias"
+          ],
+          "exc": [],
+          "when": "trinta dias, a contar da medição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

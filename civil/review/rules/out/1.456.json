@@ -1,0 +1,41 @@
+{
+ "art": "1.456",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "devedor do crédito empenhado",
+     "what": "Se o mesmo crédito for objeto de vários penhores, o devedor deve pagar só ao credor pignoratício cujo direito prefira aos demais.",
+     "cond": [
+      "mesmo crédito objeto de vários penhores"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o mesmo crédito for objeto de vários penhores, só ao credor pignoratício, cujo direito prefira aos demais, o devedor deve pagar;"
+    },
+    {
+     "kind": "duty",
+     "who": "credor preferente",
+     "what": "O credor preferente que, notificado por outro credor, não promover oportunamente a cobrança responde por perdas e danos aos demais credores.",
+     "cond": [
+      "notificado por outro credor pignoratício",
+      "não promove oportunamente a cobrança"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "responde por perdas e danos aos demais credores o credor preferente que, notificado por qualquer um deles, não promover oportunamente a cobrança."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

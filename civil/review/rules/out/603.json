@@ -1,0 +1,40 @@
+{
+  "art": "603",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tomador de serviço",
+          "what": "Se o prestador for despedido sem justa causa, a outra parte deve pagar-lhe por inteiro a retribuição vencida.",
+          "cond": [
+            "prestador despedido sem justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a outra parte será obrigada a pagar-lhe por inteiro a retribuição vencida,"
+        },
+        {
+          "kind": "duty",
+          "who": "tomador de serviço",
+          "what": "Se o prestador for despedido sem justa causa, a outra parte deve pagar-lhe metade da retribuição que lhe caberia desde então até o termo legal do contrato.",
+          "cond": [
+            "prestador despedido sem justa causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "metade da retribuição que caberia até o termo legal do contrato",
+          "scope": "",
+          "refs": [],
+          "quote": "e por metade a que lhe tocaria de então ao termo legal do contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

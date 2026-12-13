@@ -1,0 +1,40 @@
+{
+  "art": "2.015",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "herdeiros capazes",
+          "what": "Se os herdeiros forem capazes, podem fazer partilha amigável.",
+          "cond": [
+            "herdeiros capazes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se os herdeiros forem capazes, poderão fazer partilha amigável"
+        },
+        {
+          "kind": "procedure",
+          "who": "herdeiros",
+          "what": "A partilha amigável faz-se por escritura pública, por termo nos autos do inventário ou por escrito particular homologado pelo juiz.",
+          "cond": [
+            "partilha amigável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por escritura pública, termo nos autos do inventário, ou escrito particular, homologado pelo juiz"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

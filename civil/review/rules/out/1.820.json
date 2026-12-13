@@ -1,0 +1,41 @@
+{
+  "art": "1.820",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo; interessados",
+          "what": "Praticadas a arrecadação e o inventário, são expedidos editais na forma da lei processual.",
+          "cond": [
+            "arrecadação e inventário ultimados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão expedidos editais na forma da lei processual"
+        },
+        {
+          "kind": "effect",
+          "who": "herança",
+          "what": "Decorrido um ano da primeira publicação dos editais, sem que haja herdeiro habilitado nem habilitação pendente, a herança é declarada vacante.",
+          "cond": [
+            "ausência de herdeiro habilitado",
+            "ausência de habilitação pendente"
+          ],
+          "exc": [],
+          "when": "decorrido um ano de sua primeira publicação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "decorrido um ano de sua primeira publicação, sem que haja herdeiro habilitado, ou penda habilitação, será a herança declarada vacante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

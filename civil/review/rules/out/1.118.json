@@ -1,0 +1,40 @@
+{
+  "art": "1.118",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "sociedade incorporadora",
+          "what": "Aprovados os atos da incorporação, a incorporadora declara extinta a incorporada.",
+          "cond": [
+            "atos da incorporação aprovados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aprovados os atos da incorporação, a incorporadora declarará extinta a incorporada"
+        },
+        {
+          "kind": "duty",
+          "who": "sociedade incorporadora",
+          "what": "Aprovados os atos da incorporação, a incorporadora deve promover a averbação da extinção no registro próprio.",
+          "cond": [
+            "atos da incorporação aprovados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e promoverá a respectiva averbação no registro próprio"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

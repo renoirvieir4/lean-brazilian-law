@@ -1,0 +1,46 @@
+{
+  "art": "1.115",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credores",
+          "what": "A transformação não modifica nem prejudica, em qualquer caso, os direitos dos credores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A transformação não modificará nem prejudicará, em qualquer caso, os direitos dos credores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "credores anteriores; sócios do tipo anterior",
+          "what": "A falência da sociedade transformada só produz efeitos quanto aos sócios que, no tipo anterior, a ela estariam sujeitos, e somente se os titulares de créditos anteriores à transformação a pedirem; somente estes são beneficiados.",
+          "cond": [
+            "falência da sociedade transformada",
+            "pedido dos titulares de créditos anteriores à transformação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A falência da sociedade transformada somente produzirá efeitos em relação aos sócios que, no tipo anterior, a eles estariam sujeitos, se o pedirem os titulares de créditos anteriores à transformação, e somente a estes beneficiará."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

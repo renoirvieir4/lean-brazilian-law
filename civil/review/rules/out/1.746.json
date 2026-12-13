@@ -1,0 +1,41 @@
+{
+  "art": "1.746",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "menor com bens",
+          "what": "Se o menor possuir bens, o seu sustento e a sua educação são custeados a expensas deles.",
+          "cond": [
+            "menor possui bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será sustentado e educado a expensas deles"
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz arbitra as quantias necessárias ao sustento e à educação do menor com bens, considerado o rendimento de sua fortuna quando o pai ou a mãe não as tiverem fixado.",
+          "cond": [
+            "menor possui bens",
+            "pai ou mãe não fixaram as quantias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "arbitrando o juiz para tal fim as quantias que lhe pareçam necessárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

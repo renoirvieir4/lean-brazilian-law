@@ -1,0 +1,40 @@
+{
+  "art": "546",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "donatário",
+          "what": "A doação feita em contemplação de casamento futuro com certa e determinada pessoa não pode ser impugnada por falta de aceitação.",
+          "cond": [
+            "doação em contemplação de casamento futuro com certa e determinada pessoa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não pode ser impugnada por falta de aceitação,"
+        },
+        {
+          "kind": "invalidity",
+          "who": "donatários",
+          "what": "A doação em contemplação de casamento futuro fica sem efeito se o casamento não se realizar.",
+          "cond": [
+            "casamento não se realizar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e só ficará sem efeito se o casamento não se realizar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

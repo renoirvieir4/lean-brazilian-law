@@ -1,0 +1,68 @@
+{
+  "art": "914",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "endossante",
+          "what": "Salvo cláusula expressa em contrário constante do endosso, o endossante não responde pelo cumprimento da prestação constante do título.",
+          "cond": [],
+          "exc": [
+            "cláusula expressa em contrário constante do endosso"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ressalvada cláusula expressa em contrário, constante do endosso, não responde o endossante pelo cumprimento da prestação constante do título"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "endossante",
+          "what": "Ao assumir responsabilidade pelo pagamento, o endossante torna-se devedor solidário.",
+          "cond": [
+            "endossante assume responsabilidade pelo pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Assumindo responsabilidade pelo pagamento, o endossante se torna devedor solidário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "endossante",
+          "what": "Pagando o título, o endossante tem ação de regresso contra os coobrigados anteriores.",
+          "cond": [
+            "endossante paga o título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Pagando o título, tem o endossante ação de regresso contra os coobrigados anteriores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

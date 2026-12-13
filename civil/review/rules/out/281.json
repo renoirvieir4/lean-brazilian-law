@@ -1,0 +1,38 @@
+{
+  "art": "281",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedor demandado",
+          "what": "O devedor demandado pode opor ao credor as exceções que lhe forem pessoais e as comuns a todos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor demandado pode opor ao credor as exceções que lhe forem pessoais e as comuns a todos; não lhe aproveitando as exceções pessoais a outro co-devedor."
+        },
+        {
+          "kind": "effect",
+          "who": "devedor demandado",
+          "what": "As exceções pessoais de outro co-devedor não aproveitam ao devedor demandado.",
+          "cond": [
+            "exceções pessoais de outro co-devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O devedor demandado pode opor ao credor as exceções que lhe forem pessoais e as comuns a todos; não lhe aproveitando as exceções pessoais a outro co-devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

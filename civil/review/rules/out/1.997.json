@@ -1,0 +1,102 @@
+{
+  "art": "1.997",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "herança",
+          "what": "A herança responde pelo pagamento das dívidas do falecido.",
+          "cond": [
+            "dívidas do falecido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A herança responde pelo pagamento das dívidas do falecido"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiros",
+          "what": "Feita a partilha, só respondem pelas dívidas os herdeiros, cada qual na proporção da parte que lhe coube.",
+          "cond": [
+            "partilha feita"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "feita a partilha, só respondem os herdeiros, cada qual em proporção da parte que na herança lhe coube"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Quando, antes da partilha, a dívida constante de documento revestido de formalidades legais é requerida no inventário e a impugnação não se funda em pagamento provado por prova valiosa, o juiz manda reservar em poder do inventariante bens suficientes para o débito.",
+          "cond": [
+            "dívida requerida no inventário antes da partilha, com documento de formalidades legais",
+            "impugnação sem alegação de pagamento provado por prova valiosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o juiz mandará reservar, em poder do inventariante, bens suficientes para solução do débito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "credor",
+          "what": "No caso do parágrafo antecedente, o credor deve iniciar a ação de cobrança no prazo de trinta dias.",
+          "cond": [
+            "caso do § 1º (reserva de bens para dívida impugnada)"
+          ],
+          "exc": [],
+          "when": "no prazo de trinta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.997",
+              "path": "p1"
+            }
+          ],
+          "quote": "o credor será obrigado a iniciar a ação de cobrança no prazo de trinta dias"
+        },
+        {
+          "kind": "invalidity",
+          "who": "providência de reserva",
+          "what": "Se a ação de cobrança não for iniciada no prazo, a providência de reserva torna-se de nenhum efeito.",
+          "cond": [
+            "ação de cobrança não iniciada no prazo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de se tornar de nenhum efeito a providência indicada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

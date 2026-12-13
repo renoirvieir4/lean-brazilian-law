@@ -1,0 +1,51 @@
+{
+  "art": "320",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "credor ou seu representante",
+          "what": "A quitação, que sempre pode ser dada por instrumento particular, designa o valor e a espécie da dívida quitada, o nome do devedor ou de quem pagou, o tempo e o lugar do pagamento, e tem a assinatura do credor ou de seu representante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A quitação, que sempre poderá ser dada por instrumento particular, designará o valor e a espécie da dívida quitada, o nome do devedor, ou quem por este pagou, o tempo e o lugar do pagamento, com a assinatura do credor, ou do seu representante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "devedor",
+          "what": "Mesmo sem os requisitos do caput vale a quitação se dos seus termos ou das circunstâncias resultar que a dívida foi paga.",
+          "cond": [
+            "quitação sem os requisitos do caput",
+            "dos termos ou das circunstâncias resulta que a dívida foi paga"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "320",
+              "path": ""
+            }
+          ],
+          "quote": "Ainda sem os requisitos estabelecidos neste artigo valerá a quitação, se de seus termos ou das circunstâncias resultar haver sido paga a dívida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

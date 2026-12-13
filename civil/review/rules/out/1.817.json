@@ -1,0 +1,86 @@
+{
+  "art": "1.817",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "terceiros de boa-fé; herdeiro excluído",
+          "what": "São válidas as alienações onerosas de bens hereditários feitas pelo herdeiro a terceiros de boa-fé.",
+          "cond": [
+            "alienação onerosa a terceiro de boa-fé",
+            "antes da sentença de exclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São válidas as alienações onerosas de bens hereditários a terceiros de boa-fé"
+        },
+        {
+          "kind": "effect",
+          "who": "herdeiro excluído",
+          "what": "São válidos os atos de administração legalmente praticados pelo herdeiro antes da sentença de exclusão.",
+          "cond": [
+            "antes da sentença de exclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os atos de administração legalmente praticados pelo herdeiro, antes da sentença de exclusão"
+        },
+        {
+          "kind": "right",
+          "who": "herdeiros prejudicados",
+          "what": "Os herdeiros prejudicados têm direito de demandar perdas e danos do herdeiro excluído.",
+          "cond": [
+            "prejuízo aos herdeiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mas aos herdeiros subsiste, quando prejudicados, o direito de demandar-lhe perdas e danos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "excluído da sucessão",
+          "what": "O excluído da sucessão é obrigado a restituir os frutos e rendimentos que tiver percebido dos bens da herança.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é obrigado a restituir os frutos e rendimentos que dos bens da herança houver percebido"
+        },
+        {
+          "kind": "right",
+          "who": "excluído da sucessão",
+          "what": "O excluído da sucessão tem direito a ser indenizado das despesas com a conservação dos bens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tem direito a ser indenizado das despesas com a conservação deles"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

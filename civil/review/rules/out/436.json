@@ -1,0 +1,51 @@
+{
+  "art": "436",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "estipulante",
+          "what": "O estipulante em favor de terceiro pode exigir o cumprimento da obrigação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O que estipula em favor de terceiro pode exigir o cumprimento da obrigação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "terceiro beneficiário",
+          "what": "O terceiro, em favor de quem se estipulou a obrigação, também pode exigi-la, sujeito às condições e normas do contrato, se a ele anuir e o estipulante não a inove nos termos do art. 438.",
+          "cond": [
+            "terceiro anui",
+            "estipulante não substitui o terceiro nos termos do art. 438"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "438",
+              "path": ""
+            }
+          ],
+          "quote": "Ao terceiro, em favor de quem se estipulou a obrigação, também é permitido exigi-la, ficando, todavia, sujeito às condições e normas do contrato, se a ele anuir, e o estipulante não o inovar nos termos do art. 438."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

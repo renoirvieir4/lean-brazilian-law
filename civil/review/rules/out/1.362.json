@@ -1,0 +1,89 @@
+{
+  "art": "1.362",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera o conteúdo obrigatório do contrato que serve de título à propriedade fiduciária (incisos I a IV); cada inciso carrega a regra completa."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contrato que serve de título à propriedade fiduciária",
+          "what": "O contrato deve indicar o total da dívida, ou sua estimativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o total da dívida, ou sua estimativa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contrato que serve de título à propriedade fiduciária",
+          "what": "O contrato deve indicar o prazo, ou a época do pagamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o prazo, ou a época do pagamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contrato que serve de título à propriedade fiduciária",
+          "what": "O contrato deve indicar a taxa de juros, se houver.",
+          "cond": [
+            "houver juros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a taxa de juros, se houver"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contrato que serve de título à propriedade fiduciária",
+          "what": "O contrato deve descrever a coisa objeto da transferência, com os elementos indispensáveis à sua identificação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a descrição da coisa objeto da transferência, com os elementos indispensáveis à sua identificação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "art": "1.745",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tutor; bens do menor",
+          "what": "Os bens do menor são entregues ao tutor mediante termo especificado dos bens e de seus valores, ainda que os pais tenham dispensado essa formalidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os bens do menor serão entregues ao tutor mediante termo especificado deles e seus valores, ainda que os pais o tenham dispensado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; tutor",
+          "what": "Se o patrimônio do menor for de valor considerável, o juiz pode condicionar o exercício da tutela à prestação de caução bastante.",
+          "cond": [
+            "patrimônio do menor de valor considerável"
+          ],
+          "exc": [
+            "dispensa da caução se o tutor for de reconhecida idoneidade"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o patrimônio do menor for de valor considerável, poderá o juiz condicionar o exercício da tutela à prestação de caução bastante, podendo dispensá-la se o tutor for de reconhecida idoneidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

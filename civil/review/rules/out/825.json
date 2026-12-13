@@ -1,0 +1,35 @@
+{
+  "art": "825",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "credor",
+          "what": "Quando alguém houver de oferecer fiador, o credor não pode ser obrigado a aceitá-lo se o fiador não for pessoa idônea, não for domiciliado no município onde tenha de prestar a fiança, ou não possuir bens suficientes para cumprir a obrigação.",
+          "cond": [
+            "alguém houver de oferecer fiador",
+            "fiador não é pessoa idônea, ou não é domiciliado no município onde tenha de prestar a fiança, ou não possui bens suficientes para cumprir a obrigação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando alguém houver de oferecer fiador, o credor não pode ser obrigado a aceitá-lo se não for pessoa idônea, domiciliada no município onde tenha de prestar a fiança, e não possua bens suficientes para cumprir a obrigação."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "e não possua bens suficientes para cumprir a obrigação",
+          "other": [],
+          "why": "Read literally, \"se não for pessoa idônea, domiciliada no município..., e não possua bens suficientes\" lets the creditor refuse only when the fiador lacks those qualities and also lacks sufficient assets, so he would have to accept an idoneous local fiador without assets (whom art. 826 lets him replace once insolvent); the three requirements are cumulative and the lack of any one suffices, so \"e não\" stands for \"ou não\".",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "art": "1.970",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "testador",
+          "what": "A revogação do testamento pode ser total ou parcial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A revogação do testamento pode ser total ou parcial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "testamento anterior",
+          "what": "Se a revogação for parcial, ou se o testamento posterior não tiver cláusula revogatória expressa, o anterior subsiste em tudo que não for contrário ao posterior.",
+          "cond": [
+            "revogação parcial, ou testamento posterior sem cláusula revogatória expressa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se parcial, ou se o testamento posterior não contiver cláusula revogatória expressa, o anterior subsiste em tudo que não for contrário ao posterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

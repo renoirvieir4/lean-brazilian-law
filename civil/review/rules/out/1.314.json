@@ -1,0 +1,60 @@
+{
+  "art": "1.314",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "condômino",
+          "what": "Cada condômino pode usar a coisa conforme sua destinação, exercer os direitos compatíveis com a indivisão, alienar sua parte ideal ou gravá-la.",
+          "cond": [
+            "uso conforme a destinação da coisa",
+            "direitos compatíveis com a indivisão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cada condômino pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos compatíveis com a indivisão"
+        },
+        {
+          "kind": "right",
+          "who": "condômino",
+          "what": "Pode reivindicar a coisa de terceiro e defender a sua posse.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reivindicá-la de terceiro, defender a sua posse"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condôminos",
+          "what": "Nenhum condômino pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo dela a estranhos, sem o consenso dos outros.",
+          "cond": [],
+          "exc": [
+            "consenso dos outros condôminos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo dela a estranhos, sem o consenso dos outros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

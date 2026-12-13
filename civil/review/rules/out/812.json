@@ -1,0 +1,41 @@
+{
+  "art": "812",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "beneficiários da renda",
+          "what": "Constituída a renda em benefício de duas ou mais pessoas, sem determinação da parte de cada uma, presume-se que os seus direitos são iguais.",
+          "cond": [
+            "renda em benefício de duas ou mais pessoas",
+            "sem determinação da parte de cada uma"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entende-se que os seus direitos são iguais"
+        },
+        {
+          "kind": "effect",
+          "who": "beneficiários sobreviventes",
+          "what": "Salvo estipulação diversa, os sobreviventes não adquirem direito à parte dos que morrerem.",
+          "cond": [],
+          "exc": [
+            "estipulação diversa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não adquirirão os sobrevivos direito à parte dos que morrerem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

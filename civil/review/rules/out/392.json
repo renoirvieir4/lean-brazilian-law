@@ -1,0 +1,56 @@
+{
+  "art": "392",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contratante a quem o contrato benéfico aproveita",
+          "what": "Nos contratos benéficos, o contratante a quem o contrato aproveita responde por simples culpa.",
+          "cond": [
+            "contrato benéfico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos contratos benéficos, responde por simples culpa o contratante, a quem o contrato aproveite, e por dolo aquele a quem não favoreça. Nos contratos onerosos, responde cada uma das partes por culpa, salvo as exceções previstas em lei."
+        },
+        {
+          "kind": "duty",
+          "who": "contratante a quem o contrato benéfico não favorece",
+          "what": "Nos contratos benéficos, o contratante a quem o contrato não favorece responde por dolo.",
+          "cond": [
+            "contrato benéfico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos contratos benéficos, responde por simples culpa o contratante, a quem o contrato aproveite, e por dolo aquele a quem não favoreça. Nos contratos onerosos, responde cada uma das partes por culpa, salvo as exceções previstas em lei."
+        },
+        {
+          "kind": "duty",
+          "who": "cada parte",
+          "what": "Nos contratos onerosos, cada uma das partes responde por culpa.",
+          "cond": [
+            "contrato oneroso"
+          ],
+          "exc": [
+            "exceções previstas em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos contratos benéficos, responde por simples culpa o contratante, a quem o contrato aproveite, e por dolo aquele a quem não favoreça. Nos contratos onerosos, responde cada uma das partes por culpa, salvo as exceções previstas em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

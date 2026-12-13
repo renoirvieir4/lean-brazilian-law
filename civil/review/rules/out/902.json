@@ -1,0 +1,82 @@
+{
+  "art": "902",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "credor",
+          "what": "O credor não é obrigado a receber o pagamento antes do vencimento do título.",
+          "cond": [
+            "pagamento antes do vencimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não é o credor obrigado a receber o pagamento antes do vencimento do título"
+        },
+        {
+          "kind": "duty",
+          "who": "devedor que paga",
+          "what": "Quem paga o título antes do vencimento fica responsável pela validade do pagamento.",
+          "cond": [
+            "pagamento antes do vencimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aquele que o paga, antes do vencimento, fica responsável pela validade do pagamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "credor",
+          "what": "No vencimento, o credor não pode recusar pagamento, ainda que parcial.",
+          "cond": [
+            "vencimento do título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No vencimento, não pode o credor recusar pagamento, ainda que parcial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "credor; devedor",
+          "what": "No pagamento parcial sem tradição do título, além da quitação em separado, outra deve ser firmada no próprio título.",
+          "cond": [
+            "pagamento parcial sem tradição do título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de pagamento parcial, em que se não opera a tradição do título, além da quitação em separado, outra deverá ser firmada no próprio título."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

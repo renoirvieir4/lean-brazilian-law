@@ -1,0 +1,40 @@
+{
+  "art": "341",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "devedor",
+          "what": "Se a coisa devida for imóvel ou corpo certo a ser entregue no lugar onde está, o devedor pode citar o credor para vir ou mandar recebê-la.",
+          "cond": [
+            "coisa devida é imóvel ou corpo certo entregue no lugar onde está"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a coisa devida for imóvel ou corpo certo que deva ser entregue no mesmo lugar onde está, poderá o devedor citar o credor para vir ou mandar recebê-la, sob pena de ser depositada."
+        },
+        {
+          "kind": "effect",
+          "who": "credor",
+          "what": "Se o credor não vier nem mandar receber a coisa, ela é depositada.",
+          "cond": [
+            "credor citado não vem nem manda receber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a coisa devida for imóvel ou corpo certo que deva ser entregue no mesmo lugar onde está, poderá o devedor citar o credor para vir ou mandar recebê-la, sob pena de ser depositada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

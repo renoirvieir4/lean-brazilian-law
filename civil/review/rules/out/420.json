@@ -1,0 +1,68 @@
+{
+  "art": "420",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Se o contrato estipular direito de arrependimento para qualquer das partes, as arras ou sinal têm função unicamente indenizatória.",
+          "cond": [
+            "direito de arrependimento estipulado para qualquer das partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as arras ou sinal terão função unicamente indenizatória"
+        },
+        {
+          "kind": "effect",
+          "who": "quem deu as arras",
+          "what": "Havendo arrependimento, quem deu as arras as perde em benefício da outra parte.",
+          "cond": [
+            "arrependimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quem as deu perdê-las-á em benefício da outra parte"
+        },
+        {
+          "kind": "duty",
+          "who": "quem recebeu as arras",
+          "what": "Havendo arrependimento, quem recebeu as arras as devolve, mais o equivalente.",
+          "cond": [
+            "arrependimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "devolução mais o equivalente",
+          "scope": "",
+          "refs": [],
+          "quote": "quem as recebeu devolvê-las-á, mais o equivalente"
+        },
+        {
+          "kind": "exemption",
+          "who": "partes",
+          "what": "Em caso de arrependimento não há direito a indenização suplementar.",
+          "cond": [
+            "arrependimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em ambos os casos não haverá direito a indenização suplementar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

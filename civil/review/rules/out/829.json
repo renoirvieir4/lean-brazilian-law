@@ -1,0 +1,48 @@
+{
+  "art": "829",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "fiadores conjuntos",
+          "what": "A fiança prestada conjuntamente por mais de uma pessoa a um só débito importa solidariedade entre elas.",
+          "cond": [
+            "fiança conjunta a um só débito por mais de uma pessoa",
+            "benefício de divisão não reservado declaradamente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A fiança conjuntamente prestada a um só débito por mais de uma pessoa importa o compromisso de solidariedade entre elas, se declaradamente não se reservarem o benefício de divisão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "fiador",
+          "what": "Estipulado o benefício de divisão, cada fiador responde unicamente pela parte que, em proporção, lhe couber no pagamento.",
+          "cond": [
+            "benefício de divisão estipulado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Estipulado este benefício, cada fiador responde unicamente pela parte que, em proporção, lhe couber no pagamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

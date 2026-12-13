@@ -1,0 +1,52 @@
+{
+  "art": "1.205",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enumera os modos de aquisição da posse nos incisos I e II."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa que pretende a posse",
+          "what": "A posse pode ser adquirida pela própria pessoa que a pretende ou por seu representante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela própria pessoa que a pretende ou por seu representante;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "terceiro sem mandato",
+          "what": "A posse pode ser adquirida por terceiro sem mandato, dependendo de ratificação.",
+          "cond": [
+            "terceiro sem mandato",
+            "ratificação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por terceiro sem mandato, dependendo de ratificação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

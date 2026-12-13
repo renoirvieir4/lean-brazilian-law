@@ -1,0 +1,80 @@
+{
+  "art": "1.238",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor de imóvel",
+          "what": "Quem possui como seu um imóvel, por quinze anos, sem interrupção nem oposição, adquire-lhe a propriedade, independentemente de título e boa-fé.",
+          "cond": [
+            "posse sem interrupção nem oposição",
+            "posse como dono"
+          ],
+          "exc": [],
+          "when": "quinze anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que, por quinze anos, sem interrupção, nem oposição, possuir como seu um imóvel, adquire-lhe a propriedade, independentemente de título e boa-fé"
+        },
+        {
+          "kind": "right",
+          "who": "possuidor de imóvel",
+          "what": "O possuidor pode requerer ao juiz que declare por sentença a aquisição do imóvel.",
+          "cond": [
+            "usucapião de imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo requerer ao juiz que assim o declare por sentença"
+        },
+        {
+          "kind": "effect",
+          "who": "possuidor de imóvel",
+          "what": "A sentença que declara a aquisição serve de título para o registro no Cartório de Registro de Imóveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a qual servirá de título para o registro no Cartório de Registro de Imóveis"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "possuidor com moradia habitual ou obras produtivas",
+          "what": "O prazo de quinze anos reduz-se a dez anos se o possuidor tiver estabelecido no imóvel sua moradia habitual ou nele realizado obras ou serviços de caráter produtivo.",
+          "cond": [
+            "moradia habitual no imóvel",
+            "obras ou serviços de caráter produtivo no imóvel"
+          ],
+          "exc": [],
+          "when": "dez anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.238",
+              "path": ""
+            }
+          ],
+          "quote": "O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter produtivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+ "art": "1.433",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "lead-in: enumera os direitos do credor pignoratício; cada inciso traz a regra completa"
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito à posse da coisa empenhada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à posse da coisa empenhada;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito à retenção da coisa até ser indenizado das despesas devidamente justificadas que tiver feito.",
+     "cond": [
+      "despesas devidamente justificadas feitas pelo credor",
+      "despesas não ocasionadas por culpa do credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à retenção dela, até que o indenizem das despesas devidamente justificadas, que tiver feito, não sendo ocasionadas por culpa sua;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito ao ressarcimento do prejuízo sofrido por vício da coisa empenhada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ao ressarcimento do prejuízo que houver sofrido por vício da coisa empenhada;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito a promover a execução judicial da coisa empenhada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a promover a execução judicial,"
+    },
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito a promover a venda amigável da coisa empenhada, se o contrato lho permitir expressamente ou se o devedor o autorizar mediante procuração.",
+     "cond": [
+      "permissão expressa do contrato ou autorização do devedor mediante procuração"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ou a venda amigável, se lhe permitir expressamente o contrato, ou lhe autorizar o devedor mediante procuração;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito a apropriar-se dos frutos da coisa empenhada que se encontra em seu poder.",
+     "cond": [
+      "frutos da coisa empenhada em poder do credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a apropriar-se dos frutos da coisa empenhada que se encontra em seu poder;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "credor pignoratício",
+     "what": "O credor pignoratício tem direito a promover a venda antecipada da coisa, depositando o preço, com prévia autorização judicial, quando houver receio fundado de perda ou deterioração.",
+     "cond": [
+      "prévia autorização judicial",
+      "receio fundado de perda ou deterioração da coisa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a promover a venda antecipada, mediante prévia autorização judicial, sempre que haja receio fundado de que a coisa empenhada se perca ou deteriore, devendo o preço ser depositado."
+    },
+    {
+     "kind": "permission",
+     "who": "dono da coisa empenhada",
+     "what": "O dono da coisa empenhada pode impedir a venda antecipada, substituindo a coisa ou oferecendo outra garantia real idônea.",
+     "cond": [
+      "venda antecipada pretendida pelo credor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O dono da coisa empenhada pode impedir a venda antecipada, substituindo-a, ou oferecendo outra garantia real idônea."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

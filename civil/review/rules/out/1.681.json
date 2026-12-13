@@ -1,0 +1,47 @@
+{
+  "art": "1.681",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cônjuges",
+          "what": "Os bens imóveis são de propriedade do cônjuge cujo nome consta do registro.",
+          "cond": [
+            "nome do cônjuge constante do registro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os bens imóveis são de propriedade do cônjuge cujo nome constar no registro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "cônjuge proprietário",
+          "what": "Impugnada a titularidade, cabe ao cônjuge proprietário provar a aquisição regular dos bens.",
+          "cond": [
+            "titularidade impugnada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Impugnada a titularidade, caberá ao cônjuge proprietário provar a aquisição regular dos bens."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

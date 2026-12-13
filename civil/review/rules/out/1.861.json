@@ -1,0 +1,41 @@
+{
+  "art": "1.861",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "testador; testamento",
+          "what": "A incapacidade superveniente do testador não invalida o testamento.",
+          "cond": [
+            "incapacidade superveniente do testador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A incapacidade superveniente do testador não invalida o testamento"
+        },
+        {
+          "kind": "invalidity",
+          "who": "testamento do incapaz",
+          "what": "O testamento do incapaz não se valida com a superveniência da capacidade.",
+          "cond": [
+            "testamento feito por incapaz",
+            "superveniência da capacidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nem o testamento do incapaz se valida com a superveniência da capacidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

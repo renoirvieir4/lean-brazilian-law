@@ -1,0 +1,57 @@
+{
+ "art": "1.530",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "oficial do registro",
+     "what": "O oficial do registro dá aos nubentes, ou a seus representantes, nota da oposição, indicando os fundamentos, as provas e o nome de quem a ofereceu.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O oficial do registro dará aos nubentes ou a seus representantes nota da oposição, indicando os fundamentos, as provas e o nome de quem a ofereceu."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "nubentes",
+     "what": "Os nubentes podem requerer prazo razoável para fazer prova contrária aos fatos alegados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Podem os nubentes requerer prazo razoável para fazer prova contrária aos fatos alegados,"
+    },
+    {
+     "kind": "right",
+     "who": "nubentes",
+     "what": "Os nubentes têm direito de promover ações civis e criminais contra o oponente de má-fé.",
+     "cond": [
+      "oponente de má-fé"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e promover as ações civis e criminais contra o oponente de má-fé."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

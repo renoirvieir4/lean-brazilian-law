@@ -1,0 +1,68 @@
+{
+  "art": "CP:348",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Auxiliar a subtrair-se à ação de autoridade pública o autor de crime a que é cominada pena de reclusão é crime (favorecimento pessoal), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "autor de crime a que é cominada pena de reclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Auxiliar a subtrair-se à ação de autoridade pública autor de crime a que é cominada pena de reclusão:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Se ao crime do autor não é cominada pena de reclusão, o favorecimento pessoal é punido com a pena da linha 'Pena' do § 1º.",
+          "cond": [
+            "crime do autor a que não é cominada pena de reclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se ao crime não é cominada pena de reclusão:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "ascendente, descendente, cônjuge ou irmão do criminoso (agente)",
+          "what": "Quem presta o auxílio como ascendente, descendente, cônjuge ou irmão do criminoso fica isento de pena.",
+          "cond": [
+            "auxílio prestado por ascendente, descendente, cônjuge ou irmão do criminoso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se quem presta o auxílio é ascendente, descendente, cônjuge ou irmão do criminoso, fica isento de pena."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

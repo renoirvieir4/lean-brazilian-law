@@ -1,0 +1,48 @@
+{
+ "art": "CP:154",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem tem ciência de segredo em razão de função, ministério, ofício ou profissão",
+     "what": "Revelar, sem justa causa, segredo de que tem ciência em razão de função, ministério, ofício ou profissão, quando a revelação possa produzir dano a outrem, é crime de violação do segredo profissional, punido com a pena da linha 'pena' do art. 154.",
+     "cond": [
+      "segredo de que tem ciência em razão de função, ministério, ofício ou profissão",
+      "revelação possa produzir dano a outrem"
+     ],
+     "exc": [
+      "revelação com justa causa"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Revelar alguém, sem justa causa, segredo, de que tem ciência em razão de função, ministério, ofício ou profissão, e cuja revelação possa produzir dano a outrem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Nos crimes do caput, o processo só se inicia mediante representação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Somente se procede mediante representação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

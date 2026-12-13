@@ -1,0 +1,61 @@
+{
+  "art": "L6385:27-F",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "As multas cominadas para os crimes dos arts. 27-C e 27-D devem ser aplicadas em razão do dano provocado ou da vantagem ilícita auferida pelo agente.",
+          "cond": [
+            "dano provocado ou vantagem ilícita auferida pelo agente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L6385:27-C",
+              "path": ""
+            },
+            {
+              "art": "L6385:27-D",
+              "path": ""
+            }
+          ],
+          "quote": "As multas cominadas para os crimes previstos nos arts. 27-C e 27-D deverão ser aplicadas em razão do dano provocado ou da vantagem ilícita auferida pelo agente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "Nos casos de reincidência, a multa pode ser de até o triplo dos valores fixados neste artigo (o art. 27-F, que manda aplicar as multas dos crimes dos arts. 27-C e 27-D em razão do dano provocado ou da vantagem ilícita auferida pelo agente).",
+          "cond": [
+            "casos de reincidência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o triplo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L6385:27-F",
+              "path": ""
+            }
+          ],
+          "quote": "Nos casos de reincidência, a multa pode ser de até o triplo dos valores fixados neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

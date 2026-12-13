@@ -1,0 +1,248 @@
+{
+  "art": "CP:250",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem, é crime punido com reclusão de três a seis anos, e multa (linha 'Pena').",
+          "cond": [
+            "expor a perigo a vida, a integridade física ou o patrimônio de outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('As penas aumentam-se de um terço:'): incisos I and II state the aggravations; II is further divided into alíneas a to h."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o crime é cometido com intuito de obter vantagem pecuniária em proveito próprio ou alheio.",
+          "cond": [
+            "intuito de obter vantagem pecuniária em proveito próprio ou alheio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "se o crime é cometido com intuito de obter vantagem pecuniária em proveito próprio ou alheio;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('se o incêndio é:'): alíneas a to h name the places; each one aggravates the penalty by one third."
+    },
+    {
+      "path": "p1/II/a",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em casa habitada ou destinada a habitação.",
+          "cond": [
+            "incêndio em casa habitada ou destinada a habitação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em casa habitada ou destinada a habitação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/b",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em edifício público ou destinado a uso público, ou a obra de assistência social ou de cultura.",
+          "cond": [
+            "incêndio em edifício público ou destinado a uso público, ou em obra de assistência social ou de cultura"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em edifício público ou destinado a uso público ou a obra de assistência social ou de cultura;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/c",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em embarcação, aeronave, comboio ou veículo de transporte coletivo.",
+          "cond": [
+            "incêndio em embarcação, aeronave, comboio ou veículo de transporte coletivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em embarcação, aeronave, comboio ou veículo de transporte coletivo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/d",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em estação ferroviária ou aeródromo.",
+          "cond": [
+            "incêndio em estação ferroviária ou aeródromo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em estação ferroviária ou aeródromo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/e",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em estaleiro, fábrica ou oficina.",
+          "cond": [
+            "incêndio em estaleiro, fábrica ou oficina"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em estaleiro, fábrica ou oficina;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/f",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em depósito de explosivo, combustível ou inflamável.",
+          "cond": [
+            "incêndio em depósito de explosivo, combustível ou inflamável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em depósito de explosivo, combustível ou inflamável;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/g",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em poço petrolífico ou galeria de mineração.",
+          "cond": [
+            "incêndio em poço petrolífero ou galeria de mineração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em poço petrolífico ou galeria de mineração;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/h",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas aumentam-se de um terço se o incêndio é em lavoura, pastagem, mata ou floresta.",
+          "cond": [
+            "incêndio em lavoura, pastagem, mata ou floresta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "em lavoura, pastagem, mata ou floresta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "Se o incêndio é culposo, a pena é de detenção de seis meses a dois anos.",
+          "cond": [
+            "incêndio culposo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se culposo o incêndio, é pena de detenção, de seis meses a dois anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

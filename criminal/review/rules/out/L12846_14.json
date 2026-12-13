@@ -1,0 +1,41 @@
+{
+  "art": "L12846:14",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade competente para o processo",
+          "what": "A personalidade jurídica pode ser desconsiderada quando utilizada com abuso do direito para facilitar, encobrir ou dissimular atos ilícitos desta Lei ou para provocar confusão patrimonial.",
+          "cond": [
+            "abuso do direito",
+            "facilitar, encobrir ou dissimular atos ilícitos desta Lei, ou provocar confusão patrimonial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou para provocar confusão patrimonial"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "administradores e sócios com poderes de administração",
+          "what": "Quando desconsiderada a personalidade, estendem-se aos administradores e sócios com poderes de administração todos os efeitos das sanções aplicadas à pessoa jurídica, observados o contraditório e a ampla defesa.",
+          "cond": [
+            "desconsideração da personalidade jurídica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo estendidos todos os efeitos das sanções aplicadas à pessoa jurídica aos seus administradores e sócios com poderes de administração"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

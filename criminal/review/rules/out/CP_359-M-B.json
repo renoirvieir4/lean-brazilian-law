@@ -1,0 +1,27 @@
+{
+  "art": "CP:359-M-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Quando os crimes deste Capítulo são praticados em contexto de multidão, a pena é reduzida de um terço a dois terços, desde que o agente não tenha praticado ato de financiamento nem exercido papel de liderança.",
+          "cond": [
+            "crimes praticados em contexto de multidão",
+            "agente que não praticou ato de financiamento nem exerceu papel de liderança"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando os crimes previstos neste Capítulo forem praticados em contexto de multidão, a pena será reduzida de 1/3 (um terço) a 2/3 (dois terços), desde que o agente não tenha praticado ato de financiamento ou exercido papel de liderança."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

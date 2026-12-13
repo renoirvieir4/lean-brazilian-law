@@ -1,0 +1,312 @@
+{
+ "art": "CP:61",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime, as indicadas nos incisos I e II.",
+     "cond": [
+      "não constituem ou qualificam o crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: a reincidência (art. 63).",
+     "cond": [
+      "reincidência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:63",
+       "path": ""
+      }
+     ],
+     "quote": "a reincidência;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'ter o agente cometido o crime:': as alíneas a a m (exceto k, que não consta do texto) listam as agravantes do inciso II."
+  },
+  {
+   "path": "II/a",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime por motivo fútil ou torpe.",
+     "cond": [
+      "motivo fútil ou torpe"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "por motivo fútil ou torpe;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/b",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime para facilitar ou assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime.",
+     "cond": [
+      "crime cometido para facilitar ou assegurar a execução, ocultação, impunidade ou vantagem de outro crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "para facilitar ou assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/c",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime à traição, de emboscada, ou mediante dissimulação, ou outro recurso que dificultou ou tornou impossível a defesa do ofendido.",
+     "cond": [
+      "traição, emboscada, dissimulação ou outro recurso que dificultou ou tornou impossível a defesa do ofendido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à traição, de emboscada, ou mediante dissimulação, ou outro recurso que dificultou ou tornou impossível a defesa do ofendido;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/d",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime com emprego de veneno, fogo, explosivo, tortura ou outro meio insidioso ou cruel, ou de que podia resultar perigo comum.",
+     "cond": [
+      "emprego de veneno, fogo, explosivo, tortura, meio insidioso ou cruel, ou meio de que podia resultar perigo comum"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com emprego de veneno, fogo, explosivo, tortura ou outro meio insidioso ou cruel, ou de que podia resultar perigo comum;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/e",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime contra ascendente, descendente, irmão ou cônjuge.",
+     "cond": [
+      "vítima ascendente, descendente, irmão ou cônjuge"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra ascendente, descendente, irmão ou cônjuge;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/f",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica.",
+     "cond": [
+      "abuso de autoridade",
+      "prevalecimento de relações domésticas, de coabitação ou de hospitalidade",
+      "violência contra a mulher na forma da lei específica"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/g",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime com abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão.",
+     "cond": [
+      "abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/h",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime contra criança, maior de 60 (sessenta) anos, enfermo ou mulher grávida.",
+     "cond": [
+      "vítima criança, maior de 60 anos, enferma ou mulher grávida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra criança, maior de 60 (sessenta) anos, enfermo ou mulher grávida;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/i",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime quando o ofendido estava sob a imediata proteção da autoridade.",
+     "cond": [
+      "ofendido sob a imediata proteção da autoridade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "quando o ofendido estava sob a imediata proteção da autoridade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/j",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime em ocasião de incêndio, naufrágio, inundação ou qualquer calamidade pública, ou de desgraça particular do ofendido.",
+     "cond": [
+      "ocasião de incêndio, naufrágio, inundação, calamidade pública ou desgraça particular do ofendido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "em ocasião de incêndio, naufrágio, inundação ou qualquer calamidade pública, ou de desgraça particular do ofendido;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/l",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime em estado de embriaguez preordenada.",
+     "cond": [
+      "estado de embriaguez preordenada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "em estado de embriaguez preordenada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/m",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: ter o agente cometido o crime nas dependências de instituição de ensino.",
+     "cond": [
+      "crime nas dependências de instituição de ensino"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "nas dependências de instituição de ensino."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "art": "CP:48",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "condenado",
+     "what": "A limitação de fim de semana consiste na obrigação de permanecer, aos sábados e domingos, por cinco horas diárias, em casa de albergado ou outro estabelecimento adequado.",
+     "cond": [],
+     "exc": [],
+     "when": "aos sábados e domingos",
+     "amt": "cinco horas diárias",
+     "scope": "",
+     "refs": [],
+     "quote": "A limitação de fim de semana consiste na obrigação de permanecer, aos sábados e domingos, por 5 (cinco) horas diárias, em casa de albergado ou outro estabelecimento adequado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "administração penitenciária; condenado",
+     "what": "Durante a permanência, podem ser ministrados ao condenado cursos e palestras ou atribuídas atividades educativas.",
+     "cond": [
+      "durante a permanência na limitação de fim de semana"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Durante a permanência poderão ser ministrados ao condenado cursos e palestras ou atribuídas atividades educativas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

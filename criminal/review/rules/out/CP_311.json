@@ -1,0 +1,191 @@
+{
+ "art": "CP:311",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa de identificação ou qualquer sinal identificador de veículo automotor, elétrico, híbrido, de reboque, de semirreboque ou de suas combinações, ou de seus componentes ou equipamentos, sem autorização do órgão competente, é crime, punido com reclusão de três a seis anos e multa (linha \"Pena\").",
+     "cond": [
+      "sem autorização do órgão competente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa de identificação, ou qualquer sinal identificador de veículo automotor, elétrico, híbrido, de reboque, de semirreboque ou de suas combinações, bem como de seus componentes ou equipamentos, sem autorização do órgão competente:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que comete o crime no exercício de função pública",
+     "what": "Se o agente comete o crime no exercício da função pública ou em razão dela, a pena é aumentada de um terço.",
+     "cond": [
+      "no exercício da função pública ou em razão dela"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "um terço",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:311",
+       "path": ""
+      }
+     ],
+     "quote": "Se o agente comete o crime no exercício da função pública ou em razão dela, a pena é aumentada de um terço."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Incorrem nas mesmas penas do caput deste artigo:\" (pena do caput). The conduct is in incisos I to III, each encoded below."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público que contribui para o licenciamento ou registro",
+     "what": "Incorre nas mesmas penas do caput o funcionário público que contribui para o licenciamento ou registro do veículo remarcado ou adulterado, fornecendo indevidamente material ou informação oficial.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:311",
+       "path": ""
+      }
+     ],
+     "quote": "o funcionário público que contribui para o licenciamento ou registro do veículo remarcado ou adulterado, fornecendo indevidamente material ou informação oficial;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa que adquire ou guarda instrumento de falsificação",
+     "what": "Incorre nas mesmas penas do caput quem adquire, recebe, transporta, oculta, mantém em depósito, fabrica, fornece, a título oneroso ou gratuito, possui ou guarda maquinismo, aparelho, instrumento ou objeto especialmente destinado à falsificação ou adulteração de que trata o caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:311",
+       "path": ""
+      }
+     ],
+     "quote": "aquele que adquire, recebe, transporta, oculta, mantém em depósito, fabrica, fornece, a título oneroso ou gratuito, possui ou guarda maquinismo, aparelho, instrumento ou objeto especialmente destinado à falsificação e/ou adulteração de que trata o caput deste artigo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa que adquire ou utiliza veículo com sinal adulterado",
+     "what": "Incorre nas mesmas penas do caput quem adquire, recebe, transporta, conduz, oculta, mantém em depósito, desmonta, monta, remonta, vende, expõe à venda ou de qualquer forma utiliza, em proveito próprio ou alheio, veículo automotor, elétrico, híbrido, de reboque, semirreboque ou suas combinações ou partes, com número de chassi ou monobloco, placa de identificação ou qualquer sinal identificador veicular que devesse saber estar adulterado ou remarcado.",
+     "cond": [
+      "em proveito próprio ou alheio",
+      "veículo ou partes com sinal identificador que devesse saber estar adulterado ou remarcado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:311",
+       "path": ""
+      }
+     ],
+     "quote": "aquele que adquire, recebe, transporta, conduz, oculta, mantém em depósito, desmonta, monta, remonta, vende, expõe à venda, ou de qualquer forma utiliza, em proveito próprio ou alheio, veículo automotor"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que pratica as condutas dos incisos II ou III no exercício de atividade comercial ou industrial",
+     "what": "Praticar as condutas dos incisos II ou III do § 2º no exercício de atividade comercial ou industrial é crime, punido com reclusão de quatro a oito anos e multa (linha \"Pena\" do § 3º).",
+     "cond": [
+      "no exercício de atividade comercial ou industrial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:311",
+       "path": "p2/II"
+      },
+      {
+       "art": "CP:311",
+       "path": "p2/III"
+      },
+      {
+       "art": "CP:311",
+       "path": "p2"
+      }
+     ],
+     "quote": "Praticar as condutas de que tratam os incisos II ou III do § 2º deste artigo no exercício de atividade comercial ou industrial:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Equipara-se a atividade comercial, para o § 3º, qualquer forma de comércio irregular ou clandestino, inclusive aquele exercido em residência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito do disposto no § 3º",
+     "refs": [
+      {
+       "art": "CP:311",
+       "path": "p3"
+      }
+     ],
+     "quote": "Equipara-se a atividade comercial, para efeito do disposto no § 3º deste artigo, qualquer forma de comércio irregular ou clandestino, inclusive aquele exercido em residência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

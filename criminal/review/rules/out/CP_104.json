@@ -1,0 +1,47 @@
+{
+  "art": "CP:104",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "ofendido (querelante)",
+          "what": "O direito de queixa não pode ser exercido quando renunciado, expressa ou tacitamente.",
+          "cond": [
+            "renúncia expressa ou tácita do direito de queixa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O direito de queixa não pode ser exercido quando renunciado expressa ou tacitamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo.",
+          "cond": [],
+          "exc": [
+            "recebimento pelo ofendido da indenização do dano causado pelo crime não implica renúncia tácita"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "para o direito de queixa",
+          "refs": [],
+          "quote": "Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo; não a implica, todavia, o fato de receber o ofendido a indenização do dano causado pelo crime."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

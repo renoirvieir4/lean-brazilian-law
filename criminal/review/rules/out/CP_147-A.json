@@ -1,0 +1,155 @@
+{
+  "art": "CP:147-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (perseguidor)",
+          "what": "Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade, é crime de perseguição, punido com reclusão de seis meses a dois anos, e multa.",
+          "cond": [
+            "reiteradamente",
+            "ameaça à integridade física ou psicológica, restrição da locomoção, ou invasão ou perturbação da esfera de liberdade ou privacidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente da perseguição",
+          "what": "A pena da perseguição é aumentada de metade se o crime é cometido nas hipóteses dos incisos I a III.",
+          "cond": [
+            "hipóteses dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de metade se o crime é cometido:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da perseguição",
+          "what": "A pena da perseguição é aumentada de metade se o crime é cometido contra criança, adolescente ou idoso.",
+          "cond": [
+            "vítima criança, adolescente ou idoso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "contra criança, adolescente ou idoso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da perseguição",
+          "what": "A pena da perseguição é aumentada de metade se o crime é cometido contra mulher por razões da condição de sexo feminino, nos termos do § 2º-A do art. 121.",
+          "cond": [
+            "vítima mulher por razões da condição de sexo feminino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": "p2-A"
+            }
+          ],
+          "quote": "contra mulher por razões da condição de sexo feminino, nos termos do § 2º-A do art. 121 deste Código;"
+        }
+      ],
+      "faults": [],
+      "note": "The § 2º-A of art. 121 is revoked (Lei nº 14.994/2024; the feminicide rule is now art. 121-A § 1º). The machine read '§ 2º' as CP:147-A p2, which is wrong, so that ref is not used. Not flagged: the target is revoked, which the program is meant to find."
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da perseguição",
+          "what": "A pena da perseguição é aumentada de metade se o crime é cometido mediante concurso de duas ou mais pessoas ou com emprego de arma.",
+          "cond": [
+            "concurso de duas ou mais pessoas",
+            "emprego de arma"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante concurso de 2 (duas) ou mais pessoas ou com o emprego de arma."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da perseguição",
+          "what": "As penas da perseguição são aplicáveis sem prejuízo das correspondentes à violência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido",
+          "what": "A perseguição procede-se somente mediante representação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Somente se procede mediante representação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

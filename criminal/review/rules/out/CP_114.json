@@ -1,0 +1,53 @@
+{
+  "art": "CP:114",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A prescrição da pena de multa ocorrerá:'. The two periods are incisos I and II, each encoded with this lead-in."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "condenado (multa)",
+          "what": "A prescrição da pena de multa ocorre em dois anos, quando a multa é a única cominada ou aplicada.",
+          "cond": [
+            "multa única cominada ou aplicada"
+          ],
+          "exc": [],
+          "when": "2 (dois) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em 2 (dois) anos, quando a multa for a única cominada ou aplicada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "condenado (multa)",
+          "what": "A prescrição da pena de multa ocorre no mesmo prazo da prescrição da pena privativa de liberdade, quando a multa é alternativa ou cumulativamente cominada ou cumulativamente aplicada.",
+          "cond": [
+            "multa alternativa ou cumulativamente cominada ou cumulativamente aplicada"
+          ],
+          "exc": [],
+          "when": "mesmo prazo da prescrição da pena privativa de liberdade",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no mesmo prazo estabelecido para prescrição da pena privativa de liberdade, quando a multa for alternativa ou cumulativamente cominada ou cumulativamente aplicada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

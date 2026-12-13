@@ -1,0 +1,71 @@
+{
+ "art": "CP:75",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; administração penitenciária",
+     "what": "O tempo de cumprimento das penas privativas de liberdade não pode ser superior a quarenta anos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "quarenta anos",
+     "scope": "",
+     "refs": [],
+     "quote": "O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 (quarenta) anos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "juiz",
+     "what": "Quando o agente for condenado a penas privativas de liberdade cuja soma seja superior a quarenta anos, elas devem ser unificadas para atender ao limite máximo do caput.",
+     "cond": [
+      "soma das penas privativas de liberdade superior a quarenta anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "quarenta anos",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:75",
+       "path": ""
+      }
+     ],
+     "quote": "Quando o agente for condenado a penas privativas de liberdade cuja soma seja superior a 40 (quarenta) anos, devem elas ser unificadas para atender ao limite máximo deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "Sobrevindo condenação por fato posterior ao início do cumprimento da pena, far-se-á nova unificação, desprezando-se o período de pena já cumprido.",
+     "cond": [
+      "condenação por fato posterior ao início do cumprimento da pena"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Sobrevindo condenação por fato posterior ao início do cumprimento da pena, far-se-á nova unificação, desprezando-se, para esse fim, o período de pena já cumprido."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

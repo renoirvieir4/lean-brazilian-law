@@ -1,0 +1,105 @@
+{
+  "art": "CP:203",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem frustra direito trabalhista)",
+          "what": "Frustrar, mediante fraude ou violência, direito assegurado pela legislação do trabalho é crime punido com detenção de um a dois anos, e multa, além da pena da violência (linha 'Pena').",
+          "cond": [
+            "mediante fraude ou violência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Frustrar, mediante fraude ou violência, direito assegurado pela legislação do trabalho:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Na mesma pena incorre quem:'): incisos I and II state the conducts, punished with the penalty of the caput."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Obrigar ou coagir alguém a usar mercadorias de determinado estabelecimento, para impossibilitar o desligamento do serviço em virtude de dívida, é crime punido com a pena do caput.",
+          "cond": [
+            "para impossibilitar o desligamento do serviço em virtude de dívida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:203",
+              "path": ""
+            }
+          ],
+          "quote": "obriga ou coage alguém a usar mercadorias de determinado estabelecimento, para impossibilitar o desligamento do serviço em virtude de dívida;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Impedir alguém de se desligar de serviços de qualquer natureza, mediante coação ou por meio da retenção de seus documentos pessoais ou contratuais, é crime punido com a pena do caput.",
+          "cond": [
+            "mediante coação ou retenção de documentos pessoais ou contratuais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:203",
+              "path": ""
+            }
+          ],
+          "quote": "impede alguém de se desligar de serviços de qualquer natureza, mediante coação ou por meio da retenção de seus documentos pessoais ou contratuais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental.",
+          "cond": [
+            "vítima menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

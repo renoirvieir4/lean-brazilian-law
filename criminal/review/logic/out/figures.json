@@ -1,0 +1,170 @@
+[
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:121",
+   "path": "p2/pena"
+  },
+  "quote": "reclusão, de doze a trinta anos",
+  "other": [
+   {
+    "art": "CP:121",
+    "path": "p2-D/pena",
+    "quote": "reclusão, de 20 (vinte) a 40 (quarenta anos)"
+   }
+  ],
+  "shape": "two penalties",
+  "severity": "high",
+  "explanation": "Art. 121, § 2º, I (and the other qualifiers that lead to this penalty) punishes a homicídio mediante paga ou promessa de recompensa, or por outro motivo torpe, with reclusão de doze a trinta anos. § 2º-D punishes any homicídio doloso by a member of an ultraviolent criminal organization, paramilitary group or militia, in the context of the organized-crime law, with reclusão de vinte a quarenta anos. A paid killing by such a member falls under both penalties, the two ranges differ, and neither paragraph says it yields to the other.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:121-A",
+   "path": "pena"
+  },
+  "quote": "reclusão, de 20 (vinte) a 40 (quarenta) anos",
+  "other": [
+   {
+    "art": "CP:121",
+    "path": "p2/pena",
+    "quote": "reclusão, de doze a trinta anos"
+   },
+   {
+    "art": "CP:121",
+    "path": "p2/I",
+    "quote": "mediante paga ou promessa de recompensa, ou por outro motivo torpe"
+   }
+  ],
+  "shape": "two penalties",
+  "severity": "medium",
+  "explanation": "Art. 121-A punishes matar mulher por razões da condição do sexo feminino with reclusão de vinte a quarenta anos. Art. 121, § 2º, I punishes any homicídio mediante paga or por outro motivo torpe with reclusão de doze a trinta anos, so a paid killing of a woman for reasons of her sex falls under both. § 2º, V of art. 121-A imports only incisos III, IV and VIII of § 2º of art. 121 as increases, which suggests that the other qualifiers are set aside, but the words do not say so.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:148",
+   "path": "p3/pena"
+  },
+  "quote": "reclusão, de 12 (doze) a 20 (vinte) anos",
+  "other": [
+   {
+    "art": "CP:148",
+    "path": "p1",
+    "quote": "A pena é de reclusão, de dois a cinco anos"
+   },
+   {
+    "art": "CP:148",
+    "path": "p1/IV",
+    "quote": "se o crime é praticado contra menor de 18 (dezoito) anos"
+   },
+   {
+    "art": "CP:148",
+    "path": "p2/pena",
+    "quote": "reclusão, de dois a oito anos"
+   }
+  ],
+  "shape": "two penalties",
+  "severity": "high",
+  "explanation": "Art. 148, § 3º punishes a sequestro or cárcere privado committed by a member of an ultraviolent criminal organization with reclusão de doze a vinte anos. § 1º, IV punishes the same conduct against a person under eighteen with reclusão de dois a cinco anos, and § 2º punishes grave suffering with reclusão de dois a oito anos. An organization member who holds a minor, or causes grave suffering, falls under both, the ranges do not overlap, and nothing says which governs.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:155",
+   "path": "p9"
+  },
+  "quote": "A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa",
+  "other": [
+   {
+    "art": "CP:155",
+    "path": "p4",
+    "quote": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se o crime é cometido"
+   },
+   {
+    "art": "CP:155",
+    "path": "p4/IV",
+    "quote": "mediante concurso de duas ou mais pessoas"
+   },
+   {
+    "art": "CP:155",
+    "path": "p8",
+    "quote": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos"
+   }
+  ],
+  "shape": "two penalties",
+  "severity": "medium",
+  "explanation": "Art. 155, § 9º fixes reclusão de quatro a dez anos for a furto by a member of an ultraviolent criminal organization or militia. § 4º, IV fixes reclusão de dois a oito anos for a furto mediante concurso de duas ou mais pessoas, and § 8º the same range for cables and equipment. An organization member who steals with an accomplice, or steals cables, falls under both, and nothing says which governs. The same overlap runs between § 4º and §§ 5º to 7º (2 to 8 against 4 to 10); it is older than the 2026 text and is not split out here.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:129",
+   "path": "p13/pena"
+  },
+  "quote": "reclusão, de 2 (dois) a 5 (cinco) anos",
+  "other": [
+   {
+    "art": "CP:129",
+    "path": "p1/pena",
+    "quote": "reclusão, de um a cinco anos"
+   },
+   {
+    "art": "CP:129",
+    "path": "p2/pena",
+    "quote": "reclusão, de dois a oito anos"
+   },
+   {
+    "art": "CP:129",
+    "path": "p3/pena",
+    "quote": "reclusão, de quatro a doze anos"
+   }
+  ],
+  "shape": "two penalties",
+  "severity": "medium",
+  "explanation": "Art. 129, § 13 says that a lesão against a woman for reasons of her sex is punished with reclusão de dois a cinco anos, and its words ('a lesão') are not limited to the caput. § 1º (grave lesão) is reclusão de um a cinco anos, § 2º de dois a oito and § 3º de quatro a doze. § 10 settles the same overlap for the domestic-violence penalty of § 9 by adding one third to §§ 1 to 3, but nothing does so for § 13, so a grave lesão against a woman has two ranges, and § 13 would lower the §§ 2 and 3 penalties.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:157",
+   "path": "p4"
+  },
+  "quote": "aplica-se em triplo a pena prevista no caput deste artigo, desprezadas as demais causas de aumento",
+  "other": [
+   {
+    "art": "CP:157",
+    "path": "p3/I",
+    "quote": "lesão corporal grave, a pena é de reclusão de 7 (sete) a 18 (dezoito) anos, e multa"
+   }
+  ],
+  "shape": "two penalties",
+  "severity": "medium",
+  "explanation": "Art. 157, § 4º makes a robbery by an organization member punishable by triple the caput penalty (18 to 30 years), 'desprezadas as demais causas de aumento'. § 3º, I fixes reclusão de sete a dezoito anos for a robbery that causes lesão corporal grave. The waiver reaches the causas de aumento, and § 3º, I is not written as one, so a robbery by an organization member that causes grave injury falls under both penalties, which overlap only at eighteen years, and nothing says which governs.",
+  "candidate": "own"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "CP:114",
+   "path": "I"
+  },
+  "quote": "quando a multa for a única cominada ou aplicada",
+  "other": [
+   {
+    "art": "CP:114",
+    "path": "II",
+    "quote": "quando a multa for alternativa ou cumulativamente cominada"
+   }
+  ],
+  "shape": "two figures",
+  "severity": "medium",
+  "explanation": "Art. 114, I makes a fine's prescription two years when the fine is the only one 'cominada ou aplicada'. Art. 114, II gives it the prescription period of the custodial penalty when the fine is 'alternativa' in the type. A fine that is alternative to detention and applied alone falls under both: for art. 147 (detenção de um a seis meses, ou multa) that is two years under I and three years under II (art. 109, VI). The words do not say which governs; medium, because a reader can take I as the rule for a fine applied alone.",
+  "candidate": "own"
+ }
+]

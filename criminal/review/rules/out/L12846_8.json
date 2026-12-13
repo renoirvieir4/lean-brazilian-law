@@ -1,0 +1,79 @@
+{
+  "art": "L12846:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade máxima de cada órgão ou entidade dos Poderes Executivo, Legislativo e Judiciário",
+          "what": "A instauração e o julgamento do processo administrativo de responsabilização de pessoa jurídica cabem à autoridade máxima de cada órgão ou entidade, que age de ofício ou mediante provocação, observados o contraditório e a ampla defesa.",
+          "cond": [
+            "de ofício ou mediante provocação",
+            "contraditório e ampla defesa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabem à autoridade máxima de cada órgão ou entidade dos Poderes Executivo, Legislativo e Judiciário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade máxima",
+          "what": "A autoridade máxima pode delegar a competência para instaurar e julgar o processo administrativo de responsabilização da pessoa jurídica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A competência para a instauração e o julgamento do processo administrativo de apuração de responsabilidade da pessoa jurídica poderá ser delegada, vedada a subdelegação."
+        },
+        {
+          "kind": "prohibition",
+          "who": "autoridade que recebeu a competência por delegação",
+          "what": "A competência delegada para instaurar e julgar o processo administrativo de responsabilização não pode ser subdelegada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a subdelegação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Controladoria-Geral da União - CGU",
+          "what": "No Poder Executivo federal, a CGU tem competência concorrente para instaurar processos de responsabilização de pessoas jurídicas, avocar processos instaurados com base nesta Lei e examinar sua regularidade ou corrigir-lhes o andamento.",
+          "cond": [
+            "no âmbito do Poder Executivo federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá competência concorrente para instaurar processos administrativos de responsabilização de pessoas jurídicas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

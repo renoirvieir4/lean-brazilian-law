@@ -1,0 +1,57 @@
+{
+ "art": "CP:2",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "juiz; Estado",
+     "what": "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime"
+    },
+    {
+     "kind": "effect",
+     "who": "condenado",
+     "what": "Com a lei posterior que deixa de considerar o fato crime, cessam a execução e os efeitos penais da sentença condenatória.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cessando em virtude dela a execução e os efeitos penais da sentença condenatória"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "juiz",
+     "what": "A lei posterior mais favorável ao agente aplica-se aos fatos anteriores, mesmo já decididos por sentença condenatória transitada em julgado (retroatividade da lei benéfica).",
+     "cond": [
+      "lei posterior que de qualquer modo favoreça o agente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

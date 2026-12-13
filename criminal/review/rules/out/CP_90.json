@@ -1,0 +1,26 @@
+{
+  "art": "CP:90",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "condenado",
+          "what": "Se o livramento não é revogado até o seu término, considera-se extinta a pena privativa de liberdade.",
+          "cond": [
+            "livramento não revogado até o seu término"
+          ],
+          "exc": [],
+          "when": "até o término do livramento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se até o seu término o livramento não é revogado, considera-se extinta a pena privativa de liberdade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

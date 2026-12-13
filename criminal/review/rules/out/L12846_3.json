@@ -1,0 +1,71 @@
+{
+  "art": "L12846:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa jurídica; dirigentes e administradores; pessoas naturais autoras, coautoras ou partícipes",
+          "what": "A responsabilização da pessoa jurídica não exclui a responsabilidade individual de seus dirigentes ou administradores nem de qualquer pessoa natural autora, coautora ou partícipe do ato ilícito.",
+          "cond": [
+            "ato ilícito praticado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A responsabilização da pessoa jurídica não exclui a responsabilidade individual de seus dirigentes ou administradores ou de qualquer pessoa natural, autora, coautora ou partícipe do ato ilícito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa jurídica",
+          "what": "A pessoa jurídica responde independentemente da responsabilização individual das pessoas naturais referidas no caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:3",
+              "path": ""
+            }
+          ],
+          "quote": "A pessoa jurídica será responsabilizada independentemente da responsabilização individual das pessoas naturais referidas no caput."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "dirigentes ou administradores",
+          "what": "Dirigentes e administradores só respondem por atos ilícitos na medida de sua culpabilidade.",
+          "cond": [
+            "culpabilidade do dirigente ou administrador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os dirigentes ou administradores somente serão responsabilizados por atos ilícitos na medida da sua culpabilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

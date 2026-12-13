@@ -1,0 +1,184 @@
+{
+ "art": "CP:65",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "São circunstâncias que sempre atenuam a pena as indicadas nos incisos I a III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São circunstâncias que sempre atenuam a pena:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena ser o agente menor de 21 anos na data do fato, ou maior de 70 anos na data da sentença, salvo se o crime envolver violência sexual contra a mulher.",
+     "cond": [
+      "menor de 21 anos na data do fato",
+      "maior de 70 anos na data da sentença"
+     ],
+     "exc": [
+      "crime que envolva violência sexual contra a mulher"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ser o agente menor de 21 (vinte e um) anos, na data do fato, ou maior de 70 (setenta) anos, na data da sentença, salvo se o crime envolver violência sexual contra a mulher;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena o desconhecimento da lei.",
+     "cond": [
+      "desconhecimento da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o desconhecimento da lei;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'ter o agente:': as alíneas a a e listam as atenuantes do inciso III."
+  },
+  {
+   "path": "III/a",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena: ter o agente cometido o crime por motivo de relevante valor social ou moral.",
+     "cond": [
+      "motivo de relevante valor social ou moral"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cometido o crime por motivo de relevante valor social ou moral;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III/b",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena: ter o agente procurado, por sua espontânea vontade e com eficiência, logo após o crime, evitar ou minorar as consequências do crime, ou ter, antes do julgamento, reparado o dano.",
+     "cond": [
+      "procura espontânea e eficiente, logo após o crime, por evitar ou minorar as consequências",
+      "reparação do dano antes do julgamento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "procurado, por sua espontânea vontade e com eficiência, logo após o crime, evitar-lhe ou minorar-lhe as conseqüências, ou ter, antes do julgamento, reparado o dano;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III/c",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena: ter o agente cometido o crime sob coação a que podia resistir, ou em cumprimento de ordem de autoridade superior, ou sob a influência de violenta emoção, provocada por ato injusto da vítima.",
+     "cond": [
+      "coação a que podia resistir",
+      "cumprimento de ordem de autoridade superior",
+      "violenta emoção provocada por ato injusto da vítima"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cometido o crime sob coação a que podia resistir, ou em cumprimento de ordem de autoridade superior, ou sob a influência de violenta emoção, provocada por ato injusto da vítima;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III/d",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena: ter o agente confessado espontaneamente, perante a autoridade, a autoria do crime.",
+     "cond": [
+      "confissão espontânea da autoria perante a autoridade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "confessado espontaneamente, perante a autoridade, a autoria do crime;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III/e",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "São circunstâncias que sempre atenuam a pena: ter o agente cometido o crime sob a influência de multidão em tumulto, se não o provocou.",
+     "cond": [
+      "influência de multidão em tumulto",
+      "agente não provocou o tumulto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cometido o crime sob a influência de multidão em tumulto, se não o provocou."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

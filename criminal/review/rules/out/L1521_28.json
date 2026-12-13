@@ -1,0 +1,46 @@
+{
+ "art": "L1521:28",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; partes",
+     "what": "O tempo de acusação e de defesa é de uma hora para cada uma; havendo mais de um réu, o tempo é dobrado se assim requerido.",
+     "cond": [
+      "mais de um réu, se requerido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "uma hora para cada parte; dobro se mais de um réu, mediante requerimento",
+     "scope": "",
+     "refs": [],
+     "quote": "O tempo, destinado à acusação e à defesa será de uma hora para cada uma. Havendo mais de um réu, o tempo será elevado ao dôbro, desde que assim seja requerido."
+    },
+    {
+     "kind": "procedure",
+     "who": "juiz; partes",
+     "what": "Não há réplica nem tréplica nos debates.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não haverá réplica nem tréplica."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "why": "A vírgula depois de 'O tempo' abre um aposto ('destinado à acusação e à defesa') que não é fechado antes do verbo, separando o sujeito do predicado. Está assim no texto de 1951; o sentido é claro.",
+     "quote": "O tempo, destinado à acusação e à defesa será de uma hora para cada uma.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

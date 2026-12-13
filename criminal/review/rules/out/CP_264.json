@@ -1,0 +1,66 @@
+{
+  "art": "CP:264",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Arremessar projétil contra veículo, em movimento, destinado ao transporte público por terra, por água ou pelo ar, é crime punido com detenção de um a seis meses.",
+          "cond": [
+            "projétil arremessado contra veículo em movimento destinado ao transporte público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Arremessar projétil contra veículo, em movimento, destinado ao transporte público por terra, por água ou pelo ar:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se do fato resulta lesão corporal, a pena é de detenção de seis meses a dois anos.",
+          "cond": [
+            "resulta lesão corporal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do fato resulta lesão corporal, a pena é de detenção, de seis meses a dois anos;"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se do fato resulta morte, a pena é a do homicídio culposo (art. 121, § 3º) aumentada de um terço.",
+          "cond": [
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a do art. 121, § 3º, aumentada de um terço",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": "p3"
+            }
+          ],
+          "quote": "se resulta morte, a pena é a do art. 121, § 3º, aumentada de um terço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

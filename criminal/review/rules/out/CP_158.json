@@ -1,0 +1,145 @@
+{
+ "art": "CP:158",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem constrange alguém com violência ou grave ameaça",
+     "what": "Constranger alguém, mediante violência ou grave ameaça, com o intuito de obter indevida vantagem econômica para si ou para outrem, a fazer, tolerar que se faça ou deixar de fazer alguma coisa, é extorsão, punida com a pena da linha 'pena' do art. 158.",
+     "cond": [
+      "constrangimento mediante violência ou grave ameaça",
+      "intuito de obter indevida vantagem econômica"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constranger alguém, mediante violência ou grave ameaça, e com o intuito de obter para si ou para outrem indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de extorsão",
+     "what": "Aumenta-se a pena de um terço até metade se o crime é cometido por duas ou mais pessoas ou com emprego de arma.",
+     "cond": [
+      "crime cometido por duas ou mais pessoas",
+      "ou crime cometido com emprego de arma"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o crime é cometido por duas ou mais pessoas, ou com emprego de arma, aumenta-se a pena de um terço até metade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente de extorsão mediante violência",
+     "what": "Aplica-se à extorsão praticada mediante violência o disposto no § 3º do artigo 157 (roubo com violência de que resulta lesão grave ou morte).",
+     "cond": [
+      "extorsão praticada mediante violência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p3"
+      }
+     ],
+     "quote": "Aplica-se à extorsão praticada mediante violência o disposto no § 3º do artigo anterior."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de extorsão com restrição da liberdade da vítima",
+     "what": "Extorsão cometida mediante restrição da liberdade da vítima, quando essa condição é necessária para a obtenção da vantagem econômica, é punida com reclusão de 6 a 12 anos, além da multa; se resulta lesão corporal grave ou morte, aplicam-se as penas do art. 159, §§ 2º e 3º, respectivamente.",
+     "cond": [
+      "restrição da liberdade da vítima",
+      "restrição da liberdade necessária para a obtenção da vantagem econômica"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:159",
+       "path": "p2"
+      },
+      {
+       "art": "CP:159",
+       "path": "p3"
+      }
+     ],
+     "quote": "a pena é de reclusão, de 6 (seis) a 12 (doze) anos, além da multa; se resulta lesão corporal grave ou morte, aplicam-se as penas previstas no art. 159, §§ 2o e 3o, respectivamente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "integrante de organização criminosa, grupo paramilitar ou milícia privada",
+     "what": "Se os crimes do artigo são cometidos por integrante de organização criminosa, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas, aplica-se em triplo a respectiva pena.",
+     "cond": [
+      "crimes cometidos por integrante de organização criminosa, grupo paramilitar ou milícia privada",
+      "no contexto da atuação ou para a consecução das condutas previstas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em triplo",
+     "scope": "",
+     "refs": [],
+     "quote": "aplica-se em triplo a respectiva pena."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "missingWord",
+     "quote": "no contexto da atuação ou para a consecução das condutas previstas, aplica-se em triplo a respectiva pena.",
+     "other": [
+      {
+       "art": "CP:157",
+       "path": "p4"
+      },
+      {
+       "art": "CP:159",
+       "path": "p5"
+      }
+     ],
+     "why": "'para a consecução das condutas previstas' ends without saying where the conducts are provided for; every other unit inserted by Lei 15.358/2026 with the same formula (CP:155 § 9º, CP:157 §§ 4º e 5º, CP:159 § 5º, CP:180 § 8º) completes it with 'no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil'. The meaning is clear by that parallel.",
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "art": "L7492:26",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público Federal; Justiça Federal",
+          "what": "A ação penal pelos crimes desta lei é promovida pelo Ministério Público Federal, perante a Justiça Federal.",
+          "cond": [
+            "crimes previstos nesta lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação penal, nos crimes previstos nesta lei, será promovida pelo Ministério Público Federal, perante a Justiça Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Comissão de Valores Mobiliários (CVM); Banco Central do Brasil (assistentes)",
+          "what": "Sem prejuízo do art. 268 do Código de Processo Penal, admite-se a assistência da CVM quando o crime for praticado em atividade por ela disciplinada e fiscalizada, e do Banco Central quando, fora dessa hipótese, for cometido em atividade por ele disciplinada e fiscalizada.",
+          "cond": [
+            "crime praticado no âmbito de atividade sujeita à disciplina e fiscalização da CVM",
+            "ou, fora dessa hipótese, no âmbito de atividade sujeita à disciplina e fiscalização do Banco Central"
+          ],
+          "exc": [
+            "sem prejuízo do disposto no art. 268 do Código de Processo Penal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será admitida a assistência da Comissão de Valores Mobiliários - CVM, quando o crime tiver sido praticado no âmbito de atividade sujeita à disciplina e à fiscalização dessa Autarquia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

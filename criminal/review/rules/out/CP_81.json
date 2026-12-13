@@ -1,0 +1,145 @@
+{
+  "art": "CP:81",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A suspensão será revogada se, no curso do prazo, o beneficiário:'. The grounds of mandatory revocation are in incisos I to III, each encoded with this lead-in."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; beneficiário",
+          "what": "A suspensão será revogada se, no curso do prazo, o beneficiário é condenado, em sentença irrecorrível, por crime doloso.",
+          "cond": [
+            "condenação em sentença irrecorrível por crime doloso no curso do prazo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é condenado, em sentença irrecorrível, por crime doloso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; beneficiário",
+          "what": "A suspensão será revogada se, no curso do prazo, o beneficiário frustra, embora solvente, a execução de pena de multa ou não efetua, sem motivo justificado, a reparação do dano.",
+          "cond": [
+            "frustra, embora solvente, a execução de pena de multa",
+            "não efetua, sem motivo justificado, a reparação do dano"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "frustra, embora solvente, a execução de pena de multa ou não efetua, sem motivo justificado, a reparação do dano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; beneficiário",
+          "what": "A suspensão será revogada se, no curso do prazo, o beneficiário descumpre a condição do § 1º do art. 78.",
+          "cond": [
+            "descumprimento da condição do § 1º do art. 78"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:78",
+              "path": "p1"
+            }
+          ],
+          "quote": "descumpre a condição do § 1º do art. 78 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "A suspensão pode ser revogada (revogação facultativa) se o condenado descumpre qualquer outra condição imposta ou é irrecorrivelmente condenado, por crime culposo ou por contravenção, a pena privativa de liberdade ou restritiva de direitos.",
+          "cond": [
+            "descumprimento de outra condição imposta",
+            "condenação irrecorrível por crime culposo ou contravenção a pena privativa de liberdade ou restritiva de direitos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A suspensão poderá ser revogada se o condenado descumpre qualquer outra condição imposta ou é irrecorrivelmente condenado, por crime culposo ou por contravenção, a pena privativa de liberdade ou restritiva de direitos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "beneficiário",
+          "what": "Se o beneficiário está sendo processado por outro crime ou contravenção, considera-se prorrogado o prazo da suspensão até o julgamento definitivo.",
+          "cond": [
+            "beneficiário processado por outro crime ou contravenção"
+          ],
+          "exc": [],
+          "when": "até o julgamento definitivo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o beneficiário está sendo processado por outro crime ou contravenção, considera-se prorrogado o prazo da suspensão até o julgamento definitivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Quando a revogação for facultativa, o juiz pode, em vez de decretá-la, prorrogar o período de prova até o máximo, se este não foi o fixado.",
+          "cond": [
+            "revogação facultativa",
+            "máximo do período de prova não foi o fixado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando facultativa a revogação, o juiz pode, ao invés de decretá-la, prorrogar o período de prova até o máximo, se este não foi o fixado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

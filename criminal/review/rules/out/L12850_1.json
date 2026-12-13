@@ -1,0 +1,106 @@
+{
+  "art": "L12850:1",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Declara o objeto da lei, não é regra de conduta: define organização criminosa e dispõe sobre investigação criminal, meios de obtenção de prova, infrações penais correlatas e procedimento criminal aplicável.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Esta Lei define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal a ser aplicado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para os fins desta Lei, considera-se organização criminosa a associação de 4 ou mais pessoas, estruturalmente ordenada e com divisão de tarefas, ainda que informal, que visa obter, direta ou indiretamente, vantagem de qualquer natureza mediante infrações penais com penas máximas superiores a 4 anos ou de caráter transnacional.",
+          "cond": [
+            "associação de 4 ou mais pessoas",
+            "estruturalmente ordenada e com divisão de tarefas, ainda que informal",
+            "objetivo de obter vantagem de qualquer natureza, direta ou indiretamente",
+            "infrações com penas máximas superiores a 4 anos ou de caráter transnacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "4 (quatro) ou mais pessoas; penas máximas superiores a 4 (quatro) anos",
+          "scope": "para os fins desta Lei",
+          "refs": [],
+          "quote": "Considera-se organização criminosa a associação de 4 (quatro) ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: the scope rules are in incisos I and II, each of which states the application."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Âmbito de aplicação, não é regra de conduta: esta Lei se aplica às infrações penais previstas em tratado ou convenção internacional quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente.",
+          "cond": [
+            "execução iniciada no País com resultado no estrangeiro, ou o inverso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "às infrações penais previstas em tratado ou convenção internacional quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Âmbito de aplicação, não é regra de conduta: esta Lei se aplica também às organizações terroristas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "às organizações terroristas"
+        },
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para os fins desta Lei, organizações terroristas são as voltadas para a prática dos atos de terrorismo legalmente definidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os fins desta Lei",
+          "refs": [],
+          "quote": "entendidas como aquelas voltadas para a prática dos atos de terrorismo legalmente definidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

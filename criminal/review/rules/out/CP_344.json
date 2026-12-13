@@ -1,0 +1,48 @@
+{
+  "art": "CP:344",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Usar de violência ou grave ameaça, com o fim de favorecer interesse próprio ou alheio, contra autoridade, parte ou pessoa que funciona ou é chamada a intervir em processo judicial, policial ou administrativo, ou em juízo arbitral, é crime (coação no curso do processo), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "com o fim de favorecer interesse próprio ou alheio",
+            "contra autoridade, parte ou pessoa que funciona ou é chamada a intervir no processo ou no juízo arbitral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Usar de violência ou grave ameaça, com o fim de favorecer interesse próprio ou alheio, contra autoridade, parte, ou qualquer outra pessoa que funciona ou é chamada a intervir em processo judicial, policial ou administrativo, ou em juízo arbitral:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena do crime de coação no curso do processo aumenta-se de um terço até a metade se o processo envolver crime contra a dignidade sexual.",
+          "cond": [
+            "processo que envolva crime contra a dignidade sexual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena aumenta-se de 1/3 (um terço) até a metade se o processo envolver crime contra a dignidade sexual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

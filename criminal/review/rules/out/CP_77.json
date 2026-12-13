@@ -1,0 +1,137 @@
+{
+  "art": "CP:77",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "A execução da pena privativa de liberdade não superior a dois anos pode ser suspensa, por dois a quatro anos, desde que o condenado preencha os requisitos dos incisos seguintes.",
+          "cond": [
+            "pena privativa de liberdade não superior a 2 (dois) anos"
+          ],
+          "exc": [],
+          "when": "por 2 (dois) a 4 (quatro) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A execução da pena privativa de liberdade, não superior a 2 (dois) anos, poderá ser suspensa, por 2 (dois) a 4 (quatro) anos, desde que:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para a suspensão do caput, o condenado não pode ser reincidente em crime doloso.",
+          "cond": [
+            "condenado não reincidente em crime doloso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o condenado não seja reincidente em crime doloso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "Para a suspensão do caput, a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, devem autorizar a concessão do benefício.",
+          "cond": [
+            "culpabilidade, antecedentes, conduta social e personalidade do agente, motivos e circunstâncias autorizam a concessão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a culpabilidade, os antecedentes, a conduta social e personalidade do agente, bem como os motivos e as circunstâncias autorizem a concessão do benefício;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "Para a suspensão do caput, não pode ser indicada nem cabível a substituição da pena prevista no art. 44 deste Código.",
+          "cond": [
+            "não seja indicada ou cabível a substituição do art. 44"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:44",
+              "path": ""
+            }
+          ],
+          "quote": "Não seja indicada ou cabível a substituição prevista no art. 44 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "A condenação anterior a pena de multa não impede a concessão da suspensão.",
+          "cond": [
+            "condenação anterior a pena de multa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A condenação anterior a pena de multa não impede a concessão do benefício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "A pena privativa de liberdade não superior a quatro anos pode ser suspensa por quatro a seis anos, desde que o condenado tenha mais de setenta anos de idade ou razões de saúde justifiquem a suspensão.",
+          "cond": [
+            "pena privativa de liberdade não superior a quatro anos",
+            "condenado maior de setenta anos de idade, ou razões de saúde que justifiquem a suspensão"
+          ],
+          "exc": [],
+          "when": "por quatro a seis anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A execução da pena privativa de liberdade, não superior a quatro anos, poderá ser suspensa, por quatro a seis anos, desde que o condenado seja maior de setenta anos de idade, ou razões de saúde justifiquem a suspensão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

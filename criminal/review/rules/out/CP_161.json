@@ -1,0 +1,121 @@
+{
+ "art": "CP:161",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem suprime ou desloca sinal de linha divisória",
+     "what": "Suprimir ou deslocar tapume, marco ou outro sinal indicativo de linha divisória, para apropriar-se, no todo ou em parte, de coisa imóvel alheia, é crime de alteração de limites, punido com a pena da linha 'pena' do art. 161.",
+     "cond": [
+      "suprimir ou deslocar tapume, marco ou sinal de linha divisória",
+      "fim de apropriar-se, no todo ou em parte, de coisa imóvel alheia"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Suprimir ou deslocar tapume, marco, ou qualquer outro sinal indicativo de linha divisória, para apropriar-se, no todo ou em parte, de coisa imóvel alheia:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Na mesma pena incorre quem:' carries no conduct itself; the conduct is in incisos I and II, which are encoded."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem desvia ou represa águas alheias",
+     "what": "Incorre na mesma pena quem desvia ou represa, em proveito próprio ou de outrem, águas alheias (usurpação de águas).",
+     "cond": [
+      "desvio ou represamento de águas alheias",
+      "em proveito próprio ou de outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "desvia ou represa, em proveito próprio ou de outrem, águas alheias;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem invade terreno ou edifício alheio para esbulho possessório",
+     "what": "Incorre na mesma pena quem invade terreno ou edifício alheio, para o fim de esbulho possessório, com violência à pessoa, grave ameaça ou concurso de mais de duas pessoas (esbulho possessório).",
+     "cond": [
+      "invasão de terreno ou edifício alheio",
+      "com violência à pessoa, grave ameaça ou concurso de mais de duas pessoas",
+      "fim de esbulho possessório"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "invade, com violência a pessoa ou grave ameaça, ou mediante concurso de mais de duas pessoas, terreno ou edifício alheio, para o fim de esbulho possessório."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que usa de violência",
+     "what": "Se o agente usa de violência, incorre também na pena a esta cominada, cumulativamente com a do caput.",
+     "cond": [
+      "agente usa de violência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o agente usa de violência, incorre também na pena a esta cominada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Se a propriedade é particular e não há emprego de violência, o crime só se processa mediante queixa.",
+     "cond": [
+      "propriedade particular",
+      "não há emprego de violência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se a propriedade é particular, e não há emprego de violência, somente se procede mediante queixa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

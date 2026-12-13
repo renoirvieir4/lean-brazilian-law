@@ -1,0 +1,55 @@
+{
+ "art": "CP:25",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "agente",
+     "what": "Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.",
+     "cond": [
+      "uso moderado dos meios necessários",
+      "injusta agressão atual ou iminente",
+      "defesa de direito próprio ou de outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "agente de segurança pública",
+     "what": "Observados os requisitos do caput, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+     "cond": [
+      "requisitos do caput",
+      "vítima mantida refém durante a prática de crimes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:25",
+       "path": ""
+      }
+     ],
+     "quote": "Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

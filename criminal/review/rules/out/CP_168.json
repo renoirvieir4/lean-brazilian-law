@@ -1,0 +1,110 @@
+{
+ "art": "CP:168",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem tem a posse ou a detenção de coisa alheia móvel",
+     "what": "Apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção, é apropriação indébita, punida com a pena da linha 'pena' do art. 168.",
+     "cond": [
+      "posse ou detenção de coisa alheia móvel"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que recebeu a coisa",
+     "what": "A pena do art. 168 é aumentada de um terço quando o agente recebeu a coisa nas hipóteses dos incisos I a III.",
+     "cond": [
+      "agente recebeu a coisa nas hipóteses dos incisos I a III"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é aumentada de um terço, quando o agente recebeu a coisa:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que recebeu a coisa",
+     "what": "A pena é aumentada de um terço quando o agente recebeu a coisa em depósito necessário.",
+     "cond": [
+      "agente recebeu a coisa em depósito necessário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "em depósito necessário;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que recebeu a coisa",
+     "what": "A pena é aumentada de um terço quando o agente recebeu a coisa na qualidade de tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial.",
+     "cond": [
+      "agente recebeu a coisa na qualidade de tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "na qualidade de tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que recebeu a coisa",
+     "what": "A pena é aumentada de um terço quando o agente recebeu a coisa em razão de ofício, emprego ou profissão.",
+     "cond": [
+      "agente recebeu a coisa em razão de ofício, emprego ou profissão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "em razão de ofício, emprego ou profissão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "art": "CP:76",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "No concurso de infrações, executa-se primeiramente a pena mais grave.",
+     "cond": [
+      "concurso de infrações"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "No concurso de infrações, executar-se-á primeiramente a pena mais grave."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

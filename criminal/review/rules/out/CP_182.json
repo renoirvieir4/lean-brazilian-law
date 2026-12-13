@@ -1,0 +1,97 @@
+{
+ "art": "CP:182",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Nos crimes do Título II praticados em prejuízo das pessoas dos incisos I a III, somente se procede mediante representação.",
+     "cond": [
+      "crime previsto no Título II cometido em prejuízo das pessoas dos incisos I a III"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Nos crimes do Título II em prejuízo do cônjuge desquitado ou judicialmente separado, somente se procede mediante representação.",
+     "cond": [
+      "prejuízo do cônjuge desquitado ou judicialmente separado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "do cônjuge desquitado ou judicialmente separado;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "staleName",
+     "quote": "do cônjuge desquitado ou judicialmente separado;",
+     "other": [],
+     "why": "'Desquitado' names the desquite, which the Lei do Divórcio (Lei 6.515/1977) replaced by the separação judicial; the inciso itself already adds 'judicialmente separado', so 'desquitado' survives only as the old name of the same status.",
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Nos crimes do Título II em prejuízo de irmão, legítimo ou ilegítimo, somente se procede mediante representação.",
+     "cond": [
+      "prejuízo de irmão, legítimo ou ilegítimo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de irmão, legítimo ou ilegítimo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Nos crimes do Título II em prejuízo de tio ou sobrinho com quem o agente coabita, somente se procede mediante representação.",
+     "cond": [
+      "prejuízo de tio ou sobrinho com quem o agente coabita"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de tio ou sobrinho, com quem o agente coabita."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

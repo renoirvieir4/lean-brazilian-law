@@ -1,0 +1,202 @@
+{
+ "art": "CP:334-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Importar ou exportar mercadoria proibida é contrabando, punido com reclusão de dois a cinco anos (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Importar ou exportar mercadoria proibida:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Incorre na mesma pena quem:\" (pena do caput). The conduct is in incisos I to V, each encoded below."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem pratica fato assimilado a contrabando por lei especial",
+     "what": "Incorre na mesma pena do caput quem pratica fato assimilado, em lei especial, a contrabando.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "pratica fato assimilado, em lei especial, a contrabando;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem importa ou exporta clandestinamente mercadoria sujeita a registro ou autorização",
+     "what": "Incorre na mesma pena do caput quem importa ou exporta clandestinamente mercadoria que dependa de registro, análise ou autorização de órgão público competente.",
+     "cond": [
+      "clandestinamente",
+      "mercadoria que dependa de registro, análise ou autorização de órgão público competente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "importa ou exporta clandestinamente mercadoria que dependa de registro, análise ou autorização de órgão público competente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem reinsere mercadoria brasileira destinada à exportação",
+     "what": "Incorre na mesma pena do caput quem reinsere no território nacional mercadoria brasileira destinada à exportação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "reinsere no território nacional mercadoria brasileira destinada à exportação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que vende ou guarda mercadoria proibida",
+     "what": "Incorre na mesma pena do caput quem, no exercício de atividade comercial ou industrial, vende, expõe à venda, mantém em depósito ou utiliza mercadoria proibida pela lei brasileira.",
+     "cond": [
+      "no exercício de atividade comercial ou industrial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem adquire ou oculta mercadoria proibida",
+     "what": "Incorre na mesma pena do caput quem, no exercício de atividade comercial ou industrial, adquire, recebe ou oculta mercadoria proibida pela lei brasileira.",
+     "cond": [
+      "no exercício de atividade comercial ou industrial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Equipara-se às atividades comerciais, para os efeitos do art. 334-A, qualquer comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os efeitos deste artigo (art. 334-A)",
+     "refs": [],
+     "quote": "Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de contrabando em transporte aéreo, marítimo ou fluvial",
+     "what": "A pena do contrabando é aplicada em dobro se o crime é praticado em transporte aéreo, marítimo ou fluvial.",
+     "cond": [
+      "praticado em transporte aéreo, marítimo ou fluvial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "A pena aplica-se em dobro se o crime de contrabando é praticado em transporte aéreo, marítimo ou fluvial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

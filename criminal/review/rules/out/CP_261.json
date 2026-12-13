@@ -1,0 +1,96 @@
+{
+  "art": "CP:261",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Expor a perigo embarcação ou aeronave, própria ou alheia, ou praticar qualquer ato tendente a impedir ou dificultar navegação marítima, fluvial ou aérea, é crime punido com reclusão de dois a cinco anos.",
+          "cond": [
+            "exposição a perigo de embarcação ou aeronave, própria ou alheia",
+            "ato tendente a impedir ou dificultar navegação marítima, fluvial ou aérea"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor a perigo embarcação ou aeronave, própria ou alheia, ou praticar qualquer ato tendente a impedir ou dificultar navegação marítima, fluvial ou aérea:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se do fato resulta naufrágio, submersão ou encalhe de embarcação, ou a queda ou destruição de aeronave, a pena é de reclusão de quatro a doze anos (linha 'Pena' de § 1º).",
+          "cond": [
+            "naufrágio, submersão ou encalhe de embarcação, ou queda ou destruição de aeronave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:261",
+              "path": ""
+            }
+          ],
+          "quote": "Se do fato resulta naufrágio, submersão ou encalhe de embarcação ou a queda ou destruição de aeronave:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Aplica-se também a pena de multa se o agente pratica o crime com intuito de obter vantagem econômica, para si ou para outrem.",
+          "cond": [
+            "intuito de obter vantagem econômica, para si ou para outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplica-se, também, a pena de multa, se o agente pratica o crime com intuito de obter vantagem econômica, para si ou para outrem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de culpa, se ocorre o sinistro, a pena é de detenção de seis meses a dois anos.",
+          "cond": [
+            "culpa",
+            "ocorrência de sinistro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de culpa, se ocorre o sinistro:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

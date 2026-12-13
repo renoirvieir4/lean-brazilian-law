@@ -1,0 +1,367 @@
+{
+  "art": "L12846:16",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade máxima de cada órgão ou entidade pública",
+          "what": "A autoridade máxima de cada órgão ou entidade pública pode celebrar acordo de leniência com a pessoa jurídica responsável por atos desta Lei que colabore efetivamente com as investigações e o processo administrativo, desde que dessa colaboração resulte o indicado nos incisos I e II.",
+          "cond": [
+            "colaboração efetiva com as investigações e o processo administrativo",
+            "resultado indicado nos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá celebrar acordo de leniência com as pessoas jurídicas responsáveis pela prática dos atos previstos nesta Lei que colaborem efetivamente com as investigações e o processo administrativo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade máxima; pessoa jurídica colaboradora",
+          "what": "Da colaboração do acordo de leniência deve resultar a identificação dos demais envolvidos na infração, quando couber.",
+          "cond": [
+            "identificação dos demais envolvidos, quando couber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a identificação dos demais envolvidos na infração, quando couber"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade máxima; pessoa jurídica colaboradora",
+          "what": "Da colaboração do acordo de leniência deve resultar a obtenção célere de informações e documentos que comprovem o ilícito sob apuração.",
+          "cond": [
+            "obtenção célere de informações e documentos que comprovem o ilícito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a obtenção célere de informações e documentos que comprovem o ilícito sob apuração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa jurídica",
+          "what": "O acordo de leniência só pode ser celebrado se forem preenchidos, cumulativamente, os requisitos dos incisos I a III deste parágrafo.",
+          "cond": [
+            "requisitos cumulativos dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:16",
+              "path": ""
+            }
+          ],
+          "quote": "O acordo de que trata o caput somente poderá ser celebrado se preenchidos, cumulativamente, os seguintes requisitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa jurídica",
+          "what": "O acordo de leniência só pode ser celebrado se a pessoa jurídica for a primeira a se manifestar sobre seu interesse em cooperar para a apuração do ato ilícito.",
+          "cond": [
+            "primeira a manifestar interesse em cooperar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pessoa jurídica seja a primeira a se manifestar sobre seu interesse em cooperar para a apuração do ato ilícito;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa jurídica",
+          "what": "O acordo de leniência só pode ser celebrado se a pessoa jurídica cessar completamente seu envolvimento na infração investigada a partir da data de propositura do acordo.",
+          "cond": [
+            "cessação completa do envolvimento na infração a partir da propositura do acordo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pessoa jurídica cesse completamente seu envolvimento na infração investigada a partir da data de propositura do acordo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa jurídica",
+          "what": "O acordo de leniência só pode ser celebrado se a pessoa jurídica admitir sua participação no ilícito e cooperar plena e permanentemente com as investigações e o processo administrativo, comparecendo, às suas expensas, sempre que solicitada, a todos os atos processuais até o encerramento.",
+          "cond": [
+            "admissão da participação no ilícito",
+            "cooperação plena e permanente",
+            "comparecimento a todos os atos processuais às suas expensas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pessoa jurídica admita sua participação no ilícito e coopere plena e permanentemente com as investigações e o processo administrativo, comparecendo, sob suas expensas, sempre que solicitada, a todos os atos processuais, até seu encerramento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "pessoa jurídica",
+          "what": "A celebração do acordo de leniência isenta a pessoa jurídica das sanções de publicação extraordinária da decisão condenatória (art. 6º, II) e de proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos públicos (art. 19, IV).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:6",
+              "path": "II"
+            },
+            {
+              "art": "L12846:19",
+              "path": "IV"
+            }
+          ],
+          "quote": "A celebração do acordo de leniência isentará a pessoa jurídica das sanções previstas no inciso II do art. 6º e no inciso IV do art. 19"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica",
+          "what": "A celebração do acordo de leniência reduz em até 2/3 (dois terços) o valor da multa aplicável à pessoa jurídica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "até 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "reduzirá em até 2/3 (dois terços) o valor da multa aplicável"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa jurídica",
+          "what": "O acordo de leniência não exime a pessoa jurídica da obrigação de reparar integralmente o dano causado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O acordo de leniência não exime a pessoa jurídica da obrigação de reparar integralmente o dano causado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autoridade celebrante; pessoa jurídica",
+          "what": "O acordo de leniência deve estipular as condições necessárias para assegurar a efetividade da colaboração e o resultado útil do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O acordo de leniência estipulará as condições necessárias para assegurar a efetividade da colaboração e o resultado útil do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoas jurídicas do mesmo grupo econômico",
+          "what": "Os efeitos do acordo de leniência estendem-se às pessoas jurídicas do mesmo grupo econômico, de fato e de direito, que firmarem o acordo em conjunto, respeitadas as condições nele estabelecidas.",
+          "cond": [
+            "mesmo grupo econômico, de fato e de direito",
+            "firmarem o acordo em conjunto",
+            "respeito às condições do acordo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os efeitos do acordo de leniência serão estendidos às pessoas jurídicas que integram o mesmo grupo econômico, de fato e de direito, desde que firmem o acordo em conjunto, respeitadas as condições nele estabelecidas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "A proposta de acordo de leniência não pode ser tornada pública antes da efetivação do acordo, salvo no interesse das investigações e do processo administrativo.",
+          "cond": [],
+          "exc": [
+            "interesse das investigações e do processo administrativo"
+          ],
+          "when": "até a efetivação do respectivo acordo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A proposta de acordo de leniência somente se tornará pública após a efetivação do respectivo acordo, salvo no interesse das investigações e do processo administrativo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa jurídica",
+          "what": "A proposta de acordo de leniência rejeitada não implica reconhecimento da prática do ato ilícito investigado.",
+          "cond": [
+            "proposta rejeitada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não importará em reconhecimento da prática do ato ilícito investigado a proposta de acordo de leniência rejeitada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoa jurídica",
+          "what": "Em caso de descumprimento do acordo de leniência, a pessoa jurídica fica impedida de celebrar novo acordo.",
+          "cond": [
+            "descumprimento do acordo de leniência"
+          ],
+          "exc": [],
+          "when": "3 (três) anos contados do conhecimento pela administração pública do descumprimento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em caso de descumprimento do acordo de leniência, a pessoa jurídica ficará impedida de celebrar novo acordo pelo prazo de 3 (três) anos contados do conhecimento pela administração pública do referido descumprimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "A celebração do acordo de leniência interrompe o prazo prescricional dos atos ilícitos desta Lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:25",
+              "path": ""
+            }
+          ],
+          "quote": "A celebração do acordo de leniência interrompe o prazo prescricional dos atos ilícitos previstos nesta Lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Controladoria-Geral da União - CGU",
+          "what": "A CGU é o órgão competente para celebrar acordos de leniência no âmbito do Poder Executivo federal e nos casos de atos lesivos praticados contra a administração pública estrangeira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A Controladoria-Geral da União - CGU é o órgão competente para celebrar os acordos de leniência no âmbito do Poder Executivo federal, bem como no caso de atos lesivos praticados contra a administração pública estrangeira."
+        }
+      ],
+      "faults": [],
+      "note": "Especifica a competência da CGU no Poder Executivo federal; o caput confere a cada autoridade máxima o poder de celebrar. Lido como regra especial (federal), não como contradição; não marcado."
+    }
+  ]
+}

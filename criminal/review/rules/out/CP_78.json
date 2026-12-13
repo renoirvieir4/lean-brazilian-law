@@ -1,0 +1,157 @@
+{
+  "art": "CP:78",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condenado; juiz",
+          "what": "Durante o prazo da suspensão, o condenado deve observar e cumprir as condições estabelecidas pelo juiz.",
+          "cond": [],
+          "exc": [],
+          "when": "durante o prazo da suspensão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Durante o prazo da suspensão, o condenado ficará sujeito à observação e ao cumprimento das condições estabelecidas pelo juiz."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condenado",
+          "what": "No primeiro ano do prazo da suspensão, o condenado deve prestar serviços à comunidade ou submeter-se à limitação de fim de semana.",
+          "cond": [],
+          "exc": [],
+          "when": "no primeiro ano do prazo",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:46",
+              "path": ""
+            },
+            {
+              "art": "CP:48",
+              "path": ""
+            }
+          ],
+          "quote": "No primeiro ano do prazo, deverá o condenado prestar serviços à comunidade (art. 46) ou submeter-se à limitação de fim de semana (art. 48)."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "Se o condenado reparou o dano e as circunstâncias do art. 59 lhe são inteiramente favoráveis, o juiz pode substituir a exigência do § 1º pelas condições das alíneas a) a c), aplicadas cumulativamente.",
+          "cond": [
+            "condenado reparou o dano",
+            "circunstâncias do art. 59 inteiramente favoráveis"
+          ],
+          "exc": [
+            "impossibilidade de reparar o dano"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:59",
+              "path": ""
+            },
+            {
+              "art": "CP:78",
+              "path": "p1"
+            }
+          ],
+          "quote": "Se o condenado houver reparado o dano, salvo impossibilidade de fazê-lo, e se as circunstâncias do art. 59 deste Código lhe forem inteiramente favoráveis, o juiz poderá substituir a exigência do parágrafo anterior pelas seguintes condições, aplicadas cumulativamente:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condenado",
+          "what": "Quando o juiz substitui a exigência do § 1º pelas condições do § 2º, o condenado não pode frequentar determinados lugares.",
+          "cond": [
+            "condenado reparou o dano",
+            "circunstâncias do art. 59 inteiramente favoráveis"
+          ],
+          "exc": [
+            "impossibilidade de reparar o dano"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de freqüentar determinados lugares;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "condenado",
+          "what": "Quando o juiz substitui a exigência do § 1º pelas condições do § 2º, o condenado não pode ausentar-se da comarca onde reside sem autorização do juiz.",
+          "cond": [
+            "condenado reparou o dano",
+            "circunstâncias do art. 59 inteiramente favoráveis"
+          ],
+          "exc": [
+            "impossibilidade de reparar o dano"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de ausentar-se da comarca onde reside, sem autorização do juiz;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/c",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "condenado",
+          "what": "Quando o juiz substitui a exigência do § 1º pelas condições do § 2º, o condenado deve comparecer pessoalmente e obrigatoriamente a juízo, para informar e justificar suas atividades.",
+          "cond": [
+            "condenado reparou o dano",
+            "circunstâncias do art. 59 inteiramente favoráveis"
+          ],
+          "exc": [
+            "impossibilidade de reparar o dano"
+          ],
+          "when": "mensalmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comparecimento pessoal e obrigatório a juízo, mensalmente, para informar e justificar suas atividades."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

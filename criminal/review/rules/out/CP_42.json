@@ -1,0 +1,33 @@
+{
+ "art": "CP:42",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Computam-se na pena privativa de liberdade e na medida de segurança o tempo de prisão provisória (no Brasil ou no estrangeiro), o de prisão administrativa e o de internação nos estabelecimentos referidos no artigo anterior (detração).",
+     "cond": [
+      "prisão provisória no Brasil ou no estrangeiro",
+      "prisão administrativa",
+      "internação em estabelecimento referido no artigo anterior"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:41",
+       "path": ""
+      }
+     ],
+     "quote": "Computam-se, na pena privativa de liberdade e na medida de segurança, o tempo de prisão provisória, no Brasil ou no estrangeiro, o de prisão administrativa e o de internação em qualquer dos estabelecimentos referidos no artigo anterior."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

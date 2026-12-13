@@ -1,0 +1,311 @@
+{
+  "art": "L12850:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa é crime, punido com a pena da linha Pena deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa:"
+        }
+      ],
+      "faults": [],
+      "note": "White-collar comparison: CP:288 punishes associar-se de 3 ou mais pessoas para cometer crimes with 1 to 3 years. This crime needs a structured organisation of 4 or more persons (art. 1, p1) and carries 3 to 8 years. Related conduct, not the same conduct; not flagged."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre nas mesmas penas do caput quem impede ou, de qualquer forma, embaraça a investigação de infração penal que envolva organização criminosa, desde que o fato não constitua crime mais grave.",
+          "cond": [
+            "impedir ou embaraçar a investigação de infração que envolva organização criminosa"
+          ],
+          "exc": [
+            "se o fato não constituir crime mais grave"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas mesmas penas incorre quem impede ou, de qualquer forma, embaraça a investigação de infração penal que envolva organização criminosa, se o fato não constituir crime mais grave."
+        }
+      ],
+      "faults": [],
+      "note": "Subsidiary by its own words, so its overlap with art. 21-A is resolved by the text; not flagged."
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da organização criminosa",
+          "what": "As penas aumentam-se até a metade se, na atuação da organização criminosa, houver emprego de arma de fogo.",
+          "cond": [
+            "emprego de arma de fogo na atuação da organização criminosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas aumentam-se até a metade se na atuação da organização criminosa houver emprego de arma de fogo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "quem exerce o comando da organização criminosa",
+          "what": "A pena é agravada para quem exerce o comando, individual ou coletivo, da organização criminosa, ainda que não pratique pessoalmente atos de execução.",
+          "cond": [
+            "exerce o comando, individual ou coletivo, da organização criminosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é agravada para quem exerce o comando, individual ou coletivo, da organização criminosa, ainda que não pratique pessoalmente atos de execução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A pena é aumentada de 1/6 (um sexto) a 2/3 (dois terços):'. The cases are in incisos I to V, each of which restates this fraction."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da organização criminosa",
+          "what": "A pena é aumentada de um sexto a dois terços se há participação de criança ou adolescente ou se a organização criminosa é destinada ao cometimento dos crimes do Estatuto da Criança e do Adolescente.",
+          "cond": [
+            "participação de criança ou adolescente",
+            "organização destinada ao cometimento dos crimes previstos na Lei nº 8.069/1990"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "se há participação de criança ou adolescente ou se a organização criminosa é destinada ao cometimento dos crimes previstos na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente);"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da organização criminosa",
+          "what": "A pena é aumentada de um sexto a dois terços se há concurso de funcionário público, valendo-se a organização dessa condição para a prática de infração penal.",
+          "cond": [
+            "concurso de funcionário público",
+            "a organização se vale dessa condição para a infração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "se há concurso de funcionário público, valendo-se a organização criminosa dessa condição para a prática de infração penal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da organização criminosa",
+          "what": "A pena é aumentada de um sexto a dois terços se o produto ou proveito da infração destina-se, no todo ou em parte, ao exterior.",
+          "cond": [
+            "produto ou proveito destinado, no todo ou em parte, ao exterior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "se o produto ou proveito da infração penal destinar-se, no todo ou em parte, ao exterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/IV",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da organização criminosa",
+          "what": "A pena é aumentada de um sexto a dois terços se a organização criminosa mantém conexão com outras organizações criminosas independentes.",
+          "cond": [
+            "conexão com outras organizações criminosas independentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "se a organização criminosa mantém conexão com outras organizações criminosas independentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/V",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da organização criminosa",
+          "what": "A pena é aumentada de um sexto a dois terços se as circunstâncias do fato evidenciarem a transnacionalidade da organização.",
+          "cond": [
+            "circunstâncias que evidenciam a transnacionalidade da organização"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "se as circunstâncias do fato evidenciarem a transnacionalidade da organização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz; funcionário público integrante da organização criminosa",
+          "what": "Havendo indícios suficientes de que o funcionário público integra organização criminosa, o juiz pode determinar seu afastamento cautelar do cargo, emprego ou função, sem prejuízo da remuneração, quando necessário à investigação ou à instrução processual.",
+          "cond": [
+            "indícios suficientes de integração da organização criminosa",
+            "medida necessária à investigação ou à instrução processual"
+          ],
+          "exc": [
+            "afastamento sem prejuízo da remuneração"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se houver indícios suficientes de que o funcionário público integra organização criminosa, poderá o juiz determinar seu afastamento cautelar do cargo, emprego ou função, sem prejuízo da remuneração, quando a medida se fizer necessária à investigação ou instrução processual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "funcionário público condenado",
+          "what": "A condenação com trânsito em julgado acarreta ao funcionário público a perda do cargo, função, emprego ou mandato eletivo e a interdição para o exercício de função ou cargo público pelo prazo de 8 anos subsequentes ao cumprimento da pena.",
+          "cond": [
+            "condenação com trânsito em julgado"
+          ],
+          "exc": [],
+          "when": "interdição por 8 (oito) anos subsequentes ao cumprimento da pena",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A condenação com trânsito em julgado acarretará ao funcionário público a perda do cargo, função, emprego ou mandato eletivo e a interdição para o exercício de função ou cargo público pelo prazo de 8 (oito) anos subsequentes ao cumprimento da pena."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Corregedoria de Polícia; Ministério Público",
+          "what": "Havendo indícios de participação de policial nos crimes da lei, a Corregedoria de Polícia instaura inquérito policial e comunica ao Ministério Público, que designa membro para acompanhar o feito até a sua conclusão.",
+          "cond": [
+            "indícios de participação de policial nos crimes desta Lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se houver indícios de participação de policial nos crimes de que trata esta Lei, a Corregedoria de Polícia instaurará inquérito policial e comunicará ao Ministério Público, que designará membro para acompanhar o feito até a sua conclusão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "lideranças de organização criminosa armada ou com armas à disposição",
+          "what": "As lideranças de organizações criminosas armadas, ou que tenham armas à disposição, devem iniciar o cumprimento da pena em estabelecimentos penais de segurança máxima.",
+          "cond": [
+            "liderança de organização criminosa armada ou com armas à disposição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As lideranças de organizações criminosas armadas ou que tenham armas à disposição deverão iniciar o cumprimento da pena em estabelecimentos penais de segurança máxima."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado expressamente por integrar organização criminosa ou por crime praticado por meio dela",
+          "what": "O condenado expressamente em sentença por integrar organização criminosa, ou por crime praticado por meio dela, não pode progredir de regime nem obter livramento condicional ou outros benefícios prisionais se houver elementos probatórios de manutenção do vínculo associativo.",
+          "cond": [
+            "condenação expressa por integrar organização criminosa ou por crime praticado por meio dela",
+            "elementos probatórios de manutenção do vínculo associativo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderá progredir de regime de cumprimento de pena ou obter livramento condicional ou outros benefícios prisionais se houver elementos probatórios que indiquem a manutenção do vínculo associativo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

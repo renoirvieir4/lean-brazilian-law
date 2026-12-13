@@ -1,0 +1,31 @@
+{
+ "art": "CP:170",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente dos crimes do capítulo",
+     "what": "Nos crimes do Capítulo V, aplica-se o privilégio do § 2º do art. 155 (pequeno valor e primariedade do agente).",
+     "cond": [
+      "crime previsto no Capítulo V do Título II (apropriação indébita, arts. 168 a 169)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p2"
+      }
+     ],
+     "quote": "Nos crimes previstos neste Capítulo, aplica-se o disposto no art. 155, § 2º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

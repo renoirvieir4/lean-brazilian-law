@@ -1,0 +1,73 @@
+{
+ "art": "CP:317",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público (agente)",
+     "what": "O funcionário que solicita ou recebe, para si ou para outrem, vantagem indevida em razão da função, ou aceita promessa dela, é punido com reclusão de dois a doze anos e multa (linha \"Pena\") (corrupção passiva).",
+     "cond": [
+      "ainda que fora da função ou antes de assumi-la, mas em razão dela"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "funcionário público",
+     "what": "A pena é aumentada de um terço se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar ato de ofício ou o pratica infringindo dever funcional.",
+     "cond": [
+      "em consequência da vantagem ou promessa, retarda ou deixa de praticar ato de ofício, ou o pratica infringindo dever funcional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "um terço",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:317",
+       "path": ""
+      }
+     ],
+     "quote": "A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público (agente)",
+     "what": "O funcionário que pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem, é punido com detenção de três meses a um ano ou multa (linha \"Pena\" do § 2º).",
+     "cond": [
+      "cedendo a pedido ou influência de outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

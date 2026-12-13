@@ -1,0 +1,41 @@
+{
+  "art": "L12850:19",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Imputar falsamente, sob pretexto de colaboração com a Justiça, a prática de infração penal a pessoa que sabe ser inocente é crime, punido com a pena da linha Pena deste artigo.",
+          "cond": [
+            "pretexto de colaboração com a Justiça",
+            "pessoa que o agente sabe inocente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Imputar falsamente, sob pretexto de colaboração com a Justiça, a prática de infração penal a pessoa que sabe ser inocente"
+        },
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Revelar informações sobre a estrutura de organização criminosa que o agente sabe inverídicas é crime, punido com a pena da linha Pena deste artigo.",
+          "cond": [
+            "informações sabidamente inverídicas sobre a estrutura de organização criminosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "revelar informações sobre a estrutura de organização criminosa que sabe inverídicas"
+        }
+      ],
+      "faults": [],
+      "note": "Compared with CP:339 (denunciação caluniosa, 2 a 8 anos) and CP:138 (calúnia): CP:339 requires causing the opening of an inquiry or proceeding, which art. 19 does not, and art. 19 requires the pretext of collaboration, which CP:339 does not; overlapping, not the same conduct (second reading rejected the conflictingFigures flag)."
+    }
+  ]
+}

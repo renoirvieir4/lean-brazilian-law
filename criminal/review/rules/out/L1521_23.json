@@ -1,0 +1,182 @@
+{
+ "art": "L1521:23",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; Ministério Público; defesa",
+     "what": "Nos processos da competência do júri, a instrução é contraditória, observado o Código de Processo Penal para o processo comum, com as modificações dos incisos I a VII.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos processos da competência do Júri far-se-á a instrução contraditória, observado o disposto no Código de Processo Penal, relativamente ao processo comum (livro II, título I, capítulo I) com às seguintes modificações:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "why": "'com às seguintes modificações' deveria ser 'com as seguintes modificações' (contração errada). O sentido é claro.",
+     "quote": "com às seguintes modificações:",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; partes",
+     "what": "Nos processos do júri, o número de testemunhas, para a acusação e para a defesa, é de seis no máximo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "seis testemunhas no máximo",
+     "scope": "",
+     "refs": [],
+     "quote": "o número de testemunhas, tanto para a acusação como para a defesa, será de seis no máximo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "Nos processos do júri, as testemunhas de acusação e de defesa são ouvidas em quinze dias, se o réu estiver preso, e em vinte dias, se solto.",
+     "cond": [
+      "réu preso",
+      "réu solto"
+     ],
+     "exc": [],
+     "when": "15 dias (preso); 20 dias (solto)",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Serão ouvidas as testemunhas de acusação e de defesa, dentro do prazo de quinze dias se o réu estiver prêso, e de vinte quando sôlto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Ministério Público; réu; defensor",
+     "what": "Nos processos do júri, havendo acordo entre o Ministério Público e o réu, por seu defensor, lavrado nos autos, dispensa-se a inquirição das testemunhas arroladas pelas partes cujos depoimentos constem do inquérito policial.",
+     "cond": [
+      "acordo entre o Ministério Público e o réu, por seu defensor, lavrado nos autos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Havendo acôrdo entre o Ministério Público e o réu, por seu defensor, mediante têrmo lavrado nos autos, será dispensada a inquirição das testemunhas arroladas pelas partes e cujos depoimentos constem do inquérito policial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "Nos processos do júri, ouvidas as testemunhas e feitas as diligências, sanadas as nulidades, o juiz ouve, nos autos e sucessivamente, o Ministério Público e o defensor, por quarenta e oito horas cada um.",
+     "cond": [],
+     "exc": [],
+     "when": "48 horas, sucessivamente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ouvirá, nos autos, sucessivamente, por quarenta e oito horas, o órgão do Ministério Público e o defensor"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "why": "'requeda' deveria ser 'requerida' (diligência requerida). O sentido é claro.",
+     "quote": "realizada qualquer diligência porventura requeda",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "juiz",
+     "what": "Nos processos do júri, o juiz pode absolver de imediato o acusado quando estiver provado que não praticou o crime, fundamentando a sentença e recorrendo de ofício.",
+     "cond": [
+      "provado que o acusado não praticou o crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Em seguida, o Juiz poderá absolver, desde logo, o acusado, quando estiver provado que êle não praticou o crime, fundamentando a sentença e recorrendo ex-officio."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "Nos processos do júri, se o juiz não absolver, sem manifestar opinião, determina a remessa do processo ao presidente do júri ou a inclusão na pauta, se lhe couber a presidência.",
+     "cond": [
+      "juiz não absolve o acusado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o Juiz assim não proceder, sem manifestar, entretanto, sua opinião, determinará a remessa do processo ao presidente do Júri ou que se faça a inclusão do processo na pauta do julgamento se lhe couber a presidência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "Nos processos do júri, a pronúncia e a formação de libelo são dispensadas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São dispensadas a pronúncia e a formação de libelo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

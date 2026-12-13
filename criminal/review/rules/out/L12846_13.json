@@ -1,0 +1,46 @@
+{
+  "art": "L12846:13",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "A instauração de processo administrativo específico de reparação integral do dano não prejudica a aplicação imediata das sanções desta Lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A instauração de processo administrativo específico de reparação integral do dano não prejudica a aplicação imediata das sanções estabelecidas nesta Lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "fazenda pública",
+          "what": "Concluído o processo e não havendo pagamento, o crédito apurado é inscrito em dívida ativa da fazenda pública.",
+          "cond": [
+            "processo concluído",
+            "não havendo pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Concluído o processo e não havendo pagamento, o crédito apurado será inscrito em dívida ativa da fazenda pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

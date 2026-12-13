@@ -1,0 +1,315 @@
+{
+  "art": "L12846:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica (art. 1º, parágrafo único)",
+          "what": "Constituem atos lesivos à administração pública, nacional ou estrangeira, para os fins desta Lei, as condutas de pessoas jurídicas que atentem contra o patrimônio público nacional ou estrangeiro, contra princípios da administração pública ou contra compromissos internacionais assumidos pelo Brasil, nos termos dos incisos e alíneas seguintes.",
+          "cond": [
+            "atentem contra o patrimônio público nacional ou estrangeiro",
+            "ou contra princípios da administração pública",
+            "ou contra os compromissos internacionais assumidos pelo Brasil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os fins desta Lei",
+          "refs": [
+            {
+              "art": "L12846:1",
+              "path": "pu"
+            }
+          ],
+          "quote": "Constituem atos lesivos à administração pública, nacional ou estrangeira, para os fins desta Lei"
+        }
+      ],
+      "faults": [],
+      "note": "Comparação (sem falha): os incisos I e IV (alíneas a, b, c, d e f) reproduzem em parte CP 333 (corrupção ativa), CP 337-B (corrupção ativa em transação comercial internacional), CP 337-F, CP 337-I, CP 337-K e CP 337-L, que punem a pessoa natural com reclusão ou detenção. Aqui a conduta gera responsabilidade administrativa e civil da pessoa jurídica; os arts. 3º e 18 mantêm as esferas independentes, por isso as leis não impõem sanções incompatíveis."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo à administração pública (art. 5º): prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a agente público, ou a terceira pessoa a ele relacionada; sujeita a pessoa jurídica à responsabilização administrativa e civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a agente público, ou a terceira pessoa a ele relacionada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo à administração pública (art. 5º): financiar, custear, patrocinar ou de qualquer modo subvencionar, comprovadamente, a prática dos atos ilícitos desta Lei.",
+          "cond": [
+            "conduta comprovada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comprovadamente, financiar, custear, patrocinar ou de qualquer modo subvencionar a prática dos atos ilícitos previstos nesta Lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo à administração pública (art. 5º): utilizar-se, comprovadamente, de interposta pessoa física ou jurídica para ocultar ou dissimular seus reais interesses ou a identidade dos beneficiários dos atos praticados.",
+          "cond": [
+            "conduta comprovada",
+            "fim de ocultar ou dissimular interesses reais ou a identidade dos beneficiários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comprovadamente, utilizar-se de interposta pessoa física ou jurídica para ocultar ou dissimular seus reais interesses ou a identidade dos beneficiários dos atos praticados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"no tocante a licitações e contratos\" introduz as alíneas a a g, que trazem as condutas; a regra está em cada alínea, cada uma com esse contexto."
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo de procedimento licitatório público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo de procedimento licitatório público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): impedir, perturbar ou fraudar a realização de qualquer ato de procedimento licitatório público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "impedir, perturbar ou fraudar a realização de qualquer ato de procedimento licitatório público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/c",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): afastar ou procurar afastar licitante, por meio de fraude ou oferecimento de vantagem de qualquer tipo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "afastar ou procurar afastar licitante, por meio de fraude ou oferecimento de vantagem de qualquer tipo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/d",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): fraudar licitação pública ou contrato dela decorrente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fraudar licitação pública ou contrato dela decorrente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/e",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): criar, de modo fraudulento ou irregular, pessoa jurídica para participar de licitação pública ou celebrar contrato administrativo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criar, de modo fraudulento ou irregular, pessoa jurídica para participar de licitação pública ou celebrar contrato administrativo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/f",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): obter vantagem ou benefício indevido, de modo fraudulento, de modificações ou prorrogações de contratos celebrados com a administração pública, sem autorização em lei, no ato convocatório da licitação ou nos instrumentos contratuais.",
+          "cond": [
+            "de modo fraudulento",
+            "sem autorização em lei, no ato convocatório da licitação pública ou nos respectivos instrumentos contratuais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obter vantagem ou benefício indevido, de modo fraudulento, de modificações ou prorrogações de contratos celebrados com a administração pública, sem autorização em lei, no ato convocatório da licitação pública ou nos respectivos instrumentos contratuais; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/g",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo no tocante a licitações e contratos (art. 5º, IV): manipular ou fraudar o equilíbrio econômico-financeiro dos contratos celebrados com a administração pública.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manipular ou fraudar o equilíbrio econômico-financeiro dos contratos celebrados com a administração pública;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Ato lesivo à administração pública (art. 5º, V): dificultar atividade de investigação ou fiscalização de órgãos, entidades ou agentes públicos, ou intervir em sua atuação, inclusive no âmbito das agências reguladoras e dos órgãos de fiscalização do sistema financeiro nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dificultar atividade de investigação ou fiscalização de órgãos, entidades ou agentes públicos, ou intervir em sua atuação, inclusive no âmbito das agências reguladoras e dos órgãos de fiscalização do sistema financeiro nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Considera-se administração pública estrangeira os órgãos e entidades estatais e as representações diplomáticas de país estrangeiro, de qualquer nível ou esfera de governo, e as pessoas jurídicas por ele controladas, direta ou indiretamente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os fins desta Lei",
+          "refs": [],
+          "quote": "Considera-se administração pública estrangeira os órgãos e entidades estatais ou representações diplomáticas de país estrangeiro"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Equiparam-se à administração pública estrangeira, para os efeitos desta Lei, as organizações públicas internacionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os efeitos desta Lei",
+          "refs": [],
+          "quote": "Para os efeitos desta Lei, equiparam-se à administração pública estrangeira as organizações públicas internacionais."
+        }
+      ],
+      "faults": [],
+      "note": "Confere-se o conceito de organização pública internacional ao art. 337-D do CP apenas por analogia; sem conflito."
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "agente público estrangeiro",
+          "what": "Considera-se agente público estrangeiro, para os fins desta Lei, quem, ainda que transitoriamente ou sem remuneração, exerça cargo, emprego ou função pública em órgão, entidade estatal ou representação diplomática de país estrangeiro, em pessoa jurídica por ele controlada ou em organização pública internacional.",
+          "cond": [
+            "exercício de cargo, emprego ou função pública estrangeira, ainda que transitório ou sem remuneração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os fins desta Lei",
+          "refs": [],
+          "quote": "Considera-se agente público estrangeiro, para os fins desta Lei, quem, ainda que transitoriamente ou sem remuneração, exerça cargo, emprego ou função pública"
+        }
+      ],
+      "faults": [],
+      "note": "Comparação (sem falha): o art. 337-D do CP define funcionário público estrangeiro para efeitos penais, com termos e escopo diferentes (parágrafo único do CP 337-D equipara empresas controladas); os dois conceitos não se contradizem nem definem o mesmo termo."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "art": "CP:64",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'Para efeito de reincidência:': os incisos I e II dizem quando a condenação anterior não prevalece e quais crimes não se consideram."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para efeito de reincidência, não prevalece a condenação anterior se, entre o cumprimento ou a extinção da pena e a infração posterior, tiver decorrido período superior a cinco anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação.",
+     "cond": [
+      "período superior a cinco anos entre o cumprimento ou extinção da pena e a infração posterior"
+     ],
+     "exc": [],
+     "when": "período superior a 5 anos entre a data do cumprimento ou extinção da pena e a infração posterior",
+     "amt": "",
+     "scope": "para efeito de reincidência",
+     "refs": [],
+     "quote": "não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a infração posterior tiver decorrido período de tempo superior a 5 (cinco) anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para efeito de reincidência, não se consideram os crimes militares próprios e políticos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de reincidência",
+     "refs": [],
+     "quote": "não se consideram os crimes militares próprios e políticos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

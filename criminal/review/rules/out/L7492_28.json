@@ -1,0 +1,53 @@
+{
+  "art": "L7492:28",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Banco Central do Brasil; Comissão de Valores Mobiliários (CVM)",
+          "what": "No exercício de suas atribuições legais, ao verificar crime desta lei, o Banco Central ou a CVM deve informar o Ministério Público Federal e enviar-lhe os documentos necessários à comprovação do fato.",
+          "cond": [
+            "no exercício de suas atribuições legais",
+            "verificação da ocorrência de crime previsto nesta lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "disso deverá informar ao Ministério Público Federal, enviando-lhe os documentos necessários à comprovação do fato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "interventor, liquidante ou síndico",
+          "what": "No curso de intervenção, liquidação extrajudicial ou falência, o interventor, o liquidante ou o síndico que verificar crime desta lei deve observar a conduta do caput: informar o Ministério Público Federal e enviar-lhe os documentos necessários.",
+          "cond": [
+            "no curso de intervenção, liquidação extrajudicial ou falência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:28",
+              "path": ""
+            }
+          ],
+          "quote": "A conduta de que trata este artigo será observada pelo interventor, liqüidante ou síndico que, no curso de intervenção, liqüidação extrajudicial ou falência, verificar a ocorrência de crime de que trata esta lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "art": "L7492:21",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Atribuir-se, ou atribuir a terceiro, falsa identidade, para realização de operação de câmbio, é crime, punido com detenção de um a quatro anos e multa (linha 'Pena').",
+          "cond": [
+            "para realização de operação de câmbio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Atribuir-se, ou atribuir a terceiro, falsa identidade, para realização de operação de câmbio:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena quem, para o mesmo fim, sonega informação que devia prestar ou presta informação falsa.",
+          "cond": [
+            "para o mesmo fim (realização de operação de câmbio)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incorre na mesma pena quem, para o mesmo fim, sonega informação que devia prestar ou presta informação falsa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

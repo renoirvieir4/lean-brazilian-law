@@ -1,0 +1,49 @@
+{
+  "art": "CP:345",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Fazer justiça pelas próprias mãos, para satisfazer pretensão, ainda que legítima, é crime (exercício arbitrário das próprias razões), punido com a pena da linha 'Pena', salvo quando a lei permite a conduta.",
+          "cond": [
+            "para satisfazer pretensão, ainda que legítima"
+          ],
+          "exc": [
+            "salvo quando a lei o permite"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fazer justiça pelas próprias mãos, para satisfazer pretensão, embora legítima, salvo quando a lei o permite:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido",
+          "what": "Se não há emprego de violência, o crime do caput somente se procede mediante queixa.",
+          "cond": [
+            "não há emprego de violência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não há emprego de violência, somente se procede mediante queixa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

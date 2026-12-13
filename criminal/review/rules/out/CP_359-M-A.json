@@ -1,0 +1,59 @@
+{
+  "art": "CP:359-M-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "Quando os crimes deste Capítulo estão inseridos no mesmo contexto, a pena é aplicada na forma do concurso formal próprio (primeira parte do art. 70), ainda que haja desígnio autônomo.",
+          "cond": [
+            "crimes deste Capítulo inseridos no mesmo contexto",
+            "ainda que haja desígnio autônomo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:70",
+              "path": ""
+            },
+            {
+              "art": "CP:69",
+              "path": ""
+            }
+          ],
+          "quote": "a pena deverá ser aplicada, ainda que existente desígnio autônomo, na forma do concurso formal próprio de que trata a primeira parte do art. 70"
+        },
+        {
+          "kind": "prohibition",
+          "who": "juiz",
+          "what": "Veda-se, para os crimes deste Capítulo no mesmo contexto, o cômputo cumulativo previsto na segunda parte do art. 70 e no art. 69.",
+          "cond": [
+            "crimes deste Capítulo inseridos no mesmo contexto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:70",
+              "path": ""
+            },
+            {
+              "art": "CP:69",
+              "path": ""
+            }
+          ],
+          "quote": "vedando-se a aplicação do cômputo cumulativo previsto na segunda parte desse dispositivo e no art. 69"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

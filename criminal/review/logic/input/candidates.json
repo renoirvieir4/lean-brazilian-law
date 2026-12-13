@@ -1,0 +1,28 @@
+{
+ "definitions": {
+  "total": 136,
+  "multi": 18,
+  "close": 28,
+  "circular": 42
+ },
+ "figures": {
+  "rulesWithFigures": 540,
+  "pairs": 160,
+  "crimePairs": 160
+ },
+ "rules": {
+  "pairs": 28
+ },
+ "vacuous": {
+  "mechanical": [
+   {
+    "art": "CP:213",
+    "path": "p1",
+    "phrase": "menor de 18 (dezoito) ou maior de 14 (catorze) anos",
+    "verdict": "always true: every value is below 18 or above 14",
+    "words": "Se da conduta resulta lesão corporal de natureza grave ou se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos:"
+   }
+  ],
+  "rulesToCheck": 417
+ }
+}

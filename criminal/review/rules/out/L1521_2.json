@@ -1,0 +1,383 @@
+{
+ "art": "L1521:2",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'São crimes desta natureza:' não descreve conduta; as condutas estão nos incisos I a XI."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que recusa serviço essencial",
+     "what": "Recusar individualmente, em estabelecimento comercial, a prestação de serviços essenciais à subsistência é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "recusar individualmente em estabelecimento comercial a prestação de serviços essenciais à subsistência"
+    },
+    {
+     "kind": "crime",
+     "who": "comerciante que sonega mercadoria",
+     "what": "Sonegar mercadoria, ou recusar vendê-la a quem esteja em condições de comprar a pronto pagamento, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sonegar mercadoria ou recusar vendê-la a quem esteja em condições de comprar a pronto pagamento"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que favorece ou prefere comprador",
+     "what": "Favorecer ou preferir comprador ou freguês em detrimento de outro, ressalvados os sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [
+      "sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "favorecer ou preferir comprador ou freguês em detrimento de outro, ressalvados os sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "Mesma conduta que a Lei 8.137/1990, art. 7º, I: favorecer ou preferir comprador ou freguês, com a mesma ressalva dos sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores; 'em detrimento de outro' (aqui) e 'sem justa causa' (lá) só explicitam o efeito e a ilicitude de toda preferência. Penas: aqui detenção de 6 meses a 2 anos e multa; lá detenção de 2 a 5 anos ou multa. Nenhuma cláusula decide qual se aplica.",
+     "quote": "favorecer ou preferir comprador ou freguês em detrimento de outro",
+     "other": [
+      {
+       "art": "L8137:7",
+       "path": "I"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fabricante ou vendedor de produto alimentício",
+     "what": "Expor à venda ou vender mercadoria ou produto alimentício cujo fabrico desatendeu determinações oficiais quanto ao peso e à composição é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "expor à venda ou vender mercadoria ou produto alimentício, cujo fabrico haja desatendido a determinações oficiais, quanto ao peso e composição;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "Mesma conduta que a Lei 8.137/1990, art. 7º, II, na parte do peso e da composição: vender ou expor à venda mercadoria cujo peso ou composição desatende as regras oficiais ('cujo fabrico haja desatendido' diz como ficou irregular, não é objeto distinto; a Lei 8.137 só acrescenta outras hipóteses). Penas: aqui detenção de 6 meses a 2 anos e multa; lá detenção de 2 a 5 anos ou multa. Nenhuma cláusula decide qual se aplica.",
+     "quote": "expor à venda ou vender mercadoria ou produto alimentício, cujo fabrico haja desatendido a determinações oficiais, quanto ao peso e composição;",
+     "other": [
+      {
+       "art": "L8137:7",
+       "path": "II"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor de serviços essenciais que nega a nota",
+     "what": "Negar ou deixar o fornecedor de serviços essenciais de entregar ao freguês a nota relativa à prestação de serviço, quando a importância exceder de quinze cruzeiros, com a indicação do preço, do nome e endereço do estabelecimento, do nome da firma ou responsável, da data e local da transação e do nome e residência do freguês, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [
+      "serviço essencial",
+      "importância da nota superior a quinze cruzeiros",
+      "nota com preço, nome e endereço do estabelecimento, firma ou responsável, data e local da transação e nome e residência do freguês"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "acima de quinze cruzeiros",
+     "scope": "",
+     "refs": [],
+     "quote": "negar ou deixar o fornecedor de serviços essenciais de entregar ao freguês a nota relativa à prestação de serviço, desde que a importância exceda de quinze cruzeiros"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que mistura mercadorias",
+     "what": "Misturar gêneros e mercadorias de espécies diferentes e vendê-los ou expô-los à venda como puros é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "misturar gêneros e mercadorias de espécies diferentes, expô-los à venda ou vendê-los, como puros;"
+    },
+    {
+     "kind": "crime",
+     "who": "comerciante que mistura mercadorias",
+     "what": "Misturar gêneros e mercadorias de qualidades desiguais para vendê-los por preço marcado para os de mais alto custo é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "misturar gêneros e mercadorias de qualidades desiguais para expô-los à venda ou vendê-los por preço marcado para os de mais alto custo"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "A Lei 8.137/1990, art. 7º, III, tem as mesmas duas condutas quase com as mesmas palavras: misturar gêneros e mercadorias de espécies diferentes e vendê-los ou expô-los à venda como puros, e misturar os de qualidades desiguais para vendê-los pelo preço dos de mais alto custo. Penas: aqui detenção de 6 meses a 2 anos e multa; lá detenção de 2 a 5 anos ou multa. Nenhuma cláusula decide qual se aplica.",
+     "quote": "misturar gêneros e mercadorias de espécies diferentes, expô-los à venda ou vendê-los, como puros;",
+     "other": [
+      {
+       "art": "L8137:7",
+       "path": "III"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que transgride tabela oficial ou cobra acima do tabelado",
+     "what": "Transgredir tabelas oficiais de gêneros, mercadorias ou serviços essenciais, ou expor, oferecer ou vender tais bens por preço superior ao tabelado, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "transgredir tabelas oficiais de gêneros e mercadorias, ou de serviços essenciais, bem como expor à venda ou oferecer ao público ou vender tais gêneros, mercadorias ou serviços, por preço superior ao tabelado"
+    },
+    {
+     "kind": "crime",
+     "who": "comerciante que não afixa a tabela de preços",
+     "what": "Não manter afixadas, em lugar visível e de fácil leitura, as tabelas de preços aprovadas pelos órgãos competentes é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "assim como não manter afixadas, em lugar visível e de fácil leitura, as tabelas de preços aprovadas pelos órgãos competentes"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "vendedor que não fornece nota ou caderno de venda",
+     "what": "Negar ou deixar o vendedor de fornecer nota ou caderno de venda de gêneros de primeira necessidade, à vista ou a prazo, quando a importância exceder de dez cruzeiros, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [
+      "gêneros de primeira necessidade",
+      "importância superior a dez cruzeiros"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "acima de dez cruzeiros",
+     "scope": "",
+     "refs": [],
+     "quote": "negar ou deixar o vendedor de fornecer nota ou caderno de venda de gêneros de primeira necessidade, seja à vista ou a prazo, e cuja importância exceda de dez cruzeiros"
+    },
+    {
+     "kind": "crime",
+     "who": "vendedor que não especifica a nota ou o caderno",
+     "what": "Deixar de especificar, na nota ou caderno, o preço da mercadoria, o nome e o endereço do estabelecimento, a firma ou responsável, a data e o local da transação e o nome e residência do freguês é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ou de especificar na nota ou caderno - que serão isentos de selo - o preço da mercadoria vendida, o nome e o endereço do estabelecimento, a firma ou o responsável, a data e local da transação e o nome e residência do freguês"
+    },
+    {
+     "kind": "exemption",
+     "who": "vendedor de gêneros de primeira necessidade",
+     "what": "A nota ou o caderno de venda de gêneros de primeira necessidade são isentos de selo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "que serão isentos de selo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VIII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que impõe preço de revenda",
+     "what": "Celebrar ajuste para impor determinado preço de revenda, ou exigir do comprador que não compre de outro vendedor, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "celebrar ajuste para impor determinado preço de revenda ou exigir do comprador que não compre de outro vendedor;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IX",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que obtém ganhos ilícitos por especulação ou processo fraudulento",
+     "what": "Obter ou tentar obter ganhos ilícitos em detrimento do povo ou de número indeterminado de pessoas, mediante especulações ou processos fraudulentos ('bola de neve', 'cadeias', 'pichardismo' e equivalentes), é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "obter ou tentar obter ganhos ilícitos em detrimento do povo ou de número indeterminado de pessoas mediante especulações ou processos fraudulentos"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "X",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "vendedor a prestações",
+     "what": "Violar contrato de venda a prestações, fraudando sorteios ou deixando de entregar a coisa vendida sem devolução das prestações pagas, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "violar contrato de venda a prestações, fraudando sorteios ou deixando de entregar a coisa vendida, sem devolução das prestações pagas"
+    },
+    {
+     "kind": "crime",
+     "who": "vendedor com reserva de domínio",
+     "what": "Nas vendas com reserva de domínio, quando o contrato é rescindido por culpa do comprador, descontar das prestações quantia maior que a depreciação do objeto é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ou descontar destas, nas vendas com reserva de domínio, quando o contrato for rescindido por culpa do comprador, quantia maior do que a correspondente à depreciação do objeto"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "XI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que fraude pesos ou medidas",
+     "what": "Fraudar pesos ou medidas padronizados em lei ou regulamentos é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fraudar pesos ou medidas padronizados em lei ou regulamentos;"
+    },
+    {
+     "kind": "crime",
+     "who": "agente que possui pesos ou medidas fraudados",
+     "what": "Possuir ou deter pesos ou medidas fraudados, para efeitos de comércio, sabendo que estão fraudados, é crime contra a economia popular, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "possuí-los ou detê-los, para efeitos de comércio, sabendo estarem fraudados."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Na configuração dos crimes desta lei e de qualquer outro de defesa da economia popular, consideram-se de primeira necessidade ou necessários ao consumo do povo, quanto à sua guarda e ao seu emprego, os gêneros, artigos, mercadorias e quaisquer outras coisas ou bens indispensáveis à subsistência do indivíduo em condições higiênicas e ao exercício normal de suas atividades.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os crimes desta lei e de qualquer outro de defesa da economia popular",
+     "refs": [],
+     "quote": "Na configuração dos crimes previstos nesta Lei, bem como na de qualquer outro de defesa da economia popular, sua guarda e seu emprego considerar-se-ão como de primeira necessidade ou necessários ao consumo do povo"
+    },
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Estão compreendidos nessa definição os artigos destinados à alimentação, ao vestuário e à iluminação, os terapêuticos ou sanitários, o combustível, a habitação e os materiais de construção.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os crimes desta lei e de qualquer outro de defesa da economia popular",
+     "refs": [],
+     "quote": "Estão compreendidos nesta definição os artigos destinados à alimentação, ao vestuário e à iluminação, os terapêuticos ou sanitários, o combustível, a habitação e os materiais de construção."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

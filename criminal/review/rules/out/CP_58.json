@@ -1,0 +1,64 @@
+{
+ "art": "CP:58",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A multa prevista em cada tipo legal de crime tem os limites fixados no art. 49 e seus parágrafos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:49",
+       "path": ""
+      },
+      {
+       "art": "CP:49",
+       "path": "p1"
+      },
+      {
+       "art": "CP:49",
+       "path": "p2"
+      }
+     ],
+     "quote": "A multa, prevista em cada tipo legal de crime, tem os limites fixados no art. 49 e seus parágrafos deste Código."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A multa prevista no parágrafo único do art. 44 e a do § 2º do art. 60 aplicam-se independentemente de cominação na parte especial. (O art. 44 não tem mais parágrafo único desde a Lei nº 9.714/1998, que o reescreveu em §§; a multa substitutiva está hoje no seu § 2º.)",
+     "cond": [
+      "multa prevista no parágrafo único do art. 44 (unidade que não existe na redação atual)",
+      "multa substitutiva do § 2º do art. 60"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:60",
+       "path": "p2"
+      }
+     ],
+     "quote": "A multa prevista no parágrafo único do art. 44 e no § 2º do art. 60 deste Código aplica-se independentemente de cominação na parte especial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

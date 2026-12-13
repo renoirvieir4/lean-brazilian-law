@@ -1,0 +1,259 @@
+{
+  "art": "CP:149-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem agencia, recruta, transporta, aloja ou acolhe pessoa)",
+          "what": "Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com as finalidades dos incisos I a V, é tráfico de pessoas, punido com reclusão de quatro a oito anos, e multa.",
+          "cond": [
+            "mediante grave ameaça, violência, coação, fraude ou abuso",
+            "com as finalidades dos incisos I a V"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do tráfico de pessoas",
+          "what": "Incorre no tráfico de pessoas do caput quem o pratica com a finalidade de remover órgãos, tecidos ou partes do corpo da vítima.",
+          "cond": [
+            "finalidade de remover órgãos, tecidos ou partes do corpo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "remover-lhe órgãos, tecidos ou partes do corpo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do tráfico de pessoas",
+          "what": "Incorre no tráfico de pessoas do caput quem o pratica com a finalidade de submeter a vítima a trabalho em condições análogas à de escravo.",
+          "cond": [
+            "finalidade de submeter a vítima a trabalho em condições análogas à de escravo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "submetê-la a trabalho em condições análogas à de escravo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do tráfico de pessoas",
+          "what": "Incorre no tráfico de pessoas do caput quem o pratica com a finalidade de submeter a vítima a qualquer tipo de servidão.",
+          "cond": [
+            "finalidade de submeter a vítima a qualquer tipo de servidão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "submetê-la a qualquer tipo de servidão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do tráfico de pessoas",
+          "what": "Incorre no tráfico de pessoas do caput quem o pratica com a finalidade de adoção ilegal.",
+          "cond": [
+            "finalidade de adoção ilegal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "adoção ilegal; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do tráfico de pessoas",
+          "what": "Incorre no tráfico de pessoas do caput quem o pratica com a finalidade de exploração sexual.",
+          "cond": [
+            "finalidade de exploração sexual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "exploração sexual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do tráfico de pessoas",
+          "what": "A pena do tráfico de pessoas é aumentada de um terço até a metade nas hipóteses dos incisos I a IV.",
+          "cond": [
+            "hipóteses dos incisos I a IV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de um terço até a metade se:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "funcionário público",
+          "what": "A pena do tráfico de pessoas é aumentada de um terço até a metade se o crime é cometido por funcionário público no exercício de suas funções ou a pretexto de exercê-las.",
+          "cond": [
+            "crime cometido por funcionário público no exercício de suas funções ou a pretexto de exercê-las"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "o crime for cometido por funcionário público no exercício de suas funções ou a pretexto de exercê-las;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do tráfico de pessoas",
+          "what": "A pena do tráfico de pessoas é aumentada de um terço até a metade se o crime é cometido contra criança, adolescente ou pessoa idosa ou com deficiência.",
+          "cond": [
+            "vítima criança, adolescente ou pessoa idosa ou com deficiência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "o crime for cometido contra criança, adolescente ou pessoa idosa ou com deficiência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do tráfico de pessoas",
+          "what": "A pena do tráfico de pessoas é aumentada de um terço até a metade se o agente se prevalece de relações de parentesco, domésticas, de coabitação, de hospitalidade, de dependência econômica, de autoridade ou de superioridade hierárquica inerente ao exercício de emprego, cargo ou função.",
+          "cond": [
+            "prevalecimento de relações de parentesco, domésticas, de coabitação, de hospitalidade, de dependência econômica, de autoridade ou de superioridade hierárquica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "o agente se prevalecer de relações de parentesco, domésticas, de coabitação, de hospitalidade, de dependência econômica, de autoridade ou de superioridade hierárquica inerente ao exercício de emprego, cargo ou função; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do tráfico de pessoas",
+          "what": "A pena do tráfico de pessoas é aumentada de um terço até a metade se a vítima for retirada do território nacional.",
+          "cond": [
+            "vítima retirada do território nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "a vítima do tráfico de pessoas for retirada do território nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente primário que não integra organização criminosa",
+          "what": "A pena do tráfico de pessoas é reduzida de um a dois terços se o agente for primário e não integrar organização criminosa.",
+          "cond": [
+            "agente primário",
+            "não integrar organização criminosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um a dois terços",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é reduzida de um a dois terços se o agente for primário e não integrar organização criminosa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

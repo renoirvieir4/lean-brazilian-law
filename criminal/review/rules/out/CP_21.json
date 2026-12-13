@@ -1,0 +1,74 @@
+{
+ "art": "CP:21",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "O desconhecimento da lei é inescusável: não afasta a culpabilidade do agente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O desconhecimento da lei é inescusável."
+    },
+    {
+     "kind": "extinction",
+     "who": "agente",
+     "what": "O erro sobre a ilicitude do fato, se inevitável, isenta de pena.",
+     "cond": [
+      "erro sobre a ilicitude do fato inevitável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O erro sobre a ilicitude do fato, se inevitável, isenta de pena"
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "O erro sobre a ilicitude do fato, se evitável, permite ao juiz reduzir a pena de um sexto a um terço.",
+     "cond": [
+      "erro sobre a ilicitude do fato evitável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um sexto a um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "se evitável, poderá diminuí-la de um sexto a um terço"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "agente",
+     "what": "Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.",
+     "cond": [
+      "agente atua ou se omite sem consciência da ilicitude",
+      "consciência da ilicitude era possível nas circunstâncias"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "erro sobre a ilicitude do fato",
+     "refs": [],
+     "quote": "Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

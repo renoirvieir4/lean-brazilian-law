@@ -1,0 +1,108 @@
+{
+  "art": "L12850:3-C",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "proponente da colaboração e seu advogado ou defensor público",
+          "what": "A proposta de colaboração deve estar instruída com procuração com poderes específicos para iniciar o procedimento e suas tratativas, ou ser firmada pessoalmente pelo colaborador e por seu advogado ou defensor público.",
+          "cond": [
+            "procuração com poderes específicos, ou assinatura pessoal do colaborador com advogado ou defensor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A proposta de colaboração premiada deve estar instruída com procuração do interessado com poderes específicos para iniciar o procedimento de colaboração e suas tratativas, ou firmada pessoalmente pela parte que pretende a colaboração e seu advogado ou defensor público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "partes; celebrante",
+          "what": "Nenhuma tratativa sobre colaboração premiada pode ser realizada sem a presença de advogado constituído ou defensor público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nenhuma tratativa sobre colaboração premiada deve ser realizada sem a presença de advogado constituído ou defensor público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "celebrante",
+          "what": "Havendo conflito de interesses ou colaborador hipossuficiente, o celebrante deve solicitar a presença de outro advogado ou a participação de defensor público.",
+          "cond": [
+            "conflito de interesses",
+            "colaborador hipossuficiente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em caso de eventual conflito de interesses, ou de colaborador hipossuficiente, o celebrante deverá solicitar a presença de outro advogado ou a participação de defensor público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "colaborador",
+          "what": "No acordo de colaboração, o colaborador deve narrar todos os fatos ilícitos para os quais concorreu e que tenham relação direta com os fatos investigados.",
+          "cond": [
+            "fatos ilícitos para os quais concorreu",
+            "relação direta com os fatos investigados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No acordo de colaboração premiada, o colaborador deve narrar todos os fatos ilícitos para os quais concorreu e que tenham relação direta com os fatos investigados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "defesa",
+          "what": "Incumbe à defesa instruir a proposta de colaboração e os anexos com os fatos adequadamente descritos, com todas as suas circunstâncias, indicando as provas e os elementos de corroboração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incumbe à defesa instruir a proposta de colaboração e os anexos com os fatos adequadamente descritos, com todas as suas circunstâncias, indicando as provas e os elementos de corroboração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

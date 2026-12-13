@@ -1,0 +1,152 @@
+{
+  "art": "CP:282",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente que exerce a profissão sem habilitação)",
+          "what": "Exercer a profissão de médico, médico veterinário, dentista ou farmacêutico, ainda que a título gratuito, sem autorização legal ou excedendo-lhe os limites, é crime de exercício ilegal da medicina, punido com detenção de seis meses a dois anos.",
+          "cond": [
+            "exercício da profissão de médico, médico veterinário, dentista ou farmacêutico",
+            "sem autorização legal ou excedendo-lhe os limites",
+            "ainda que a título gratuito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Exercer, ainda que a título gratuito, a profissão de médico, médico veterinário, dentista ou farmacêutico, sem autorização legal ou excedendo-lhe os limites:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se o crime é praticado com o fim de lucro, aplica-se também multa.",
+          "cond": [
+            "fim de lucro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é praticado com o fim de lucro, aplica-se também multa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se do crime resulta lesão corporal de natureza grave ou gravíssima, responde também o agente pelos crimes de lesão corporal grave e gravíssima (art. 129, §§ 1º e 2º).",
+          "cond": [
+            "resulta lesão corporal de natureza grave ou gravíssima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p1"
+            },
+            {
+              "art": "CP:129",
+              "path": "p2"
+            }
+          ],
+          "quote": "Se do crime resulta lesão corporal de natureza grave ou gravíssima, responde também o agente pelos crimes descritos nos §§ 1º e 2º do art. 129 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se do crime resulta morte, responde também o agente pelo crime de homicídio, nos termos do art. 121.",
+          "cond": [
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": ""
+            }
+          ],
+          "quote": "Se do crime resulta morte, responde também o agente pelo crime de homicídio, nos termos do art. 121 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se do crime resulta lesão ou morte de animal, responde também o agente pelo crime previsto no art. 32 da Lei dos Crimes Ambientais (Lei nº 9.605/1998).",
+          "cond": [
+            "resulta lesão ou morte de animal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do crime resulta lesão ou morte de animal, responde também o agente pelo crime previsto no art. 32 da Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais)."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Incorre na conduta do caput o agente que exerce a profissão durante o período de suspensão ou após o cancelamento da habilitação ou do registro profissional.",
+          "cond": [
+            "exercício durante a suspensão ou após o cancelamento da habilitação ou do registro profissional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:282",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na conduta prevista no caput deste artigo o agente que exerce a profissão durante o período de suspensão ou após o cancelamento da habilitação ou do registro profissional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

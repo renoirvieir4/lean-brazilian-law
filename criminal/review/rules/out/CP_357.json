@@ -1,0 +1,47 @@
+{
+  "art": "CP:357",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Solicitar ou receber dinheiro ou outra utilidade, a pretexto de influir em juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha, é crime (exploração de prestígio), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "a pretexto de influir em juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Solicitar ou receber dinheiro ou qualquer outra utilidade, a pretexto de influir em juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas do caput aumentam-se de um terço se o agente alega ou insinua que o dinheiro ou utilidade também se destina a qualquer das pessoas referidas no caput.",
+          "cond": [
+            "agente alega ou insinua que a vantagem também se destina a pessoa referida no caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas aumentam-se de um terço, se o agente alega ou insinua que o dinheiro ou utilidade também se destina a qualquer das pessoas referidas neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

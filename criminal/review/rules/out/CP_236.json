@@ -1,0 +1,48 @@
+{
+  "art": "CP:236",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (contraente que induz em erro ou oculta impedimento)",
+          "what": "Contrair casamento, induzindo em erro essencial o outro contraente, ou ocultando-lhe impedimento que não seja casamento anterior, é crime punido com detenção de seis meses a dois anos.",
+          "cond": [
+            "induzimento em erro essencial do outro contraente",
+            "ocultação de impedimento que não seja casamento anterior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Contrair casamento, induzindo em erro essencial o outro contraente, ou ocultando-lhe impedimento que não seja casamento anterior:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contraente enganado",
+          "what": "A ação penal depende de queixa do contraente enganado e só pode ser intentada depois de transitar em julgado a sentença que, por motivo de erro ou impedimento, anule o casamento.",
+          "cond": [
+            "queixa do contraente enganado"
+          ],
+          "exc": [],
+          "when": "depois do trânsito em julgado da sentença que anule o casamento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação penal depende de queixa do contraente enganado e não pode ser intentada senão depois de transitar em julgado a sentença que, por motivo de erro ou impedimento, anule o casamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

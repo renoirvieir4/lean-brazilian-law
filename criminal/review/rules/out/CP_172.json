@@ -1,0 +1,45 @@
+{
+ "art": "CP:172",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem emite fatura, duplicata ou nota de venda não correspondente",
+     "what": "Emitir fatura, duplicata ou nota de venda que não corresponda à mercadoria vendida, em quantidade ou qualidade, ou ao serviço prestado é duplicata simulada, punida com a pena da linha 'pena' do art. 172.",
+     "cond": [
+      "fatura, duplicata ou nota de venda que não corresponda à mercadoria vendida, em quantidade ou qualidade, ou ao serviço prestado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Emitir fatura, duplicata ou nota de venda que não corresponda à mercadoria vendida, em quantidade ou qualidade, ou ao serviço prestado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem falsifica ou adultera o Livro de Registro de Duplicatas",
+     "what": "Nas mesmas penas incorre quem falsifica ou adultera a escrituração do Livro de Registro de Duplicatas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nas mesmas penas incorrerá aquêle que falsificar ou adulterar a escrituração do Livro de Registro de Duplicatas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+  "art": "CP:146-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (intimidador sistemático)",
+          "what": "Intimidar sistematicamente uma ou mais pessoas, individualmente ou em grupo, mediante violência física ou psicológica, de modo intencional e repetitivo e sem motivação evidente, por atos ou ações de intimidação, humilhação ou discriminação, verbais, morais, sexuais, sociais, psicológicas, físicas, materiais ou virtuais, é intimidação sistemática (bullying), punida com multa.",
+          "cond": [
+            "de modo intencional e repetitivo",
+            "sem motivação evidente"
+          ],
+          "exc": [
+            "se a conduta constitui crime mais grave"
+          ],
+          "when": "",
+          "amt": "multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Intimidar sistematicamente, individualmente ou em grupo, mediante violência física ou psicológica, uma ou mais pessoas, de modo intencional e repetitivo, sem motivação evidente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (intimidação virtual)",
+          "what": "Se a intimidação sistemática é realizada por meio da rede de computadores, de rede social, de aplicativos, de jogos on-line ou por outro meio ou ambiente digital, ou transmitida em tempo real, é punida com reclusão de dois a quatro anos, e multa, salvo se a conduta constitui crime mais grave.",
+          "cond": [
+            "realizada por meio da rede de computadores, de rede social, de aplicativos, de jogos on-line ou por outro meio ou ambiente digital",
+            "transmitida em tempo real"
+          ],
+          "exc": [
+            "se a conduta constitui crime mais grave"
+          ],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a conduta é realizada por meio da rede de computadores, de rede social, de aplicativos, de jogos on-line ou por qualquer outro meio ou ambiente digital, ou transmitida em tempo real:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "art": "CP:355",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "advogado ou procurador judicial (agente)",
+          "what": "Trair, na qualidade de advogado ou procurador, o dever profissional, prejudicando interesse cujo patrocínio em juízo lhe é confiado, é crime (patrocínio infiel), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "na qualidade de advogado ou procurador",
+            "prejudicar interesse cujo patrocínio, em juízo, lhe é confiado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Trair, na qualidade de advogado ou procurador, o dever profissional, prejudicando interesse, cujo patrocínio, em juízo, lhe é confiado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "advogado ou procurador judicial (agente)",
+          "what": "Incorre na pena do caput o advogado ou procurador judicial que defende, na mesma causa, simultânea ou sucessivamente, partes contrárias.",
+          "cond": [
+            "defesa, na mesma causa, simultânea ou sucessivamente, de partes contrárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:355",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na pena deste artigo o advogado ou procurador judicial que defende na mesma causa, simultânea ou sucessivamente, partes contrárias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

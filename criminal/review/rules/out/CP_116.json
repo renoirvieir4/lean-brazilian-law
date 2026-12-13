@@ -1,0 +1,112 @@
+{
+  "art": "CP:116",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Antes de passar em julgado a sentença final, a prescrição não corre:'. Incisos I to IV are encoded with this lead-in; the paragraph único is separate."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição não corre enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência do crime.",
+          "cond": [
+            "questão de que dependa o reconhecimento da existência do crime, pendente em outro processo"
+          ],
+          "exc": [],
+          "when": "enquanto não resolvida",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência do crime;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição não corre enquanto o agente cumpre pena no exterior.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto o agente cumpre pena no exterior",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "enquanto o agente cumpre pena no exterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição não corre na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, quando inadmissíveis.",
+          "cond": [
+            "pendência de embargos de declaração ou de recursos aos Tribunais Superiores inadmissíveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, quando inadmissíveis; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição não corre enquanto não cumprido ou não rescindido o acordo de não persecução penal.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não cumprido ou não rescindido o acordo de não persecução penal",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "enquanto não cumprido ou não rescindido o acordo de não persecução penal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; condenado",
+          "what": "Depois do trânsito em julgado da sentença condenatória, a prescrição não corre durante o tempo em que o condenado está preso por outro motivo.",
+          "cond": [
+            "condenado preso por outro motivo"
+          ],
+          "exc": [],
+          "when": "durante o tempo em que o condenado está preso por outro motivo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Depois de passada em julgado a sentença condenatória, a prescrição não corre durante o tempo em que o condenado está preso por outro motivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

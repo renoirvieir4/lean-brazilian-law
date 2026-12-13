@@ -1,0 +1,125 @@
+{
+  "art": "CP:186",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Procede-se mediante:'): the incisos I to IV state how the criminal action proceeds for the crimes of art. 184."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido (titular do direito)",
+          "what": "Procede-se mediante queixa nos crimes previstos no caput do art. 184.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:184",
+              "path": ""
+            }
+          ],
+          "quote": "queixa, nos crimes previstos no caput do art. 184;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público",
+          "what": "Procede-se mediante ação penal pública incondicionada nos crimes previstos nos §§ 1º e 2º do art. 184.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:184",
+              "path": "p1"
+            },
+            {
+              "art": "CP:184",
+              "path": "p2"
+            }
+          ],
+          "quote": "ação penal pública incondicionada, nos crimes previstos nos §§ 1o e 2o do art. 184;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público",
+          "what": "Procede-se mediante ação penal pública incondicionada nos crimes cometidos em desfavor de entidades de direito público, autarquia, empresa pública, sociedade de economia mista ou fundação instituída pelo Poder Público.",
+          "cond": [
+            "crime cometido em desfavor de entidade de direito público, autarquia, empresa pública, sociedade de economia mista ou fundação instituída pelo Poder Público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ação penal pública incondicionada, nos crimes cometidos em desfavor de entidades de direito público"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "contradiction",
+          "quote": "ação penal pública incondicionada, nos crimes cometidos em desfavor de entidades de direito público",
+          "why": "A crime of art. 184 caput (inciso I: queixa) or § 3º (inciso IV: representação) committed against a public-law entity, autarquia, empresa pública, sociedade de economia mista or public foundation also falls under this inciso (ação pública incondicionada). The incisos carry no saving clause and neither criterion contains the other (I and IV go by paragraph, III by victim), so the words give the same crime two incompatible modes of action and leave the priority of III to interpretation.",
+          "other": [
+            {
+              "art": "CP:186",
+              "path": "I"
+            },
+            {
+              "art": "CP:186",
+              "path": "IV"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público; ofendido (representação)",
+          "what": "Procede-se mediante ação penal pública condicionada à representação nos crimes previstos no § 3º do art. 184.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:184",
+              "path": "p3"
+            }
+          ],
+          "quote": "ação penal pública condicionada à representação, nos crimes previstos no § 3o do art. 184."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

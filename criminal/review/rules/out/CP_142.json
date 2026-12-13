@@ -1,0 +1,122 @@
+{
+  "art": "CP:142",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz; agente",
+          "what": "Não constituem injúria ou difamação punível as hipóteses dos incisos I a III.",
+          "cond": [
+            "hipóteses dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não constituem injúria ou difamação punível:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "parte ou procurador em juízo",
+          "what": "Não constitui injúria ou difamação punível a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador.",
+          "cond": [
+            "ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "crítico literário, artístico ou científico",
+          "what": "Não constitui injúria ou difamação punível a opinião desfavorável da crítica literária, artística ou científica.",
+          "cond": [
+            "opinião desfavorável da crítica literária, artística ou científica"
+          ],
+          "exc": [
+            "salvo quando inequívoca a intenção de injuriar ou difamar"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "funcionário público",
+          "what": "Não constitui injúria ou difamação punível o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício.",
+          "cond": [
+            "conceito desfavorável emitido por funcionário público no cumprimento de dever do ofício"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem dá publicidade à ofensa",
+          "what": "Nos casos dos incisos I e III, responde pela injúria ou pela difamação quem lhe dá publicidade.",
+          "cond": [
+            "casos dos incisos I e III",
+            "quem dá publicidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:142",
+              "path": "I"
+            },
+            {
+              "art": "CP:142",
+              "path": "III"
+            }
+          ],
+          "quote": "Nos casos dos ns. I e III, responde pela injúria ou pela difamação quem lhe dá publicidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

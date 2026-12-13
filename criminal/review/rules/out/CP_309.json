@@ -1,0 +1,47 @@
+{
+ "art": "CP:309",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "estrangeiro (agente)",
+     "what": "O estrangeiro que usa, para entrar ou permanecer no território nacional, nome que não é o seu é punido com detenção de um a três anos e multa (linha \"Pena\").",
+     "cond": [
+      "para entrar ou permanecer no território nacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Usar o estrangeiro, para entrar ou permanecer no território nacional, nome que não é o seu:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional é crime, punido com reclusão de um a quatro anos e multa (linha \"Pena\" do parágrafo único).",
+     "cond": [
+      "para promover a entrada do estrangeiro em território nacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

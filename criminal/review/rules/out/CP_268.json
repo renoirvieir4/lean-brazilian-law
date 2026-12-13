@@ -1,0 +1,48 @@
+{
+  "art": "CP:268",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Infringir determinação do poder público, destinada a impedir introdução ou propagação de doença contagiosa, é crime punido com detenção de um mês a um ano, e multa.",
+          "cond": [
+            "determinação do poder público destinada a impedir introdução ou propagação de doença contagiosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Infringir determinação do poder público, destinada a impedir introdução ou propagação de doença contagiosa:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de um terço se o agente é funcionário da saúde pública ou exerce a profissão de médico, farmacêutico, dentista ou enfermeiro.",
+          "cond": [
+            "agente é funcionário da saúde pública",
+            "agente exerce a profissão de médico, farmacêutico, dentista ou enfermeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de um terço, se o agente é funcionário da saúde pública ou exerce a profissão de médico, farmacêutico, dentista ou enfermeiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

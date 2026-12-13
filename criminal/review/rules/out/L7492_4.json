@@ -1,0 +1,47 @@
+{
+  "art": "L7492:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que gere instituição financeira",
+          "what": "Gerir fraudulentamente instituição financeira é crime, punido com reclusão de três a doze anos e multa (linha 'Pena').",
+          "cond": [
+            "gestão fraudulenta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Gerir fraudulentamente instituição financeira:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que gere instituição financeira",
+          "what": "Se a gestão é temerária, o fato é forma menos grave do crime do caput, punida com reclusão de dois a oito anos e multa (linha 'Pena' do parágrafo único).",
+          "cond": [
+            "gestão temerária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a gestão é temerária:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

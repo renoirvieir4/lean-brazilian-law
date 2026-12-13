@@ -1,0 +1,58 @@
+{
+ "art": "L8137:8",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Nos crimes dos arts. 1º a 3º, a pena de multa é fixada entre 10 e 360 dias-multa, conforme necessário e suficiente para reprovação e prevenção do crime.",
+     "cond": [
+      "crimes definidos nos arts. 1º a 3º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "10 a 360 dias-multa",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:1",
+       "path": ""
+      },
+      {
+       "art": "L8137:2",
+       "path": ""
+      },
+      {
+       "art": "L8137:3",
+       "path": ""
+      }
+     ],
+     "quote": "Nos crimes definidos nos arts. 1° a 3° desta lei, a pena de multa será fixada entre 10 (dez) e 360 (trezentos e sessenta) dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "O juiz fixa o valor do dia-multa entre 14 e 200 BTN.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "14 a 200 BTN, por dia-multa",
+     "scope": "",
+     "refs": [],
+     "quote": "O dia-multa será fixado pelo juiz em valor não inferior a 14 (quatorze) nem superior a 200 (duzentos) Bônus do Tesouro Nacional BTN."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

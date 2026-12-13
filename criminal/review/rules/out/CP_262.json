@@ -1,0 +1,75 @@
+{
+  "art": "CP:262",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Expor a perigo outro meio de transporte público, ou impedir ou dificultar-lhe o funcionamento, é crime punido com detenção de um a dois anos.",
+          "cond": [
+            "exposição a perigo de outro meio de transporte público",
+            "impedir ou dificultar o funcionamento desse meio de transporte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor a perigo outro meio de transporte público, impedir-lhe ou dificultar-lhe o funcionamento:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se do fato resulta desastre, a pena é de reclusão de dois a cinco anos.",
+          "cond": [
+            "resulta desastre"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de dois a cinco anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:262",
+              "path": ""
+            }
+          ],
+          "quote": "Se do fato resulta desastre, a pena é de reclusão, de dois a cinco anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de culpa, se ocorre desastre, a pena é de detenção de três meses a um ano.",
+          "cond": [
+            "culpa",
+            "ocorrência de desastre"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de culpa, se ocorre desastre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

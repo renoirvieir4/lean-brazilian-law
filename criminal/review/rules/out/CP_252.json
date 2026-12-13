@@ -1,0 +1,47 @@
+{
+  "art": "CP:252",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Expor a perigo a vida, a integridade física ou o patrimônio de outrem, usando de gás tóxico ou asfixiante, é crime punido com reclusão de um a quatro anos, e multa (linha 'Pena').",
+          "cond": [
+            "uso de gás tóxico ou asfixiante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor a perigo a vida, a integridade física ou o patrimônio de outrem, usando de gás tóxico ou asfixiante:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de crime culposo, a pena é de detenção de três meses a um ano.",
+          "cond": [
+            "crime culposo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é culposo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

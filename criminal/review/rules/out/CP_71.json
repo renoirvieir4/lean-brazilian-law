@@ -1,0 +1,74 @@
+{
+ "art": "CP:71",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "No crime continuado, quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie em condições de tempo, lugar, maneira de execução e outras semelhantes, aplica-se a pena de um só, se idênticas, ou a mais grave, se diversas, aumentada de um sexto a dois terços.",
+     "cond": [
+      "mais de uma ação ou omissão",
+      "dois ou mais crimes da mesma espécie",
+      "pelas condições de tempo, lugar, maneira de execução e outras semelhantes, os subsequentes havidos como continuação do primeiro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "aumento de um sexto a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços."
+    },
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Os crimes subsequentes devem ser havidos como continuação do primeiro quando da mesma espécie e nas condições referidas (crime continuado).",
+     "cond": [
+      "crimes da mesma espécie",
+      "condições de tempo, lugar, maneira de execução e outras semelhantes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "crime continuado",
+     "refs": [],
+     "quote": "devem os subseqüentes ser havidos como continuação do primeiro"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Nos crimes dolosos contra vítimas diferentes, cometidos com violência ou grave ameaça à pessoa, o juiz pode, considerando a culpabilidade, os antecedentes, a conduta social, a personalidade, os motivos e as circunstâncias, aumentar a pena até o triplo, observadas as regras do parágrafo único do art. 70 e do art. 75.",
+     "cond": [
+      "crimes dolosos contra vítimas diferentes",
+      "crimes cometidos com violência ou grave ameaça à pessoa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "até o triplo",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:70",
+       "path": "pu"
+      },
+      {
+       "art": "CP:75",
+       "path": ""
+      }
+     ],
+     "quote": "poderá o juiz, considerando a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, até o triplo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

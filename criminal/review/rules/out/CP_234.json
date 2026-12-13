@@ -1,0 +1,112 @@
+{
+  "art": "CP:234",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Fazer, importar, exportar, adquirir ou ter sob sua guarda, para fim de comércio, de distribuição ou de exposição pública, escrito, desenho, pintura, estampa ou qualquer objeto obsceno é crime punido com detenção de seis meses a dois anos, ou multa.",
+          "cond": [
+            "para fim de comércio, de distribuição ou de exposição pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fazer, importar, exportar, adquirir ou ter sob sua guarda, para fim de comércio, de distribuição ou de exposição pública, escrito, desenho, pintura, estampa ou qualquer objeto obsceno:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Incorre na mesma pena quem:'): incisos I to III state the equivalent conducts."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Vender, distribuir ou expor à venda ou ao público qualquer dos objetos do caput incorre na mesma pena do caput.",
+          "cond": [
+            "venda, distribuição ou exposição à venda ou ao público dos objetos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:234",
+              "path": ""
+            }
+          ],
+          "quote": "vende, distribui ou expõe à venda ou ao público qualquer dos objetos referidos neste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Realizar, em lugar público ou acessível ao público, representação teatral, exibição cinematográfica ou outro espetáculo de caráter obsceno incorre na mesma pena do caput.",
+          "cond": [
+            "lugar público ou acessível ao público",
+            "espetáculo de caráter obsceno"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:234",
+              "path": ""
+            }
+          ],
+          "quote": "realiza, em lugar público ou acessível ao público, representação teatral, ou exibição cinematográfica de caráter obsceno, ou qualquer outro espetáculo, que tenha o mesmo caráter;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Realizar, em lugar público ou acessível ao público, ou pelo rádio, audição ou recitação de caráter obsceno incorre na mesma pena do caput.",
+          "cond": [
+            "lugar público ou acessível ao público, ou transmissão pelo rádio",
+            "audição ou recitação de caráter obsceno"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:234",
+              "path": ""
+            }
+          ],
+          "quote": "realiza, em lugar público ou acessível ao público, ou pelo rádio, audição ou recitação de caráter obsceno."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

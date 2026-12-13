@@ -1,0 +1,34 @@
+{
+ "art": "L1521:16",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "O júri funciona somente quando estiverem presentes pelo menos quinze jurados.",
+     "cond": [
+      "presença de pelo menos quinze jurados"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "quinze jurados",
+     "scope": "",
+     "refs": [],
+     "quote": "o Júri funcionará quando estiverem presentes, pelo menos quinze jurados."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "why": "O artigo começa com minúscula ('o Júri') e a vírgula separa o verbo 'estiverem presentes' do seu sujeito 'pelo menos quinze jurados' (ou abre um inciso 'pelo menos' que não fecha). Está assim no texto de 1951; o sentido é claro.",
+     "quote": "o Júri funcionará quando estiverem presentes, pelo menos quinze jurados.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

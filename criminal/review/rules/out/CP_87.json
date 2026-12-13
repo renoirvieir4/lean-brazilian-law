@@ -1,0 +1,27 @@
+{
+  "art": "CP:87",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; liberado",
+          "what": "O juiz pode revogar o livramento se o liberado deixa de cumprir qualquer das obrigações constantes da sentença, ou é irrecorrivelmente condenado, por crime ou contravenção, a pena que não seja privativa de liberdade.",
+          "cond": [
+            "descumprimento de obrigação constante da sentença",
+            "condenação irrecorrível por crime ou contravenção a pena que não seja privativa de liberdade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz poderá, também, revogar o livramento, se o liberado deixar de cumprir qualquer das obrigações constantes da sentença, ou for irrecorrivelmente condenado, por crime ou contravenção, a pena que não seja privativa de liberdade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

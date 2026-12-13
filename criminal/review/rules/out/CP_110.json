@@ -1,0 +1,50 @@
+{
+  "art": "CP:110",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz; condenado",
+          "what": "Depois do trânsito em julgado da sentença condenatória, a prescrição regula-se pela pena aplicada e verifica-se nos prazos do artigo anterior, aumentados de um terço se o condenado é reincidente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "aumento de um terço se o condenado é reincidente",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:109",
+              "path": ""
+            }
+          ],
+          "quote": "A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam de um terço, se o condenado é reincidente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz; acusação",
+          "what": "Depois da sentença condenatória transitada em julgado para a acusação ou depois de improvido o seu recurso, a prescrição regula-se pela pena aplicada e não pode ter por termo inicial data anterior à da denúncia ou queixa.",
+          "cond": [
+            "trânsito em julgado da sentença condenatória para a acusação, ou improvimento do seu recurso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A prescrição, depois da sentença condenatória com trânsito em julgado para a acusação ou depois de improvido seu recurso, regula-se pela pena aplicada, não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "batch": "11",
+  "units": [
+    {
+      "art": "L12850:1",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:1",
+      "path": "p1",
+      "verdict": "fixed",
+      "fields": [
+        "amt"
+      ],
+      "note": "The definition sets a count (4 ou mais pessoas) and a penalty threshold (penas máximas superiores a 4 anos); amt was empty (CP:288 carries its '3 (três) ou mais pessoas' in amt)."
+    },
+    {
+      "art": "L12850:1",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:1",
+      "path": "p2/I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:1",
+      "path": "p2/II",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "scope",
+        "quote"
+      ],
+      "note": "Two rules: the application of this Law to terrorist organisations (other, like p2/I) and the definition 'entendidas como aquelas voltadas para a prática dos atos de terrorismo legalmente definidos'; it was a single definition."
+    },
+    {
+      "art": "L12850:2",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p4",
+      "verdict": "fixed",
+      "fields": [
+        "rules",
+        "note"
+      ],
+      "note": "Pure lead-in ('A pena é aumentada de 1/6 a 2/3:'), whose fraction every inciso I-V restates; now rules [] with a note, as for CP:232-A p2 and CP:168 p1."
+    },
+    {
+      "art": "L12850:2",
+      "path": "p4/I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p4/II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p4/III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p4/IV",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p4/V",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p5",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p6",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p7",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p8",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:2",
+      "path": "p9",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "",
+      "verdict": "fixed",
+      "fields": [
+        "exc",
+        "note"
+      ],
+      "note": "The saving 'sem prejuízo de outros já previstos em lei' was missing from exc; the rule is kept (not a pure lead-in) because of that saving."
+    },
+    {
+      "art": "L12850:3",
+      "path": "I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "IV",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "V",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "VI",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "VII",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "VIII",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-A",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "",
+      "verdict": "fixed",
+      "fields": [
+        "when",
+        "cond"
+      ],
+      "note": "Second rule: 'até o levantamento de sigilo por decisão judicial' is the period of the confidentiality, moved from cond to when."
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "p3",
+      "verdict": "fixed",
+      "fields": [
+        "exc"
+      ],
+      "note": "The saving is one: 'acordo em contrário quanto à propositura de' criminal precautionary measures 'bem como' civil measures; the second exc item read alone ('medidas processuais cíveis...') made the civil measures a separate saving."
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "p4",
+      "verdict": "fixed",
+      "fields": [
+        "cond"
+      ],
+      "note": "cond omitted part of the condition ('sua definição jurídica, relevância, utilidade e interesse público')."
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "p5",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-B",
+      "path": "p6",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-C",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-C",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-C",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-C",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:3-C",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "I",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "cond"
+      ],
+      "note": "The caput grants perdão judicial (extinction) and redução/substituição (penaltyChange) if 'um ou mais dos seguintes resultados' follows; the inciso had only penaltyChange and its what ('a colaboração deve resultar em...') read the result as required, not as one sufficient alternative. Now two rules, each saying one result suffices."
+    },
+    {
+      "art": "L12850:4",
+      "path": "II",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "cond"
+      ],
+      "note": "Same as inciso I: split into extinction and penaltyChange; one result suffices."
+    },
+    {
+      "art": "L12850:4",
+      "path": "III",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "cond"
+      ],
+      "note": "Same as inciso I: split into extinction and penaltyChange; one result suffices."
+    },
+    {
+      "art": "L12850:4",
+      "path": "IV",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "cond"
+      ],
+      "note": "Same as inciso I: split into extinction and penaltyChange; one result suffices."
+    },
+    {
+      "art": "L12850:4",
+      "path": "V",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "cond"
+      ],
+      "note": "Same as inciso I: split into extinction and penaltyChange; one result suffices."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p2",
+      "verdict": "fixed",
+      "fields": [
+        "cond",
+        "when"
+      ],
+      "note": "cond lacked the delegado's conditions ('nos autos do inquérito policial, com a manifestação do Ministério Público'); 'a qualquer tempo' (MP) added to when."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p3",
+      "verdict": "fixed",
+      "fields": [
+        "what"
+      ],
+      "note": "The words suspend 'o prazo para oferecimento de denúncia ou o processo'; the what said 'o prazo ... ou do processo' (a term of the process)."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p4/I",
+      "verdict": "fixed",
+      "fields": [
+        "what",
+        "cond"
+      ],
+      "note": "Not self-contained ('Nas hipóteses do § 4º') and read as a sufficient condition; now states the lead-in (infração sem prévio conhecimento) and that I and II are cumulative, as p4's own rule says."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p4/II",
+      "verdict": "fixed",
+      "fields": [
+        "what",
+        "cond"
+      ],
+      "note": "Same as p4/I."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p4-A",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p5",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p6",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "quote"
+      ],
+      "note": "Two rules: the judge does not take part in the negotiations (prohibition), and who negotiates ('que ocorrerá entre o delegado de polícia ... ou ... entre o Ministério Público e o investigado ou acusado e seu defensor', procedure)."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7/I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7/II",
+      "verdict": "fixed",
+      "fields": [
+        "refs"
+      ],
+      "note": "The nullity rule also relies on '§ 5º deste artigo' ('requisitos de progressão de regime não abrangidos pelo § 5º'); L12850:4 p5 added to its refs."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7/III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7/IV",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7-A",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7-B",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p8",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p9",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p10",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p10-A",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p11",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p12",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p13",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p14",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p15",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p16",
+      "verdict": "fixed",
+      "fields": [
+        "rules",
+        "note"
+      ],
+      "note": "Pure lead-in ('Nenhuma das seguintes medidas será decretada ou proferida...:'); incisos I-III each restate it. Now rules [] with a note."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p16/I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p16/II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p16/III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p17",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:4",
+      "path": "p18",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "IV",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "V",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:5",
+      "path": "VI",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:6",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:6",
+      "path": "I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:6",
+      "path": "II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:6",
+      "path": "III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:6",
+      "path": "IV",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:6",
+      "path": "V",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:7",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:7",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:7",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:7",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:8",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:8",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:8",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:8",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:8",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:9",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10",
+      "path": "p5",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p1/I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p1/II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p5",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p6",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-A",
+      "path": "p7",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-B",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-B",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-C",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-C",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-D",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:10-D",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:11",
+      "path": "",
+      "verdict": "fixed",
+      "fields": [
+        "cond"
+      ],
+      "note": "'quando possível' governs both 'os nomes ou apelidos das pessoas investigadas' and 'o local da infiltração'; cond had only the names."
+    },
+    {
+      "art": "L12850:11",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:12",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:12",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:12",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:12",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:13",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:13",
+      "path": "pu",
+      "verdict": "fixed",
+      "fields": [
+        "scope",
+        "cond"
+      ],
+      "note": "scope is for definitions; 'no âmbito da infiltração' (and 'no curso da investigação') moved to cond."
+    },
+    {
+      "art": "L12850:14",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:14",
+      "path": "I",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:14",
+      "path": "II",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:14",
+      "path": "III",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:14",
+      "path": "IV",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:15",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:16",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:17",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:18",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:19",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:20",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-A",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-A",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-A",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-A",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-A",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-B",
+      "path": "",
+      "verdict": "fixed",
+      "fields": [
+        "what",
+        "cond",
+        "amt"
+      ],
+      "note": "what said 'contra as pessoas do artigo' (not self-contained): now lists agente público, advogado, defensor dativo, jurado, testemunha, colaborador ou perito and the 'aprovação de medida' purpose; amt carries the count 'duas ou mais pessoas'."
+    },
+    {
+      "art": "L12850:21-B",
+      "path": "p1",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-B",
+      "path": "p2",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-B",
+      "path": "p3",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:21-B",
+      "path": "p4",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:22",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:22",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:23",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:23",
+      "path": "pu",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:24",
+      "path": "",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "cond",
+        "amt",
+        "refs",
+        "quote",
+        "note"
+      ],
+      "note": "Amending clause ('passa a vigorar com a seguinte redação'), encoded as other like the revoking/vacatio clauses (arts. 26, 27); it was a crime plus a penaltyChange that duplicated CP:288 as a second live crime. Refs now CP:288 caput and pena (the units carrying 'Redação dada pela Lei nº 12.850')."
+    },
+    {
+      "art": "L12850:25",
+      "path": "",
+      "verdict": "fixed",
+      "fields": [
+        "kind",
+        "what",
+        "refs",
+        "quote",
+        "note"
+      ],
+      "note": "Amending clause, now other. The what said 'o texto dado não descreve a conduta do tipo': a misreading of the dotted-line technique; only the penalty of art. 342 was rewritten. Refs CP:342 caput and pena."
+    },
+    {
+      "art": "L12850:26",
+      "path": "",
+      "verdict": "ok"
+    },
+    {
+      "art": "L12850:27",
+      "path": "",
+      "verdict": "ok"
+    }
+  ],
+  "citations": [
+    {
+      "art": "L12850:4",
+      "path": "p7-A",
+      "citation": "§§ 4º e 4º-A",
+      "verdict": "wrong",
+      "read": "§§ 4º e 4º -> L12850:4 p4, L12850:4 p4",
+      "should": "L12850:4 p4, L12850:4 p4-A"
+    }
+  ],
+  "faults": [
+    {
+      "art": "L12850:19",
+      "path": "",
+      "kind": "conflictingFigures",
+      "verdict": "rejected",
+      "why": "Not the same conduct. CP:339 punishes 'Dar causa à instauração de inquérito policial, ... processo judicial ... contra alguém, imputando-lhe crime ... de que o sabe inocente': it needs an inquiry or proceeding to be opened as a result, which art. 19 does not; art. 19 is complete with the false imputation made 'sob pretexto de colaboração com a Justiça', an element CP:339 lacks, and reaches any 'infração penal'. Each has an element the other lacks, so they only overlap in some cases (ordinary apparent concurrence settled by specialty), and the difference between 1-4 and 2-8 years is policy. The first reading's why also misstated CP:339 as punishing the imputation alone."
+    },
+    {
+      "art": "L12850:25",
+      "path": "",
+      "kind": "gap",
+      "verdict": "rejected",
+      "why": "Misreading of the amending technique. The official wording is 'Art. 342. ......... / Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. / .........' (NR): the dotted lines keep the existing words of the caput and of §§ 1º and 2º, so art. 25 rewrote only the penalty line. The corpus confirms it: CP:342 caput still states the conduct ('Fazer afirmação falsa, ou negar ou calar a verdade como testemunha...', redação of Lei 10.268/2001) and only CP:342 pena carries 'Redação dada pela Lei nº 12.850, de 2013'. No case is left uncovered."
+    },
+    {
+      "art": "L12850:25",
+      "path": "",
+      "kind": "punctuation",
+      "verdict": "rejected",
+      "why": "'multa. .' is not a slip of the law: the second '.' is what the corpus extraction left of the closing dotted line (linha pontilhada) that keeps §§ 1º and 2º of art. 342 (the opening dotted line after 'Art. 342.' was dropped the same way). An extraction artefact, not a punctuation fault in the words."
+    },
+    {
+      "art": "L12850:4",
+      "path": "p7-A",
+      "kind": "wrongWord",
+      "verdict": "added",
+      "why": "'exceto quando o acordo prever o não oferecimento da denúncia': the future subjunctive of 'prever' (conjugated like 'ver' -> 'vir') is 'previr'; the text uses the infinitive form 'prever'. Meaning clear."
+    }
+  ],
+  "summary": {
+    "units": 165,
+    "ok": 141,
+    "fixed": 24,
+    "faultsConfirmed": 0,
+    "faultsRejected": 3,
+    "faultsAdded": 1
+  }
+}

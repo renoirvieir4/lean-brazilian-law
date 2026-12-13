@@ -1,0 +1,36 @@
+{
+ "art": "CP:56",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente; juiz",
+     "what": "As penas de interdição dos incisos I e II do art. 47 aplicam-se a todo crime cometido no exercício de profissão, atividade, ofício, cargo ou função, sempre que houver violação dos deveres que lhes são inerentes.",
+     "cond": [
+      "crime cometido no exercício de profissão, atividade, ofício, cargo ou função",
+      "violação dos deveres inerentes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:47",
+       "path": "I"
+      },
+      {
+       "art": "CP:47",
+       "path": "II"
+      }
+     ],
+     "quote": "As penas de interdição, previstas nos incisos I e II do art. 47 deste Código, aplicam-se para todo o crime cometido no exercício de profissão, atividade, ofício, cargo ou função, sempre que houver violação dos deveres que lhes são inerentes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

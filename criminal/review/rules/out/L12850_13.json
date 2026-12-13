@@ -1,0 +1,48 @@
+{
+  "art": "L12850:13",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente que atua na infiltração",
+          "what": "O agente que, em sua atuação, não guardar a devida proporcionalidade com a finalidade da investigação responde pelos excessos praticados.",
+          "cond": [
+            "falta de proporcionalidade com a finalidade da investigação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O agente que não guardar, em sua atuação, a devida proporcionalidade com a finalidade da investigação, responderá pelos excessos praticados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente infiltrado",
+          "what": "No âmbito da infiltração, não é punível a prática de crime pelo agente infiltrado no curso da investigação quando inexigível conduta diversa.",
+          "cond": [
+            "no âmbito da infiltração, no curso da investigação",
+            "inexigibilidade de conduta diversa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não é punível, no âmbito da infiltração, a prática de crime pelo agente infiltrado no curso da investigação, quando inexigível conduta diversa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

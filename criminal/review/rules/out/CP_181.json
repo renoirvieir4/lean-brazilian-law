@@ -1,0 +1,70 @@
+{
+ "art": "CP:181",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que pratica crime do Título II contra cônjuge ou parente próximo",
+     "what": "É isento de pena quem comete qualquer dos crimes previstos no Título II em prejuízo do cônjuge, na constância da sociedade conjugal, ou de ascendente ou descendente.",
+     "cond": [
+      "crime previsto no Título II",
+      "prejuízo do cônjuge, na constância da sociedade conjugal, ou de ascendente ou descendente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que pratica crime do Título II contra o cônjuge",
+     "what": "É isento de pena quem comete crime do Título II em prejuízo do cônjuge, na constância da sociedade conjugal.",
+     "cond": [
+      "prejuízo do cônjuge",
+      "na constância da sociedade conjugal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "do cônjuge, na constância da sociedade conjugal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que pratica crime do Título II contra ascendente ou descendente",
+     "what": "É isento de pena quem comete crime do Título II em prejuízo de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.",
+     "cond": [
+      "prejuízo de ascendente ou descendente, legítimo ou ilegítimo, civil ou natural"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

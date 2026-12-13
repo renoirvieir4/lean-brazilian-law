@@ -1,0 +1,41 @@
+{
+ "art": "L8137:21",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Altera a fixação da pena do art. 318 do Código Penal (facilitar, com infração de dever funcional, contrabando ou descaminho): reclusão de 3 a 8 anos e multa. Norma de alteração.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:318",
+       "path": ""
+      },
+      {
+       "art": "CP:318",
+       "path": "pena"
+      }
+     ],
+     "quote": "O art. 318 do Decreto-Lei n° 2.848, de 7 de dezembro de 1940 Código Penal, quanto à fixação da pena, passa a ter a seguinte redação:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "why": "Falta o travessão (ou vírgula) entre a data do decreto-lei e o aposto 'Código Penal'; os arts. 15, 19 e 23 escrevem '1940 - Código Penal'. O sentido é claro.",
+     "quote": "de 7 de dezembro de 1940 Código Penal, quanto à fixação da pena",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

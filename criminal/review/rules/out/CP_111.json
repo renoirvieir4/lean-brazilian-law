@@ -1,0 +1,116 @@
+{
+  "art": "CP:111",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A prescrição, antes de transitar em julgado a sentença final, começa a correr:'. Each inciso I to V is a start rule encoded with this lead-in."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição começa a correr do dia em que o crime se consumou.",
+          "cond": [],
+          "exc": [],
+          "when": "do dia em que o crime se consumou",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do dia em que o crime se consumou;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição começa a correr no caso de tentativa, do dia em que cessou a atividade criminosa.",
+          "cond": [
+            "crime tentado"
+          ],
+          "exc": [],
+          "when": "do dia em que cessou a atividade criminosa",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no caso de tentativa, do dia em que cessou a atividade criminosa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição começa a correr nos crimes permanentes, do dia em que cessou a permanência.",
+          "cond": [
+            "crime permanente"
+          ],
+          "exc": [],
+          "when": "do dia em que cessou a permanência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos crimes permanentes, do dia em que cessou a permanência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição começa a correr nos crimes de bigamia e nos de falsificação ou alteração de assentamento do registro civil, da data em que o fato se tornou conhecido.",
+          "cond": [
+            "bigamia ou falsificação ou alteração de assentamento do registro civil"
+          ],
+          "exc": [],
+          "when": "da data em que o fato se tornou conhecido",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos de bigamia e nos de falsificação ou alteração de assentamento do registro civil, da data em que o fato se tornou conhecido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Antes do trânsito em julgado da sentença final, a prescrição começa a correr nos crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos neste Código ou em legislação especial, da data em que a vítima completar dezoito anos.",
+          "cond": [
+            "crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos neste Código ou em legislação especial"
+          ],
+          "exc": [
+            "ação penal já proposta até a data em que a vítima completar 18 (dezoito) anos"
+          ],
+          "when": "da data em que a vítima completar 18 (dezoito) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos neste Código ou em legislação especial, da data em que a vítima completar 18 (dezoito) anos, salvo se a esse tempo já houver sido proposta a ação penal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

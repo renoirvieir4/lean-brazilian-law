@@ -1,0 +1,50 @@
+{
+ "art": "CP:68",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A pena-base é fixada pelo critério do art. 59; em seguida consideram-se as atenuantes e agravantes; por último, as causas de diminuição e de aumento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:59",
+       "path": ""
+      }
+     ],
+     "quote": "A pena-base será fixada atendendo-se ao critério do art. 59 deste Código; em seguida serão consideradas as circunstâncias atenuantes e agravantes; por último, as causas de diminuição e de aumento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "No concurso de causas de aumento ou de diminuição previstas na parte especial, o juiz pode limitar-se a um só aumento ou a uma só diminuição, prevalecendo a causa que mais aumente ou diminua.",
+     "cond": [
+      "concurso de causas de aumento ou de diminuição previstas na parte especial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "No concurso de causas de aumento ou de diminuição previstas na parte especial, pode o juiz limitar-se a um só aumento ou a uma só diminuição, prevalecendo, todavia, a causa que mais aumente ou diminua."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

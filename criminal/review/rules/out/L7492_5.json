@@ -1,0 +1,58 @@
+{
+  "art": "L7492:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "pessoa mencionada no art. 25 (controlador e administradores de instituição financeira)",
+          "what": "Apropriar-se de dinheiro, título, valor ou outro bem móvel de que tem a posse, ou desviá-lo em proveito próprio ou alheio, é crime quando praticado por pessoa do art. 25, punido com reclusão de dois a seis anos e multa (linha 'Pena').",
+          "cond": [
+            "praticado por pessoa mencionada no art. 25 desta lei",
+            "bem móvel de que tem a posse"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:25",
+              "path": ""
+            }
+          ],
+          "quote": "Apropriar-se, quaisquer das pessoas mencionadas no art. 25 desta lei, de dinheiro, título, valor ou qualquer outro bem móvel de que tem a posse, ou desviá-lo em proveito próprio ou alheio:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "pessoa mencionada no art. 25",
+          "what": "Incorre na mesma pena a pessoa do art. 25 que negociar direito, título ou outro bem móvel ou imóvel de que tem a posse, sem autorização de quem de direito.",
+          "cond": [
+            "sem autorização de quem de direito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:25",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena qualquer das pessoas mencionadas no art. 25 desta lei, que negociar direito, título ou qualquer outro bem móvel ou imóvel de que tem a posse, sem autorização de quem de direito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

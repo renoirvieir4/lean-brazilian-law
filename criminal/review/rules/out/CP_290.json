@@ -1,0 +1,73 @@
+{
+ "art": "CP:290",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros é crime assimilado ao de moeda falsa, punido com reclusão de dois a oito anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros"
+    },
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Suprimir, em nota, cédula ou bilhete recolhidos, o sinal indicativo de sua inutilização, para restituí-los à circulação, é crime assimilado ao de moeda falsa (pena do caput).",
+     "cond": [
+      "para o fim de restituí-los à circulação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "suprimir, em nota, cédula ou bilhete recolhidos, para o fim de restituí-los à circulação, sinal indicativo de sua inutilização"
+    },
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Restituir à circulação cédula, nota ou bilhete em tais condições (formados com fragmentos de cédulas, notas ou bilhetes verdadeiros, ou com o sinal de inutilização suprimido), ou já recolhidos para o fim de inutilização, é crime assimilado ao de moeda falsa (pena do caput).",
+     "cond": [
+      "em tais condições (formados com fragmentos ou com o sinal de inutilização suprimido), ou já recolhidos para o fim de inutilização"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "restituir à circulação cédula, nota ou bilhete em tais condições, ou já recolhidos para o fim de inutilização"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "funcionário que trabalha na repartição onde o dinheiro se achava recolhido",
+     "what": "Se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso em razão do cargo, o máximo da reclusão sobe para doze anos e multa.",
+     "cond": [
+      "funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "máximo de doze anos",
+     "scope": "",
+     "refs": [],
+     "quote": "O máximo da reclusão é elevado a doze anos e multa, se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

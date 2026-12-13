@@ -1,0 +1,27 @@
+{
+  "art": "CP:95",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "reabilitado; juiz; Ministério Público",
+          "what": "A reabilitação é revogada, de ofício ou a requerimento do Ministério Público, se o reabilitado for condenado, como reincidente, por decisão definitiva, a pena que não seja de multa.",
+          "cond": [
+            "reabilitado condenado como reincidente por decisão definitiva",
+            "pena que não seja de multa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A reabilitação será revogada, de ofício ou a requerimento do Ministério Público, se o reabilitado for condenado, como reincidente, por decisão definitiva, a pena que não seja de multa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

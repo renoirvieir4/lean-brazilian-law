@@ -1,0 +1,57 @@
+{
+ "art": "CP:176",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem consome sem recursos para pagar em restaurante, hotel ou transporte",
+     "what": "Tomar refeição em restaurante, alojar-se em hotel ou utilizar-se de meio de transporte sem dispor de recursos para efetuar o pagamento é crime de outras fraudes, punido com a pena da linha 'pena' do art. 176.",
+     "cond": [
+      "sem dispor de recursos para efetuar o pagamento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Tomar refeição em restaurante, alojar-se em hotel ou utilizar-se de meio de transporte sem dispor de recursos para efetuar o pagamento:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "O crime só se procede mediante representação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Somente se procede mediante representação,"
+    },
+    {
+     "kind": "extinction",
+     "who": "juiz",
+     "what": "O juiz pode, conforme as circunstâncias, deixar de aplicar a pena do art. 176.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o juiz pode, conforme as circunstâncias, deixar de aplicar a pena."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

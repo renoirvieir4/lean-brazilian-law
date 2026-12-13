@@ -1,0 +1,76 @@
+{
+  "art": "L6385:27-D",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "pessoa que tem conhecimento de informação relevante ainda não divulgada ao mercado",
+          "what": "Utilizar informação relevante de que tenha conhecimento, ainda não divulgada ao mercado, capaz de propiciar vantagem indevida para si ou para outrem, mediante negociação de valores mobiliários em nome próprio ou de terceiros, é crime, punido com reclusão de um a cinco anos e multa de até três vezes a vantagem ilícita (linha 'Pena').",
+          "cond": [
+            "informação relevante de que tenha conhecimento, ainda não divulgada ao mercado",
+            "capaz de propiciar vantagem indevida, para si ou para outrem",
+            "negociação de valores mobiliários em nome próprio ou de terceiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Utilizar informação relevante de que tenha conhecimento, ainda não divulgada ao mercado, que seja capaz de propiciar, para si ou para outrem, vantagem indevida, mediante negociação, em nome próprio ou de terceiros, de valores mobiliários:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem repassa informação sigilosa",
+          "what": "Incorre na mesma pena quem repassa informação sigilosa relativa a fato relevante a que teve acesso em razão de cargo ou posição em emissor de valores mobiliários, ou em razão de relação comercial, profissional ou de confiança com o emissor.",
+          "cond": [
+            "informação sigilosa relativa a fato relevante",
+            "acesso em razão de cargo ou posição em emissor de valores mobiliários, ou de relação comercial, profissional ou de confiança com o emissor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incorre na mesma pena quem repassa informação sigilosa relativa a fato relevante a que tenha tido acesso em razão de cargo ou posição que ocupe em emissor de valores mobiliários ou em razão de relação comercial, profissional ou de confiança com o emissor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "A pena do crime do caput é aumentada de um terço se o agente o comete valendo-se de informação relevante de que tenha conhecimento e da qual deva manter sigilo.",
+          "cond": [
+            "agente comete o crime do caput valendo-se de informação relevante sujeita a sigilo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L6385:27-D",
+              "path": ""
+            }
+          ],
+          "quote": "A pena é aumentada em 1/3 (um terço) se o agente comete o crime previsto no caput deste artigo valendo-se de informação relevante de que tenha conhecimento e da qual deva manter sigilo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

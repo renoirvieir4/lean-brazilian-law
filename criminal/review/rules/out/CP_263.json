@@ -1,0 +1,44 @@
+{
+  "art": "CP:263",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "Se de qualquer dos crimes dos arts. 260 a 262 resulta, no caso de desastre ou sinistro, lesão corporal ou morte, aplica-se o disposto no art. 258.",
+          "cond": [
+            "desastre ou sinistro",
+            "resulta lesão corporal ou morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:258",
+              "path": ""
+            },
+            {
+              "art": "CP:260",
+              "path": ""
+            },
+            {
+              "art": "CP:261",
+              "path": ""
+            },
+            {
+              "art": "CP:262",
+              "path": ""
+            }
+          ],
+          "quote": "Se de qualquer dos crimes previstos nos arts. 260 a 262, no caso de desastre ou sinistro, resulta lesão corporal ou morte, aplica-se o disposto no art. 258."
+        }
+      ],
+      "faults": [],
+      "note": "Machine-read citation 'arts. 260 a 262' listed only CP:260 caput and CP:262 caput; the range includes art. 261, so CP:261 caput is added."
+    }
+  ]
+}

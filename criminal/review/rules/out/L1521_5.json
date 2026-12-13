@@ -1,0 +1,63 @@
+{
+ "art": "L1521:5",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Nos crimes desta lei, haverá suspensão da pena e livramento condicional em todos os casos permitidos pela legislação comum.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos crimes definidos nesta lei, haverá suspensão da pena e livramento condicional em todos os casos permitidos pela legislação comum."
+    },
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "A fiança é concedida nos termos da legislação em vigor, arbitrada entre Cr$ 5.000,00 e Cr$ 50.000,00 nas hipóteses do art. 2º, e entre Cr$ 10.000,00 e Cr$ 100.000,00 nos demais casos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "Cr$ 5.000,00 a Cr$ 50.000,00 (art. 2º); Cr$ 10.000,00 a Cr$ 100.000,00 (demais casos)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L1521:2",
+       "path": ""
+      }
+     ],
+     "quote": "devendo ser arbitrada dentro dos limites de Cr$ 5.000,00 (cinco mil cruzeiros) a Cr$ 50.000,00 (cinqüenta mil cruzeiros)"
+    },
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "A fiança é reduzida à metade dentro desses limites quando o infrator é empregado do estabelecimento comercial ou industrial, ou não ocupa cargo de direção dos negócios.",
+     "cond": [
+      "infrator empregado do estabelecimento comercial ou industrial, ou que não ocupa cargo de direção"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "reduzida à metade",
+     "scope": "",
+     "refs": [],
+     "quote": "reduzida à metade dentro dêsses limites, quando o infrator fôr empregado do estabelecimento comercial ou industrial, ou não ocupe cargo ou pôsto de direção dos negócios."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "staleName",
+     "why": "Os limites da fiança estão em cruzeiros (Cr$), moeda extinta: Cr$ 5.000,00 a Cr$ 50.000,00 nas hipóteses do art. 2º e Cr$ 10.000,00 a Cr$ 100.000,00 nos demais casos; os valores não têm hoje expressão monetária.",
+     "quote": "Cr$ 5.000,00 (cinco mil cruzeiros) a Cr$ 50.000,00 (cinqüenta mil cruzeiros)",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

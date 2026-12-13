@@ -1,0 +1,38 @@
+{
+ "art": "CP:51",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz da execução penal",
+     "what": "Transitada em julgado a sentença condenatória, a multa é executada perante o juiz da execução penal.",
+     "cond": [
+      "sentença condenatória transitada em julgado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a multa será executada perante o juiz da execução penal"
+    },
+    {
+     "kind": "effect",
+     "who": "condenado; juiz da execução penal",
+     "what": "A multa é considerada dívida de valor, aplicando-se as normas da dívida ativa da Fazenda Pública, inclusive quanto às causas interruptivas e suspensivas da prescrição.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "será considerada dívida de valor, aplicáveis as normas relativas à dívida ativa da Fazenda Pública, inclusive no que concerne às causas interruptivas e suspensivas da prescrição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

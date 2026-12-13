@@ -1,0 +1,153 @@
+{
+  "art": "CP:133",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente com cuidado, guarda, vigilância ou autoridade sobre a vítima",
+          "what": "Abandonar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade, e, por qualquer motivo, incapaz de defender-se dos riscos resultantes do abandono, é crime punido com reclusão de dois a cinco anos.",
+          "cond": [
+            "vítima sob cuidado, guarda, vigilância ou autoridade do agente",
+            "vítima incapaz de defender-se dos riscos do abandono"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 5 (cinco) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Abandonar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade, e, por qualquer motivo, incapaz de defender-se dos riscos resultantes do abandono:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente com cuidado, guarda, vigilância ou autoridade sobre a vítima",
+          "what": "Se do abandono resulta lesão corporal de natureza grave, a pena é reclusão de três a sete anos.",
+          "cond": [
+            "do abandono resulta lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 3 (três) a 7 (sete) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do abandono resulta lesão corporal de natureza grave:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente com cuidado, guarda, vigilância ou autoridade sobre a vítima",
+          "what": "Se do abandono resulta morte, a pena é reclusão de oito a catorze anos.",
+          "cond": [
+            "do abandono resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 8 (oito) a 14 (quatorze) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se resulta a morte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do abandono de incapaz",
+          "what": "As penas do abandono de incapaz aumentam-se de um terço nas hipóteses dos incisos I a III.",
+          "cond": [
+            "hipóteses dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas cominadas neste artigo aumentam-se de um terço:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do abandono de incapaz",
+          "what": "As penas do abandono de incapaz aumentam-se de um terço se o abandono ocorre em lugar ermo.",
+          "cond": [
+            "abandono em lugar ermo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "se o abandono ocorre em lugar ermo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do abandono de incapaz",
+          "what": "As penas do abandono de incapaz aumentam-se de um terço se o agente é ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima.",
+          "cond": [
+            "agente ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "se o agente é ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do abandono de incapaz",
+          "what": "As penas do abandono de incapaz aumentam-se de um terço se a vítima é maior de 60 anos.",
+          "cond": [
+            "vítima maior de 60 (sessenta) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "se a vítima é maior de 60 (sessenta) anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "art": "L8176:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que produz bens ou explora matéria-prima da União",
+          "what": "Produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações do título autorizativo, é crime contra o patrimônio, na modalidade de usurpação, punido com detenção de um a cinco anos e multa (linha 'Pena').",
+          "cond": [
+            "bens ou matéria-prima pertencentes à União",
+            "sem autorização legal ou em desacordo com as obrigações do título autorizativo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constitui crime contra o patrimônio, na modalidade de usurpacão, produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "na modalidade de usurpacão",
+          "why": "'usurpacão' é grafia errada de 'usurpação' (falta a cedilha); o sentido é claro.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que adquire, transporta, industrializa, tem, consome ou comercializa produto obtido na forma do caput",
+          "what": "Incorre na mesma pena quem, sem autorização legal, adquire, transporta, industrializa, tem consigo, consome ou comercializa produtos ou matéria-prima obtidos na forma prevista no caput.",
+          "cond": [
+            "sem autorização legal",
+            "produtos ou matéria-prima obtidos na forma do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L8176:2",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena aquele que, sem autorização legal, adquirir, transportar, industrializar, tiver consigo, consumir ou comercializar produtos ou matéria-prima, obtidos na forma prevista no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "No crime do art. 2º, a pena de multa é fixada entre dez e trezentos e sessenta dias-multa, conforme seja necessário e suficiente para a reprovação e a prevenção do crime.",
+          "cond": [
+            "conforme necessário e suficiente para a reprovação e a prevenção do crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "entre dez e trezentos e sessenta dias-multa",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L8176:2",
+              "path": ""
+            }
+          ],
+          "quote": "No crime definido neste artigo, a pena de multa será fixada entre dez e trezentos e sessenta dias-multa, conforme seja necessário e suficiente para a reprovação e a prevenção do crime."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "O dia-multa é fixado pelo juiz em valor não inferior a quatorze nem superior a duzentos Bônus do Tesouro Nacional (BTN).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "de quatorze a duzentos BTN",
+          "scope": "",
+          "refs": [],
+          "quote": "O dia-multa será fixado pelo juiz em valor não inferior a quatorze nem superior a duzentos Bônus do Tesouro Nacional (BTN)."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "não inferior a quatorze nem superior a duzentos Bônus do Tesouro Nacional (BTN)",
+          "why": "O valor do dia-multa é fixado entre 14 e 200 BTN, título extinto a partir de 1º.2.1991 (MP 294/1991, Lei 8.177/1991, art. 3º); o CP, art. 49, § 1º, fixa o dia-multa em frações e múltiplos do salário mínimo.",
+          "other": [
+            {
+              "art": "CP:49",
+              "path": "p1"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

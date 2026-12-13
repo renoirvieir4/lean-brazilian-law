@@ -1,0 +1,239 @@
+{
+  "art": "CP:83",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "O juiz pode conceder livramento condicional ao condenado a pena privativa de liberdade igual ou superior a dois anos, desde que preenchidos os requisitos dos incisos seguintes.",
+          "cond": [
+            "pena privativa de liberdade igual ou superior a 2 (dois) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz poderá conceder livramento condicional ao condenado a pena privativa de liberdade igual ou superior a 2 (dois) anos, desde que:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, cumpre-se mais de um terço da pena se o condenado não for reincidente em crime doloso e tiver bons antecedentes.",
+          "cond": [
+            "condenado não reincidente em crime doloso",
+            "bons antecedentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais de um terço da pena",
+          "scope": "",
+          "refs": [],
+          "quote": "cumprida mais de um terço da pena se o condenado não for reincidente em crime doloso e tiver bons antecedentes;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "gap",
+          "quote": "cumprida mais de um terço da pena se o condenado não for reincidente em crime doloso e tiver bons antecedentes",
+          "other": [
+            {
+              "art": "CP:83",
+              "path": "II"
+            }
+          ],
+          "why": "Inciso I sets the minimum time (more than 1/3) only for a convict who is not a recidivist in a crime doloso AND has good antecedents; inciso II (more than 1/2) only for a recidivist in a crime doloso. A non-recidivist with bad antecedents falls under neither, so the words set no minimum time for him, though art. 83 plainly means every convict to serve a fraction before parole (courts fill the gap, some with 1/3, some with 1/2).",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, cumpre-se mais da metade da pena se o condenado for reincidente em crime doloso.",
+          "cond": [
+            "condenado reincidente em crime doloso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais da metade da pena",
+          "scope": "",
+          "refs": [],
+          "quote": "cumprida mais da metade se o condenado for reincidente em crime doloso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'comprovado:'. The four requirements are in alíneas a) to d), each encoded with this lead-in."
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, deve ser comprovado bom comportamento durante a execução da pena.",
+          "cond": [
+            "bom comportamento durante a execução da pena comprovado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "bom comportamento durante a execução da pena;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, deve ser comprovado não cometimento de falta grave nos últimos doze meses.",
+          "cond": [
+            "não cometimento de falta grave"
+          ],
+          "exc": [],
+          "when": "nos últimos 12 (doze) meses",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não cometimento de falta grave nos últimos 12 (doze) meses;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/c",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, deve ser comprovado bom desempenho no trabalho que lhe foi atribuído.",
+          "cond": [
+            "bom desempenho no trabalho atribuído"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "bom desempenho no trabalho que lhe foi atribuído; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/d",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, deve ser comprovada aptidão para prover a própria subsistência mediante trabalho honesto.",
+          "cond": [
+            "aptidão para prover a própria subsistência mediante trabalho honesto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aptidão para prover a própria subsistência mediante trabalho honesto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Para o livramento condicional do caput, o condenado deve ter reparado o dano causado pela infração.",
+          "cond": [
+            "reparação do dano causado pela infração"
+          ],
+          "exc": [
+            "efetiva impossibilidade de reparar o dano"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tenha reparado, salvo efetiva impossibilidade de fazê-lo, o dano causado pela infração;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Nos casos de condenação por crime hediondo, prática de tortura, tráfico ilícito de entorpecentes e drogas afins, tráfico de pessoas ou terrorismo, o livramento condicional do caput pode ser concedido após cumprida mais de dois terços da pena, se o apenado não for reincidente específico em crimes dessa natureza.",
+          "cond": [
+            "condenação por crime hediondo, prática de tortura, tráfico ilícito de entorpecentes e drogas afins, tráfico de pessoas ou terrorismo",
+            "apenado não reincidente específico em crimes dessa natureza"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais de dois terços (2/3) da pena",
+          "scope": "",
+          "refs": [],
+          "quote": "cumpridos mais de dois terços da pena, nos casos de condenação por crime hediondo, prática de tortura, tráfico ilícito de entorpecentes e drogas afins, tráfico de pessoas e terrorismo, se o apenado não for reincidente específico em crimes dessa natureza."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado",
+          "what": "Para o condenado por crime doloso cometido com violência ou grave ameaça à pessoa, o livramento condicional também depende da constatação de condições pessoais que façam presumir que o liberado não voltará a delinquir.",
+          "cond": [
+            "condenado por crime doloso cometido com violência ou grave ameaça à pessoa",
+            "constatação de condições pessoais que façam presumir que o liberado não voltará a delinquir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para o condenado por crime doloso, cometido com violência ou grave ameaça à pessoa, a concessão do livramento ficará também subordinada à constatação de condições pessoais que façam presumir que o liberado não voltará a delinqüir."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

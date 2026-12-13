@@ -1,0 +1,76 @@
+{
+ "art": "CP:329",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente ou a quem lhe presta auxílio, é crime de resistência, punido com detenção de dois meses a dois anos (linha \"Pena\").",
+     "cond": [
+      "mediante violência ou ameaça"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Se, em razão da resistência, o ato não se executa, a pena é reclusão de um a três anos (linha \"Pena\" do § 1º).",
+     "cond": [
+      "em razão da resistência, o ato não se executa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:329",
+       "path": ""
+      }
+     ],
+     "quote": "Se o ato, em razão da resistência, não se executa:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "qualquer pessoa (agente)",
+     "what": "As penas do artigo são aplicáveis sem prejuízo das correspondentes à violência (cumulação).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:329",
+       "path": ""
+      }
+     ],
+     "quote": "As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

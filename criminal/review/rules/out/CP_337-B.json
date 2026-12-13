@@ -1,0 +1,57 @@
+{
+ "art": "CP:337-B",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "particular (agente que promete ou dá vantagem)",
+     "what": "Prometer, oferecer ou dar vantagem indevida a funcionário público estrangeiro, ou a terceiro, para que pratique, omita ou retarde ato de ofício relacionado à transação comercial internacional, é crime, punido com reclusão de um a oito anos e multa (linha \"Pena\").",
+     "cond": [
+      "ato de ofício relacionado à transação comercial internacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-D",
+       "path": ""
+      }
+     ],
+     "quote": "Prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a funcionário público estrangeiro, ou a terceira pessoa, para determiná-lo a praticar, omitir ou retardar ato de ofício relacionado à transação comercial internacional:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "particular",
+     "what": "A pena é aumentada de um terço se, em razão da vantagem ou promessa, o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional.",
+     "cond": [
+      "em razão da vantagem ou promessa, o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "1/3 (um terço)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-B",
+       "path": ""
+      }
+     ],
+     "quote": "A pena é aumentada de 1/3 (um terço), se, em razão da vantagem ou promessa, o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

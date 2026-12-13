@@ -1,0 +1,39 @@
+{
+  "art": "L7492:33",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "Na fixação da multa dos crimes desta lei, o limite do § 1º do art. 49 do Código Penal pode ser estendido até o décuplo, se verificada a situação nele cogitada.",
+          "cond": [
+            "se verificada a situação nele cogitada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o décuplo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:49",
+              "path": "p1"
+            }
+          ],
+          "quote": "pode ser estendido até o décuplo, se verificada a situação nele cogitada."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "de dezembro de.1940",
+          "why": "Na data do Decreto-lei nº 2.848 ('de 7 de dezembro de.1940') um ponto ocupa o lugar do espaço entre 'de' e '1940'; o sentido é claro.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": "'a situação nele cogitada' não está no § 1º do art. 49 do CP, que só fixa o valor do dia-multa; 'nele' remete ao Código Penal, cuja situação pertinente é a econômica do réu (art. 60, § 1º)."
+    }
+  ]
+}

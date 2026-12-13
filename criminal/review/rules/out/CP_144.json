@@ -1,0 +1,41 @@
+{
+  "art": "CP:144",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "quem se julga ofendido",
+          "what": "Quem se julga ofendido por referências, alusões ou frases, que infiram calúnia, difamação ou injúria, pode pedir explicações em juízo.",
+          "cond": [
+            "de referências, alusões ou frases se infere calúnia, difamação ou injúria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, de referências, alusões ou frases, se infere calúnia, difamação ou injúria, quem se julga ofendido pode pedir explicações em juízo."
+        },
+        {
+          "kind": "effect",
+          "who": "aquele que se recusa a dar as explicações",
+          "what": "Aquele que se recusa a dar as explicações, ou que, a critério do juiz, não as dá satisfatórias, responde pela ofensa.",
+          "cond": [
+            "recusa a dar as explicações",
+            "explicações não satisfatórias a critério do juiz"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que se recusa a dá-las ou, a critério do juiz, não as dá satisfatórias, responde pela ofensa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

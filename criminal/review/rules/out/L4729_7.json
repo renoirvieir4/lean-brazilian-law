@@ -1,0 +1,66 @@
+{
+ "art": "L4729:7",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "autoridades administrativas",
+     "what": "As autoridades administrativas que conhecerem de crime desta lei, sob pena de responsabilidade, remetem ao Ministério Público os elementos comprobatórios da infração.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sob pena de responsabilidade, remeterão ao Ministério Público os elementos comprobatórios da infração"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Ministério Público",
+     "what": "Se os elementos comprobatórios forem suficientes, o Ministério Público oferece denúncia desde logo.",
+     "cond": [
+      "elementos comprobatórios suficientes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se os elementos comprobatórios forem suficientes, o Ministério Público oferecerá, desde logo, denúncia."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Ministério Público",
+     "what": "Se forem necessários esclarecimentos, documentos ou diligências complementares, o Ministério Público os requisita na forma do Código de Processo Penal.",
+     "cond": [
+      "necessários esclarecimentos, documentos ou diligências complementares"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Sendo necessários esclarecimentos, documentos ou diligências complementares, o Ministério Público os requisitará, na forma estabelecida no Código de Processo Penal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "art": "CP:334",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (importador, exportador ou comerciante)",
+     "what": "Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria é descaminho, punido com reclusão de um a quatro anos (linha \"Pena\").",
+     "cond": [
+      "pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Incorre na mesma pena quem:\" (pena do caput). The conduct is in incisos I to IV, each encoded below."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem pratica navegação de cabotagem",
+     "what": "Incorre na mesma pena do caput quem pratica navegação de cabotagem, fora dos casos permitidos em lei.",
+     "cond": [
+      "fora dos casos permitidos em lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      }
+     ],
+     "quote": "pratica navegação de cabotagem, fora dos casos permitidos em lei;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem pratica fato assimilado a descaminho por lei especial",
+     "what": "Incorre na mesma pena do caput quem pratica fato assimilado, em lei especial, a descaminho.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      }
+     ],
+     "quote": "pratica fato assimilado, em lei especial, a descaminho;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que vende ou guarda mercadoria estrangeira introduzida clandestinamente",
+     "what": "Incorre na mesma pena do caput quem, no exercício de atividade comercial ou industrial, vende, expõe à venda, mantém em depósito ou utiliza mercadoria de procedência estrangeira que introduziu clandestinamente no País, ou importou fraudulentamente, ou que sabe ser produto de introdução clandestina ou importação fraudulenta.",
+     "cond": [
+      "no exercício de atividade comercial ou industrial",
+      "mercadoria introduzida clandestinamente ou importada fraudulentamente, ou que sabe ser produto dessa introdução ou importação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      }
+     ],
+     "quote": "vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira que introduziu clandestinamente no País"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem adquire ou oculta mercadoria estrangeira sem documentação legal",
+     "what": "Incorre na mesma pena do caput quem, no exercício de atividade comercial ou industrial, adquire, recebe ou oculta mercadoria de procedência estrangeira desacompanhada de documentação legal ou acompanhada de documentos que sabe falsos.",
+     "cond": [
+      "no exercício de atividade comercial ou industrial",
+      "mercadoria desacompanhada de documentação legal, ou acompanhada de documentos que sabe falsos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      }
+     ],
+     "quote": "adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira, desacompanhada de documentação legal ou acompanhada de documentos que sabe serem falsos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Equipara-se às atividades comerciais, para os efeitos do art. 334, qualquer comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os efeitos deste artigo (art. 334)",
+     "refs": [],
+     "quote": "Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de descaminho em transporte aéreo, marítimo ou fluvial",
+     "what": "A pena do descaminho é aplicada em dobro se o crime é praticado em transporte aéreo, marítimo ou fluvial.",
+     "cond": [
+      "praticado em transporte aéreo, marítimo ou fluvial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      }
+     ],
+     "quote": "A pena aplica-se em dobro se o crime de descaminho é praticado em transporte aéreo, marítimo ou fluvial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

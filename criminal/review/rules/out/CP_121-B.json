@@ -1,0 +1,112 @@
+{
+  "art": "CP:121-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica e familiar, é vicaricídio, punido com reclusão de vinte a quarenta anos (pena da linha 'Pena').",
+          "cond": [
+            "vítima descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher",
+            "fim específico de causar-lhe sofrimento, punição ou controle",
+            "no contexto de violência doméstica e familiar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 20 (vinte) a 40 (quarenta) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica e familiar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do vicaricídio",
+          "what": "A pena do vicaricídio é aumentada de 1/3 até a metade se o crime é praticado nas hipóteses dos incisos I a III.",
+          "cond": [
+            "hipóteses dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena do vicaricídio é aumentada de 1/3 (um terço) até a metade se o crime for praticado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do vicaricídio",
+          "what": "A pena do vicaricídio é aumentada de 1/3 até a metade se o crime é praticado na presença da mulher a quem se pretende causar sofrimento, punição ou controle.",
+          "cond": [
+            "na presença da mulher a quem se pretende causar sofrimento, punição ou controle"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "na presença da mulher a quem se pretende causar sofrimento, punição ou controle;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do vicaricídio",
+          "what": "A pena do vicaricídio é aumentada de 1/3 até a metade se o crime é praticado contra criança ou adolescente ou pessoa idosa ou com deficiência.",
+          "cond": [
+            "vítima criança ou adolescente ou pessoa idosa ou com deficiência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "contra criança ou adolescente ou pessoa idosa ou com deficiência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do vicaricídio",
+          "what": "A pena do vicaricídio é aumentada de 1/3 até a metade se o crime é praticado em descumprimento de medida protetiva de urgência.",
+          "cond": [
+            "em descumprimento de medida protetiva de urgência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "em descumprimento de medida protetiva de urgência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

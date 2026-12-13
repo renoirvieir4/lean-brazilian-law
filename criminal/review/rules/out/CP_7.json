@@ -1,0 +1,409 @@
+{
+ "art": "CP:7",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente (crime cometido no estrangeiro)",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes indicados nos incisos I e II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'os crimes:': as alíneas a a d listam os crimes do inciso I, cada uma com sua regra."
+  },
+  {
+   "path": "I/a",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a vida ou a liberdade do Presidente da República.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra a vida ou a liberdade do Presidente da República;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/b",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/c",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra a administração pública, por quem está a seu serviço;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/d",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente brasileiro ou domiciliado no Brasil",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes de genocídio quando o agente for brasileiro ou domiciliado no Brasil.",
+     "cond": [
+      "agente brasileiro ou domiciliado no Brasil"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de genocídio, quando o agente for brasileiro ou domiciliado no Brasil;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'os crimes:': as alíneas a a c listam os crimes do inciso II, sujeitos às condições do § 2º."
+  },
+  {
+   "path": "II/a",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes que, por tratado ou convenção, o Brasil se obrigou a reprimir.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "que, por tratado ou convenção, o Brasil se obrigou a reprimir;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/b",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente brasileiro",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes praticados por brasileiro.",
+     "cond": [
+      "agente brasileiro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "praticados por brasileiro;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/c",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados.",
+     "cond": [
+      "crime em aeronave ou embarcação brasileira, mercante ou privada",
+      "em território estrangeiro, e aí não julgado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente; juiz",
+     "what": "Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro.",
+     "cond": [
+      "crime do inciso I"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:7",
+       "path": "I"
+      }
+     ],
+     "quote": "Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das condições das alíneas a a e.",
+     "cond": [
+      "agente entra no território nacional",
+      "fato punível também no país em que foi praticado",
+      "crime incluído entre os de extradição autorizada pela lei brasileira",
+      "agente não absolvido no estrangeiro ou não tendo aí cumprido a pena",
+      "agente não perdoado no estrangeiro e punibilidade não extinta, segundo a lei mais favorável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:7",
+       "path": "II"
+      }
+     ],
+     "quote": "Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/a",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Nos casos do inciso II, a lei brasileira só se aplica se o agente entrar no território nacional.",
+     "cond": [
+      "agente entra no território nacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "entrar o agente no território nacional;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/b",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Nos casos do inciso II, a lei brasileira só se aplica se o fato for punível também no país em que foi praticado.",
+     "cond": [
+      "fato punível também no país da prática"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ser o fato punível também no país em que foi praticado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/c",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Nos casos do inciso II, a lei brasileira só se aplica se o crime estiver incluído entre aqueles pelos quais a lei brasileira autoriza a extradição.",
+     "cond": [
+      "crime sujeito a extradição pela lei brasileira"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/d",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Nos casos do inciso II, a lei brasileira só se aplica se o agente não tiver sido absolvido no estrangeiro ou não tiver aí cumprido a pena.",
+     "cond": [
+      "não absolvido no estrangeiro ou não tendo aí cumprido a pena"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/e",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Nos casos do inciso II, a lei brasileira só se aplica se o agente não tiver sido perdoado no estrangeiro ou, por outro motivo, não estiver extinta a punibilidade, segundo a lei mais favorável.",
+     "cond": [
+      "não perdoado no estrangeiro",
+      "punibilidade não extinta, segundo a lei mais favorável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente estrangeiro; juiz",
+     "what": "A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se reunidas as condições do parágrafo anterior e as hipóteses das alíneas a e b.",
+     "cond": [
+      "crime de estrangeiro contra brasileiro fora do Brasil",
+      "reunidas as condições do § 2º",
+      "extradição não pedida ou negada (alínea a)",
+      "requisição do Ministro da Justiça (alínea b)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:7",
+       "path": "p2"
+      }
+     ],
+     "quote": "A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se, reunidas as condições previstas no parágrafo anterior:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/a",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente estrangeiro",
+     "what": "No caso do § 3º, a lei brasileira aplica-se se a extradição não foi pedida ou foi negada.",
+     "cond": [
+      "extradição não pedida ou negada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "não foi pedida ou foi negada a extradição;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/b",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "Ministro da Justiça; agente estrangeiro",
+     "what": "No caso do § 3º, a lei brasileira aplica-se se houve requisição do Ministro da Justiça.",
+     "cond": [
+      "requisição do Ministro da Justiça"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "houve requisição do Ministro da Justiça."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

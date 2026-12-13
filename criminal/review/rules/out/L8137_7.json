@@ -1,0 +1,387 @@
+{
+ "art": "L8137:7",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Constitui crime contra as relações de consumo:' não descreve conduta; as condutas estão nos incisos I a IX."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que favorece ou prefere comprador",
+     "what": "Favorecer ou preferir, sem justa causa, comprador ou freguês, ressalvados os sistemas de entrega ao consumo por distribuidores ou revendedores, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [
+      "sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "favorecer ou preferir, sem justa causa, comprador ou freguês, ressalvados os sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "Mesma conduta que a Lei 1.521/1951, art. 2º, II: favorecer ou preferir comprador ou freguês, com a mesma ressalva dos sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores. 'Sem justa causa' (aqui) e 'em detrimento de outro' (lá) só explicitam a ilicitude e o efeito de toda preferência, sem criar tipo especial. Penas: aqui detenção de 2 a 5 anos ou multa; lá detenção de 6 meses a 2 anos e multa. Nenhuma cláusula decide qual se aplica.",
+     "quote": "favorecer ou preferir, sem justa causa, comprador ou freguês",
+     "other": [
+      {
+       "art": "L1521:2",
+       "path": "II"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante ou fabricante que vende mercadoria fora das prescrições legais",
+     "what": "Vender ou expor à venda mercadoria com embalagem, tipo, especificação, peso ou composição em desacordo com as prescrições legais, ou que não corresponda à classificação oficial, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais, ou que não corresponda à respectiva classificação oficial;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "Mesma conduta que a Lei 1.521/1951, art. 2º, III, na parte do peso e da composição: vender ou expor à venda mercadoria cujo peso ou composição desatende as regras oficiais. 'Cujo fabrico haja desatendido a determinações oficiais' diz como a mercadoria ficou irregular, não um objeto distinto; esta alínea só acrescenta outras hipóteses (embalagem, tipo, especificação, classificação oficial). Penas: aqui detenção de 2 a 5 anos ou multa; lá detenção de 6 meses a 2 anos e multa. Nenhuma cláusula decide qual se aplica.",
+     "quote": "vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais",
+     "other": [
+      {
+       "art": "L1521:2",
+       "path": "III"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que mistura mercadorias",
+     "what": "Misturar gêneros e mercadorias de espécies diferentes para vendê-los ou expô-los à venda como puros é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "misturar gêneros e mercadorias de espécies diferentes, para vendê-los ou expô-los à venda como puros;"
+    },
+    {
+     "kind": "crime",
+     "who": "comerciante que mistura mercadorias",
+     "what": "Misturar gêneros e mercadorias de qualidades desiguais para vendê-los por preço fixado para os de mais alto custo é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "misturar gêneros e mercadorias de qualidades desiguais para vendê-los ou expô-los à venda por preço estabelecido para os demais mais alto custo;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "A Lei 1.521/1951, art. 2º, V, tem as mesmas duas condutas quase com as mesmas palavras: misturar gêneros e mercadorias de espécies diferentes para expô-los à venda ou vendê-los como puros, e misturar os de qualidades desiguais para vendê-los pelo preço dos de mais alto custo. Penas: aqui detenção de 2 a 5 anos ou multa; lá detenção de 6 meses a 2 anos e multa. Nenhuma cláusula decide qual se aplica.",
+     "quote": "misturar gêneros e mercadorias de espécies diferentes, para vendê-los ou expô-los à venda como puros;",
+     "other": [
+      {
+       "art": "L1521:2",
+       "path": "V"
+      }
+     ],
+     "secondReading": "confirmed"
+    },
+    {
+     "kind": "wrongWord",
+     "why": "'Para os demais mais alto custo' não tem sentido: deve ser 'para os de mais alto custo' (os gêneros de custo mais alto), como na lei publicada (data/source2/l8137-original.html) e na Lei 1.521/1951, art. 2º, V ('por preço marcado para os de mais alto custo'). Erro da compilação; o sentido é claro.",
+     "quote": "por preço estabelecido para os demais mais alto custo",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que fraude preços",
+     "what": "Fraudar preços por meio de alteração, divisão, junção ou aviso de insumo não empregado, conforme as alíneas a a d, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fraudar preços por meio de:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV/a",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que fraude preços",
+     "what": "Fraudar preços por meio de alteração, sem modificação essencial ou de qualidade, de denominação, sinal externo, marca, embalagem, especificação técnica, descrição, volume, peso, pintura ou acabamento de bem ou serviço é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "alteração, sem modificação essencial ou de qualidade, de elementos tais como denominação, sinal externo, marca, embalagem, especificação técnica, descrição, volume, peso, pintura ou acabamento de bem ou serviço;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV/b",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que fraude preços",
+     "what": "Fraudar preços pela divisão em partes de bem ou serviço habitualmente oferecido à venda em conjunto é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "divisão em partes de bem ou serviço, habitualmente oferecido à venda em conjunto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV/c",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que fraude preços",
+     "what": "Fraudar preços pela junção de bens ou serviços comumente oferecidos à venda em separado é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "junção de bens ou serviços, comumente oferecidos à venda em separado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV/d",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que fraude preços",
+     "what": "Fraudar preços pelo aviso de inclusão de insumo não empregado na produção do bem ou na prestação do serviço é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "aviso de inclusão de insumo não empregado na produção do bem ou na prestação dos serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que cobra a prazo com comissão ou juros ilegais",
+     "what": "Elevar o valor cobrado nas vendas a prazo de bens ou serviços, mediante exigência de comissão ou de taxa de juros ilegais, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "elevar o valor cobrado nas vendas a prazo de bens ou serviços, mediante a exigência de comissão ou de taxa de juros ilegais;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor que sonega insumos ou bens",
+     "what": "Sonegar insumos ou bens, recusando-se a vendê-los a quem pretenda comprá-los nas condições publicamente ofertadas, ou retê-los para especulação, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sonegar insumos ou bens, recusando-se a vendê-los a quem pretenda comprá-los nas condições publicamente ofertadas, ou retê-los para o fim de especulação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fornecedor ou anunciante que induz o consumidor a erro",
+     "what": "Induzir o consumidor ou usuário a erro, por indicação ou afirmação falsa ou enganosa sobre a natureza ou qualidade do bem ou serviço, por qualquer meio, inclusive publicidade, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "induzir o consumidor ou usuário a erro, por via de indicação ou afirmação falsa ou enganosa sobre a natureza, qualidade do bem ou serviço, utilizando-se de qualquer meio, inclusive a veiculação ou divulgação publicitária;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VIII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que destrói ou danifica matéria-prima ou mercadoria",
+     "what": "Destruir, inutilizar ou danificar matéria-prima ou mercadoria, com o fim de provocar alta de preço, em proveito próprio ou de terceiros, é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "destruir, inutilizar ou danificar matéria-prima ou mercadoria, com o fim de provocar alta de preço, em proveito próprio ou de terceiros;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IX",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "comerciante que vende ou entrega mercadoria imprópria ao consumo",
+     "what": "Vender, ter em depósito para vender ou expor à venda ou entregar matéria-prima ou mercadoria em condições impróprias ao consumo é crime contra as relações de consumo, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vender, ter em depósito para vender ou expor à venda ou, de qualquer forma, entregar matéria-prima ou mercadoria, em condições impróprias ao consumo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que pratica por culpa as condutas dos incisos II, III ou IX",
+     "what": "A modalidade culposa das condutas dos incisos II, III e IX é punida, com a pena da linha Pena deste artigo reduzida (a detenção de um terço, ou a multa à quinta parte).",
+     "cond": [
+      "culpa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:7",
+       "path": "II"
+      },
+      {
+       "art": "L8137:7",
+       "path": "III"
+      },
+      {
+       "art": "L8137:7",
+       "path": "IX"
+      }
+     ],
+     "quote": "Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa"
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Na modalidade culposa dos incisos II, III e IX, a pena de detenção é reduzida de um terço, ou a de multa à quinta parte.",
+     "cond": [
+      "modalidade culposa nas hipóteses dos incisos II, III e IX"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "detenção reduzida de 1/3 (um terço); multa reduzida à quinta parte",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:7",
+       "path": "II"
+      },
+      {
+       "art": "L8137:7",
+       "path": "III"
+      },
+      {
+       "art": "L8137:7",
+       "path": "IX"
+      }
+     ],
+     "quote": "reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "why": "'A pena e a detenção' deve ser 'a pena de detenção': a pena do art. 7º é detenção ou multa, e a frase as contrapõe ('a [pena] de detenção ... ou a de multa'); 'pena' e 'detenção' não são duas coisas a reduzir. Está assim na lei publicada (data/source2/l8137-original.html); o sentido é claro.",
+     "quote": "reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

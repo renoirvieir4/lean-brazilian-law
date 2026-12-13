@@ -1,0 +1,54 @@
+{
+  "art": "CP:126",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (provoca o aborto com consentimento da gestante)",
+          "what": "Provocar aborto com o consentimento da gestante é crime punido com reclusão de um a quatro anos.",
+          "cond": [
+            "com o consentimento da gestante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a quatro anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Provocar aborto com o consentimento da gestante:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do aborto",
+          "what": "Aplica-se a pena do art. 125 (reclusão de três a dez anos) se a gestante não é maior de quatorze anos, ou é alienada ou débil mental, ou se o consentimento é obtido mediante fraude, grave ameaça ou violência.",
+          "cond": [
+            "gestante não maior de quatorze anos",
+            "gestante alienada ou débil mental",
+            "consentimento obtido mediante fraude, grave ameaça ou violência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a pena do art. 125 (reclusão, de três a dez anos)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:125",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se a pena do artigo anterior, se a gestante não é maior de quatorze anos, ou é alienada ou debil mental, ou se o consentimento é obtido mediante fraude, grave ameaça ou violência"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

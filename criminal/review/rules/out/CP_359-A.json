@@ -1,0 +1,89 @@
+{
+  "art": "CP:359-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem ordena, autoriza ou realiza a operação)",
+          "what": "Ordenar, autorizar ou realizar operação de crédito, interno ou externo, sem prévia autorização legislativa, é crime (contratação de operação de crédito), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "sem prévia autorização legislativa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ordenar, autorizar ou realizar operação de crédito, interno ou externo, sem prévia autorização legislativa:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem ordena, autoriza ou realiza a operação)",
+          "what": "Incide na mesma pena quem ordena, autoriza ou realiza operação de crédito, interno ou externo, nas hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incide na mesma pena quem ordena, autoriza ou realiza operação de crédito, interno ou externo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem ordena, autoriza ou realiza a operação)",
+          "what": "Ordenar, autorizar ou realizar operação de crédito, com inobservância de limite, condição ou montante estabelecido em lei ou em resolução do Senado Federal, é crime punido com a pena do caput.",
+          "cond": [
+            "inobservância de limite, condição ou montante estabelecido em lei ou em resolução do Senado Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "com inobservância de limite, condição ou montante estabelecido em lei ou em resolução do Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem ordena, autoriza ou realiza a operação)",
+          "what": "Ordenar, autorizar ou realizar operação de crédito quando o montante da dívida consolidada ultrapassa o limite máximo autorizado por lei é crime punido com a pena do caput.",
+          "cond": [
+            "montante da dívida consolidada que ultrapassa o limite máximo autorizado por lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando o montante da dívida consolidada ultrapassa o limite máximo autorizado por lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

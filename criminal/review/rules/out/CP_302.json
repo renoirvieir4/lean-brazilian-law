@@ -1,0 +1,52 @@
+{
+ "art": "CP:302",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "médico (no exercício da profissão)",
+     "what": "Dar o médico, no exercício da profissão, atestado falso é crime, punido com detenção de um mês a um ano (linha \"Pena\").",
+     "cond": [
+      "no exercício da profissão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Dar o médico, no exercício da sua profissão, atestado falso:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "médico que pratica o crime com fim de lucro",
+     "what": "Se o crime é cometido com fim de lucro, aplica-se também multa.",
+     "cond": [
+      "cometido com o fim de lucro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:302",
+       "path": ""
+      }
+     ],
+     "quote": "Se o crime é cometido com o fim de lucro, aplica-se também multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

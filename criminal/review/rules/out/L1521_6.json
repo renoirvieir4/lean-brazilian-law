@@ -1,0 +1,46 @@
+{
+ "art": "L1521:6",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Verificado crime contra a economia popular ou contra a saúde pública (Capítulo III do Título VIII do Código Penal), o juiz, atendendo à gravidade do fato, sua repercussão e efeitos, declara na sentença a interdição de direito do art. 69, IV, do Código Penal, de seis meses a um ano. (Na numeração de 1940, o art. 69, IV, era a incapacidade temporária para profissão ou atividade que dependa de habilitação especial, licença ou autorização do poder público, hoje art. 47, II; o art. 69 atual trata do concurso material e não tem incisos.)",
+     "cond": [
+      "crime contra a economia popular ou contra a saúde pública",
+      "gravidade do fato, repercussão e efeitos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 6 meses a 1 ano",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:47",
+       "path": "II"
+      }
+     ],
+     "quote": "o juiz, na sentença, declarará a interdição de direito, determinada no art. 69, IV, do Código Penal, de 6 (seis) meses a 1 (um) ano"
+    },
+    {
+     "kind": "power",
+     "who": "juiz, mediante representação da autoridade policial",
+     "what": "Mediante representação da autoridade policial, o juiz pode decretar, em 48 horas, a suspensão provisória do exercício da profissão ou atividade do infrator, por 15 dias.",
+     "cond": [
+      "representação da autoridade policial"
+     ],
+     "exc": [],
+     "when": "decretada em 48 horas; suspensão de 15 dias",
+     "amt": "15 dias",
+     "scope": "",
+     "refs": [],
+     "quote": "mediante representação da autoridade policial, poderá decretar, dentro de 48 (quarenta e oito) horas, a suspensão provisória, pelo prazo de 15 (quinze) dias, do exercício da profissão ou atividade do infrator"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

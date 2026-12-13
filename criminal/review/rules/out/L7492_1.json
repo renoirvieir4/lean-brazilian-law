@@ -1,0 +1,102 @@
+{
+  "art": "L7492:1",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica de direito público ou privado",
+          "what": "Para efeito desta lei, considera-se instituição financeira a pessoa jurídica, de direito público ou privado, que tenha como atividade principal ou acessória, cumulativamente ou não, a captação, intermediação ou aplicação de recursos financeiros de terceiros, em moeda nacional ou estrangeira, ou a custódia, emissão, distribuição, negociação, intermediação ou administração de valores mobiliários.",
+          "cond": [
+            "atividade principal ou acessória, cumulativamente ou não, de captação, intermediação ou aplicação de recursos financeiros de terceiros, em moeda nacional ou estrangeira",
+            "ou de custódia, emissão, distribuição, negociação, intermediação ou administração de valores mobiliários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito desta lei",
+          "refs": [],
+          "quote": "Considera-se instituição financeira, para efeito desta lei, a pessoa jurídica de direito público ou privado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Equipara-se à instituição financeira:'. Os incisos I, I-A e II dizem quem é equiparado; o conteúdo está neles."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica",
+          "what": "Equipara-se à instituição financeira a pessoa jurídica que capte ou administre seguros, câmbio, consórcio, capitalização ou qualquer tipo de poupança, ou recursos de terceiros.",
+          "cond": [
+            "captação ou administração de seguros, câmbio, consórcio, capitalização, poupança ou recursos de terceiros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito desta lei",
+          "refs": [],
+          "quote": "a pessoa jurídica que capte ou administre seguros, câmbio, consórcio, capitalização ou qualquer tipo de poupança, ou recursos de terceiros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I-A",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica que ofereça serviços com ativos virtuais",
+          "what": "Equipara-se à instituição financeira a pessoa jurídica que ofereça serviços referentes a operações com ativos virtuais, inclusive intermediação, negociação ou custódia.",
+          "cond": [
+            "oferta de serviços referentes a operações com ativos virtuais, inclusive intermediação, negociação ou custódia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito desta lei",
+          "refs": [],
+          "quote": "a pessoa jurídica que ofereça serviços referentes a operações com ativos virtuais, inclusive intermediação, negociação ou custódia;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa natural que exerça as atividades do art. 1º",
+          "what": "Equipara-se à instituição financeira a pessoa natural que exerça quaisquer das atividades referidas no art. 1º, ainda que de forma eventual.",
+          "cond": [
+            "exercício de quaisquer das atividades referidas neste artigo",
+            "exercício ainda que de forma eventual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito desta lei",
+          "refs": [
+            {
+              "art": "L7492:1",
+              "path": ""
+            }
+          ],
+          "quote": "a pessoa natural que exerça quaisquer das atividades referidas neste artigo, ainda que de forma eventual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

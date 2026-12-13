@@ -1,0 +1,69 @@
+{
+  "art": "CP:267",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Causar epidemia, mediante a propagação de germes patogênicos, é crime punido com reclusão de dez a quinze anos.",
+          "cond": [
+            "propagação de germes patogênicos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Causar epidemia, mediante a propagação de germes patogênicos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "Se do fato resulta morte, a pena é aplicada em dobro.",
+          "cond": [
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do fato resulta morte, a pena é aplicada em dobro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de culpa, a pena é de detenção de um a dois anos, ou, se resulta morte, de dois a quatro anos.",
+          "cond": [
+            "culpa",
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de culpa, a pena é de detenção, de um a dois anos, ou, se resulta morte, de dois a quatro anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "art": "L8137:20",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Altera o § 1º do art. 316 do Código Penal (excesso de exação): o funcionário que exige tributo que sabe ou deveria saber indevido, ou emprega meio vexatório ou gravoso na cobrança, passa a ter pena de reclusão de 3 a 8 anos e multa. Norma de alteração.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:316",
+       "path": "p1"
+      },
+      {
+       "art": "CP:316",
+       "path": "p1/pena"
+      }
+     ],
+     "quote": "O § 1° do art. 316 do Decreto-Lei n° 2 848, de 7 de dezembro de 1940 Código Penal, passa a ter a seguinte redação:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "why": "'N° 2 848' perdeu o ponto do número do Código ('2.848', como na lei publicada, data/source2/l8137-original.html; o erro da compilação fez a leitura automática tomar a citação por externa), e falta o travessão entre a data e o aposto 'Código Penal' (os arts. 15, 19 e 23 escrevem '1940 - Código Penal'). O sentido é claro.",
+     "quote": "Decreto-Lei n° 2 848, de 7 de dezembro de 1940 Código Penal",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

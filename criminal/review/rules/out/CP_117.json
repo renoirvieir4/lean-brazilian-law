@@ -1,0 +1,195 @@
+{
+  "art": "CP:117",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O curso da prescrição interrompe-se:'. Incisos I to VI are interruption grounds, each encoded with this lead-in. §§ 1º and 2º are separate."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente; autores do crime",
+          "what": "O curso da prescrição interrompe-se pelo recebimento da denúncia ou da queixa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo recebimento da denúncia ou da queixa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "O curso da prescrição interrompe-se pela pronúncia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela pronúncia;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "O curso da prescrição interrompe-se pela decisão confirmatória da pronúncia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela decisão confirmatória da pronúncia;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "O curso da prescrição interrompe-se pela publicação da sentença ou acórdão condenatórios recorríveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela publicação da sentença ou acórdão condenatórios recorríveis;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "O curso da prescrição interrompe-se pelo início ou continuação do cumprimento da pena.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo início ou continuação do cumprimento da pena;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "O curso da prescrição interrompe-se pela reincidência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela reincidência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "autores do crime",
+          "what": "A interrupção da prescrição produz efeitos relativamente a todos os autores do crime, salvo nos casos dos incisos V e VI deste artigo (início ou continuação do cumprimento da pena; reincidência).",
+          "cond": [],
+          "exc": [
+            "casos dos incisos V e VI do art. 117"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:117",
+              "path": "V"
+            },
+            {
+              "art": "CP:117",
+              "path": "VI"
+            }
+          ],
+          "quote": "Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz efeitos relativamente a todos os autores do crime."
+        },
+        {
+          "kind": "effect",
+          "who": "agentes de crimes conexos",
+          "what": "Nos crimes conexos que sejam objeto do mesmo processo, a interrupção da prescrição relativa a qualquer deles estende-se aos demais.",
+          "cond": [
+            "crimes conexos que sejam objeto do mesmo processo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos crimes conexos, que sejam objeto do mesmo processo, estende-se aos demais a interrupção relativa a qualquer deles."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "Interrompida a prescrição, todo o prazo começa a correr novamente do dia da interrupção.",
+          "cond": [],
+          "exc": [
+            "hipótese do inciso V deste artigo"
+          ],
+          "when": "todo o prazo começa a correr novamente do dia da interrupção",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:117",
+              "path": "V"
+            }
+          ],
+          "quote": "Interrompida a prescrição, salvo a hipótese do inciso V deste artigo, todo o prazo começa a correr, novamente, do dia da interrupção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

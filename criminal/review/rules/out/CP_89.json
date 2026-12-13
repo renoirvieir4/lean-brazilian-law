@@ -1,0 +1,26 @@
+{
+  "art": "CP:89",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "juiz",
+          "what": "O juiz não pode declarar extinta a pena enquanto não transitar em julgado a sentença do processo em que o liberado responde por crime cometido na vigência do livramento.",
+          "cond": [
+            "processo em que o liberado responde por crime cometido na vigência do livramento"
+          ],
+          "exc": [],
+          "when": "enquanto não passar em julgado a sentença",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz não poderá declarar extinta a pena, enquanto não passar em julgado a sentença em processo a que responde o liberado, por crime cometido na vigência do livramento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

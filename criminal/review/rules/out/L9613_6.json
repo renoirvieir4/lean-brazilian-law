@@ -1,0 +1,88 @@
+{
+  "art": "L9613:6",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'A pessoa responsável pela administração dos bens:'; os incisos I e II dizem seus direitos e deveres, e o parágrafo único trata da comunicação ao Ministério Público."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "pessoa responsável pela administração dos bens",
+          "what": "A pessoa responsável pela administração dos bens tem direito a remuneração fixada pelo juiz, satisfeita com o produto dos bens objeto da administração.",
+          "cond": [
+            "administração de bens sujeitos a medidas assecuratórias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fará jus a uma remuneração, fixada pelo juiz, que será satisfeita com o produto dos bens objeto da administração;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa responsável pela administração dos bens",
+          "what": "A pessoa responsável pela administração dos bens presta, por determinação judicial, informações periódicas sobre a situação dos bens, bem como explicações e detalhamentos sobre investimentos e reinvestimentos realizados.",
+          "cond": [
+            "determinação judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prestará, por determinação judicial, informações periódicas da situação dos bens sob sua administração, bem como explicações e detalhamentos sobre investimentos e reinvestimentos realizados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoa responsável pela administração dos bens",
+          "what": "Os atos de administração dos bens sujeitos a medidas assecuratórias são levados ao conhecimento do Ministério Público.",
+          "cond": [
+            "bens sujeitos a medidas assecuratórias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os atos relativos à administração dos bens sujeitos a medidas assecuratórias serão levados ao conhecimento do Ministério Público"
+        },
+        {
+          "kind": "power",
+          "who": "Ministério Público",
+          "what": "O Ministério Público requer o que entender cabível sobre os atos de administração dos bens.",
+          "cond": [
+            "atos de administração dos bens sujeitos a medidas assecuratórias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que requererá o que entender cabível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

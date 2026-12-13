@@ -1,0 +1,170 @@
+{
+  "art": "L12846:6",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica responsável por ato lesivo; autoridade administrativa",
+          "what": "Na esfera administrativa, aplicam-se às pessoas jurídicas responsáveis por atos lesivos as sanções dos incisos I (multa) e II (publicação extraordinária da decisão condenatória).",
+          "cond": [
+            "pessoa jurídica considerada responsável por ato lesivo desta Lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na esfera administrativa, serão aplicadas às pessoas jurídicas consideradas responsáveis pelos atos lesivos previstos nesta Lei as seguintes sanções:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica",
+          "what": "Sanção administrativa aplicável às pessoas jurídicas consideradas responsáveis pelos atos lesivos desta Lei: multa de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, nunca inferior à vantagem auferida, quando for possível estimá-la.",
+          "cond": [
+            "vantagem auferida, quando estimável, como piso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 0,1% (um décimo por cento) a 20% (vinte por cento) do faturamento bruto",
+          "scope": "",
+          "refs": [],
+          "quote": "multa, no valor de 0,1% (um décimo por cento) a 20% (vinte por cento) do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica",
+          "what": "Sanção administrativa aplicável às pessoas jurídicas consideradas responsáveis pelos atos lesivos desta Lei: publicação extraordinária da decisão condenatória.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "publicação extraordinária da decisão condenatória."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "autoridade administrativa",
+          "what": "As sanções são aplicadas fundamentadamente, isolada ou cumulativamente, conforme as peculiaridades do caso concreto, a gravidade e a natureza das infrações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As sanções serão aplicadas fundamentadamente, isolada ou cumulativamente, de acordo com as peculiaridades do caso concreto e com a gravidade e natureza das infrações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "autoridade administrativa; Advocacia Pública",
+          "what": "A aplicação das sanções é precedida de manifestação jurídica da Advocacia Pública ou de órgão de assistência jurídica equivalente do ente público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aplicação das sanções previstas neste artigo será precedida da manifestação jurídica elaborada pela Advocacia Pública ou pelo órgão de assistência jurídica, ou equivalente, do ente público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa jurídica",
+          "what": "A aplicação das sanções administrativas não exclui, em qualquer hipótese, a obrigação de reparação integral do dano causado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aplicação das sanções previstas neste artigo não exclui, em qualquer hipótese, a obrigação da reparação integral do dano causado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "autoridade administrativa",
+          "what": "Se não for possível usar o critério do faturamento bruto do inciso I, a multa fica entre R$ 6.000,00 e R$ 60.000.000,00.",
+          "cond": [
+            "impossibilidade de usar o critério do faturamento bruto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de R$ 6.000,00 (seis mil reais) a R$ 60.000.000,00 (sessenta milhões de reais)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:6",
+              "path": "I"
+            }
+          ],
+          "quote": "Na hipótese do inciso I do caput, caso não seja possível utilizar o critério do valor do faturamento bruto da pessoa jurídica, a multa será de R$ 6.000,00 (seis mil reais) a R$ 60.000.000,00 (sessenta milhões de reais)."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica",
+          "what": "A publicação extraordinária ocorre por extrato de sentença, a expensas da pessoa jurídica, em meios de grande circulação na área da infração e de atuação da pessoa jurídica (ou, na falta, em publicação de circulação nacional), e por edital afixado pelo prazo mínimo de 30 dias no local da atividade e no sítio eletrônico.",
+          "cond": [
+            "publicação de circulação nacional somente na falta de meios de comunicação de grande circulação na área da prática da infração e de atuação da pessoa jurídica"
+          ],
+          "exc": [],
+          "when": "edital afixado pelo prazo mínimo de 30 (trinta) dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A publicação extraordinária da decisão condenatória ocorrerá na forma de extrato de sentença, a expensas da pessoa jurídica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

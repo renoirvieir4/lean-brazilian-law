@@ -1,0 +1,77 @@
+{
+  "art": "CP:258",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se do crime doloso de perigo comum resulta lesão corporal de natureza grave, a pena privativa de liberdade é aumentada de metade.",
+          "cond": [
+            "crime doloso de perigo comum",
+            "resulta lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do crime doloso de perigo comum resulta lesão corporal de natureza grave, a pena privativa de liberdade é aumentada de metade"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se do crime doloso de perigo comum resulta morte, a pena privativa de liberdade é aplicada em dobro.",
+          "cond": [
+            "crime doloso de perigo comum",
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "se resulta morte, é aplicada em dobro"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "No caso de culpa, se do fato resulta lesão corporal, a pena é aumentada de metade.",
+          "cond": [
+            "culpa",
+            "resulta lesão corporal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de culpa, se do fato resulta lesão corporal, a pena aumenta-se de metade"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "No caso de culpa, se do fato resulta morte, aplica-se a pena do homicídio culposo (art. 121, § 3º) aumentada de um terço.",
+          "cond": [
+            "culpa",
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a pena do homicídio culposo aumentada de um terço",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": "p3"
+            }
+          ],
+          "quote": "se resulta morte, aplica-se a pena cominada ao homicídio culposo, aumentada de um terço"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

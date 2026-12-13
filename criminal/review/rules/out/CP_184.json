@@ -1,0 +1,134 @@
+{
+  "art": "CP:184",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (violador)",
+          "what": "Violar direitos de autor e os que lhe são conexos é crime de violação de direito autoral, punido com a pena da linha 'Pena' (detenção, de 3 meses a 1 ano, ou multa).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Violar direitos de autor e os que lhe são conexos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (violador por reprodução)",
+          "what": "Reproduzir total ou parcialmente, com intuito de lucro direto ou indireto, por qualquer meio ou processo, obra intelectual, interpretação, execução ou fonograma, sem autorização expressa de quem tem o direito, é crime punido com reclusão de 2 a 4 anos e multa (linha 'Pena' de § 1º).",
+          "cond": [
+            "reprodução total ou parcial",
+            "intuito de lucro direto ou indireto",
+            "por qualquer meio ou processo",
+            "sem autorização expressa do autor, do artista intérprete ou executante, do produtor ou de quem os represente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a violação consistir em reprodução total ou parcial, com intuito de lucro direto ou indireto, por qualquer meio ou processo, de obra intelectual, interpretação, execução ou fonograma, sem autorização expressa do autor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (distribuidor, vendedor ou depositário)",
+          "what": "Quem, com intuito de lucro direto ou indireto, distribui, vende, expõe à venda, aluga, introduz no País, adquire, oculta ou tem em depósito original ou cópia de obra intelectual ou fonograma reproduzido com violação do direito de autor, do direito de artista intérprete ou executante ou do direito do produtor de fonograma, ou, ainda, aluga original ou cópia de obra intelectual ou fonograma sem a expressa autorização dos titulares dos direitos ou de quem os represente, incorre na mesma pena do § 1º (reclusão de 2 a 4 anos e multa).",
+          "cond": [
+            "intuito de lucro direto ou indireto",
+            "original ou cópia de obra intelectual ou fonograma reproduzido com violação do direito de autor, do direito de artista intérprete ou executante ou do direito do produtor de fonograma",
+            "ou aluguel de original ou cópia de obra intelectual ou fonograma sem a expressa autorização dos titulares dos direitos ou de quem os represente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:184",
+              "path": "p1"
+            }
+          ],
+          "quote": "Na mesma pena do § 1o incorre quem, com o intuito de lucro direto ou indireto, distribui, vende, expõe à venda, aluga, introduz no País, adquire, oculta, tem em depósito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem oferece ao público)",
+          "what": "Oferecer ao público obra ou produção, mediante sistema que permita ao usuário selecioná-la para recebê-la em tempo e lugar previamente determinados, com intuito de lucro direto ou indireto e sem autorização expressa, é crime punido com reclusão de 2 a 4 anos e multa (linha 'Pena' de § 3º).",
+          "cond": [
+            "oferecimento ao público por sistema de seleção de obra",
+            "intuito de lucro direto ou indireto",
+            "sem autorização expressa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a violação consistir no oferecimento ao público, mediante cabo, fibra ótica, satélite, ondas ou qualquer outro sistema"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente",
+          "what": "Os §§ 1º, 2º e 3º não se aplicam às exceções ou limitações ao direito de autor previstas na Lei nº 9.610/1998, nem à cópia de obra intelectual ou fonograma, em um só exemplar, para uso privado do copista, sem intuito de lucro direto ou indireto.",
+          "cond": [
+            "exceção ou limitação ao direito de autor ou aos que lhe são conexos, conforme a Lei nº 9.610/1998",
+            "ou cópia de obra intelectual ou fonograma, em um só exemplar, para uso privado do copista, sem intuito de lucro direto ou indireto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:184",
+              "path": "p1"
+            },
+            {
+              "art": "CP:184",
+              "path": "p2"
+            },
+            {
+              "art": "CP:184",
+              "path": "p3"
+            }
+          ],
+          "quote": "O disposto nos §§ 1o, 2o e 3o não se aplica quando se tratar de exceção ou limitação ao direito de autor ou os que lhe são conexos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

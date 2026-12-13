@@ -1,0 +1,27 @@
+{
+ "art": "CP:19",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "Pelo resultado que agrava especialmente a pena só responde o agente que o causou ao menos culposamente.",
+     "cond": [
+      "resultado que agrava especialmente a pena",
+      "causado ao menos culposamente pelo agente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "art": "CP:128",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "médico",
+          "what": "Não se pune o aborto praticado por médico nas hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se pune o aborto praticado por médico:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "médico",
+          "what": "Não se pune o aborto praticado por médico se não há outro meio de salvar a vida da gestante.",
+          "cond": [
+            "não há outro meio de salvar a vida da gestante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se não há outro meio de salvar a vida da gestante;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "médico",
+          "what": "Não se pune o aborto praticado por médico se a gravidez resulta de estupro e o aborto é precedido de consentimento da gestante ou, quando incapaz, de seu representante legal.",
+          "cond": [
+            "gravidez resultante de estupro",
+            "aborto precedido de consentimento da gestante ou, quando incapaz, de seu representante legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a gravidez resulta de estupro e o aborto é precedido de consentimento da gestante ou, quando incapaz, de seu representante legal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

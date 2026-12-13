@@ -1,0 +1,112 @@
+{
+  "art": "CP:218-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem submete, induz, atrai, facilita ou impede o abandono)",
+          "what": "Submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual alguém menor de 18 anos, ou que não tem o necessário discernimento por enfermidade ou deficiência mental, facilitar essa exploração, ou impedir ou dificultar que a vítima a abandone, é crime punido com reclusão de 7 a 16 anos, e multa.",
+          "cond": [
+            "vítima menor de 18 anos, ou sem o necessário discernimento por enfermidade ou deficiência mental",
+            "submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual; facilitá-la; impedir ou dificultar que a vítima a abandone"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual alguém menor de 18 (dezoito) anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Incorre nas mesmas penas:'): incisos I and II state the equivalent conducts."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem pratica o ato sexual com a vítima)",
+          "what": "Quem pratica conjunção carnal ou outro ato libidinoso com alguém menor de 18 e maior de 14 anos na situação descrita no caput incorre nas mesmas penas do caput.",
+          "cond": [
+            "vítima menor de 18 e maior de 14 anos",
+            "situação descrita no caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:218-B",
+              "path": ""
+            }
+          ],
+          "quote": "quem pratica conjunção carnal ou outro ato libidinoso com alguém menor de 18 (dezoito) e maior de 14 (catorze) anos na situação descrita no caput deste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "proprietário, gerente ou responsável pelo local",
+          "what": "O proprietário, o gerente ou o responsável pelo local em que se verifiquem as práticas do caput incorre nas mesmas penas do caput.",
+          "cond": [
+            "proprietário, gerente ou responsável pelo local onde se verifiquem as práticas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:218-B",
+              "path": ""
+            }
+          ],
+          "quote": "o proprietário, o gerente ou o responsável pelo local em que se verifiquem as práticas referidas no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; estabelecimento",
+          "what": "Na hipótese do § 2º, II, a cassação da licença de localização e de funcionamento do estabelecimento é efeito obrigatório da condenação.",
+          "cond": [
+            "hipótese do inciso II do § 2º (proprietário, gerente ou responsável pelo local)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:218-B",
+              "path": "p2/II"
+            }
+          ],
+          "quote": "Na hipótese do inciso II do § 2o, constitui efeito obrigatório da condenação a cassação da licença de localização e de funcionamento do estabelecimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

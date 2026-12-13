@@ -1,0 +1,161 @@
+{
+ "art": "L8137:1",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as condutas dos incisos, é crime contra a ordem tributária, punido com a pena da linha Pena deste artigo.",
+     "cond": [
+      "mediante uma das condutas dos incisos I a V"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante omissão de informação ou declaração falsa às autoridades fazendárias, é crime contra a ordem tributária, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "omitir informação, ou prestar declaração falsa às autoridades fazendárias;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante fraude à fiscalização tributária, inserindo elementos inexatos ou omitindo operação de qualquer natureza em documento ou livro exigido pela lei fiscal, é crime contra a ordem tributária, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante falsificação ou alteração de nota fiscal, fatura, duplicata, nota de venda ou qualquer outro documento relativo à operação tributável, é crime contra a ordem tributária, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante elaboração, distribuição, fornecimento, emissão ou utilização de documento que o agente saiba ou deva saber falso ou inexato, é crime contra a ordem tributária, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, negando ou deixando de fornecer, quando obrigatório, nota fiscal ou documento equivalente relativo a venda de mercadoria ou prestação de serviço efetivamente realizada, ou fornecendo-a em desacordo com a legislação, é crime contra a ordem tributária, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que não atende à exigência da autoridade",
+     "what": "Deixar de atender, no prazo de 10 dias, à exigência da autoridade caracteriza a infração do inciso V (nota fiscal).",
+     "cond": [
+      "falta de atendimento da exigência da autoridade no prazo de 10 dias"
+     ],
+     "exc": [],
+     "when": "10 dias",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:1",
+       "path": "V"
+      }
+     ],
+     "quote": "caracteriza a infração prevista no inciso V"
+    },
+    {
+     "kind": "permission",
+     "who": "autoridade fazendária",
+     "what": "O prazo de dez dias para atender à exigência da autoridade pode ser convertido em horas, conforme a maior ou menor complexidade da matéria ou a dificuldade de atendimento.",
+     "cond": [
+      "complexidade da matéria ou dificuldade de atendimento"
+     ],
+     "exc": [],
+     "when": "10 dias, convertíveis em horas",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "que poderá ser convertido em horas em razão da maior ou menor complexidade da matéria ou da dificuldade quanto ao atendimento da exigência"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

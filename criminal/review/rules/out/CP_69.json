@@ -1,0 +1,86 @@
+{
+ "art": "CP:69",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "No concurso material, quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido.",
+     "cond": [
+      "mais de uma ação ou omissão",
+      "dois ou mais crimes, idênticos ou não"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido."
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro a de reclusão.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "No concurso material, se ao agente foi aplicada pena privativa de liberdade não suspensa por um dos crimes, é incabível para os demais a substituição do art. 44.",
+     "cond": [
+      "pena privativa de liberdade não suspensa por um dos crimes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:44",
+       "path": ""
+      }
+     ],
+     "quote": "Na hipótese deste artigo, quando ao agente tiver sido aplicada pena privativa de liberdade, não suspensa, por um dos crimes, para os demais será incabível a substituição de que trata o art. 44 deste Código."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; condenado",
+     "what": "Quando forem aplicadas penas restritivas de direitos, o condenado cumpre simultaneamente as compatíveis entre si e sucessivamente as demais.",
+     "cond": [
+      "penas restritivas de direitos aplicadas no concurso"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quando forem aplicadas penas restritivas de direitos, o condenado cumprirá simultaneamente as que forem compatíveis entre si e sucessivamente as demais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

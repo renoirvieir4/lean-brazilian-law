@@ -1,0 +1,52 @@
+{
+  "art": "L7492:29",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério Público Federal",
+          "what": "O Ministério Público Federal, sempre que julgar necessário, pode requisitar de qualquer autoridade informação, documento ou diligência relativa à prova dos crimes desta lei.",
+          "cond": [
+            "sempre que julgar necessário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O órgão do Ministério Público Federal, sempre que julgar necessário, poderá requisitar, a qualquer autoridade, informação, documento ou diligência, relativa à prova dos crimes previstos nesta lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "destinatário da requisição do caput",
+          "what": "O sigilo de serviços e operações financeiras não pode ser invocado como óbice ao atendimento da requisição do caput.",
+          "cond": [
+            "requisição prevista no caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:29",
+              "path": ""
+            }
+          ],
+          "quote": "O sigilo dos serviços e operações financeiras não pode ser invocado como óbice ao atendimento da requisição prevista no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

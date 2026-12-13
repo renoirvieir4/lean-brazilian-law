@@ -1,0 +1,50 @@
+{
+  "art": "L7492:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Imprimir, reproduzir, fabricar ou pôr em circulação, sem autorização escrita da sociedade emissora, certificado, cautela ou outro documento representativo de título ou valor mobiliário é crime, punido com a pena de reclusão de dois a oito anos e multa (linha 'Pena').",
+          "cond": [
+            "sem autorização escrita da sociedade emissora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Imprimir, reproduzir ou, de qualquer modo, fabricar ou pôr em circulação, sem autorização escrita da sociedade emissora, certificado, cautela ou outro documento representativo de título ou valor mobiliário:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena quem imprime, fabrica, divulga, distribui ou faz distribuir prospecto ou material de propaganda relativo aos papéis do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:2",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem imprime, fabrica, divulga, distribui ou faz distribuir prospecto ou material de propaganda relativo aos papéis referidos neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

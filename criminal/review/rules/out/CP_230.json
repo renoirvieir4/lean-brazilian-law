@@ -1,0 +1,70 @@
+{
+  "art": "CP:230",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (rufião)",
+          "what": "Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça, é crime de rufianismo, punido com reclusão de um a quatro anos, e multa.",
+          "cond": [
+            "participação direta nos lucros da prostituição alheia",
+            "sustento, no todo ou em parte, por quem exerça a prostituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (rufião)",
+          "what": "Se a vítima é menor de 18 e maior de 14 anos, ou se o crime é cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou por quem assumiu obrigação de cuidado, proteção ou vigilância, a pena é de reclusão de três a seis anos, e multa (linha 'Pena' de § 1º).",
+          "cond": [
+            "vítima menor de 18 e maior de 14 anos",
+            "crime cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou por quem assumiu obrigação de cuidado, proteção ou vigilância"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a vítima é menor de 18 (dezoito) e maior de 14 (catorze) anos ou se o crime é cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (rufião)",
+          "what": "Se o crime é cometido mediante violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima, a pena é de reclusão de dois a oito anos, sem prejuízo da pena correspondente à violência (linha 'Pena' de § 2º).",
+          "cond": [
+            "violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é cometido mediante violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

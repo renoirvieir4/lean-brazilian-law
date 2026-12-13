@@ -1,0 +1,416 @@
+{
+ "art": "CP:293",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, os papéis públicos enumerados nos incisos I a VI é crime, punido com reclusão de dois a oito anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Falsificar, fabricando-os ou alterando-os:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, selo destinado a controle tributário, papel selado ou papel de emissão legal destinado à arrecadação de tributo é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, papel de crédito público que não seja moeda de curso legal é conduta do caput.",
+     "cond": [
+      "papel de crédito público que não seja moeda de curso legal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "papel de crédito público que não seja moeda de curso legal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, vale postal é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "vale postal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, cautela de penhor ou caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, talão, recibo, guia, alvará ou documento de arrecadação de rendas públicas, ou de depósito ou caução com responsabilidade do poder público, é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-os ou alterando-os, bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município, é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Incorre na mesma pena quem:\" (pena do caput). The conduct is in incisos I to III, each encoded below."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Incorre na mesma pena do caput quem usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere o artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Incorre na mesma pena do caput quem importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Incorre na mesma pena do caput quem, no exercício de atividade comercial ou industrial, importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou utiliza produto ou mercadoria nas hipóteses das alíneas a e b.",
+     "cond": [
+      "no exercício de atividade comercial ou industrial"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III/a",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Incorre na mesma pena quem pratica a conduta do § 1º, III, com produto ou mercadoria em que tenha sido aplicado selo de controle tributário falsificado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": "p1/III"
+      },
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "em que tenha sido aplicado selo que se destine a controle tributário, falsificado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III/b",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Incorre na mesma pena quem pratica a conduta do § 1º, III, com produto ou mercadoria sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.",
+     "cond": [
+      "legislação tributária determina a obrigatoriedade de aplicação do selo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": "p1/III"
+      },
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Suprimir, em qualquer dos papéis do caput, quando legítimos, carimbo ou sinal de sua inutilização, para torná-los novamente utilizáveis, é crime, punido com reclusão de um a quatro anos e multa (linha \"Pena\" do § 2º).",
+     "cond": [
+      "papel legítimo",
+      "com o fim de torná-lo novamente utilizável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      }
+     ],
+     "quote": "Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem usa papel alterado",
+     "what": "Quem usa, depois de alterado, qualquer dos papéis do § 2º incorre na mesma pena do § 2º (reclusão de um a quatro anos e multa).",
+     "cond": [
+      "depois de alterado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": "p2"
+      }
+     ],
+     "quote": "Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem usa ou restitui à circulação papel falsificado recebido de boa-fé",
+     "what": "Quem usa ou restitui à circulação, recebido de boa-fé, papel falsificado ou alterado do caput ou do § 2º, depois de conhecer a falsidade, é punido com detenção de seis meses a dois anos ou multa.",
+     "cond": [
+      "recebido de boa-fé",
+      "depois de conhecer a falsidade ou alteração"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": ""
+      },
+      {
+       "art": "CP:293",
+       "path": "p2"
+      }
+     ],
+     "quote": "Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Equipara-se a atividade comercial, para os fins do § 1º, III, qualquer comércio irregular ou clandestino, inclusive em vias, praças, logradouros públicos e residências.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os fins do inciso III do § 1º",
+     "refs": [
+      {
+       "art": "CP:293",
+       "path": "p1/III"
+      }
+     ],
+     "quote": "Equipara-se a atividade comercial, para os fins do inciso III do § 1o, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

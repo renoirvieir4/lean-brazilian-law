@@ -1,0 +1,514 @@
+{
+  "art": "CP:121",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Matar alguém é crime de homicídio simples, punido com a pena de reclusão de seis a vinte anos da linha 'Pena'.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de seis a vinte anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Matar alguem:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do homicídio",
+          "what": "O juiz pode reduzir a pena do homicídio de um sexto a um terço se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima.",
+          "cond": [
+            "motivo de relevante valor social ou moral",
+            "domínio de violenta emoção logo em seguida a injusta provocação da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: the incisos carry the qualifying hypotheses; the penalty of the qualified form is on the penalty line of this unit's article. Lead-in 'Se o homicídio é cometido:'; each of incisos I to V, VII a, VII b, VIII, IX and X is a crime rule below."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém mediante paga ou promessa de recompensa, ou por outro motivo torpe, é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "mediante paga ou promessa de recompensa",
+            "por outro motivo torpe"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante paga ou promessa de recompensa, ou por outro motivo torpe;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém por motivo fútil é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "por motivo fútil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "por motivo futil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém com emprego de veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel, ou de que possa resultar perigo comum, é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "emprego de veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel",
+            "meio de que possa resultar perigo comum"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "com emprego de veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel, ou de que possa resultar perigo comum;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossível a defesa do ofendido é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossível a defesa do ofendido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossivel a defesa do ofendido;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/V",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém para assegurar a execução, a ocultação, a impunidade ou a vantagem de outro crime é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/VII",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'contra:'; alíneas a and b name the victims of the qualified homicide (each is a crime rule below). The words VII are the redação dada pela Lei nº 15.134, de 2025."
+    },
+    {
+      "path": "p2/VII/a",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal, integrantes do sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o terceiro grau, em razão dessa condição, é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "vítima autoridade ou agente dos arts. 142 e 144 da Constituição Federal, do sistema prisional ou da Força Nacional, no exercício da função ou em decorrência dela",
+            "vítima cônjuge, companheiro ou parente consanguíneo até o terceiro grau, em razão dessa condição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/VII/b",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém contra membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, ou oficial de justiça, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição, é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "vítima membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, ou oficial de justiça, no exercício da função ou em decorrência dela",
+            "vítima cônjuge, companheiro ou parente até o terceiro grau, em razão dessa condição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/VIII",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém com emprego de arma de fogo de uso restrito ou proibido é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "emprego de arma de fogo de uso restrito ou proibido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "com emprego de arma de fogo de uso restrito ou proibido:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IX",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar pessoa menor de 14 anos é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "vítima menor de 14 (quatorze) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "contra menor de 14 (quatorze) anos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/X",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio",
+          "what": "Matar alguém nas dependências de instituição de ensino é homicídio qualificado, punido com reclusão de doze a trinta anos.",
+          "cond": [
+            "nas dependências de instituição de ensino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de doze a trinta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "nas dependências de instituição de ensino:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2-B",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'A pena do homicídio contra menor de 14 (quatorze) anos é aumentada de:'; the amounts are in incisos I to III, each a penaltyChange rule below."
+    },
+    {
+      "path": "p2-B/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do homicídio contra menor de 14 anos",
+          "what": "A pena do homicídio contra menor de 14 anos é aumentada de 1/3 até a metade se a vítima é pessoa com deficiência ou com doença que implique o aumento de sua vulnerabilidade.",
+          "cond": [
+            "vítima pessoa com deficiência ou com doença que implique o aumento de sua vulnerabilidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que implique o aumento de sua vulnerabilidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2-B/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do homicídio contra menor de 14 anos",
+          "what": "A pena do homicídio contra menor de 14 anos é aumentada de 2/3 se o autor é pessoa com vínculo de família, tutela, preceptoria ou emprego com a vítima, ou tem autoridade sobre ela por qualquer outro título.",
+          "cond": [
+            "autor ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima, ou quem tenha autoridade sobre ela"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2-B/III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do homicídio contra menor de 14 anos",
+          "what": "A pena do homicídio contra menor de 14 anos é aumentada de 2/3 se o crime é praticado em instituição de educação básica pública ou privada.",
+          "cond": [
+            "crime praticado em instituição de educação básica pública ou privada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "2/3 (dois terços) se o crime for praticado em instituição de educação básica pública ou privada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2-C",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de:'; the amounts are in incisos I and II, each a penaltyChange rule below."
+    },
+    {
+      "path": "p2-C/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do homicídio em instituição de ensino",
+          "what": "A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de 1/3 até a metade se a vítima é pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental.",
+          "cond": [
+            "vítima pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2-C/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do homicídio em instituição de ensino",
+          "what": "A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de 2/3 se o autor tem vínculo de família, tutela, preceptoria ou emprego com a vítima, ou tem autoridade sobre ela, ou se é professor ou funcionário da instituição de ensino.",
+          "cond": [
+            "autor ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima, ou quem tenha autoridade sobre ela",
+            "autor professor ou funcionário da instituição de ensino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tem autoridade sobre ela ou, ainda, se é professor ou funcionário da instituição de ensino."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2-D",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+          "what": "Matar, com dolo, por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, é homicídio qualificado, punido com reclusão de vinte a quarenta anos.",
+          "cond": [
+            "homicídio doloso por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+            "no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 20 (vinte) a 40 (quarenta) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o homicídio doloso é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil."
+        }
+      ],
+      "faults": [],
+      "note": "The machine citation 'art. 2º' resolved to CP:2 (caput), but the words cite art. 2º of an external law (the marco legal do combate ao crime organizado, Lei nº 15.358/2026); no corpus reference is given."
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente do homicídio culposo",
+          "what": "Matar alguém culposamente é homicídio culposo, punido com detenção de um a três anos (pena da linha p3/pena).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a três anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o homicídio é culposo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do homicídio culposo",
+          "what": "No homicídio culposo, a pena é aumentada de um terço se o crime resulta de inobservância de regra técnica de profissão, arte ou ofício, se o agente deixa de prestar imediato socorro à vítima, não procura diminuir as consequências do seu ato, ou foge para evitar prisão em flagrante.",
+          "cond": [
+            "inobservância de regra técnica de profissão, arte ou ofício",
+            "deixar de prestar imediato socorro à vítima",
+            "não procurar diminuir as consequências do ato",
+            "fuga para evitar prisão em flagrante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço)",
+          "scope": "",
+          "refs": [],
+          "quote": "No homicídio culposo, a pena é aumentada de 1/3 (um terço), se o crime resulta de inobservância de regra técnica de profissão, arte ou ofício"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "agente do homicídio doloso",
+          "what": "No homicídio doloso, a pena é aumentada de um terço se o crime é praticado contra pessoa menor de 14 anos ou maior de 60 anos.",
+          "cond": [
+            "homicídio doloso",
+            "vítima menor de 14 (quatorze) ou maior de 60 (sessenta) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço)",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo doloso o homicídio, a pena é aumentada de 1/3 (um terço) se o crime é praticado contra pessoa menor de 14 (quatorze) ou maior de 60 (sessenta) anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz; agente do homicídio culposo",
+          "what": "No homicídio culposo, o juiz pode deixar de aplicar a pena se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.",
+          "cond": [
+            "homicídio culposo",
+            "consequências da infração atingem o próprio agente de forma tão grave que a sanção penal se torne desnecessária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o juiz poderá deixar de aplicar a pena"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do homicídio",
+          "what": "A pena do homicídio é aumentada de um terço até a metade se o crime é praticado por milícia privada, sob o pretexto de prestação de serviço de segurança, ou por grupo de extermínio.",
+          "cond": [
+            "crime praticado por milícia privada, sob o pretexto de prestação de serviço de segurança",
+            "crime praticado por grupo de extermínio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de 1/3 (um terço) até a metade se o crime for praticado por milícia privada, sob o pretexto de prestação de serviço de segurança, ou por grupo de extermínio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

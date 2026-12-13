@@ -1,0 +1,633 @@
+{
+ "art": "CP:157",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que subtrai coisa móvel alheia",
+     "what": "Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la reduzido à impossibilidade de resistência, é roubo, punido com a pena da linha 'pena' do art. 157.",
+     "cond": [
+      "subtração de coisa móvel alheia",
+      "grave ameaça ou violência a pessoa, ou redução da vítima à impossibilidade de resistência por qualquer meio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que, logo depois de subtraída a coisa, emprega violência ou grave ameaça",
+     "what": "Incorre na mesma pena do roubo quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça para assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.",
+     "cond": [
+      "logo depois de subtraída a coisa",
+      "fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, a fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-A",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de roubo contra bens públicos ou de serviços essenciais",
+     "what": "Roubo cometido contra bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município, ou de estabelecimentos que prestem serviços públicos essenciais, é punido com reclusão de 6 a 12 anos e multa.",
+     "cond": [
+      "subtração contra bens que comprometam o funcionamento de órgãos públicos ou de estabelecimentos que prestem serviços públicos essenciais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 6 (seis) a 12 (doze) anos, e multa, se a subtração for cometida contra quaisquer bens que comprometam o funcionamento de órgãos da União"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente de roubo",
+     "what": "A pena do roubo aumenta-se de 1/3 até metade nas hipóteses dos incisos II a XI do § 2º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena aumenta-se de 1/3 (um terço) até metade:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se há o concurso de duas ou mais pessoas.",
+     "cond": [
+      "concurso de duas ou mais pessoas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se há o concurso de duas ou mais pessoas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a vítima está em serviço de transporte de valores e o agente conhece tal circunstância.",
+     "cond": [
+      "vítima em serviço de transporte de valores",
+      "agente conhece a circunstância"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a vítima está em serviço de transporte de valores e o agente conhece tal circunstância."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior.",
+     "cond": [
+      "subtração de veículo automotor transportado para outro Estado ou para o exterior"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/V",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se o agente mantém a vítima em seu poder, restringindo sua liberdade.",
+     "cond": [
+      "agente mantém a vítima em seu poder, restringindo sua liberdade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se o agente mantém a vítima em seu poder, restringindo sua liberdade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VI",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a subtração for de substâncias explosivas ou de acessórios que possibilitem sua fabricação, montagem ou emprego.",
+     "cond": [
+      "subtração de substâncias explosivas ou de acessórios para sua fabricação, montagem ou emprego"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a subtração for de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VII",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a violência ou grave ameaça é exercida com emprego de arma branca.",
+     "cond": [
+      "violência ou grave ameaça com emprego de arma branca"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a violência ou grave ameaça é exercida com emprego de arma branca;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VIII",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a subtração for de fios, cabos ou equipamentos de energia elétrica, telefonia ou transferência de dados, ou equipamentos ou materiais ferroviários ou metroviários.",
+     "cond": [
+      "subtração de fios, cabos ou equipamentos utilizados para energia elétrica, telefonia ou transferência de dados",
+      "ou subtração de equipamentos ou materiais ferroviários ou metroviários"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IX",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a subtração for de aparelho de telefonia celular, de computador ou de dispositivo eletrônico ou informático semelhante.",
+     "cond": [
+      "subtração de aparelho de telefonia celular, de computador ou de dispositivo eletrônico ou informático semelhante"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a subtração for de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/X",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a subtração for de arma de fogo.",
+     "cond": [
+      "subtração de arma de fogo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a subtração for de arma de fogo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XI",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 1/3 até metade se a subtração for de petróleo e derivados, gás natural, combustíveis fluidos carburantes ou óleos lubrificantes, removidos de estabelecimentos de produção ou de instalações de armazenamento e transporte de combustíveis.",
+     "cond": [
+      "subtração de petróleo e derivados, gás natural, combustíveis fluidos carburantes ou óleos lubrificantes, removidos de estabelecimentos ou instalações de combustíveis"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "se a subtração for de petróleo e derivados"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente de roubo",
+     "what": "A pena do roubo aumenta-se de 2/3 nas hipóteses dos incisos I e II do § 2º-A, e no caso do inciso III quando resultarem as consequências das alíneas do § 2º-A/III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena aumenta-se de 2/3 (dois terços):"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 2/3 se a violência ou ameaça é exercida com emprego de arma de fogo.",
+     "cond": [
+      "violência ou ameaça com emprego de arma de fogo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [],
+     "quote": "se a violência ou ameaça é exercida com emprego de arma de fogo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 2/3 se há destruição ou rompimento de obstáculo mediante o emprego de explosivo ou de artefato análogo que cause perigo comum.",
+     "cond": [
+      "destruição ou rompimento de obstáculo com explosivo ou artefato análogo que cause perigo comum"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [],
+     "quote": "se há destruição ou rompimento de obstáculo mediante o emprego de explosivo ou de artefato análogo que cause perigo comum."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Aumenta-se a pena de 2/3 se do crime previsto no inciso XI do § 2º resulta uma das consequências das alíneas a a d.",
+     "cond": [
+      "resultado do crime previsto no inciso XI do § 2º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p2/XI"
+      }
+     ],
+     "quote": "se do crime previsto no inciso XI do § 2º deste artigo resulta:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/III/a",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Resultado de suspensão ou paralisação das atividades do estabelecimento, no caso do inciso XI do § 2º, aumenta a pena de 2/3.",
+     "cond": [
+      "resultado de suspensão ou paralisação das atividades do estabelecimento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p2/XI"
+      }
+     ],
+     "quote": "suspensão ou paralisação das atividades do estabelecimento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/III/b",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Resultado de desabastecimento, no caso do inciso XI do § 2º, aumenta a pena de 2/3.",
+     "cond": [
+      "resultado de desabastecimento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p2/XI"
+      }
+     ],
+     "quote": "desabastecimento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/III/c",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Resultado de incêndio, no caso do inciso XI do § 2º, aumenta a pena de 2/3.",
+     "cond": [
+      "resultado de incêndio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p2/XI"
+      }
+     ],
+     "quote": "incêndio;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A/III/d",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo",
+     "what": "Resultado de poluição efetiva ou potencial ao meio ambiente, no caso do inciso XI do § 2º, aumenta a pena de 2/3.",
+     "cond": [
+      "resultado de poluição efetiva ou potencial ao meio ambiente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p2/XI"
+      }
+     ],
+     "quote": "poluição efetiva ou potencial ao meio ambiente; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-B",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de roubo com arma de fogo de uso restrito ou proibido",
+     "what": "Se a violência ou grave ameaça é exercida com arma de fogo de uso restrito ou proibido, aplica-se em dobro a pena prevista no caput.",
+     "cond": [
+      "emprego de arma de fogo de uso restrito ou proibido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": ""
+      }
+     ],
+     "quote": "aplica-se em dobro a pena prevista no caput deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de roubo com violência de que resulta lesão grave ou morte",
+     "what": "Se da violência do roubo resulta lesão corporal grave ou morte, aplica-se a pena dos incisos I e II do § 3º.",
+     "cond": [
+      "da violência resulta lesão corporal grave ou morte"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se da violência resulta:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de roubo que causa lesão corporal grave",
+     "what": "Roubo do qual resulta lesão corporal grave é punido com reclusão de 7 a 18 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "lesão corporal grave, a pena é de reclusão de 7 (sete) a 18 (dezoito) anos, e multa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de roubo que causa morte",
+     "what": "Roubo do qual resulta morte é punido com reclusão de 24 a 30 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "morte, a pena é de reclusão, de 24 (vinte e quatro) a 30 (trinta) anos, e multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+     "what": "Se a violência ou grave ameaça é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do art. 2º de lei de marco legal do crime organizado, aplica-se em triplo a pena do caput, desprezadas as demais causas de aumento.",
+     "cond": [
+      "agente integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+      "no contexto da atuação ou para a consecução das condutas do marco legal do combate ao crime organizado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em triplo",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": ""
+      }
+     ],
+     "quote": "aplica-se em triplo a pena prevista no caput deste artigo, desprezadas as demais causas de aumento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+     "what": "Roubo do § 3º, inciso II, cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do marco legal do combate ao crime organizado, e do qual resulta morte, é punido com reclusão de 20 a 40 anos e multa (linha 'p5/pena').",
+     "cond": [
+      "crime do inciso II do § 3º",
+      "agente integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+      "no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil",
+      "da violência resulta morte"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:157",
+       "path": "p3/II"
+      }
+     ],
+     "quote": "Se o crime previsto no inciso II do § 3º deste artigo é cometido por integrante de organização criminosa ultraviolenta"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

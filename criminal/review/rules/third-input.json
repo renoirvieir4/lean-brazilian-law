@@ -1,0 +1,320 @@
+[
+ {
+  "art": "CPP:313",
+  "path": "V",
+  "kind": "punctuation",
+  "quote": "combate ao crime organizado no Brasil.",
+  "why": "Inciso V ends with a full stop, as when it was the last inciso, but inciso VI (added later by Lei nº 15.487/2026) follows it in the same list, so V should end with ';'. The meaning is clear.",
+  "other": [
+   {
+    "art": "CPP:313",
+    "path": "VI"
+   }
+  ]
+ },
+ {
+  "art": "CP:158",
+  "path": "p4",
+  "kind": "missingWord",
+  "quote": "no contexto da atuação ou para a consecução das condutas previstas, aplica-se em triplo a respectiva pena.",
+  "why": "'para a consecução das condutas previstas' ends without saying where the conducts are provided for; every other unit inserted by Lei 15.358/2026 with the same formula (CP:155 § 9º, CP:157 §§ 4º e 5º, CP:159 § 5º, CP:180 § 8º) completes it with 'no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil'. The meaning is clear by that parallel.",
+  "other": [
+   {
+    "art": "CP:157",
+    "path": "p4"
+   },
+   {
+    "art": "CP:159",
+    "path": "p5"
+   }
+  ]
+ },
+ {
+  "art": "CP:226",
+  "path": "IV/a",
+  "kind": "conflictingFigures",
+  "quote": "mediante concurso de 2 (dois) ou mais agentes;",
+  "why": "The same circumstance, the crime committed by two or more people, carries two different increases in the same article: inciso I (\"de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas\") and IV a) (\"de 1/3 a 2/3, se o crime é praticado mediante concurso de 2 ou mais agentes\"); every case of IV a) is also a case of I, and the law does not say which figure prevails.",
+  "other": [
+   {
+    "art": "CP:226",
+    "path": "I"
+   }
+  ]
+ },
+ {
+  "art": "CP:272",
+  "path": "",
+  "kind": "wrongWord",
+  "quote": "tornando-o nociva à saúde",
+  "why": "The adjective does not agree with its pronoun: \"tornando-o nociva\" should read \"tornando-o nocivo\" (o produto). The meaning is clear; Lei nº 9.677/1998 (data/source2/l9677.htm) prints \"tornando-o nocivo à saúde\", so \"nociva\" is the compilation's slip.",
+  "other": []
+ },
+ {
+  "art": "CP:335",
+  "path": "pu",
+  "kind": "conflictingFigures",
+  "quote": "se abstém de concorrer ou licitar, em razão da vantagem oferecida",
+  "why": "Art. 337-K, parágrafo único (\"Incorre na mesma pena quem se abstém ou desiste de licitar em razão de vantagem oferecida\") describes the same conduct as this paragraph (\"se abstém de concorrer ou licitar, em razão da vantagem oferecida\"). There it takes reclusão de três a cinco anos e multa; here it takes art. 335's detenção de seis meses a dois anos ou multa. One act carries two penalties, and both units are printed in force.",
+  "other": [
+   {
+    "art": "CP:337-K",
+    "path": "pu"
+   }
+  ]
+ },
+ {
+  "art": "CP:54",
+  "path": "",
+  "kind": "conflictingFigures",
+  "quote": "fixada em quantidade inferior a 1 (um) ano",
+  "why": "O art. 54 (redação de 1984) admite as restritivas de direitos em substituição à pena privativa 'fixada em quantidade inferior a 1 (um) ano' (ou nos crimes culposos), enquanto o art. 44, I (Lei nº 9.714/1998) admite a mesma substituição para pena 'não superior a quatro anos': dois limites diferentes para a mesma substituição; o art. 54 conserva o limite do antigo art. 44.",
+  "other": [
+   {
+    "art": "CP:44",
+    "path": "I"
+   }
+  ]
+ },
+ {
+  "art": "CP:60",
+  "path": "p2",
+  "kind": "conflictingFigures",
+  "quote": "não superior a 6 (seis) meses, pode ser substituída pela de multa",
+  "why": "O § 2º do art. 60 (redação de 1984) admite substituir por multa a pena privativa 'não superior a 6 (seis) meses', enquanto o § 2º do art. 44 (Lei nº 9.714/1998) admite a substituição por multa 'na condenação igual ou inferior a um ano': dois limites diferentes para a mesma substituição por multa.",
+  "other": [
+   {
+    "art": "CP:44",
+    "path": "p2"
+   }
+  ]
+ },
+ {
+  "art": "CP:83",
+  "path": "I",
+  "kind": "gap",
+  "quote": "cumprida mais de um terço da pena se o condenado não for reincidente em crime doloso e tiver bons antecedentes",
+  "why": "Inciso I sets the minimum time (more than 1/3) only for a convict who is not a recidivist in a crime doloso AND has good antecedents; inciso II (more than 1/2) only for a recidivist in a crime doloso. A non-recidivist with bad antecedents falls under neither, so the words set no minimum time for him, though art. 83 plainly means every convict to serve a fraction before parole (courts fill the gap, some with 1/3, some with 1/2).",
+  "other": [
+   {
+    "art": "CP:83",
+    "path": "II"
+   }
+  ]
+ },
+ {
+  "art": "CP:92",
+  "path": "IV",
+  "kind": "wrongWord",
+  "quote": "do estabelecimento que, no exercício de atividade comercial ou industrial, for constituída ou utilizada",
+  "why": "The antecedent 'estabelecimento' is masculine, but the relative clause reads 'for constituída ou utilizada' (feminine, as if for 'empresa', the word § 3º uses); it should read 'constituído ou utilizado'. The meaning is still clear.",
+  "other": []
+ },
+ {
+  "art": "CP:92",
+  "path": "p2/II",
+  "kind": "wrongWord",
+  "quote": "entre o trânsito em julgado da condenação até o efetivo cumprimento da pena",
+  "why": "'entre ... até' mixes two constructions: 'entre' pairs with 'e' ('entre o trânsito em julgado ... e o efetivo cumprimento'), 'até' with 'desde/de'. The meaning (from the final judgment until the sentence is served) is still clear.",
+  "other": []
+ },
+ {
+  "art": "L12850:4",
+  "path": "p7-A",
+  "kind": "wrongWord",
+  "quote": "exceto quando o acordo prever o não oferecimento da denúncia",
+  "why": "'quando o acordo prever' uses the infinitive where the future subjunctive is required: the future subjunctive of 'prever' (conjugated like 'ver' -> 'vir') is 'previr' ('quando o acordo previr'). The meaning is clear.",
+  "other": []
+ },
+ {
+  "art": "L1521:16",
+  "path": "",
+  "kind": "punctuation",
+  "quote": "o Júri funcionará quando estiverem presentes, pelo menos quinze jurados.",
+  "why": "O artigo começa com minúscula ('o Júri') e a vírgula separa o verbo 'estiverem presentes' do seu sujeito 'pelo menos quinze jurados' (ou abre um inciso 'pelo menos' que não fecha). Está assim no texto de 1951; o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L1521:24",
+  "path": "",
+  "kind": "punctuation",
+  "quote": "O órgão do Ministério Público, o réu e o seu defensor, serão intimados",
+  "why": "A vírgula depois de 'defensor' separa o sujeito composto do verbo ('serão intimados'). O sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L1521:27",
+  "path": "",
+  "kind": "wrongWord",
+  "quote": "observada as formalidades processuais",
+  "why": "'Observada' não concorda com 'as formalidades' (feminino plural): deve ser 'observadas as formalidades processuais'. Está assim no texto de 1951; o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L1521:27",
+  "path": "",
+  "kind": "wrongReference",
+  "quote": "constantes da seção IV do cap. II do livro Il, tit. I do Código de Processo Penal",
+  "why": "A seção IV do capítulo II do título I do livro II do CPP existe, mas desde a Lei 11.689/2008 é 'Do Alistamento dos Jurados', que não pode ser a fonte das formalidades para qualificar o réu e abrir os debates em plenário; essas estão hoje nas seções XI ('Da Instrução em Plenário') e XII ('Dos Debates') do mesmo capítulo. O CPP, fora desses artigos, não está no corpus.",
+  "other": []
+ },
+ {
+  "art": "L1521:28",
+  "path": "",
+  "kind": "punctuation",
+  "quote": "O tempo, destinado à acusação e à defesa será de uma hora para cada uma.",
+  "why": "A vírgula depois de 'O tempo' abre um aposto ('destinado à acusação e à defesa') que não é fechado antes do verbo, separando o sujeito do predicado. Está assim no texto de 1951; o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L1521:29",
+  "path": "pu",
+  "kind": "wrongReference",
+  "quote": "levando em conta na aplicação da pena o disposto nos arts. 42 e 43 do Código Penal",
+  "why": "Em 1951 os arts. 42 e 43 do Código Penal eram 'Fixação da pena' e 'Critério especial na fixação da multa' (data/source2/cp1940-original.html). A Lei 7.209/1984 reescreveu a Parte Geral: o art. 42 é hoje a detração e o art. 43 enumera as penas restritivas de direitos, nenhum dos quais é regra de aplicação da pena na sentença. Os dispositivos pretendidos são hoje os arts. 59 e 60 (o art. 60 repete palavra por palavra o art. 43 de 1940).",
+  "other": [
+   {
+    "art": "CP:59",
+    "path": ""
+   },
+   {
+    "art": "CP:60",
+    "path": ""
+   }
+  ]
+ },
+ {
+  "art": "L1521:8",
+  "path": "",
+  "kind": "staleName",
+  "quote": "pelas repartições da Secretaria-Geral da Saúde e Assistência e da Secretaria da Agricultura, Indústria e Comércio da Prefeitura ou pelo Gabinete de Exames Periciais do Departamento de Segurança Pública",
+  "why": "Nomeia órgãos do antigo Distrito Federal (a cidade do Rio de Janeiro até 1960): a Prefeitura e suas Secretarias-Gerais de Saúde e Assistência e de Agricultura, Indústria e Comércio, e o Departamento (Federal) de Segurança Pública, que deu origem ao Departamento de Polícia Federal (Decreto-Lei 200/1967). Nenhum existe com esse nome: o Distrito Federal atual não tem Prefeitura (CF, art. 32, veda sua divisão em Municípios e lhe dá Governador).",
+  "other": []
+ },
+ {
+  "art": "L4729:1",
+  "path": "II",
+  "kind": "punctuation",
+  "quote": "inserir elementos inexatos ou omitir, rendimentos ou operações",
+  "why": "A vírgula depois de 'omitir' separa o verbo do seu objeto ('rendimentos ou operações de qualquer natureza'). O sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L7492:23",
+  "path": "",
+  "kind": "wrongWord",
+  "quote": "bem como a preservação dos interesses",
+  "why": "Falta a crase: 'necessário ao regular funcionamento do sistema financeiro nacional, bem como à preservação dos interesses' ('necessário' rege a preposição 'a', como em 'ao regular funcionamento'); sem ela, 'a preservação' parece objeto de 'omitir, retardar ou praticar'. O sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8137:20",
+  "path": "",
+  "kind": "punctuation",
+  "quote": "Decreto-Lei n° 2 848, de 7 de dezembro de 1940 Código Penal",
+  "why": "'N° 2 848' perdeu o ponto do número do Código ('2.848', como na lei publicada, data/source2/l8137-original.html; o erro da compilação fez a leitura automática tomar a citação por externa), e falta o travessão entre a data e o aposto 'Código Penal' (os arts. 15, 19 e 23 escrevem '1940 - Código Penal'). O sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8137:21",
+  "path": "",
+  "kind": "punctuation",
+  "quote": "de 7 de dezembro de 1940 Código Penal, quanto à fixação da pena",
+  "why": "Falta o travessão (ou vírgula) entre a data do decreto-lei e o aposto 'Código Penal'; os arts. 15, 19 e 23 escrevem '1940 - Código Penal'. O sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8137:7",
+  "path": "III",
+  "kind": "wrongWord",
+  "quote": "por preço estabelecido para os demais mais alto custo",
+  "why": "'Para os demais mais alto custo' não tem sentido: deve ser 'para os de mais alto custo' (os gêneros de custo mais alto), como na lei publicada (data/source2/l8137-original.html) e na Lei 1.521/1951, art. 2º, V ('por preço marcado para os de mais alto custo'). Erro da compilação; o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8137:7",
+  "path": "pu",
+  "kind": "wrongWord",
+  "quote": "reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte",
+  "why": "'A pena e a detenção' deve ser 'a pena de detenção': a pena do art. 7º é detenção ou multa, e a frase as contrapõe ('a [pena] de detenção ... ou a de multa'); 'pena' e 'detenção' não são duas coisas a reduzir. Está assim na lei publicada (data/source2/l8137-original.html); o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8137:9",
+  "path": "III",
+  "kind": "punctuation",
+  "quote": "1.000.000 (um milhão de BTN)",
+  "why": "O parêntese fecha depois de 'BTN', pondo a unidade dentro do número por extenso: deve ser '1.000.000 (um milhão) de BTN', como no inciso I ('5.000.000 (cinco milhões) de BTN') e na lei publicada (data/source2/l8137-original.html). Erro da compilação; o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8176:4",
+  "path": "p2",
+  "kind": "punctuation",
+  "quote": "estabelecerá, no prazo de sessenta dias as normas",
+  "why": "A vírgula que abre o adjunto 'no prazo de sessenta dias' não é fechada antes do objeto 'as normas' ('estabelecerá, no prazo de sessenta dias, as normas'); o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L8176:6",
+  "path": "",
+  "kind": "punctuation",
+  "quote": "de 7 de dezembro de 1940 Código Penal Brasileiro",
+  "why": "Falta o sinal (travessão, vírgula ou parênteses) entre a data do Decreto-Lei nº 2.848 e o aposto 'Código Penal Brasileiro' (a Lei 8.137, art. 23, escreve 'de 1940 - Código Penal'); o sentido é claro.",
+  "other": []
+ },
+ {
+  "art": "L9099:89",
+  "path": "",
+  "kind": "wrongWord",
+  "quote": "abrangidas ou não por esta Lei",
+  "why": "'abrangidas' (feminine plural) agrees with no noun of the sentence: its antecedent is 'crimes' (masculine plural), so it should read 'abrangidos ou não por esta Lei'. The meaning (crimes whether or not within this Law) is clear.",
+  "other": []
+ },
+ {
+  "art": "L9613:2",
+  "path": "I",
+  "kind": "staleName",
+  "quote": "procedimento comum dos crimes punidos com reclusão",
+  "why": "Nomeia um rito que o CPP já não tem: desde a Lei nº 11.719/2008 o art. 394 do CPP divide o procedimento comum em ordinário, sumário e sumaríssimo pela pena máxima cominada, não mais pela espécie (reclusão ou detenção). O sentido segue claro: hoje é o procedimento comum ordinário (pena máxima da lavagem: 10 anos).",
+  "other": []
+ },
+ {
+  "art": "L9613:2",
+  "path": "II",
+  "kind": "wrongWord",
+  "quote": "ainda que praticados em outro país",
+  "why": "'praticados' (masculino) não concorda com 'infrações penais antecedentes' (feminino), a que se refere. A redação de 1998 dizia 'dos crimes antecedentes referidos no artigo anterior, ainda que praticados em outro país'; a Lei 12.683/2012 trocou o substantivo e manteve o particípio. Deve ser 'praticadas'; o sentido (antecedente cometido no exterior) é claro.",
+  "other": []
+ },
+ {
+  "art": "L9613:4-A",
+  "path": "p5",
+  "kind": "gap",
+  "quote": "o valor do depósito, após o trânsito em julgado da sentença proferida na ação penal, será:",
+  "why": "O § 5º destina o depósito após o trânsito em julgado de qualquer sentença da ação penal, mas os incisos só cobrem a condenatória (I) e a 'sentença absolutória extintiva de punibilidade' (II). A absolvição comum, sem extinção da punibilidade (p. ex. por falta de prova), não cai em nenhum dos dois, embora o parágrafo claramente queira devolver o valor ao réu absolvido; provável falta de 'ou' em 'absolutória [ou] extintiva de punibilidade'.",
+  "other": [
+   {
+    "art": "L9613:4-A",
+    "path": "p5/I"
+   },
+   {
+    "art": "L9613:4-A",
+    "path": "p5/II"
+   }
+  ]
+ },
+ {
+  "art": "L9613:4-A",
+  "path": "p12",
+  "kind": "wrongReference",
+  "quote": "das entidades a que se refere o caput deste artigo",
+  "why": "O caput do art. 4º-A trata só da alienação antecipada decretada pelo juiz, de ofício, a requerimento do Ministério Público ou da parte; não menciona entidade alguma nem bens postos sob uso e custódia de entidades. A remissão existe mas não pode ser a pretendida; a Lei 9.613 não tem dispositivo que regule esse uso e custódia.",
+  "other": [
+   {
+    "art": "L9613:4-A",
+    "path": ""
+   }
+  ]
+ }
+]

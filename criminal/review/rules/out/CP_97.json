@@ -1,0 +1,142 @@
+{
+  "art": "CP:97",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente inimputável",
+          "what": "Se o agente for inimputável (art. 26), o juiz deve determinar sua internação, salvo se o fato previsto como crime for punível com detenção, caso em que pode submetê-lo a tratamento ambulatorial.",
+          "cond": [
+            "agente inimputável"
+          ],
+          "exc": [
+            "fato previsto como crime punível com detenção (o juiz pode optar pelo tratamento ambulatorial)"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:26",
+              "path": ""
+            }
+          ],
+          "quote": "Se o agente for inimputável, o juiz determinará sua internação (art. 26)."
+        },
+        {
+          "kind": "power",
+          "who": "juiz; agente inimputável",
+          "what": "Se o fato previsto como crime é punível com detenção, o juiz pode submeter o agente inimputável a tratamento ambulatorial.",
+          "cond": [
+            "agente inimputável",
+            "fato previsto como crime punível com detenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, todavia, o fato previsto como crime for punível com detenção, poderá o juiz submetê-lo a tratamento ambulatorial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; internado",
+          "what": "A internação ou o tratamento ambulatorial é por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação de periculosidade.",
+          "cond": [
+            "cessação de periculosidade não averiguada mediante perícia médica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A internação, ou tratamento ambulatorial, será por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação de periculosidade."
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "O prazo mínimo da internação ou do tratamento ambulatorial é de um a três anos.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo mínimo de 1 (um) a 3 (três) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O prazo mínimo deverá ser de 1 (um) a 3 (três) anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "perito; juiz da execução",
+          "what": "A perícia médica deve realizar-se ao termo do prazo mínimo fixado e ser repetida de ano em ano, ou a qualquer tempo, se o determinar o juiz da execução.",
+          "cond": [],
+          "exc": [],
+          "when": "ao termo do prazo mínimo e de ano em ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A perícia médica realizar-se-á ao termo do prazo mínimo fixado e deverá ser repetida de ano em ano, ou a qualquer tempo, se o determinar o juiz da execução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; internado",
+          "what": "A desinternação ou a liberação é sempre condicional; restabelece-se a situação anterior se o agente, antes do decurso de um ano, pratica fato indicativo de persistência de sua periculosidade.",
+          "cond": [
+            "fato indicativo de persistência de periculosidade praticado pelo agente"
+          ],
+          "exc": [],
+          "when": "antes do decurso de 1 (um) ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A desinternação, ou a liberação, será sempre condicional devendo ser restabelecida a situação anterior se o agente, antes do decurso de 1 (um) ano, pratica fato indicativo de persistência de sua periculosidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Em qualquer fase do tratamento ambulatorial, o juiz pode determinar a internação do agente, se essa providência for necessária para fins curativos.",
+          "cond": [
+            "providência necessária para fins curativos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em qualquer fase do tratamento ambulatorial, poderá o juiz determinar a internação do agente, se essa providência for necessária para fins curativos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

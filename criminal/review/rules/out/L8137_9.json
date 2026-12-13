@@ -1,0 +1,108 @@
+{
+ "art": "L8137:9",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A pena de detenção ou reclusão pode ser convertida em multa de valor equivalente ao indicado no inciso aplicável, conforme o tipo de crime.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena de detenção ou reclusão poderá ser convertida em multa de valor equivalente a:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Nos crimes do art. 4º, a pena de detenção ou reclusão pode ser convertida em multa de 200.000 a 5.000.000 BTN.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "200.000 a 5.000.000 BTN",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:4",
+       "path": ""
+      }
+     ],
+     "quote": "200.000 (duzentos mil) até 5.000.000 (cinco milhões) de BTN, nos crimes definidos no art. 4°;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Nos crimes dos arts. 5º e 6º (ambos revogados), a pena de detenção ou reclusão pode ser convertida em multa de 5.000 a 200.000 BTN.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "5.000 a 200.000 BTN",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:5",
+       "path": ""
+      },
+      {
+       "art": "L8137:6",
+       "path": ""
+      }
+     ],
+     "quote": "5.000 (cinco mil) até 200.000 (duzentos mil) BTN, nos crimes definidos nos arts. 5° e 6°;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Nos crimes do art. 7º, a pena de detenção ou reclusão pode ser convertida em multa de 50.000 a 1.000.000 BTN.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "50.000 a 1.000.000 BTN",
+     "scope": "",
+     "refs": [
+      {
+       "art": "L8137:7",
+       "path": ""
+      }
+     ],
+     "quote": "50.000 (cinqüenta mil) até 1.000.000 (um milhão de BTN), nos crimes definidos no art. 7°."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "why": "O parêntese fecha depois de 'BTN', pondo a unidade dentro do número por extenso: deve ser '1.000.000 (um milhão) de BTN', como no inciso I ('5.000.000 (cinco milhões) de BTN') e na lei publicada (data/source2/l8137-original.html). Erro da compilação; o sentido é claro.",
+     "quote": "1.000.000 (um milhão de BTN)",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

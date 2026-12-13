@@ -1,0 +1,115 @@
+{
+  "art": "L12850:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A ação controlada consiste em retardar a intervenção policial ou administrativa relativa à ação praticada por organização criminosa ou a ela vinculada, mantida sob observação e acompanhamento para que a medida legal se concretize no momento mais eficaz à formação de provas e obtenção de informações.",
+          "cond": [
+            "ação praticada por organização criminosa ou a ela vinculada",
+            "mantida sob observação e acompanhamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os fins desta Lei",
+          "refs": [],
+          "quote": "Consiste a ação controlada em retardar a intervenção policial ou administrativa relativa à ação praticada por organização criminosa ou a ela vinculada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "agente da intervenção policial ou administrativa",
+          "what": "O retardamento da intervenção policial ou administrativa deve ser previamente comunicado ao juiz competente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O retardamento da intervenção policial ou administrativa será previamente comunicado ao juiz competente"
+        },
+        {
+          "kind": "power",
+          "who": "juiz competente",
+          "what": "O juiz competente, se for o caso, estabelece os limites do retardamento e comunica o Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que, se for o caso, estabelecerá os seus limites e comunicará ao Ministério Público"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "A comunicação ao juiz é distribuída sigilosamente, sem informações que indiquem a operação a ser efetuada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A comunicação será sigilosamente distribuída de forma a não conter informações que possam indicar a operação a ser efetuada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público; delegado de polícia",
+          "what": "Até o encerramento da diligência, o acesso aos autos é restrito ao juiz, ao Ministério Público e ao delegado de polícia, para garantir o êxito das investigações.",
+          "cond": [],
+          "exc": [],
+          "when": "até o encerramento da diligência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até o encerramento da diligência, o acesso aos autos será restrito ao juiz, ao Ministério Público e ao delegado de polícia, como forma de garantir o êxito das investigações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "agentes da diligência",
+          "what": "Ao término da diligência deve ser elaborado auto circunstanciado acerca da ação controlada.",
+          "cond": [],
+          "exc": [],
+          "when": "ao término da diligência",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao término da diligência, elaborar-se-á auto circunstanciado acerca da ação controlada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "art": "CP:150",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem entra ou permanece em casa alheia)",
+          "what": "Entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade expressa ou tácita de quem de direito, em casa alheia ou em suas dependências, é violação de domicílio, punida com detenção de um a três meses, ou multa.",
+          "cond": [
+            "entrada ou permanência clandestina ou astuciosa",
+            "entrada ou permanência contra a vontade expressa ou tácita de quem de direito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a três meses, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade expressa ou tácita de quem de direito, em casa alheia ou em suas dependências:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem entra ou permanece em casa alheia)",
+          "what": "A violação de domicílio cometida durante a noite, em lugar ermo, com emprego de violência ou de arma, ou por duas ou mais pessoas é punida com detenção de seis meses a dois anos, além da pena correspondente à violência.",
+          "cond": [
+            "durante a noite",
+            "em lugar ermo",
+            "com emprego de violência ou de arma",
+            "por duas ou mais pessoas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de seis meses a dois anos, além da pena da violência",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é cometido durante a noite, ou em lugar ermo, ou com o emprego de violência ou de arma, ou por duas ou mais pessoas:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente (quem entra ou permanece em casa alheia)",
+          "what": "Não constitui crime a entrada ou permanência em casa alheia ou em suas dependências nas hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não constitui crime a entrada ou permanência em casa alheia ou em suas dependências:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente (quem entra ou permanece em casa alheia)",
+          "what": "Não constitui crime a entrada ou permanência em casa alheia durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência.",
+          "cond": [
+            "durante o dia",
+            "com observância das formalidades legais",
+            "para efetuar prisão ou outra diligência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente (quem entra ou permanece em casa alheia)",
+          "what": "Não constitui crime a entrada ou permanência em casa alheia a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser.",
+          "cond": [
+            "quando algum crime está sendo ali praticado ou na iminência de o ser"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para o crime de violação de domicílio, a expressão 'casa' compreende as hipóteses dos incisos I a III.",
+          "cond": [
+            "hipóteses dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [],
+          "quote": "A expressão \"casa\" compreende:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Compreende-se na expressão 'casa' qualquer compartimento habitado.",
+          "cond": [
+            "compartimento habitado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [],
+          "quote": "qualquer compartimento habitado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Compreende-se na expressão 'casa' o aposento ocupado de habitação coletiva.",
+          "cond": [
+            "aposento ocupado de habitação coletiva"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [],
+          "quote": "aposento ocupado de habitação coletiva;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Compreende-se na expressão 'casa' o compartimento não aberto ao público, onde alguém exerce profissão ou atividade.",
+          "cond": [
+            "compartimento não aberto ao público, onde alguém exerce profissão ou atividade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [],
+          "quote": "compartimento não aberto ao público, onde alguém exerce profissão ou atividade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Não se compreendem na expressão 'casa' as hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [],
+          "quote": "Não se compreendem na expressão \"casa\":"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Não se compreendem na expressão 'casa' a hospedaria, a estalagem ou qualquer outra habitação coletiva, enquanto aberta, salvo a restrição do n.º II do § 4º.",
+          "cond": [
+            "hospedaria, estalagem ou outra habitação coletiva, enquanto aberta"
+          ],
+          "exc": [
+            "salvo a restrição do n.º II do § 4º (aposento ocupado de habitação coletiva)"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [
+            {
+              "art": "CP:150",
+              "path": "p4/II"
+            }
+          ],
+          "quote": "hospedaria, estalagem ou qualquer outra habitação coletiva, enquanto aberta, salvo a restrição do n.º II do parágrafo anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Não se compreendem na expressão 'casa' a taverna, a casa de jogo e outras do mesmo gênero.",
+          "cond": [
+            "taverna, casa de jogo e outras do mesmo gênero"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime de violação de domicílio (art. 150)",
+          "refs": [],
+          "quote": "taverna, casa de jogo e outras do mesmo gênero."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

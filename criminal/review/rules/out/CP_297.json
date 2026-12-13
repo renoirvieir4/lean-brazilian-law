@@ -1,0 +1,194 @@
+{
+ "art": "CP:297",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro, é crime, punido com reclusão de dois a seis anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "funcionário público (agente)",
+     "what": "Se o agente é funcionário público e comete o crime prevalecendo-se do cargo, a pena é aumentada de um sexto.",
+     "cond": [
+      "agente é funcionário público",
+      "comete o crime prevalecendo-se do cargo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "sexta parte (um sexto)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:297",
+       "path": ""
+      }
+     ],
+     "quote": "Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para os efeitos penais, equiparam-se a documento público o documento emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os efeitos penais",
+     "refs": [],
+     "quote": "Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem insere ou faz inserir em documento previdenciário ou trabalhista",
+     "what": "Incorre nas mesmas penas do caput quem insere ou faz inserir, nos documentos e hipóteses dos incisos I a III, pessoa sem qualidade de segurado obrigatório ou declaração falsa ou diversa da devida.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:297",
+       "path": ""
+      }
+     ],
+     "quote": "Nas mesmas penas incorre quem insere ou faz inserir:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem insere pessoa sem qualidade de segurado",
+     "what": "Incorre nas mesmas penas do caput quem insere ou faz inserir, na folha de pagamento ou em documento de informações destinado a prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:297",
+       "path": ""
+      }
+     ],
+     "quote": "na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem insere declaração falsa em CTPS ou documento previdenciário",
+     "what": "Incorre nas mesmas penas do caput quem insere ou faz inserir, na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:297",
+       "path": ""
+      }
+     ],
+     "quote": "na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem insere declaração falsa em documento contábil ou previdenciário da empresa",
+     "what": "Incorre nas mesmas penas do caput quem insere ou faz inserir, em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:297",
+       "path": ""
+      }
+     ],
+     "quote": "em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem omite dados do segurado em documento do § 3º",
+     "what": "Incorre nas mesmas penas do caput quem omite, nos documentos do § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:297",
+       "path": ""
+      },
+      {
+       "art": "CP:297",
+       "path": "p3"
+      }
+     ],
+     "quote": "Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3o, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

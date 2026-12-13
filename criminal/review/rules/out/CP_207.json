@@ -1,0 +1,74 @@
+{
+  "art": "CP:207",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (aliciador)",
+          "what": "Aliciar trabalhadores, com o fim de levá-los de uma para outra localidade do território nacional, é crime punido com detenção de um a três anos, e multa.",
+          "cond": [
+            "fim de levá-los de uma para outra localidade do território nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aliciar trabalhadores, com o fim de levá-los de uma para outra localidade do território nacional:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (recrutador)",
+          "what": "Incorre na mesma pena quem recrutar trabalhadores fora da localidade de execução do trabalho, dentro do território nacional, mediante fraude ou cobrança de qualquer quantia do trabalhador, ou, ainda, não assegurar condições do seu retorno ao local de origem.",
+          "cond": [
+            "recrutamento fora da localidade de execução do trabalho, dentro do território nacional",
+            "mediante fraude ou cobrança de quantia do trabalhador, ou sem assegurar condições de retorno ao local de origem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:207",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem recrutar trabalhadores fora da localidade de execução do trabalho, dentro do território nacional, mediante fraude ou cobrança de qualquer quantia do trabalhador, ou, ainda, não assegurar condições do seu retorno ao local de origem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental.",
+          "cond": [
+            "vítima menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

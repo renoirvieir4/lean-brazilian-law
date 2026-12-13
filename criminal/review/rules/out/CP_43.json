@@ -1,0 +1,138 @@
+{
+ "art": "CP:43",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'As penas restritivas de direitos são:': os incisos I a VI enumeram as espécies."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "É pena restritiva de direitos a prestação pecuniária.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "prestação pecuniária;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "É pena restritiva de direitos a perda de bens e valores.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "perda de bens e valores;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "É pena restritiva de direitos a limitação de fim de semana.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "limitação de fim de semana."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "É pena restritiva de direitos a prestação de serviço à comunidade ou a entidades públicas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "prestação de serviço à comunidade ou a entidades públicas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "É pena restritiva de direitos a interdição temporária de direitos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "interdição temporária de direitos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "VI",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "É pena restritiva de direitos a limitação de fim de semana.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "limitação de fim de semana."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "extraWord",
+     "quote": "limitação de fim de semana.",
+     "why": "Os incisos III e VI têm as mesmas palavras ('limitação de fim de semana.'): a mesma pena figura duas vezes no rol do art. 43. Pelas notas (III 'Incluído pela Lei nº 7.209, de 1984', sob caput e demais incisos da Lei nº 9.714/1998) e pela pontuação (o III termina em ponto no meio do rol), a sobra é o III, resto do rol de 1984; o VI é o da Lei nº 9.714/1998. O sentido não muda: são cinco espécies.",
+     "other": [
+      {
+       "art": "CP:43",
+       "path": "III"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

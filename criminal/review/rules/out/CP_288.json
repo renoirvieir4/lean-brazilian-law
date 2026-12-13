@@ -1,0 +1,75 @@
+{
+  "art": "CP:288",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "três ou mais pessoas (associados)",
+          "what": "Associarem-se três ou mais pessoas, para o fim específico de cometer crimes, é crime de associação criminosa, punido com reclusão de um a três anos.",
+          "cond": [
+            "três ou mais pessoas",
+            "fim específico de cometer crimes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "3 (três) ou mais pessoas",
+          "scope": "",
+          "refs": [],
+          "quote": "Associarem-se 3 (três) ou mais pessoas, para o fim específico de cometer crimes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena aumenta-se até a metade se a associação é armada ou se houver a participação de criança ou adolescente.",
+          "cond": [
+            "associação armada",
+            "participação de criança ou adolescente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena aumenta-se até a metade se a associação é armada ou se houver a participação de criança ou adolescente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem solicita ou contrata o crime)",
+          "what": "Incorre na pena do caput quem, de qualquer modo, solicitar ou contratar o cometimento de crime a integrante de associação criminosa, independentemente da aplicação da pena correspondente ao crime solicitado ou contratado.",
+          "cond": [
+            "solicitar ou contratar o cometimento de crime a integrante de associação criminosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:288",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na pena prevista no caput deste artigo quem, de qualquer modo, solicitar ou contratar o cometimento de crime a integrante de associação criminosa, independentemente da aplicação da pena correspondente ao crime solicitado ou contratado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

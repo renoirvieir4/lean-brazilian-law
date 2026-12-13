@@ -1,0 +1,53 @@
+{
+ "art": "CP:299",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Omitir declaração que devia constar, ou inserir ou fazer inserir declaração falsa ou diversa da devida, em documento público ou particular, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante, é falsidade ideológica, punida conforme a linha \"Pena\" (reclusão de um a cinco anos e multa, se o documento é público; de um a três anos e multa, se particular).",
+     "cond": [
+      "com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "funcionário público; agente que altera assentamento de registro civil",
+     "what": "Se o agente é funcionário público e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, a pena é aumentada de um sexto.",
+     "cond": [
+      "agente é funcionário público e comete o crime prevalecendo-se do cargo",
+      "ou falsificação ou alteração de assentamento de registro civil"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "sexta parte (um sexto)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:299",
+       "path": ""
+      }
+     ],
+     "quote": "Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, aumenta-se a pena de sexta parte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

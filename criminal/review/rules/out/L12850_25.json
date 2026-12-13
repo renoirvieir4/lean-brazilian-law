@@ -1,0 +1,33 @@
+{
+  "art": "L12850:25",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Cláusula de alteração, não é regra de conduta própria: dá nova redação apenas à pena do art. 342 do Código Penal (falso testemunho ou falsa perícia), que passa a ser reclusão, de 2 a 4 anos, e multa; pelas linhas pontilhadas do texto oficial, o caput (a conduta) e os parágrafos do art. 342 mantêm a redação que tinham.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:342",
+              "path": ""
+            },
+            {
+              "art": "CP:342",
+              "path": "pena"
+            }
+          ],
+          "quote": "O art. 342 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), passa a vigorar com a seguinte redação: “Art. 342. Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa."
+        }
+      ],
+      "faults": [],
+      "note": "The official text has dotted lines after 'Art. 342.' and after the penalty line (keeping the caput and §§ 1º and 2º); the corpus extraction dropped the first and collapsed the second to the stray '.' in 'multa. .'. CP:342 confirms it: only its pena carries 'Redação dada pela Lei nº 12.850, de 2013'."
+    }
+  ]
+}

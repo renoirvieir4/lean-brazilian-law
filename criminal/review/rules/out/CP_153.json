@@ -1,0 +1,91 @@
+{
+  "art": "CP:153",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem divulga conteúdo de documento particular ou de correspondência confidencial)",
+          "what": "Divulgar alguém, sem justa causa, conteúdo de documento particular ou de correspondência confidencial, de que é destinatário ou detentor, cuja divulgação possa produzir dano a outrem, é crime punido com detenção de um a seis meses, ou multa.",
+          "cond": [
+            "sem justa causa",
+            "destinatário ou detentor do documento ou da correspondência",
+            "divulgação possa produzir dano a outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a seis meses, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Divulgar alguém, sem justa causa, conteúdo de documento particular ou de correspondência confidencial, de que é destinatário ou detentor, e cuja divulgação possa produzir dano a outrem:"
+        }
+      ],
+      "faults": [],
+      "note": "The penalty line (not encoded; read by the kernel) gives the multa as 'de trezentos mil réis a dois contos de réis', an extinct currency (staleName). No encoded unit carries those words, so it is recorded here and not as a fault."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido",
+          "what": "Nos crimes do art. 153, somente se procede mediante representação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Somente se procede mediante representação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1-A",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem divulga informações sigilosas ou reservadas da Administração Pública)",
+          "what": "Divulgar, sem justa causa, informações sigilosas ou reservadas, assim definidas em lei, contidas ou não em sistemas de informações ou banco de dados da Administração Pública, é crime punido com detenção de um a quatro anos, e multa.",
+          "cond": [
+            "sem justa causa",
+            "informações sigilosas ou reservadas, assim definidas em lei",
+            "contidas ou não em sistemas de informações ou banco de dados da Administração Pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a quatro anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Divulgar, sem justa causa, informações sigilosas ou reservadas, assim definidas em lei, contidas ou não nos sistemas de informações ou banco de dados da Administração Pública:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público (ação penal); ofendido",
+          "what": "Quando resultar prejuízo para a Administração Pública, a ação penal é pública incondicionada.",
+          "cond": [
+            "resulta prejuízo para a Administração Pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a ação penal será incondicionada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

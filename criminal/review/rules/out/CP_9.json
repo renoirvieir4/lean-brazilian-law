@@ -1,0 +1,138 @@
+{
+ "art": "CP:9",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "autoridade judiciária brasileira",
+     "what": "A sentença estrangeira pode ser homologada no Brasil, para os efeitos dos incisos I e II, quando a aplicação da lei brasileira produz na espécie as mesmas consequências.",
+     "cond": [
+      "aplicação da lei brasileira produz na espécie as mesmas consequências"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas conseqüências, pode ser homologada no Brasil para:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "condenado",
+     "what": "A sentença estrangeira, homologada no Brasil, pode obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis.",
+     "cond": [
+      "homologação da sentença estrangeira (caput)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "condenado",
+     "what": "A sentença estrangeira, homologada no Brasil, pode sujeitar o condenado a medida de segurança.",
+     "cond": [
+      "homologação da sentença estrangeira (caput)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sujeitá-lo a medida de segurança."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "parte interessada; juiz; Ministro da Justiça",
+     "what": "A homologação depende dos requisitos das alíneas a e b: para os efeitos do inciso I, pedido da parte interessada; para os demais, tratado de extradição ou, na falta, requisição do Ministro da Justiça.",
+     "cond": [
+      "pedido da parte interessada, para os efeitos do inciso I",
+      "tratado de extradição com o país da sentença, ou na falta, requisição do Ministro da Justiça, para os demais efeitos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A homologação depende:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/a",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "parte interessada",
+     "what": "Para os efeitos previstos no inciso I (reparação do dano, restituições e outros efeitos civis), a homologação depende de pedido da parte interessada.",
+     "cond": [
+      "efeitos previstos no inciso I"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:9",
+       "path": "I"
+      }
+     ],
+     "quote": "para os efeitos previstos no inciso I, de pedido da parte interessada"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/b",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; Ministro da Justiça",
+     "what": "Para os outros efeitos, a homologação depende da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença ou, na falta de tratado, de requisição do Ministro da Justiça.",
+     "cond": [
+      "tratado de extradição com o país da sentença",
+      "na falta de tratado, requisição do Ministro da Justiça"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "para os outros efeitos, da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

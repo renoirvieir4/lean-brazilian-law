@@ -1,0 +1,49 @@
+{
+  "art": "CP:135",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem pode prestar assistência sem risco pessoal",
+          "what": "Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, a criança abandonada ou extraviada, ou a pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo, ou não pedir, nesses casos, o socorro da autoridade pública, é omissão de socorro, punida com detenção de um a seis meses, ou multa.",
+          "cond": [
+            "possível prestar assistência sem risco pessoal",
+            "criança abandonada ou extraviada, ou pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a seis meses, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança abandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, nesses casos, o socorro da autoridade pública:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da omissão de socorro",
+          "what": "A pena da omissão de socorro é aumentada de metade se da omissão resulta lesão corporal de natureza grave, e triplicada se resulta a morte.",
+          "cond": [
+            "da omissão resulta lesão corporal de natureza grave",
+            "resulta a morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade (lesão grave); triplicada (morte)",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e triplicada, se resulta a morte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

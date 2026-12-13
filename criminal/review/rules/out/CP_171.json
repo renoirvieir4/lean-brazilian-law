@@ -1,0 +1,295 @@
+{
+ "art": "CP:171",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem obtém vantagem ilícita em prejuízo alheio induzindo ou mantendo alguém em erro",
+     "what": "Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento, é estelionato, punido com a pena da linha 'pena' do art. 171.",
+     "cond": [
+      "vantagem ilícita em prejuízo alheio",
+      "indução ou manutenção de alguém em erro",
+      "mediante artifício, ardil ou outro meio fraudulento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; criminoso primário",
+     "what": "Se o criminoso é primário e o prejuízo é de pequeno valor, o juiz pode aplicar a pena conforme o privilégio do art. 155, § 2º.",
+     "cond": [
+      "criminoso primário",
+      "prejuízo de pequeno valor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p2"
+      }
+     ],
+     "quote": "Se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Nas mesmas penas incorre quem:' carries no conduct itself; the conduct is in incisos I to VII, which are encoded."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem vende coisa alheia como própria",
+     "what": "Nas mesmas penas incorre quem vende, permuta, dá em pagamento, em locação ou em garantia coisa alheia como própria (disposição de coisa alheia como própria).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vende, permuta, dá em pagamento, em locação ou em garantia coisa alheia como própria;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem aliena ou onera coisa própria inalienável, gravada ou litigiosa, silenciando",
+     "what": "Nas mesmas penas incorre quem vende, permuta, dá em pagamento ou em garantia coisa própria inalienável, gravada de ônus ou litigiosa, ou imóvel que prometeu vender a terceiro, mediante pagamento em prestações, silenciando sobre essas circunstâncias.",
+     "cond": [
+      "coisa própria inalienável, gravada de ônus ou litigiosa, ou imóvel prometido a terceiro em prestações",
+      "silêncio sobre essas circunstâncias"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vende, permuta, dá em pagamento ou em garantia coisa própria inalienável, gravada de ônus ou litigiosa, ou imóvel que prometeu vender a terceiro, mediante pagamento em prestações, silenciando sobre qualquer dessas circunstâncias;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem defrauda garantia pignoratícia que tem em posse",
+     "what": "Nas mesmas penas incorre quem defrauda, mediante alienação não consentida pelo credor ou por outro modo, a garantia pignoratícia, quando tem a posse do objeto empenhado (defraudação de penhor).",
+     "cond": [
+      "quando tem a posse do objeto empenhado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "defrauda, mediante alienação não consentida pelo credor ou por outro modo, a garantia pignoratícia, quando tem a posse do objeto empenhado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem defrauda substância, qualidade ou quantidade de coisa que deve entregar",
+     "what": "Nas mesmas penas incorre quem defrauda substância, qualidade ou quantidade de coisa que deve entregar a alguém (fraude na entrega de coisa).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "defrauda substância, qualidade ou quantidade de coisa que deve entregar a alguém;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem destrói, oculta ou lesa o próprio corpo para haver indenização ou seguro",
+     "what": "Nas mesmas penas incorre quem destrói, total ou parcialmente, ou oculta coisa própria, ou lesa o próprio corpo ou a saúde, ou agrava as consequências da lesão ou doença, com o intuito de haver indenização ou valor de seguro.",
+     "cond": [
+      "intuito de haver indenização ou valor de seguro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "destrói, total ou parcialmente, ou oculta coisa própria, ou lesa o próprio corpo ou a saúde, ou agrava as conseqüências da lesão ou doença, com o intuito de haver indenização ou valor de seguro;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem emite cheque sem provisão de fundos ou frustra seu pagamento",
+     "what": "Nas mesmas penas incorre quem emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento (fraude no pagamento por meio de cheque).",
+     "cond": [
+      "cheque sem suficiente provisão de fundos em poder do sacado, ou pagamento frustrado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem cede conta bancária para atividade criminosa",
+     "what": "Nas mesmas penas incorre quem cede, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto (cessão de conta laranja).",
+     "cond": [
+      "cessão de conta bancária para trânsito de recursos de atividade criminosa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cede, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-A",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem comete fraude eletrônica",
+     "what": "Fraude eletrônica: se a fraude usa informações fornecidas pela vítima ou por terceiro induzido a erro por meio de redes sociais, contatos telefônicos, correio eletrônico fraudulento, duplicação de dispositivo ou aplicação de internet, ou meio análogo, a pena é de reclusão de 4 a 8 anos e multa.",
+     "cond": [
+      "fraude com informações fornecidas pela vítima ou por terceiro induzido a erro",
+      "meio de redes sociais, contatos telefônicos, correio eletrônico fraudulento, duplicação de dispositivo eletrônico ou aplicação de internet, ou meio fraudulento análogo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 4 (quatro) a 8 (oito) anos, e multa, se a fraude é cometida com a utilização de informações fornecidas pela vítima ou por terceiro induzido a erro"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2-B",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente que usa servidor fora do território nacional",
+     "what": "A pena do § 2º-A, considerada a relevância do resultado gravoso, aumenta-se de 1/3 a 2/3 se o crime é praticado com servidor mantido fora do território nacional.",
+     "cond": [
+      "uso de servidor mantido fora do território nacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:171",
+       "path": "p2-A"
+      }
+     ],
+     "quote": "A pena prevista no § 2º-A deste artigo, considerada a relevância do resultado gravoso, aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "A pena aumenta-se de um terço se o estelionato é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência.",
+     "cond": [
+      "crime cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena aumenta-se de um terço, se o crime é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "A pena aumenta-se de 1/3 até o dobro se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso.",
+     "cond": [
+      "crime cometido contra idoso ou vulnerável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) ao dobro",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena aumenta-se de 1/3 (um terço) ao dobro, se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

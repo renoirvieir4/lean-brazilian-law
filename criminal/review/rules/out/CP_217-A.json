@@ -1,0 +1,150 @@
+{
+  "art": "CP:217-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 anos é crime de estupro de vulnerável, punido com reclusão de 10 a 18 anos, e multa (linha 'Pena').",
+          "cond": [
+            "vítima menor de 14 anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 (catorze) anos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Incorre na mesma pena quem pratica as ações descritas no caput com alguém que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência.",
+          "cond": [
+            "vítima sem o necessário discernimento por enfermidade ou deficiência mental",
+            "vítima que, por qualquer outra causa, não pode oferecer resistência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:217-A",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem pratica as ações descritas no caput com alguém que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se da conduta resulta lesão corporal de natureza grave, o estupro de vulnerável é punido com reclusão de 12 a 24 anos, e multa (linha 'Pena' de § 3º).",
+          "cond": [
+            "resulta lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se da conduta resulta lesão corporal de natureza grave:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se da conduta resulta morte, o estupro de vulnerável é punido com reclusão de 20 a 40 anos, e multa (linha 'Pena' de § 4º).",
+          "cond": [
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se da conduta resulta morte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4-A",
+      "rules": [
+        {
+          "kind": "presumption",
+          "who": "juiz; agente",
+          "what": "É absoluta a presunção de vulnerabilidade da vítima do crime deste artigo, sendo inadmissível sua relativização.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É absoluta a presunção de vulnerabilidade da vítima e inadmissível sua relativização."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "juiz; agente",
+          "what": "As penas do caput e dos §§ 1º, 3º e 4º aplicam-se independentemente do consentimento da vítima, de sua experiência sexual, de relações sexuais anteriores ao crime ou da ocorrência de gravidez. Não cria tipo nem pena; fixa a irrelevância do consentimento para essas penas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:217-A",
+              "path": ""
+            },
+            {
+              "art": "CP:217-A",
+              "path": "p1"
+            },
+            {
+              "art": "CP:217-A",
+              "path": "p3"
+            },
+            {
+              "art": "CP:217-A",
+              "path": "p4"
+            }
+          ],
+          "quote": "As penas previstas no caput e nos §§ 1º, 3º e 4º deste artigo aplicam-se independentemente do consentimento da vítima"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

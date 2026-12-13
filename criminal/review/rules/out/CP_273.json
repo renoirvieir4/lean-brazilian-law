@@ -1,0 +1,258 @@
+{
+ "art": "CP:273",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais é crime punido com reclusão de dez a quinze anos, e multa.",
+     "cond": [
+      "produto destinado a fins terapêuticos ou medicinais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente (importador, vendedor ou distribuidor)",
+     "what": "Nas mesmas penas incorre quem importa, vende, expõe à venda, tem em depósito para vender ou, de qualquer forma, distribui ou entrega a consumo o produto falsificado, corrompido, adulterado ou alterado.",
+     "cond": [
+      "importar, vender, expor à venda, depositar para vender ou distribuir produto falsificado, corrompido, adulterado ou alterado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": ""
+      }
+     ],
+     "quote": "Nas mesmas penas incorre quem importa, vende, expõe à venda, tem em depósito para vender ou, de qualquer forma, distribui ou entrega a consumo o produto falsificado, corrompido, adulterado ou alterado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-A",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Incluem-se entre os produtos a que se refere o art. 273 os medicamentos, as matérias-primas, os insumos farmacêuticos, os cosméticos, os saneantes e os de uso em diagnóstico.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "produtos a que se refere o art. 273",
+     "refs": [],
+     "quote": "Incluem-se entre os produtos a que se refere este artigo os medicamentos, as matérias-primas, os insumos farmacêuticos, os cosméticos, os saneantes e os de uso em diagnóstico."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-B",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in ('Está sujeito às penas deste artigo quem pratica as ações previstas no § 1º em relação a produtos em qualquer das seguintes condições:'): incisos I to VI give the conditions."
+  },
+  {
+   "path": "p1-B/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Pratica o crime quem realiza as ações do § 1º em relação a produto sem registro, quando exigível, no órgão de vigilância sanitária competente, sujeito às penas deste artigo.",
+     "cond": [
+      "produto sem registro, quando exigível, no órgão de vigilância sanitária competente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": "p1"
+      }
+     ],
+     "quote": "sem registro, quando exigível, no órgão de vigilância sanitária competente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-B/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Pratica o crime quem realiza as ações do § 1º em relação a produto em desacordo com a fórmula constante do registro previsto no inciso I do § 1º-B, sujeito às penas deste artigo.",
+     "cond": [
+      "produto em desacordo com a fórmula constante do registro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": "p1-B/I"
+      },
+      {
+       "art": "CP:273",
+       "path": "p1"
+      }
+     ],
+     "quote": "em desacordo com a fórmula constante do registro previsto no inciso anterior;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-B/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Pratica o crime quem realiza as ações do § 1º em relação a produto sem as características de identidade e qualidade admitidas para a sua comercialização, sujeito às penas deste artigo.",
+     "cond": [
+      "produto sem as características de identidade e qualidade admitidas para sua comercialização"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": "p1"
+      }
+     ],
+     "quote": "sem as características de identidade e qualidade admitidas para a sua comercialização;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-B/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Pratica o crime quem realiza as ações do § 1º em relação a produto com redução de seu valor terapêutico ou de sua atividade, sujeito às penas deste artigo.",
+     "cond": [
+      "produto com redução de seu valor terapêutico ou de sua atividade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": "p1"
+      }
+     ],
+     "quote": "com redução de seu valor terapêutico ou de sua atividade"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-B/V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Pratica o crime quem realiza as ações do § 1º em relação a produto de procedência ignorada, sujeito às penas deste artigo.",
+     "cond": [
+      "produto de procedência ignorada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": "p1"
+      }
+     ],
+     "quote": "de procedência ignorada;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1-B/VI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Pratica o crime quem realiza as ações do § 1º em relação a produto adquirido de estabelecimento sem licença da autoridade sanitária competente, sujeito às penas deste artigo.",
+     "cond": [
+      "produto adquirido de estabelecimento sem licença da autoridade sanitária competente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:273",
+       "path": "p1"
+      }
+     ],
+     "quote": "adquiridos de estabelecimento sem licença da autoridade sanitária competente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente (culposo)",
+     "what": "No caso de crime culposo, a pena é de detenção de um a três anos, e multa.",
+     "cond": [
+      "crime culposo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o crime é culposo:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

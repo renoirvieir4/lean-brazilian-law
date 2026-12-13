@@ -1,0 +1,156 @@
+{
+  "art": "CP:149",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem reduz alguém a condição análoga à de escravo)",
+          "what": "Reduzir alguém a condição análoga à de escravo, submetendo-o a trabalhos forçados ou a jornada exaustiva, sujeitando-o a condições degradantes de trabalho, ou restringindo, por qualquer meio, sua locomoção em razão de dívida contraída com o empregador ou preposto, é crime punido com reclusão de dois a oito anos, e multa, além da pena correspondente à violência.",
+          "cond": [
+            "submissão a trabalhos forçados ou a jornada exaustiva",
+            "sujeição a condições degradantes de trabalho",
+            "restrição da locomoção por qualquer meio em razão de dívida contraída com o empregador ou preposto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos, e multa, além da pena da violência",
+          "scope": "",
+          "refs": [],
+          "quote": "Reduzir alguém a condição análoga à de escravo, quer submetendo-o a trabalhos forçados ou a jornada exaustiva, quer sujeitando-o a condições degradantes de trabalho, quer restringindo, por qualquer meio, sua locomoção em razão de dívida contraída com o empregador ou preposto:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (equiparado ao do caput)",
+          "what": "Incorre nas mesmas penas do caput quem pratica as condutas dos incisos I e II.",
+          "cond": [
+            "condutas dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "as mesmas penas do caput",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas mesmas penas incorre quem:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (equiparado ao do caput)",
+          "what": "Incorre nas mesmas penas do caput quem cerceia o uso de qualquer meio de transporte pelo trabalhador, com o fim de retê-lo no local de trabalho.",
+          "cond": [
+            "cerceia o uso de qualquer meio de transporte por parte do trabalhador",
+            "fim de retê-lo no local de trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "as mesmas penas do caput",
+          "scope": "",
+          "refs": [],
+          "quote": "cerceia o uso de qualquer meio de transporte por parte do trabalhador, com o fim de retê-lo no local de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (equiparado ao do caput)",
+          "what": "Incorre nas mesmas penas do caput quem mantém vigilância ostensiva no local de trabalho, ou se apodera de documentos ou objetos pessoais do trabalhador, com o fim de retê-lo no local de trabalho.",
+          "cond": [
+            "mantém vigilância ostensiva no local de trabalho, ou se apodera de documentos ou objetos pessoais do trabalhador",
+            "fim de retê-lo no local de trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "as mesmas penas do caput",
+          "scope": "",
+          "refs": [],
+          "quote": "mantém vigilância ostensiva no local de trabalho ou se apodera de documentos ou objetos pessoais do trabalhador, com o fim de retê-lo no local de trabalho."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente do crime de redução a condição análoga à de escravo",
+          "what": "A pena do crime de redução a condição análoga à de escravo é aumentada de metade nas hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de metade, se o crime é cometido:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do crime de redução a condição análoga à de escravo",
+          "what": "A pena é aumentada de metade se o crime é cometido contra criança ou adolescente.",
+          "cond": [
+            "vítima criança ou adolescente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "contra criança ou adolescente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do crime de redução a condição análoga à de escravo",
+          "what": "A pena é aumentada de metade se o crime é cometido por motivo de preconceito de raça, cor, etnia, religião ou origem.",
+          "cond": [
+            "motivo de preconceito de raça, cor, etnia, religião ou origem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "por motivo de preconceito de raça, cor, etnia, religião ou origem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

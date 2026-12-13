@@ -1,0 +1,29 @@
+{
+  "art": "CP:115",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "criminoso",
+          "what": "São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de vinte e um anos ou, na data da sentença, maior de setenta anos.",
+          "cond": [
+            "criminoso menor de 21 (vinte e um) anos ao tempo do crime",
+            "criminoso maior de 70 (setenta) anos na data da sentença"
+          ],
+          "exc": [
+            "crime envolver violência sexual contra a mulher"
+          ],
+          "when": "",
+          "amt": "metade",
+          "scope": "",
+          "refs": [],
+          "quote": "São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos ou, na data da sentença, maior de 70 (setenta) anos, salvo se o crime envolver violência sexual contra a mulher."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

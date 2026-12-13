@@ -1,0 +1,63 @@
+{
+  "art": "CP:242",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Dar parto alheio como próprio, registrar como seu o filho de outrem, ou ocultar recém-nascido ou substituí-lo, suprimindo ou alterando direito inerente ao estado civil, é crime punido com reclusão de dois a seis anos.",
+          "cond": [
+            "parto alheio dado como próprio",
+            "registro como seu do filho de outrem",
+            "ocultação ou substituição de recém-nascido, com supressão ou alteração de direito inerente ao estado civil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Dar parto alheio como próprio; registrar como seu o filho de outrem; ocultar recém-nascido ou substituí-lo, suprimindo ou alterando direito inerente ao estado civil:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se o crime é praticado por motivo de reconhecida nobreza, a pena é de detenção de um a dois anos (linha 'Pena' de pu).",
+          "cond": [
+            "motivo de reconhecida nobreza"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é praticado por motivo de reconhecida nobreza:"
+        },
+        {
+          "kind": "extinction",
+          "who": "juiz",
+          "what": "Por motivo de reconhecida nobreza, o juiz pode deixar de aplicar a pena (linha 'Pena' de pu).",
+          "cond": [
+            "motivo de reconhecida nobreza"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é praticado por motivo de reconhecida nobreza:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

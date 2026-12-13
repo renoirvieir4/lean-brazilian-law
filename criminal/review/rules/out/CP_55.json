@@ -1,0 +1,49 @@
+{
+ "art": "CP:55",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado; juiz",
+     "what": "As penas restritivas de direitos dos incisos III a VI do art. 43 têm a mesma duração da pena privativa de liberdade substituída, ressalvado o disposto no § 4º do art. 46.",
+     "cond": [
+      "penas restritivas dos incisos III a VI do art. 43"
+     ],
+     "exc": [
+      "ressalvado o disposto no § 4º do art. 46"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:43",
+       "path": "III"
+      },
+      {
+       "art": "CP:43",
+       "path": "IV"
+      },
+      {
+       "art": "CP:43",
+       "path": "V"
+      },
+      {
+       "art": "CP:43",
+       "path": "VI"
+      },
+      {
+       "art": "CP:46",
+       "path": "p4"
+      }
+     ],
+     "quote": "As penas restritivas de direitos referidas nos incisos III, IV, V e VI do art. 43 terão a mesma duração da pena privativa de liberdade substituída, ressalvado o disposto no § 4o do art. 46."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "art": "CP:136",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente com autoridade, guarda ou vigilância sobre a vítima",
+          "what": "Expor a perigo a vida ou a saúde de pessoa sob sua autoridade, guarda ou vigilância, para fim de educação, ensino, tratamento ou custódia, privando-a de alimentação ou cuidados indispensáveis, sujeitando-a a trabalho excessivo ou inadequado, ou abusando de meios de correção ou disciplina, é maus-tratos, punido com reclusão de dois a cinco anos.",
+          "cond": [
+            "pessoa sob autoridade, guarda ou vigilância do agente",
+            "fim de educação, ensino, tratamento ou custódia",
+            "privação de alimentação ou cuidados indispensáveis, trabalho excessivo ou inadequado, ou abuso de meios de correção ou disciplina"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 5 (cinco) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor a perigo a vida ou a saúde de pessoa sob sua autoridade, guarda ou vigilância, para fim de educação, ensino, tratamento ou custódia"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente dos maus-tratos",
+          "what": "Se do fato resulta lesão corporal de natureza grave, a pena dos maus-tratos é reclusão de três a sete anos.",
+          "cond": [
+            "do fato resulta lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 3 (três) a 7 (sete) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do fato resulta lesão corporal de natureza grave:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente dos maus-tratos",
+          "what": "Se do fato resulta morte, a pena dos maus-tratos é reclusão de oito a catorze anos.",
+          "cond": [
+            "do fato resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 8 (oito) a 14 (quatorze) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se resulta a morte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos maus-tratos",
+          "what": "A pena dos maus-tratos aumenta-se de um terço se o crime é praticado contra pessoa menor de 14 anos.",
+          "cond": [
+            "vítima menor de 14 (catorze) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "Aumenta-se a pena de um terço, se o crime é praticado contra pessoa menor de 14 (catorze) anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

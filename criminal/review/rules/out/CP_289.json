@@ -1,0 +1,165 @@
+{
+ "art": "CP:289",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro é crime de moeda falsa, punido com reclusão de três a doze anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Quem, por conta própria ou alheia, importa, exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa incorre nas mesmas penas do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:289",
+       "path": ""
+      }
+     ],
+     "quote": "Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem recebeu moeda falsa de boa-fé e a restitui à circulação",
+     "what": "Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação depois de conhecer a falsidade é punido com detenção de seis meses a dois anos e multa.",
+     "cond": [
+      "recebida de boa-fé, como verdadeira",
+      "restituída à circulação depois de conhecer a falsidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público, ou diretor, gerente ou fiscal de banco de emissão",
+     "what": "O funcionário público, ou diretor, gerente ou fiscal de banco de emissão, que fabrica, emite ou autoriza a fabricação ou emissão das moedas indicadas nos incisos é punido com reclusão de três a quinze anos e multa.",
+     "cond": [
+      "agente é funcionário público, ou diretor, gerente ou fiscal de banco de emissão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público, ou diretor, gerente ou fiscal de banco de emissão",
+     "what": "Fabricar, emitir ou autorizar a fabricação ou emissão de moeda com título ou peso inferior ao determinado em lei é conduta do § 3º, punida com reclusão de três a quinze anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:289",
+       "path": "p3"
+      }
+     ],
+     "quote": "de moeda com título ou peso inferior ao determinado em lei;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público, ou diretor, gerente ou fiscal de banco de emissão",
+     "what": "Fabricar, emitir ou autorizar a fabricação ou emissão de papel-moeda em quantidade superior à autorizada é conduta do § 3º, punida com reclusão de três a quinze anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:289",
+       "path": "p3"
+      }
+     ],
+     "quote": "de papel-moeda em quantidade superior à autorizada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem desvia e faz circular moeda",
+     "what": "Quem desvia e faz circular moeda cuja circulação ainda não estava autorizada incorre nas mesmas penas do parágrafo anterior (§ 3º: reclusão de três a quinze anos e multa), a pena imediatamente antes cominada.",
+     "cond": [
+      "moeda cuja circulação não estava ainda autorizada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:289",
+       "path": "p3"
+      }
+     ],
+     "quote": "Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

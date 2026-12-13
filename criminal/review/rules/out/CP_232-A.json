@@ -1,0 +1,121 @@
+{
+  "art": "CP:232-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (promotor de migração)",
+          "what": "Promover, por qualquer meio, com o fim de obter vantagem econômica, a entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro é crime de promoção de migração ilegal, punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "com o fim de obter vantagem econômica",
+            "entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Promover, por qualquer meio, com o fim de obter vantagem econômica, a entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (promotor de migração)",
+          "what": "Na mesma pena incorre quem promover, por qualquer meio, com o fim de obter vantagem econômica, a saída de estrangeiro do território nacional para ingressar ilegalmente em país estrangeiro.",
+          "cond": [
+            "com o fim de obter vantagem econômica",
+            "saída de estrangeiro do território nacional para ingressar ilegalmente em país estrangeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:232-A",
+              "path": ""
+            }
+          ],
+          "quote": "Na mesma pena incorre quem promover, por qualquer meio, com o fim de obter vantagem econômica, a saída de estrangeiro do território nacional para ingressar ilegalmente em país estrangeiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('A pena é aumentada de 1/6 (um sexto) a 1/3 (um terço) se:'): incisos I and II state the aggravations."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/6 (um sexto) a 1/3 (um terço) se o crime é cometido com violência.",
+          "cond": [
+            "crime cometido com violência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 1/3 (um terço)",
+          "scope": "",
+          "refs": [],
+          "quote": "o crime é cometido com violência; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/6 (um sexto) a 1/3 (um terço) se a vítima é submetida a condição desumana ou degradante.",
+          "cond": [
+            "vítima submetida a condição desumana ou degradante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/6 (um sexto) a 1/3 (um terço)",
+          "scope": "",
+          "refs": [],
+          "quote": "a vítima é submetida a condição desumana ou degradante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "A pena prevista para o crime será aplicada sem prejuízo das penas correspondentes às infrações conexas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena prevista para o crime será aplicada sem prejuízo das correspondentes às infrações conexas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

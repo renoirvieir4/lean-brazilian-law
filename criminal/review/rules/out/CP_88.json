@@ -1,0 +1,42 @@
+{
+  "art": "CP:88",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "juiz",
+          "what": "Revogado o livramento, este não pode ser novamente concedido.",
+          "cond": [
+            "livramento revogado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Revogado o livramento, não poderá ser novamente concedido"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "condenado",
+          "what": "Revogado o livramento, o tempo em que o condenado esteve solto não se desconta na pena.",
+          "cond": [
+            "livramento revogado"
+          ],
+          "exc": [
+            "revogação resulta de condenação por outro crime anterior àquele benefício"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não se desconta na pena o tempo em que esteve solto o condenado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

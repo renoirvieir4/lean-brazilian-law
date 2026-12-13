@@ -1,0 +1,50 @@
+{
+  "art": "CP:132",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Expor a vida ou a saúde de outrem a perigo direto e iminente é crime punido com detenção de três meses a um ano, se o fato não constitui crime mais grave.",
+          "cond": [
+            "perigo direto e iminente"
+          ],
+          "exc": [
+            "se o fato constitui crime mais grave"
+          ],
+          "when": "",
+          "amt": "detenção, de três meses a um ano",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor a vida ou a saúde de outrem a perigo direto e iminente:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da exposição a perigo",
+          "what": "A pena do crime de exposição a perigo é aumentada de um sexto a um terço se a exposição decorre do transporte de pessoas para a prestação de serviços em estabelecimentos de qualquer natureza, em desacordo com as normas legais.",
+          "cond": [
+            "exposição decorre do transporte de pessoas para a prestação de serviços em estabelecimentos de qualquer natureza",
+            "em desacordo com as normas legais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de um sexto a um terço se a exposição da vida ou da saúde de outrem a perigo decorre do transporte de pessoas para a prestação de serviços em estabelecimentos de qualquer natureza, em desacordo com as normas legais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

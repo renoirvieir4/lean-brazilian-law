@@ -1,0 +1,137 @@
+{
+  "art": "L9613:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz, de ofício, a requerimento do Ministério Público ou mediante representação do delegado de polícia, pode decretar medidas assecuratórias de bens, direitos ou valores do investigado ou acusado, ou existentes em nome de interpostas pessoas, que sejam instrumento, produto ou proveito dos crimes desta Lei ou das infrações penais antecedentes.",
+          "cond": [
+            "indícios suficientes de infração penal",
+            "bens que sejam instrumento, produto ou proveito dos crimes desta Lei ou das infrações penais antecedentes"
+          ],
+          "exc": [],
+          "when": "ouvido o Ministério Público em 24 (vinte e quatro) horas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá decretar medidas assecuratórias de bens, direitos ou valores do investigado ou acusado, ou existentes em nome de interpostas pessoas, que sejam instrumento, produto ou proveito dos crimes previstos nesta Lei ou das infrações penais antecedentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "Proceder-se-á à alienação antecipada para preservação do valor dos bens sempre que estiverem sujeitos a qualquer grau de deterioração ou depreciação, ou quando houver dificuldade para sua manutenção.",
+          "cond": [
+            "bens sujeitos a qualquer grau de deterioração ou depreciação",
+            "ou dificuldade para sua manutenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Proceder-se-á à alienação antecipada para preservação do valor dos bens sempre que estiverem sujeitos a qualquer grau de deterioração ou depreciação, ou quando houver dificuldade para sua manutenção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "O juiz determina a liberação total ou parcial dos bens, direitos e valores quando comprovada a licitude de sua origem, mantendo a constrição dos bens necessários e suficientes à reparação dos danos e ao pagamento de prestações pecuniárias, multas e custas.",
+          "cond": [
+            "licitude de sua origem comprovada"
+          ],
+          "exc": [
+            "constrição mantida sobre os bens necessários e suficientes à reparação dos danos e ao pagamento de prestações pecuniárias, multas e custas decorrentes da infração penal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz determinará a liberação total ou parcial dos bens, direitos e valores quando comprovada a licitude de sua origem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "juiz; acusado ou interposta pessoa",
+          "what": "Nenhum pedido de liberação de bens, direitos ou valores é conhecido sem o comparecimento pessoal do acusado ou da interposta pessoa referida no caput.",
+          "cond": [
+            "pedido de liberação de bens, direitos ou valores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:4",
+              "path": ""
+            }
+          ],
+          "quote": "Nenhum pedido de liberação será conhecido sem o comparecimento pessoal do acusado ou de interposta pessoa a que se refere o caput deste artigo"
+        },
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz pode determinar a prática de atos necessários à conservação de bens, direitos ou valores, sem prejuízo da alienação antecipada do § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:4",
+              "path": "p1"
+            }
+          ],
+          "quote": "podendo o juiz determinar a prática de atos necessários à conservação de bens, direitos ou valores, sem prejuízo do disposto no § 1o."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "Podem ser decretadas medidas assecuratórias sobre bens, direitos ou valores para reparação do dano decorrente da infração penal antecedente ou da prevista nesta Lei, ou para pagamento de prestação pecuniária, multa e custas.",
+          "cond": [
+            "para reparação do dano decorrente da infração penal antecedente ou da prevista nesta Lei",
+            "ou para pagamento de prestação pecuniária, multa e custas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderão ser decretadas medidas assecuratórias sobre bens, direitos ou valores para reparação do dano decorrente da infração penal antecedente ou da prevista nesta Lei ou para pagamento de prestação pecuniária, multa e custas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

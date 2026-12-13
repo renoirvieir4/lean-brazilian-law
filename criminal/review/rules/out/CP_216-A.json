@@ -1,0 +1,48 @@
+{
+  "art": "CP:216-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (superior hierárquico ou quem tem ascendência inerente a emprego, cargo ou função)",
+          "what": "Constranger alguém, com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se da condição de superior hierárquico ou de ascendência inerente ao exercício de emprego, cargo ou função, é crime de assédio sexual, punido com detenção de um a dois anos.",
+          "cond": [
+            "intuito de obter vantagem ou favorecimento sexual",
+            "prevalecimento da condição de superior hierárquico ou de ascendência inerente ao exercício de emprego, cargo ou função"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada em até um terço se a vítima é menor de 18 anos.",
+          "cond": [
+            "vítima menor de 18 anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em até um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada em até um terço se a vítima é menor de 18 (dezoito) anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

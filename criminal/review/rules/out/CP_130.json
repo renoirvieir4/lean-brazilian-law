@@ -1,0 +1,64 @@
+{
+  "art": "CP:130",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que sabe ou deve saber estar contaminado",
+          "what": "Expor alguém, por meio de relações sexuais ou qualquer ato libidinoso, a contágio de moléstia venérea, de que sabe ou deve saber que está contaminado, é crime punido com detenção de três meses a um ano, ou multa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de três meses a um ano, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor alguém, por meio de relações sexuais ou qualquer ato libidinoso, a contágio de moléstia venérea, de que sabe ou deve saber que está contaminado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que tem a intenção de transmitir a moléstia",
+          "what": "Se o agente tem a intenção de transmitir a moléstia venérea, a exposição ao contágio é punida com reclusão de um a quatro anos, e multa.",
+          "cond": [
+            "intenção do agente de transmitir a moléstia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a quatro anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Se é intenção do agente transmitir a moléstia:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido",
+          "what": "O crime do art. 130 procede-se somente mediante representação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Somente se procede mediante representação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

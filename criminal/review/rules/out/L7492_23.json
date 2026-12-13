@@ -1,0 +1,35 @@
+{
+  "art": "L7492:23",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "funcionário público",
+          "what": "Omitir, retardar ou praticar, o funcionário público, contra disposição expressa de lei, ato de ofício necessário ao regular funcionamento do sistema financeiro nacional, bem como à preservação dos interesses e valores da ordem econômico-financeira, é crime, punido com reclusão de um a quatro anos e multa (linha 'Pena').",
+          "cond": [
+            "contra disposição expressa de lei",
+            "ato de ofício necessário ao regular funcionamento do sistema financeiro nacional ou à preservação dos interesses e valores da ordem econômico-financeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Omitir, retardar ou praticar, o funcionário público, contra disposição expressa de lei, ato de ofício necessário ao regular funcionamento do sistema financeiro nacional, bem como a preservação dos interesses e valores da ordem econômico-financeira:"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "bem como a preservação dos interesses",
+          "why": "Falta a crase: 'necessário ao regular funcionamento do sistema financeiro nacional, bem como à preservação dos interesses' ('necessário' rege a preposição 'a', como em 'ao regular funcionamento'); sem ela, 'a preservação' parece objeto de 'omitir, retardar ou praticar'. O sentido é claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

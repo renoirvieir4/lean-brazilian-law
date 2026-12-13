@@ -1,0 +1,27 @@
+{
+  "art": "CP:269",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "médico",
+          "what": "Deixar o médico de denunciar à autoridade pública doença cuja notificação é compulsória é crime punido com detenção de seis meses a dois anos, e multa.",
+          "cond": [
+            "médico",
+            "doença de notificação compulsória não denunciada à autoridade pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Deixar o médico de denunciar à autoridade pública doença cuja notificação é compulsória:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

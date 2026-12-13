@@ -1,0 +1,137 @@
+{
+ "art": "CP:45",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Na aplicação da substituição do artigo anterior, proceder-se-á na forma deste artigo e dos arts. 46, 47 e 48.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:44",
+       "path": ""
+      },
+      {
+       "art": "CP:46",
+       "path": ""
+      },
+      {
+       "art": "CP:47",
+       "path": ""
+      },
+      {
+       "art": "CP:48",
+       "path": ""
+      }
+     ],
+     "quote": "Na aplicação da substituição prevista no artigo anterior, proceder-se-á na forma deste e dos arts. 46, 47 e 48."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; condenado",
+     "what": "A prestação pecuniária consiste no pagamento em dinheiro à vítima, a seus dependentes ou a entidade pública ou privada com destinação social, de importância fixada pelo juiz, não inferior a um salário mínimo nem superior a 360 salários mínimos.",
+     "cond": [
+      "pagamento à vítima, a dependentes ou a entidade com destinação social"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1 a 360 salários mínimos",
+     "scope": "",
+     "refs": [],
+     "quote": "A prestação pecuniária consiste no pagamento em dinheiro à vítima, a seus dependentes ou a entidade pública ou privada com destinação social, de importância fixada pelo juiz, não inferior a 1 (um) salário mínimo nem superior a 360 (trezentos e sessenta) salários mínimos."
+    },
+    {
+     "kind": "effect",
+     "who": "condenado; juiz",
+     "what": "O valor pago em prestação pecuniária é deduzido do montante de eventual condenação em ação de reparação civil, se coincidentes os beneficiários.",
+     "cond": [
+      "beneficiários coincidentes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O valor pago será deduzido do montante de eventual condenação em ação de reparação civil, se coincidentes os beneficiários."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "condenado; beneficiário",
+     "what": "No caso do parágrafo anterior, havendo aceitação do beneficiário, a prestação pecuniária pode consistir em prestação de outra natureza.",
+     "cond": [
+      "aceitação do beneficiário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:45",
+       "path": "p1"
+      }
+     ],
+     "quote": "No caso do parágrafo anterior, se houver aceitação do beneficiário, a prestação pecuniária pode consistir em prestação de outra natureza."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado; juiz",
+     "what": "A perda de bens e valores pertencentes aos condenados dá-se, ressalvada a legislação especial, em favor do Fundo Penitenciário Nacional.",
+     "cond": [
+      "bens e valores pertencentes aos condenados"
+     ],
+     "exc": [
+      "ressalvada a legislação especial"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A perda de bens e valores pertencentes aos condenados dar-se-á, ressalvada a legislação especial, em favor do Fundo Penitenciário Nacional"
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "O valor da perda de bens e valores tem como teto o maior entre o montante do prejuízo causado e o do provento obtido pelo agente ou por terceiro em consequência do crime.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "teto: o maior entre o prejuízo causado e o provento obtido",
+     "scope": "",
+     "refs": [],
+     "quote": "o montante do prejuízo causado ou do provento obtido pelo agente ou por terceiro"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "art": "CP:303",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Reproduzir ou alterar selo ou peça filatélica de valor para coleção é crime, punido com detenção de um a três anos e multa (linha \"Pena\"), salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça.",
+     "cond": [],
+     "exc": [
+      "salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem usa selo ou peça filatélica para fins de comércio",
+     "what": "Incorre na mesma pena quem, para fins de comércio, faz uso do selo ou peça filatélica.",
+     "cond": [
+      "para fins de comércio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:303",
+       "path": ""
+      }
+     ],
+     "quote": "Na mesma pena incorre quem, para fins de comércio, faz uso do selo ou peça filatélica."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

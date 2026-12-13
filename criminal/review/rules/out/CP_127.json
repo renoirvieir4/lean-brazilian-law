@@ -1,0 +1,58 @@
+{
+  "art": "CP:127",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do aborto (arts. 125 e 126)",
+          "what": "As penas dos arts. 125 e 126 são aumentadas de um terço se, em consequência do aborto ou dos meios empregados para provocá-lo, a gestante sofre lesão corporal de natureza grave.",
+          "cond": [
+            "em consequência do aborto ou dos meios empregados para provocá-lo, a gestante sofre lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:125",
+              "path": ""
+            },
+            {
+              "art": "CP:126",
+              "path": ""
+            }
+          ],
+          "quote": "são aumentadas de um terço, se, em conseqüência do aborto ou dos meios empregados para provocá-lo, a gestante sofre lesão corporal de natureza grave"
+        },
+        {
+          "kind": "penaltyChange",
+          "who": "agente do aborto (arts. 125 e 126)",
+          "what": "As penas dos arts. 125 e 126 são duplicadas se, por essas causas, sobrevém a morte da gestante.",
+          "cond": [
+            "por essas causas sobrevém a morte da gestante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "duplicadas",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:125",
+              "path": ""
+            },
+            {
+              "art": "CP:126",
+              "path": ""
+            }
+          ],
+          "quote": "são duplicadas, se, por qualquer dessas causas, lhe sobrevém a morte"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "art": "CP:213",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (constrangedor)",
+          "what": "Constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso é crime de estupro, punido com reclusão de 6 a 10 anos (linha 'Pena').",
+          "cond": [
+            "mediante violência ou grave ameaça"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (constrangedor)",
+          "what": "Se da conduta resulta lesão corporal de natureza grave, ou se a vítima é menor de 18 ou maior de 14 anos (redação do texto), o estupro é punido com reclusão de 8 a 12 anos (linha 'Pena' de § 1º).",
+          "cond": [
+            "resulta lesão corporal de natureza grave",
+            "vítima menor de 18 anos ou maior de 14 anos, conforme a redação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se da conduta resulta lesão corporal de natureza grave ou se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos:"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos",
+          "why": "\"ou\" should read \"e\" (menor de 18 e maior de 14): as written every victim is under 18 or over 14, so the condition is always met and the caput's simple penalty would never apply. Arts. 218-B § 2º I, 227 § 1º and 230 § 1º word the same age band with \"e\"; Lei nº 12.015/2009 itself prints \"ou\" (data/source2/l12015.htm).",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (constrangedor)",
+          "what": "Se da conduta resulta morte, o estupro é punido com reclusão de 12 a 30 anos (linha 'Pena' de § 2º).",
+          "cond": [
+            "resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se da conduta resulta morte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

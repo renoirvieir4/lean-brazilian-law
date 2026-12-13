@@ -1,0 +1,219 @@
+{
+  "art": "L12850:10-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "agentes de polícia infiltrados virtuais",
+          "what": "Admite-se a atuação de agentes de polícia infiltrados virtuais, na internet, para investigar os crimes desta Lei e os conexos praticados por organizações criminosas.",
+          "cond": [
+            "crimes desta Lei e conexos praticados por organizações criminosas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Será admitida a ação de agentes de polícia infiltrados virtuais"
+        },
+        {
+          "kind": "procedure",
+          "who": "agentes de polícia infiltrados virtuais; juiz",
+          "what": "A infiltração virtual obedece aos requisitos do caput do art. 10 e exige a demonstração de sua necessidade, a indicação do alcance das tarefas dos policiais e dos nomes ou apelidos das pessoas investigadas e, quando possível, dos dados de conexão ou cadastrais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:10",
+              "path": ""
+            }
+          ],
+          "quote": "desde que demonstrada sua necessidade e indicados o alcance das tarefas dos policiais, os nomes ou apelidos das pessoas investigadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Para efeitos do disposto nesta Lei, consideram-se:\". The two definitions are in incisos I and II, each restating this lead-in."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para os efeitos desta Lei, consideram-se dados de conexão as informações referentes a hora, data, início, término, duração, endereço de Protocolo de Internet (IP) utilizado e terminal de origem da conexão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os efeitos desta Lei",
+          "refs": [],
+          "quote": "dados de conexão: informações referentes a hora, data, início, término, duração, endereço de Protocolo de Internet (IP) utilizado e terminal de origem da conexão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para os efeitos desta Lei, consideram-se dados cadastrais as informações referentes a nome e endereço de assinante ou de usuário registrado ou autenticado para a conexão, a quem endereço de IP, identificação de usuário ou código de acesso tenha sido atribuído no momento da conexão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os efeitos desta Lei",
+          "refs": [],
+          "quote": "dados cadastrais: informações referentes a nome e endereço de assinante ou de usuário registrado ou autenticado para a conexão a quem endereço de IP, identificação de usuário ou código de acesso tenha sido atribuído no momento da conexão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz competente; Ministério Público",
+          "what": "Na hipótese de representação do delegado de polícia, o juiz competente, antes de decidir, ouve o Ministério Público.",
+          "cond": [
+            "representação do delegado de polícia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na hipótese de representação do delegado de polícia, o juiz competente, antes de decidir, ouvirá o Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Admite-se a infiltração virtual se houver indícios de infração penal do art. 1º desta Lei e se as provas não puderem ser produzidas por outros meios disponíveis.",
+          "cond": [
+            "indícios de infração penal de que trata o art. 1º desta Lei",
+            "provas não produzíveis por outros meios disponíveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:1",
+              "path": ""
+            }
+          ],
+          "quote": "Será admitida a infiltração se houver indícios de infração penal de que trata o art. 1º desta Lei e se as provas não puderem ser produzidas por outros meios disponíveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "A infiltração virtual é autorizada pelo prazo de até 6 meses, com renovações, mediante ordem judicial fundamentada, desde que o total não exceda 720 dias e seja comprovada sua necessidade.",
+          "cond": [
+            "ordem judicial fundamentada",
+            "necessidade comprovada"
+          ],
+          "exc": [],
+          "when": "até 6 (seis) meses, com renovações; total não superior a 720 (setecentos e vinte) dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A infiltração será autorizada pelo prazo de até 6 (seis) meses, sem prejuízo de eventuais renovações, mediante ordem judicial fundamentada e desde que o total não exceda a 720 (setecentos e vinte) dias e seja comprovada sua necessidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz competente; Ministério Público",
+          "what": "Findo o prazo do § 4º, o relatório circunstanciado, com todos os atos eletrônicos da operação, deve ser registrado, gravado, armazenado e apresentado ao juiz competente, que cientifica imediatamente o Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:10-A",
+              "path": "p4"
+            }
+          ],
+          "quote": "deverão ser registrados, gravados, armazenados e apresentados ao juiz competente, que imediatamente cientificará o Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "delegado de polícia; Ministério Público; juiz competente",
+          "what": "No curso do inquérito policial, o delegado de polícia pode determinar aos seus agentes, e o Ministério Público e o juiz competente podem requisitar, a qualquer tempo, relatório da atividade de infiltração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o delegado de polícia poderá determinar aos seus agentes, e o Ministério Público e o juiz competente poderão requisitar, a qualquer tempo, relatório da atividade de infiltração"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "-",
+          "what": "É nula a prova obtida sem a observância do disposto neste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É nula a prova obtida sem a observância do disposto neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

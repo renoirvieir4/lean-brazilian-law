@@ -1,0 +1,750 @@
+{
+  "art": "CP:129",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Ofender a integridade corporal ou a saúde de outrem é lesão corporal, punida com detenção de três meses a um ano (pena da linha 'Pena').",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de três meses a um ano",
+          "scope": "",
+          "refs": [],
+          "quote": "Ofender a integridade corporal ou a saúde de outrem:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'Se resulta:'; each of incisos I to IV states a result that makes the lesão grave, with its own crime rule below. Penalty (reclusão, de um a cinco anos) on p1/pena."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando incapacidade para as ocupações habituais por mais de trinta dias, é lesão corporal de natureza grave, punida com reclusão de um a cinco anos.",
+          "cond": [
+            "resulta incapacidade para as ocupações habituais por mais de trinta dias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Incapacidade para as ocupações habituais, por mais de trinta dias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando perigo de vida, é lesão corporal de natureza grave, punida com reclusão de um a cinco anos.",
+          "cond": [
+            "resulta perigo de vida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "perigo de vida;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando debilidade permanente de membro, sentido ou função, é lesão corporal de natureza grave, punida com reclusão de um a cinco anos.",
+          "cond": [
+            "resulta debilidade permanente de membro, sentido ou função"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "debilidade permanente de membro, sentido ou função;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando aceleração de parto, é lesão corporal de natureza grave, punida com reclusão de um a cinco anos.",
+          "cond": [
+            "resulta aceleração de parto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "aceleração de parto:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'Se resulta:'; each of incisos I to V states a result that makes the lesão qualificada, with its own crime rule below. Penalty (reclusão, de dois a oito anos) on p2/pena."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando incapacidade permanente para o trabalho, é lesão corporal qualificada do § 2º, punida com reclusão de dois a oito anos.",
+          "cond": [
+            "resulta incapacidade permanente para o trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Incapacidade permanente para o trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando enfermidade incurável, é lesão corporal qualificada do § 2º, punida com reclusão de dois a oito anos.",
+          "cond": [
+            "resulta enfermidade incurável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos",
+          "scope": "",
+          "refs": [],
+          "quote": "enfermidade incuravel;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando perda ou inutilização do membro, sentido ou função, é lesão corporal qualificada do § 2º, punida com reclusão de dois a oito anos.",
+          "cond": [
+            "resulta perda ou inutilização do membro, sentido ou função"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos",
+          "scope": "",
+          "refs": [],
+          "quote": "perda ou inutilização do membro, sentido ou função;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando deformidade permanente, é lesão corporal qualificada do § 2º, punida com reclusão de dois a oito anos.",
+          "cond": [
+            "resulta deformidade permanente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos",
+          "scope": "",
+          "refs": [],
+          "quote": "deformidade permanente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/V",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando aborto, é lesão corporal qualificada do § 2º, punida com reclusão de dois a oito anos.",
+          "cond": [
+            "resulta aborto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos",
+          "scope": "",
+          "refs": [],
+          "quote": "aborto:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal",
+          "what": "Ofender a integridade corporal ou a saúde de outrem, resultando morte que o agente não quis nem assumiu o risco de produzir, é lesão corporal seguida de morte, punida com reclusão de quatro a doze anos.",
+          "cond": [
+            "resulta morte",
+            "as circunstâncias evidenciam que o agente não quis o resultado nem assumiu o risco de produzi-lo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de quatro a doze anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se resulta morte e as circunstâncias evidenciam que o agente não quís o resultado, nem assumiu o risco de produzí-lo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3-A",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão seguida de morte",
+          "what": "No crime de lesão seguida de morte (§ 3º), se cometido no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado, a pena é reclusão de vinte a quarenta anos.",
+          "cond": [
+            "lesão seguida de morte cometida no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 20 (vinte) a 40 (quarenta) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p3"
+            }
+          ],
+          "quote": "No crime previsto no § 3º deste artigo, se cometido no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:"
+        }
+      ],
+      "faults": [],
+      "note": "The machine citation 'art. 2º' resolved to CP:2 (caput), but it is art. 2º of the external marco legal do combate ao crime organizado; no corpus reference is given."
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente da lesão corporal",
+          "what": "O juiz pode reduzir a pena da lesão corporal de um sexto a um terço se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima.",
+          "cond": [
+            "motivo de relevante valor social ou moral",
+            "domínio de violenta emoção logo em seguida a injusta provocação da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o agente comete o crime impelido por motivo de relevante valor social ou moral ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente de lesões corporais não graves",
+          "what": "O juiz, não sendo graves as lesões, pode substituir a pena de detenção pela de multa, nas hipóteses dos incisos I e II.",
+          "cond": [
+            "lesões não graves",
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de duzentos mil réis a dois contos de réis",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz, não sendo graves as lesões, pode ainda substituir a pena de detenção pela de multa"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "why": "The substitute fine is stated only in réis and contos de réis, the currency of 1940 (replaced in 1942); Lei nº 7.209/1984, art. 2º cancelled every fine amount in the Special Part, yet the figure is still printed. Same fault as the curated CP-C-129p5.",
+          "quote": "de duzentos mil réis a dois contos de réis",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "O juiz, não sendo graves as lesões, pode substituir a pena de detenção pela de multa se ocorre qualquer das hipóteses do § 4º (motivo de relevante valor social ou moral, ou domínio de violenta emoção logo em seguida a injusta provocação da vítima).",
+          "cond": [
+            "lesões não graves",
+            "hipóteses do § 4º (motivo de relevante valor social ou moral, ou domínio de violenta emoção)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p4"
+            }
+          ],
+          "quote": "se ocorre qualquer das hipóteses do parágrafo anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "O juiz, não sendo graves as lesões, pode substituir a pena de detenção pela de multa se as lesões são recíprocas.",
+          "cond": [
+            "lesões não graves",
+            "lesões recíprocas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se as lesões são recíprocas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da lesão corporal culposa",
+          "what": "Ofender culposamente a integridade corporal ou a saúde de outrem é lesão corporal culposa, punida com detenção de dois meses a um ano.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de dois meses a um ano",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a lesão é culposa:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente da lesão corporal",
+          "what": "Aumenta-se a pena da lesão corporal de um terço se ocorre qualquer das hipóteses dos §§ 4º e 6º do art. 121 (aumentos do homicídio).",
+          "cond": [
+            "hipóteses dos §§ 4º e 6º do art. 121"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": "p4"
+            },
+            {
+              "art": "CP:121",
+              "path": "p6"
+            }
+          ],
+          "quote": "Aumenta-se a pena de 1/3 (um terço) se ocorrer qualquer das hipóteses dos §§ 4o e 6o do art. 121 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz; agente da lesão culposa",
+          "what": "Aplica-se à lesão culposa o perdão judicial do § 5º do art. 121: o juiz pode deixar de aplicar a pena se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.",
+          "cond": [
+            "lesão culposa",
+            "consequências atingem o próprio agente de forma tão grave que a sanção penal se torne desnecessária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": "p5"
+            }
+          ],
+          "quote": "Aplica-se à lesão culposa o disposto no § 5º do art. 121."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8-A",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente (integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada)",
+          "what": "Com exceção do disposto no § 3º-A, aumenta-se a pena da lesão em dois terços se a lesão é praticada por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado.",
+          "cond": [
+            "lesão praticada por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+            "no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado"
+          ],
+          "exc": [
+            "o disposto no § 3º-A (lesão seguida de morte nas mesmas circunstâncias)"
+          ],
+          "when": "",
+          "amt": "2/3 (dois terços)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p3-A"
+            }
+          ],
+          "quote": "aumenta-se a pena em 2/3 (dois terços) se a lesão é praticada por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada"
+        }
+      ],
+      "faults": [],
+      "note": "The machine read '§ 3º-A' as § 3º (CP:129 p3); the words say § 3º-A, so the ref is p3-A. The machine 'art. 2º' resolved to CP:2, an external law's article: not used."
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (violência doméstica e familiar)",
+          "what": "Ofender a integridade corporal ou a saúde de ascendente, descendente, irmão, cônjuge ou companheiro, de pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido, ou prevalecendo-se das relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade, é lesão corporal de violência doméstica, punida com reclusão de dois a cinco anos.",
+          "cond": [
+            "vítima ascendente, descendente, irmão, cônjuge ou companheiro, pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido",
+            "prevalecimento das relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 5 (cinco) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a lesão for praticada contra ascendente, descendente, irmão, cônjuge ou companheiro, pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido, ou, ainda, prevalecendo-se o agente das relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão corporal",
+          "what": "Nos casos dos §§ 1º a 3º, se as circunstâncias são as do § 9º, aumenta-se a pena da lesão em um terço.",
+          "cond": [
+            "casos dos §§ 1º a 3º",
+            "circunstâncias do § 9º (violência doméstica e familiar)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p1"
+            },
+            {
+              "art": "CP:129",
+              "path": "p2"
+            },
+            {
+              "art": "CP:129",
+              "path": "p3"
+            },
+            {
+              "art": "CP:129",
+              "path": "p9"
+            }
+          ],
+          "quote": "Nos casos previstos nos §§ 1o a 3o deste artigo, se as circunstâncias são as indicadas no § 9o deste artigo, aumenta-se a pena em 1/3 (um terço)."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão corporal",
+          "what": "Na hipótese do § 9º, a pena da lesão é aumentada de um terço se o crime é cometido contra pessoa portadora de deficiência.",
+          "cond": [
+            "hipótese do § 9º",
+            "crime cometido contra pessoa portadora de deficiência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p9"
+            }
+          ],
+          "quote": "Na hipótese do § 9o deste artigo, a pena será aumentada de um terço se o crime for cometido contra pessoa portadora de deficiência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'Aumenta-se a pena de:'; the amounts are in incisos I (1/3 a 2/3, with alíneas a to c) and II (2/3 ao dobro, with alíneas a and b), each a penaltyChange rule below."
+    },
+    {
+      "path": "p12/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa",
+          "what": "A pena da lesão dolosa é aumentada de um terço a dois terços se a lesão é praticada nas hipóteses das alíneas a, b e c.",
+          "cond": [
+            "lesão dolosa praticada nas hipóteses das alíneas a, b e c"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "1/3 (um terço) a 2/3 (dois terços) se a lesão dolosa for praticada:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/I/a",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa",
+          "what": "A pena da lesão dolosa é aumentada de um terço a dois terços se a vítima é autoridade ou agente dos arts. 142 e 144 da Constituição Federal, integrante do sistema prisional ou da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até terceiro grau, em razão dessa condição.",
+          "cond": [
+            "vítima autoridade ou agente dos arts. 142 e 144 da Constituição Federal, do sistema prisional ou da Força Nacional, no exercício da função ou em decorrência dela",
+            "vítima cônjuge, companheiro ou parente consanguíneo até terceiro grau, em razão dessa condição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/I/b",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa",
+          "what": "A pena da lesão dolosa é aumentada de um terço a dois terços se a vítima é membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, ou oficial de justiça, no exercício da função ou em decorrência dela, ou seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição.",
+          "cond": [
+            "vítima membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, ou oficial de justiça, no exercício da função ou em decorrência dela",
+            "vítima cônjuge, companheiro ou parente até o terceiro grau, em razão dessa condição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "contra membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/I/c",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa",
+          "what": "A pena da lesão dolosa é aumentada de um terço a dois terços se a lesão é praticada nas dependências de instituição de ensino.",
+          "cond": [
+            "lesão praticada nas dependências de instituição de ensino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "nas dependências de instituição de ensino;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa em instituição de ensino",
+          "what": "A pena da lesão dolosa é aumentada de dois terços até o dobro se a lesão é praticada nas dependências de instituição de ensino e ocorre qualquer das hipóteses das alíneas a ou b.",
+          "cond": [
+            "lesão dolosa praticada nas dependências de instituição de ensino",
+            "hipóteses das alíneas a ou b"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2/3 (dois terços) ao dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "2/3 (dois terços) ao dobro se a lesão dolosa for praticada nas dependências de instituição de ensino e:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/II/a",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa em instituição de ensino",
+          "what": "A pena da lesão dolosa em instituição de ensino é aumentada de dois terços até o dobro se a vítima é pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental.",
+          "cond": [
+            "vítima pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2/3 (dois terços) ao dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "a vítima for pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/II/b",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da lesão dolosa em instituição de ensino",
+          "what": "A pena da lesão dolosa em instituição de ensino é aumentada de dois terços até o dobro se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima, ou quem tenha autoridade sobre ela, ou é professor ou funcionário da instituição de ensino.",
+          "cond": [
+            "autor ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima, ou quem tenha autoridade sobre ela",
+            "autor professor ou funcionário da instituição de ensino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2/3 (dois terços) ao dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "o autor for ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela ou, ainda, for professor ou funcionário da instituição de ensino."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (violência de gênero contra a mulher)",
+          "what": "Ofender a integridade corporal ou a saúde da mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A, é lesão corporal, punida com reclusão de dois a cinco anos.",
+          "cond": [
+            "lesão praticada contra a mulher por razões da condição do sexo feminino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 5 (cinco) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121-A",
+              "path": "p1"
+            }
+          ],
+          "quote": "Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

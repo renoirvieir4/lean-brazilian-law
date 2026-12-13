@@ -1,0 +1,104 @@
+{
+ "art": "CP:335",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública promovida pela administração ou por entidade paraestatal é crime, punido com detenção de seis meses a dois anos ou multa, além da pena correspondente à violência (linha \"Pena\").",
+     "cond": [
+      "concorrência pública ou venda em hasta pública promovida pela administração federal, estadual ou municipal, ou por entidade paraestatal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública"
+    },
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem, é crime, punido com detenção de seis meses a dois anos ou multa, além da pena correspondente à violência (linha \"Pena\").",
+     "cond": [
+      "por meio de violência, grave ameaça, fraude ou oferecimento de vantagem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "quote": "Impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública",
+     "why": "Art. 337-I punishes \"Impedir, perturbar ou fraudar a realização de qualquer ato de processo licitatório\" with detenção de seis meses a três anos e multa. This caput punishes \"Impedir, perturbar ou fraudar concorrência pública ... promovida pela administração\" with detenção de seis meses a dois anos ou multa. The verbs are the same, and a concorrência pública held by the administration is a processo licitatório, so one act carries two penalties. Art. 335's extra \"venda em hasta pública\" makes it reach further; it does not set the bidding case apart. Both units are printed in force.",
+     "other": [
+      {
+       "art": "CP:337-I",
+       "path": ""
+      }
+     ],
+     "secondReading": "confirmed"
+    },
+    {
+     "kind": "conflictingFigures",
+     "quote": "afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem",
+     "why": "Art. 337-K repeats this conduct almost word for word (\"Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo\") and punishes it with reclusão de três a cinco anos e multa, além da pena correspondente à violência. This caput punishes \"afastar ou procurar afastar concorrente ou licitante\" by the same means with detenção de seis meses a dois anos ou multa, além da pena correspondente à violência. Same act, two penalties, both printed in force.",
+     "other": [
+      {
+       "art": "CP:337-K",
+       "path": ""
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Incorre na mesma pena quem se abstém de concorrer ou licitar em razão da vantagem oferecida.",
+     "cond": [
+      "em razão da vantagem oferecida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:335",
+       "path": ""
+      }
+     ],
+     "quote": "Incorre na mesma pena quem se abstém de concorrer ou licitar, em razão da vantagem oferecida."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "quote": "se abstém de concorrer ou licitar, em razão da vantagem oferecida",
+     "why": "Art. 337-K, parágrafo único (\"Incorre na mesma pena quem se abstém ou desiste de licitar em razão de vantagem oferecida\") describes the same conduct as this paragraph (\"se abstém de concorrer ou licitar, em razão da vantagem oferecida\"). There it takes reclusão de três a cinco anos e multa; here it takes art. 335's detenção de seis meses a dois anos ou multa. One act carries two penalties, and both units are printed in force.",
+     "other": [
+      {
+       "art": "CP:337-K",
+       "path": "pu"
+      }
+     ],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "art": "CP:177",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "fundador de sociedade por ações que faz afirmação falsa ou oculta fato no prospecto",
+     "what": "Promover a fundação de sociedade por ações, fazendo, em prospecto ou em comunicação ao público ou à assembléia, afirmação falsa sobre a constituição da sociedade, ou ocultando fraudulentamente fato a ela relativo, é crime, punido com a pena da linha 'pena' do art. 177.",
+     "cond": [
+      "promoção da fundação de sociedade por ações",
+      "afirmação falsa sobre a constituição da sociedade, ou ocultação fraudulenta de fato a ela relativo"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Promover a fundação de sociedade por ações, fazendo, em prospecto ou em comunicação ao público ou à assembléia, afirmação falsa sobre a constituição da sociedade, ou ocultando fraudulentamente fato a ela relativo:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Incorrem na mesma pena, se o fato não constitui crime contra a economia popular:' carries no conduct itself; the conduct is in incisos I to IX, which are encoded."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor, gerente ou fiscal de sociedade por ações que falsifica informação ao público",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor, o gerente ou o fiscal de sociedade por ações que, em prospecto, relatório, parecer, balanço ou comunicação ao público ou à assembléia, faz afirmação falsa sobre as condições econômicas da sociedade, ou oculta fraudulentamente, no todo ou em parte, fato a elas relativo.",
+     "cond": [
+      "afirmação falsa sobre as condições econômicas da sociedade, ou ocultação fraudulenta de fato a elas relativo"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor, o gerente ou o fiscal de sociedade por ações, que, em prospecto, relatório, parecer, balanço ou comunicação ao público ou à assembléia, faz afirmação falsa sobre as condições econômicas da sociedade, ou oculta fraudulentamente, no todo ou em parte, fato a elas relativo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor, gerente ou fiscal que faz falsa cotação das ações",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor, o gerente ou o fiscal que promove, por qualquer artifício, falsa cotação das ações ou de outros títulos da sociedade.",
+     "cond": [
+      "falsa cotação das ações ou de outros títulos da sociedade, por qualquer artifício"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor, o gerente ou o fiscal que promove, por qualquer artifício, falsa cotação das ações ou de outros títulos da sociedade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor ou gerente que usa bens sociais sem autorização da assembléia",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor ou o gerente que toma empréstimo à sociedade ou usa, em proveito próprio ou de terceiro, bens ou haveres sociais sem prévia autorização da assembléia geral.",
+     "cond": [
+      "empréstimo à sociedade ou uso de bens ou haveres sociais, em proveito próprio ou de terceiro",
+      "sem prévia autorização da assembléia geral"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor ou o gerente que toma empréstimo à sociedade ou usa, em proveito próprio ou de terceiro, dos bens ou haveres sociais, sem prévia autorização da assembléia geral;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor ou gerente que compra ou vende ações da própria sociedade",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor ou o gerente que compra ou vende, por conta da sociedade, ações por ela emitidas, salvo quando a lei o permite.",
+     "cond": [
+      "compra ou venda, por conta da sociedade, de ações por ela emitidas"
+     ],
+     "exc": [
+      "quando a lei o permite",
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor ou o gerente que compra ou vende, por conta da sociedade, ações por ela emitidas, salvo quando a lei o permite;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor ou gerente que aceita em penhor ações da própria sociedade",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor ou o gerente que, como garantia de crédito social, aceita em penhor ou em caução ações da própria sociedade.",
+     "cond": [
+      "aceitação, como garantia de crédito social, de ações da própria sociedade em penhor ou caução"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor ou o gerente que, como garantia de crédito social, aceita em penhor ou em caução ações da própria sociedade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VI",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor ou gerente que distribui lucros fictícios",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor ou o gerente que, na falta de balanço, em desacordo com este, ou mediante balanço falso, distribui lucros ou dividendos fictícios.",
+     "cond": [
+      "na falta de balanço, em desacordo com o balanço, ou mediante balanço falso",
+      "distribuição de lucros ou dividendos fictícios"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor ou o gerente que, na falta de balanço, em desacordo com este, ou mediante balanço falso, distribui lucros ou dividendos fictícios;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "diretor, gerente ou fiscal que obtém aprovação de contas por interposta pessoa",
+     "what": "Incorrem na mesma pena, se o fato não constitui crime contra a economia popular, o diretor, o gerente ou o fiscal que, por interposta pessoa, ou conluiado com acionista, consegue a aprovação de conta ou parecer.",
+     "cond": [
+      "aprovação de conta ou parecer por interposta pessoa ou em conluio com acionista"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o diretor, o gerente ou o fiscal que, por interposta pessoa, ou conluiado com acionista, consegue a aprovação de conta ou parecer;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VIII",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "liquidante nos casos dos incisos I a V e VII",
+     "what": "Incorre na mesma pena, se o fato não constitui crime contra a economia popular, o liquidante nos casos dos incisos I, II, III, IV, V e VII do § 1º.",
+     "cond": [
+      "liquidante nos casos dos incisos I, II, III, IV, V e VII"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:177",
+       "path": "p1/I"
+      },
+      {
+       "art": "CP:177",
+       "path": "p1/II"
+      },
+      {
+       "art": "CP:177",
+       "path": "p1/III"
+      },
+      {
+       "art": "CP:177",
+       "path": "p1/IV"
+      },
+      {
+       "art": "CP:177",
+       "path": "p1/V"
+      },
+      {
+       "art": "CP:177",
+       "path": "p1/VII"
+      }
+     ],
+     "quote": "o liquidante, nos casos dos ns. I, II, III, IV, V e VII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IX",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "representante de sociedade anônima estrangeira que pratica os atos dos incisos I e II ou dá falsa informação ao Governo",
+     "what": "Incorre na mesma pena, se o fato não constitui crime contra a economia popular, o representante da sociedade anônima estrangeira, autorizada a funcionar no País, que pratica os atos dos incisos I e II do § 1º ou dá falsa informação ao Governo.",
+     "cond": [
+      "representante de sociedade anônima estrangeira autorizada a funcionar no País",
+      "prática dos atos dos incisos I e II, ou falsa informação ao Governo"
+     ],
+     "exc": [
+      "fato constitui crime contra a economia popular"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:177",
+       "path": "p1/I"
+      },
+      {
+       "art": "CP:177",
+       "path": "p1/II"
+      }
+     ],
+     "quote": "o representante da sociedade anônima estrangeira, autorizada a funcionar no País, que pratica os atos mencionados nos ns. I e II, ou dá falsa informação ao Governo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "acionista que negocia o voto em assembléia geral",
+     "what": "Incorre na pena de detenção, de seis meses a dois anos, e multa, o acionista que, a fim de obter vantagem para si ou para outrem, negocia o voto nas deliberações de assembléia geral.",
+     "cond": [
+      "fim de obter vantagem para si ou para outrem",
+      "negociação do voto nas deliberações de assembléia geral"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Incorre na pena de detenção, de seis meses a dois anos, e multa, o acionista que, a fim de obter vantagem para si ou para outrem, negocia o voto nas deliberações de assembléia geral."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

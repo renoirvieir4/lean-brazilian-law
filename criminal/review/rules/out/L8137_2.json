@@ -1,0 +1,123 @@
+{
+ "art": "L8137:2",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Constitui crime da mesma natureza' não descreve conduta; as condutas estão nos incisos I a V."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Fazer declaração falsa, omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo, é crime da mesma natureza, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "why": "Mesma conduta que a Lei 4.729/1965, art. 1º, I: fazer declaração falsa ou omitir a declaração ou informação devida ao fisco, com o fim de eximir-se, total ou parcialmente, do pagamento de tributo; nenhuma das duas exige resultado (ao contrário do art. 1º desta lei). 'Ou empregar outra fraude' só alarga esta alínea, e os 'agentes das pessoas jurídicas de direito público interno' da Lei 4.729 são o fisco a quem se presta a declaração que exime de tributo, não um elemento novo. As penas diferem: aqui detenção de 6 meses a 2 anos e multa em dias-multa (art. 8º: 10 a 360); lá detenção de 6 meses a 2 anos e multa de 2 a 5 vezes o valor do tributo, e só multa de 10 vezes o tributo para o criminoso primário (L4729:1 § 1º). Nenhuma das leis diz qual se aplica; o art. 23 ('revogam-se as disposições em contrário') não nomeia a Lei 4.729.",
+     "quote": "fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo;",
+     "other": [
+      {
+       "art": "L4729:1",
+       "path": "I"
+      },
+      {
+       "art": "L4729:1",
+       "path": "p1"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente sujeito passivo que não recolhe o tributo descontado ou cobrado",
+     "what": "Deixar de recolher, no prazo legal, tributo ou contribuição social descontado ou cobrado do contribuinte, na qualidade de sujeito passivo de obrigação, e que deveria recolher aos cofres públicos, é crime da mesma natureza, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "prazo legal",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que exige, paga ou recebe percentagem sobre incentivo fiscal",
+     "what": "Exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou contribuição como incentivo fiscal é crime da mesma natureza, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento é crime da mesma natureza, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente",
+     "what": "Utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo possuir informação contábil diversa da que a lei fornece à Fazenda Pública é crime da mesma natureza, punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

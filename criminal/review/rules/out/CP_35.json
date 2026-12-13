@@ -1,0 +1,73 @@
+{
+ "art": "CP:35",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado; administração penitenciária",
+     "what": "Aplica-se ao condenado que inicie o cumprimento da pena em regime semi-aberto a norma do art. 34, caput (exame criminológico de classificação).",
+     "cond": [
+      "início do cumprimento da pena em regime semi-aberto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:34",
+       "path": ""
+      }
+     ],
+     "quote": "Aplica-se a norma do art. 34 deste Código, caput, ao condenado que inicie o cumprimento da pena em regime semi-aberto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "condenado",
+     "what": "No regime semi-aberto, o condenado fica sujeito a trabalho em comum durante o período diurno, em colônia agrícola, industrial ou estabelecimento similar.",
+     "cond": [
+      "regime semi-aberto"
+     ],
+     "exc": [],
+     "when": "período diurno",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O condenado fica sujeito a trabalho em comum durante o período diurno, em colônia agrícola, industrial ou estabelecimento similar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "condenado",
+     "what": "No regime semi-aberto, é admissível o trabalho externo, bem como a frequência a cursos supletivos profissionalizantes, de instrução de segundo grau ou superior.",
+     "cond": [
+      "regime semi-aberto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O trabalho externo é admissível, bem como a freqüência a cursos supletivos profissionalizantes, de instrução de segundo grau ou superior."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "art": "CP:159",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa que seqüestra alguém",
+     "what": "Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate, é extorsão mediante seqüestro, punida com a pena da linha 'pena' do art. 159.",
+     "cond": [
+      "fim de obter qualquer vantagem como condição ou preço do resgate"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de seqüestro qualificado",
+     "what": "Forma qualificada do seqüestro: se dura mais de 24 horas, se o seqüestrado é menor de 18 ou maior de 60 anos, ou se é cometido por bando ou quadrilha; a pena é a da linha 'p1/pena'.",
+     "cond": [
+      "seqüestro dura mais de 24 horas",
+      "ou seqüestrado menor de 18 ou maior de 60 anos",
+      "ou crime cometido por bando ou quadrilha"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o seqüestro dura mais de 24 (vinte e quatro) horas, se o seqüestrado é menor de 18 (dezoito) ou maior de 60 (sessenta) anos, ou se o crime é cometido por bando ou quadrilha."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "staleName",
+     "quote": "se o crime é cometido por bando ou quadrilha",
+     "other": [
+      {
+       "art": "CP:288",
+       "path": ""
+      }
+     ],
+     "why": "'Bando ou quadrilha' é o nome antigo do crime do art. 288, que a Lei 12.850/2013 renomeou 'associação criminosa' (três ou mais pessoas); o § 1º ainda nomeia a qualificadora pelo nome que não existe mais.",
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de seqüestro que causa lesão corporal grave",
+     "what": "Seqüestro do qual resulta lesão corporal de natureza grave é punido com a pena da linha 'p2/pena'.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se do fato resulta lesão corporal de natureza grave:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de seqüestro que causa morte",
+     "what": "Seqüestro do qual resulta morte é punido com a pena da linha 'p3/pena'.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se resulta a morte:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "concorrente que denuncia o crime",
+     "what": "Se o crime é cometido em concurso, o concorrente que o denuncia à autoridade, facilitando a libertação do sequestrado, tem sua pena reduzida de um a dois terços.",
+     "cond": [
+      "crime cometido em concurso",
+      "denúncia à autoridade facilitando a libertação do sequestrado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do seqüestrado, terá sua pena reduzida de um a dois terços."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "integrante de organização criminosa, grupo paramilitar ou milícia privada",
+     "what": "Se os crimes do artigo são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do marco legal do combate ao crime organizado, aumenta-se a respectiva pena em 2/3.",
+     "cond": [
+      "crimes cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+      "no contexto da atuação ou para a consecução das condutas do marco legal do combate ao crime organizado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em 2/3 (dois terços)",
+     "scope": "",
+     "refs": [],
+     "quote": "aumenta-se a respectiva pena em 2/3 (dois terços)."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

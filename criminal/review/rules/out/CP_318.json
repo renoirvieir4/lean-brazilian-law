@@ -1,0 +1,48 @@
+{
+ "art": "CP:318",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário (agente com infração de dever funcional)",
+     "what": "O funcionário que, com infração de dever funcional, facilita a prática de contrabando ou descaminho é punido com reclusão de três a oito anos e multa (linha \"Pena\").",
+     "cond": [
+      "com infração de dever funcional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      },
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "quote": "Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334):"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongReference",
+     "quote": "contrabando ou descaminho (art. 334)",
+     "why": "Lei 13.008/2014 split the old art. 334: art. 334 now defines only descaminho (marginal heading \"Descaminho\") and contrabando is art. 334-A (\"Importar ou exportar mercadoria proibida\"). Art. 318 still cites \"contrabando ou descaminho (art. 334)\", so for contrabando the cited article exists but cannot be the one meant; the citation should read arts. 334 e 334-A.",
+     "other": [
+      {
+       "art": "CP:334-A",
+       "path": ""
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

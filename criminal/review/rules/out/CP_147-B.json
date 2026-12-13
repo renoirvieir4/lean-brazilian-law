@@ -1,0 +1,50 @@
+{
+  "art": "CP:147-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem causa dano emocional à mulher)",
+          "what": "Causar dano emocional à mulher que a prejudique e perturbe seu pleno desenvolvimento, ou que vise a degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, chantagem, ridicularização, limitação do direito de ir e vir ou outro meio que cause prejuízo à sua saúde psicológica e autodeterminação, é violência psicológica contra a mulher, punida com reclusão de seis meses a dois anos, e multa, se a conduta não constitui crime mais grave.",
+          "cond": [
+            "dano emocional que prejudique e perturbe o pleno desenvolvimento da mulher, ou que vise a degradar ou controlar suas ações, comportamentos, crenças e decisões",
+            "meio que cause prejuízo à saúde psicológica e autodeterminação da mulher"
+          ],
+          "exc": [
+            "se a conduta constitui crime mais grave"
+          ],
+          "when": "",
+          "amt": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Causar dano emocional à mulher que a prejudique e perturbe seu pleno desenvolvimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da violência psicológica",
+          "what": "A pena da violência psicológica contra a mulher é aumentada de metade se o crime é cometido mediante uso de inteligência artificial ou de outro recurso tecnológico que altere imagem ou som da vítima.",
+          "cond": [
+            "mediante uso de inteligência artificial ou de qualquer outro recurso tecnológico que altere imagem ou som da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de metade se o crime é cometido mediante uso de inteligência artificial ou de qualquer outro recurso tecnológico que altere imagem ou som da vítima."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

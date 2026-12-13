@@ -1,0 +1,856 @@
+{
+ "art": "CP:155",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Subtrair coisa alheia móvel, para si ou para outrem, é crime de furto, punido com a pena da linha 'pena' do art. 155.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Subtrair, para si ou para outrem, coisa alheia móvel:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "A pena aumenta-se de metade se o furto é praticado durante o repouso noturno.",
+     "cond": [
+      "furto praticado durante o repouso noturno"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de metade",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena aumenta-se de metade, se o crime é praticado durante o repouso noturno."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Se o criminoso é primário e a coisa furtada é de pequeno valor, o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa.",
+     "cond": [
+      "criminoso primário",
+      "coisa furtada de pequeno valor"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o criminoso é primário, e é de pequeno valor a coisa furtada, o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Equipara-se à coisa móvel a energia elétrica ou qualquer outra que tenha valor econômico.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Equipara-se à coisa móvel a energia elétrica ou qualquer outra que tenha valor econômico."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto qualificado",
+     "what": "A pena do furto é de reclusão, de 2 a 8 anos, e multa, se o crime é cometido nas formas dos incisos I a V do § 4º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se o crime é cometido:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto qualificado",
+     "what": "O furto (subtrair, para si ou para outrem, coisa alheia móvel) cometido com destruição ou rompimento de obstáculo à subtração da coisa é furto qualificado, punido com reclusão, de 2 a 8 anos, e multa (§ 4º).",
+     "cond": [
+      "destruição ou rompimento de obstáculo à subtração da coisa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com destruição ou rompimento de obstáculo à subtração da coisa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto qualificado",
+     "what": "O furto (subtrair, para si ou para outrem, coisa alheia móvel) cometido com abuso de confiança, ou mediante fraude, escalada ou destreza é furto qualificado, punido com reclusão, de 2 a 8 anos, e multa (§ 4º).",
+     "cond": [
+      "abuso de confiança, ou fraude, escalada ou destreza"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com abuso de confiança, ou mediante fraude, escalada ou destreza;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto qualificado",
+     "what": "O furto (subtrair, para si ou para outrem, coisa alheia móvel) cometido com emprego de chave falsa é furto qualificado, punido com reclusão, de 2 a 8 anos, e multa (§ 4º).",
+     "cond": [
+      "emprego de chave falsa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com emprego de chave falsa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto qualificado",
+     "what": "O furto (subtrair, para si ou para outrem, coisa alheia móvel) cometido mediante concurso de duas ou mais pessoas é furto qualificado, punido com reclusão, de 2 a 8 anos, e multa (§ 4º).",
+     "cond": [
+      "concurso de duas ou mais pessoas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mediante concurso de duas ou mais pessoas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/V",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto qualificado",
+     "what": "O furto (subtrair, para si ou para outrem, coisa alheia móvel) cometido contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços essenciais é furto qualificado, punido com reclusão, de 2 a 8 anos, e multa (§ 4º).",
+     "cond": [
+      "bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município, ou de estabelecimentos públicos ou privados que prestem serviços essenciais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços essenciais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4-A",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto com explosivo",
+     "what": "Furto com pena de reclusão de 4 a 10 anos e multa se houver emprego de explosivo ou de artefato análogo que cause perigo comum.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se houver emprego de explosivo ou de artefato análogo que cause perigo comum."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4-B",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto mediante fraude eletrônica",
+     "what": "Furto mediante fraude cometido por meio de dispositivo eletrônico ou informático, conectado ou não à rede de computadores, com ou sem violação de mecanismo de segurança ou uso de programa malicioso, ou outro meio fraudulento análogo, é punido com reclusão de 4 a 10 anos e multa.",
+     "cond": [
+      "furto mediante fraude",
+      "meio dispositivo eletrônico ou informático, conectado ou não à rede de computadores",
+      "com ou sem violação de mecanismo de segurança ou utilização de programa malicioso, ou outro meio fraudulento análogo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o furto mediante fraude é cometido por meio de dispositivo eletrônico ou informático"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4-C",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto mediante fraude eletrônica",
+     "what": "A pena prevista no § 4º-B, considerada a relevância do resultado gravoso, aumenta-se nas hipóteses dos incisos I e II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p4-B"
+      }
+     ],
+     "quote": "A pena prevista no § 4º-B deste artigo, considerada a relevância do resultado gravoso:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4-C/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto mediante fraude eletrônica",
+     "what": "A pena prevista no § 4º-B (furto mediante fraude por meio de dispositivo eletrônico ou informático ou meio fraudulento análogo), considerada a relevância do resultado gravoso, aumenta-se de 1/3 a 2/3 se o crime é praticado mediante a utilização de servidor mantido fora do território nacional.",
+     "cond": [
+      "uso de servidor mantido fora do território nacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p4-B"
+      }
+     ],
+     "quote": "aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4-C/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto mediante fraude eletrônica",
+     "what": "A pena prevista no § 4º-B (furto mediante fraude por meio de dispositivo eletrônico ou informático ou meio fraudulento análogo), considerada a relevância do resultado gravoso, aumenta-se de 1/3 ao dobro se o crime é praticado contra idoso ou vulnerável.",
+     "cond": [
+      "vítima idoso ou vulnerável"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) ao dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p4-B"
+      }
+     ],
+     "quote": "aumenta-se de 1/3 (um terço) ao dobro, se o crime é praticado contra idoso ou vulnerável."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de veículo automotor",
+     "what": "Furto de veículo automotor que venha a ser transportado para outro Estado ou para o exterior é punido com reclusão de 4 a 10 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de bens listados",
+     "what": "A subtração dos bens dos incisos I e II do § 6º é punida com reclusão de 4 a 10 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de animal",
+     "what": "Subtração de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração, ou de animal doméstico, é punida com reclusão de 4 a 10 anos e multa (§ 6º, I).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração, ou de animal doméstico;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de aparelho eletrônico",
+     "what": "Subtração de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante, é punida com reclusão de 4 a 10 anos e multa (§ 6º, II).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de explosivo ou arma",
+     "what": "A subtração das substâncias ou acessórios dos incisos I e II do § 7º é punida com reclusão de 4 a 10 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de explosivo",
+     "what": "Subtração de substâncias explosivas ou de acessórios que possibilitem sua fabricação, montagem ou emprego é punida com reclusão de 4 a 10 anos e multa (§ 7º, I).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de arma",
+     "what": "Subtração de arma de fogo é punida com reclusão de 4 a 10 anos e multa (§ 7º, II).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de arma de fogo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de fios, cabos ou equipamentos",
+     "what": "Subtração de fios, cabos ou equipamentos de energia elétrica, telefonia, transferência de dados, ferroviários ou metroviários é punida com reclusão de 2 a 8 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica"
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Aplica-se ao furto do § 8º, em qualquer caso, o disposto no § 2º (privilégio de pequeno valor e primariedade).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p2"
+      }
+     ],
+     "quote": "aplicável, em qualquer caso, o disposto no § 2º deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+     "what": "Furto de coisa alheia móvel praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do art. 2º de lei de marco legal do crime organizado, é punido com reclusão de 4 a 10 anos e multa.",
+     "cond": [
+      "agente integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+      "no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se a subtração, para si ou para outrem, de coisa alheia móvel é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de furto de combustíveis",
+     "what": "Subtração de petróleo e derivados, gás natural, álcool combustível, outros combustíveis fluidos e óleos lubrificantes, removidos de estabelecimentos ou instalações de combustíveis, é punida com reclusão de 4 a 10 anos e multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de petróleo e derivados, gás natural"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10, a pena é aumentada de 1/3 se o crime é praticado mediante uma das circunstâncias dos incisos I a IV do § 11.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 1/3 se o crime é praticado com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "crime praticado com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 1/3 se o crime é praticado mediante o concurso de 2 (duas) ou mais pessoas.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "crime praticado mediante o concurso de 2 (duas) ou mais pessoas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "mediante o concurso de 2 (duas) ou mais pessoas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 1/3 se o crime é praticado com abuso de confiança ou valendo-se de vínculo atual ou passado com o ente lesado.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "crime praticado com abuso de confiança ou valendo-se de vínculo atual ou passado com o ente lesado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "com abuso de confiança ou valendo-se de vínculo atual ou passado com o ente lesado; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11/IV",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 1/3 se o crime é praticado por ocupante de cargo, de emprego ou de função pública.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "crime praticado por ocupante de cargo, de emprego ou de função pública"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "por ocupante de cargo, de emprego ou de função pública."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10, a pena é aumentada de 2/3 se do crime resulta uma das consequências dos incisos I a VI do § 12.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "Na hipótese do § 10 deste artigo, a pena é aumentada de 2/3 (dois terços) se do crime resulta:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 2/3 se do crime resulta suspensão ou paralisação das atividades do estabelecimento.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "do crime resulta suspensão ou paralisação das atividades do estabelecimento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "suspensão ou paralisação das atividades do estabelecimento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 2/3 se do crime resulta desabastecimento.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "do crime resulta desabastecimento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "desabastecimento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 2/3 se do crime resulta incêndio.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "do crime resulta incêndio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "incêndio;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/IV",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 2/3 se do crime resulta poluição efetiva ou potencial ao meio ambiente.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "do crime resulta poluição efetiva ou potencial ao meio ambiente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "poluição efetiva ou potencial ao meio ambiente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/V",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 2/3 se do crime resulta lesão corporal grave.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "do crime resulta lesão corporal grave"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "lesão corporal grave; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de furto de combustíveis",
+     "what": "Na hipótese do § 10 (furto de combustíveis), a pena é aumentada de 2/3 se do crime resulta morte.",
+     "cond": [
+      "hipótese do § 10 (furto de combustíveis)",
+      "do crime resulta morte"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 2/3 (dois terços)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p10"
+      }
+     ],
+     "quote": "morte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

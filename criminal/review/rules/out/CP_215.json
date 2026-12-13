@@ -1,0 +1,47 @@
+{
+  "art": "CP:215",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima, é crime de violação sexual mediante fraude, punido com reclusão de 2 a 6 anos.",
+          "cond": [
+            "mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se o crime é cometido com o fim de obter vantagem econômica, aplica-se também multa.",
+          "cond": [
+            "fim de obter vantagem econômica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é cometido com o fim de obter vantagem econômica, aplica-se também multa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

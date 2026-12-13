@@ -1,0 +1,117 @@
+{
+ "art": "L1521:10",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "O processo das contravenções e dos crimes contra a economia popular não submetidos ao júri tem forma sumária, nos termos do Capítulo V, Título II, Livro II, do Código de Processo Penal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Terá forma sumária, nos termos do Capítulo V, Título II, Livro II, do Código de Processo Penal, o processo das contravenções e dos crimes contra a economia popular, não submetidos ao julgamento pelo júri."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "autoridade policial",
+     "what": "Os atos policiais (inquérito ou processo iniciado por portaria) devem terminar no prazo de 10 dias.",
+     "cond": [],
+     "exc": [],
+     "when": "10 dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os atos policiais (inquérito ou processo iniciado por portaria) deverão terminar no prazo de 10 (dez) dias."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Ministério Público",
+     "what": "O prazo para oferecer a denúncia é de 2 dias, esteja ou não o réu preso.",
+     "cond": [],
+     "exc": [],
+     "when": "2 dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O prazo para oferecimento da denúncia será de 2 (dois) dias, esteja ou não o réu preso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "juiz",
+     "what": "A sentença deve ser proferida em 30 dias, contados do recebimento dos autos da autoridade policial.",
+     "cond": [],
+     "exc": [],
+     "when": "30 dias, contados do recebimento dos autos da autoridade policial",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A sentença do juiz será proferida dentro do prazo de 30 (trinta) dias contados do recebimento dos autos da autoridade policial"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "autoridade policial, órgão do Ministério Público ou juiz que retarda os prazos dos §§ 1º a 3º",
+     "what": "A retardação injustificada, pura e simples, dos prazos dos §§ 1º a 3º (atos policiais, denúncia, sentença) importa em crime de prevaricação (art. 319 do Código Penal), punido com a pena desse artigo; basta a retardação injustificada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:319",
+       "path": ""
+      },
+      {
+       "art": "L1521:10",
+       "path": "p1"
+      },
+      {
+       "art": "L1521:10",
+       "path": "p2"
+      },
+      {
+       "art": "L1521:10",
+       "path": "p3"
+      }
+     ],
+     "quote": "A retardação injustificada, pura e simples, dos prazos indicados nos parágrafos anteriores, importa em crime de prevaricação"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "art": "CP:112",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'No caso do art. 110 deste Código, a prescrição começa a correr:'. The start dates are incisos I and II, each encoded with this lead-in and its reference to art. 110."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; acusação",
+          "what": "No caso do art. 110, a prescrição começa a correr do dia em que transita em julgado a sentença condenatória para a acusação, ou a que revoga a suspensão condicional da pena ou o livramento condicional.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir do trânsito em julgado para a acusação ou da revogação do benefício",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:110",
+              "path": ""
+            }
+          ],
+          "quote": "do dia em que transita em julgado a sentença condenatória, para a acusação, ou a que revoga a suspensão condicional da pena ou o livramento condicional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente",
+          "what": "No caso do art. 110, a prescrição começa a correr do dia em que se interrompe a execução, salvo quando o tempo da interrupção deva computar-se na pena.",
+          "cond": [],
+          "exc": [
+            "tempo da interrupção deva computar-se na pena"
+          ],
+          "when": "do dia em que se interrompe a execução",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:110",
+              "path": ""
+            }
+          ],
+          "quote": "do dia em que se interrompe a execução, salvo quando o tempo da interrupção deva computar-se na pena."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

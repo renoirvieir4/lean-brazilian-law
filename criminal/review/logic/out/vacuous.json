@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "vacuousCondition",
+  "site": {
+   "art": "CP:213",
+   "path": "p1"
+  },
+  "quote": "se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos",
+  "other": [
+   {
+    "art": "CP:218-B",
+    "path": "p2/I",
+    "quote": "menor de 18 (dezoito) e maior de 14 (catorze) anos"
+   }
+  ],
+  "shape": "always true",
+  "severity": "high",
+  "explanation": "Every victim meets this condition: anyone under 18 satisfies 'menor de 18' and anyone 18 or over satisfies 'maior de 14', so the 8-12 year penalty of § 1º applies to every estupro and the lesão grave limb does no work. The drafters plainly meant a band, as CP:218-B § 2º I, CP:227 p1 and CP:230 p1 write the same ages with 'e' ('menor de 18 e maior de 14'). faults.json already has this as CP-X-6f0970a7 (vacuousCondition, model); the brief asks for it here regardless.",
+  "candidate": "Bounds checked mechanically: CP:213 `p1` (always true)"
+ },
+ {
+  "kind": "vacuousCondition",
+  "site": {
+   "art": "L1521:2",
+   "path": "IV"
+  },
+  "quote": "desde que a importância exceda de quinze cruzeiros",
+  "other": [],
+  "shape": "never applies",
+  "severity": "medium",
+  "explanation": "The crime needs the sum to 'exceda de quinze cruzeiros', a figure in the 1951 cruzeiro, and no amount in today's real answers to that figure, so the element can never be shown to be met. Converted through the currency reforms the figure becomes negligible, so every sale would meet it and it would restrict nothing; on either reading it decides no case. faults.json records this figure as L1521-C-2IV (staleName, outdated currency); it is re-reported here under vacuousCondition, the one recorded currency fault re-reported, because the defect is a condition that can no longer be met.",
+  "candidate": "L1521:2 `IV` (crime), Conditions and exceptions"
+ }
+]

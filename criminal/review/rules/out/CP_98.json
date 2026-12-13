@@ -1,0 +1,52 @@
+{
+  "art": "CP:98",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; condenado semi-imputável",
+          "what": "Ao condenado semi-imputável que necessita de especial tratamento curativo, a pena privativa de liberdade pode ser substituída pela internação ou tratamento ambulatorial, nos termos do artigo anterior e respectivos §§ 1º a 4º.",
+          "cond": [
+            "semi-imputável nos termos do parágrafo único do art. 26",
+            "condenado necessita de especial tratamento curativo"
+          ],
+          "exc": [],
+          "when": "pelo prazo mínimo de 1 (um) a 3 (três) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:26",
+              "path": "pu"
+            },
+            {
+              "art": "CP:97",
+              "path": ""
+            },
+            {
+              "art": "CP:97",
+              "path": "p1"
+            },
+            {
+              "art": "CP:97",
+              "path": "p2"
+            },
+            {
+              "art": "CP:97",
+              "path": "p3"
+            },
+            {
+              "art": "CP:97",
+              "path": "p4"
+            }
+          ],
+          "quote": "a pena privativa de liberdade pode ser substituída pela internação, ou tratamento ambulatorial, pelo prazo mínimo de 1 (um) a 3 (três) anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

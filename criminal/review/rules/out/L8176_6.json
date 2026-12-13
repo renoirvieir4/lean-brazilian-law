@@ -1,0 +1,37 @@
+{
+  "art": "L8176:6",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Cláusula revogatória: revogam-se as disposições em contrário, em especial o art. 18 da Lei nº 8.137/1990, e restaura-se a numeração dos artigos do Código Penal que ele alterou. Não é norma penal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L8137:18",
+              "path": ""
+            }
+          ],
+          "quote": "Revogam-se as disposições em contrário, em especial o art. 18 da Lei n° 8.137, de 27 de dezembro de 1990, restaurando-se a numeração dos artigos do Decreto-Lei n° 2.848, de 7 de dezembro de 1940 Código Penal Brasileiro, alterado por aquele dispositivo."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "de 7 de dezembro de 1940 Código Penal Brasileiro",
+          "why": "Falta o sinal (travessão, vírgula ou parênteses) entre a data do Decreto-Lei nº 2.848 e o aposto 'Código Penal Brasileiro' (a Lei 8.137, art. 23, escreve 'de 1940 - Código Penal'); o sentido é claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+ "art": "CP:46",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; condenado",
+     "what": "A prestação de serviços à comunidade ou a entidades públicas é aplicável às condenações superiores a seis meses de privação da liberdade.",
+     "cond": [
+      "condenação superior a seis meses de privação da liberdade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "superior a seis meses",
+     "scope": "",
+     "refs": [],
+     "quote": "A prestação de serviços à comunidade ou a entidades públicas é aplicável às condenações superiores a seis meses de privação da liberdade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "A prestação de serviços à comunidade ou a entidades públicas consiste na atribuição de tarefas gratuitas ao condenado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A prestação de serviços à comunidade ou a entidades públicas consiste na atribuição de tarefas gratuitas ao condenado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "condenado; entidades beneficiárias",
+     "what": "A prestação de serviço à comunidade dá-se em entidades assistenciais, hospitais, escolas, orfanatos e outros estabelecimentos congêneres, em programas comunitários ou estatais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A prestação de serviço à comunidade dar-se-á em entidades assistenciais, hospitais, escolas, orfanatos e outros estabelecimentos congêneres, em programas comunitários ou estatais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "condenado",
+     "what": "As tarefas do § 1º são atribuídas conforme as aptidões do condenado, devendo ser cumpridas à razão de uma hora de tarefa por dia de condenação, fixadas de modo a não prejudicar a jornada normal de trabalho.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "uma hora de tarefa por dia de condenação",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:46",
+       "path": "p1"
+      }
+     ],
+     "quote": "As tarefas a que se refere o § 1o serão atribuídas conforme as aptidões do condenado, devendo ser cumpridas à razão de uma hora de tarefa por dia de condenação, fixadas de modo a não prejudicar a jornada normal de trabalho."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "condenado",
+     "what": "Se a pena substituída for superior a um ano, é facultado ao condenado cumprir a pena substitutiva em menor tempo (art. 55), nunca inferior à metade da pena privativa de liberdade fixada.",
+     "cond": [
+      "pena substituída superior a um ano"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "nunca inferior à metade da pena privativa de liberdade fixada",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:55",
+       "path": ""
+      }
+     ],
+     "quote": "Se a pena substituída for superior a um ano, é facultado ao condenado cumprir a pena substitutiva em menor tempo (art. 55), nunca inferior à metade da pena privativa de liberdade fixada."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

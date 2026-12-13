@@ -1,0 +1,242 @@
+{
+  "art": "CP:122",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "Induzir ou instigar alguém a suicidar-se ou a praticar automutilação, ou prestar-lhe auxílio material para que o faça, é crime punido com reclusão de seis meses a dois anos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 6 (seis) meses a 2 (dois) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Induzir ou instigar alguém a suicidar-se ou a praticar automutilação ou prestar-lhe auxílio material para que o faça:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "Se da automutilação ou da tentativa de suicídio resulta lesão corporal de natureza grave ou gravíssima, nos termos dos §§ 1º e 2º do art. 129, o agente é punido com reclusão de um a três anos.",
+          "cond": [
+            "resulta lesão corporal de natureza grave ou gravíssima da automutilação ou da tentativa de suicídio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 1 (um) a 3 (três) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p1"
+            },
+            {
+              "art": "CP:129",
+              "path": "p2"
+            }
+          ],
+          "quote": "Se da automutilação ou da tentativa de suicídio resulta lesão corporal de natureza grave ou gravíssima, nos termos dos §§ 1º e 2º do art. 129 deste Código:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "Se o suicídio se consuma ou se da automutilação resulta morte, o agente é punido com reclusão de dois a seis anos.",
+          "cond": [
+            "suicídio consumado ou automutilação que resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 2 (dois) a 6 (seis) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o suicídio se consuma ou se da automutilação resulta morte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "A pena do crime do art. 122 é duplicada nas hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "duplicada",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é duplicada:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "A pena é duplicada se o crime é praticado por motivo egoístico, torpe ou fútil.",
+          "cond": [
+            "motivo egoístico, torpe ou fútil"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "duplicada",
+          "scope": "",
+          "refs": [],
+          "quote": "se o crime é praticado por motivo egoístico, torpe ou fútil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "A pena é duplicada se a vítima é menor ou tem diminuída, por qualquer causa, a capacidade de resistência.",
+          "cond": [
+            "vítima menor",
+            "vítima com capacidade de resistência diminuída por qualquer causa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "duplicada",
+          "scope": "",
+          "refs": [],
+          "quote": "se a vítima é menor ou tem diminuída, por qualquer causa, a capacidade de resistência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "A pena é aumentada até o dobro se a conduta é realizada por meio da rede de computadores, de rede social ou transmitida em tempo real.",
+          "cond": [
+            "conduta realizada por meio da rede de computadores, de rede social ou transmitida em tempo real"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada até o dobro se a conduta é realizada por meio da rede de computadores, de rede social ou transmitida em tempo real."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente que lidera ou administra grupo ou rede virtual",
+          "what": "Aplica-se a pena em dobro se o autor é líder, coordenador ou administrador de grupo, de comunidade ou de rede virtual, ou por estes é responsável.",
+          "cond": [
+            "autor é líder, coordenador ou administrador de grupo, de comunidade ou de rede virtual, ou por estes é responsável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplica-se a pena em dobro se o autor é líder, coordenador ou administrador de grupo, de comunidade ou de rede virtual, ou por estes é responsável."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "Se o crime do § 1º resulta em lesão corporal de natureza gravíssima e é cometido contra menor de 14 anos, ou contra quem, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência, o agente responde pelo crime de lesão corporal gravíssima do § 2º do art. 129.",
+          "cond": [
+            "lesão gravíssima resultante do crime do § 1º",
+            "vítima menor de 14 anos, ou sem o necessário discernimento por enfermidade ou deficiência mental, ou que por qualquer outra causa não pode oferecer resistência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:129",
+              "path": "p2"
+            },
+            {
+              "art": "CP:122",
+              "path": "p1"
+            }
+          ],
+          "quote": "responde o agente pelo crime descrito no § 2º do art. 129 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (induz, instiga ou presta auxílio)",
+          "what": "Se o crime do § 2º é cometido contra menor de 14 anos ou contra quem não tem discernimento para a prática do ato ou não pode oferecer resistência, o agente responde pelo crime de homicídio do art. 121.",
+          "cond": [
+            "vítima menor de 14 anos, sem discernimento ou que não pode oferecer resistência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121",
+              "path": ""
+            },
+            {
+              "art": "CP:122",
+              "path": "p2"
+            }
+          ],
+          "quote": "responde o agente pelo crime de homicídio, nos termos do art. 121 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

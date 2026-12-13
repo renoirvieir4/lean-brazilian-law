@@ -1,0 +1,78 @@
+{
+  "art": "CP:218-C",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Oferecer, trocar, disponibilizar, transmitir, vender ou expor à venda, distribuir, publicar ou divulgar, por qualquer meio, fotografia, vídeo ou outro registro audiovisual que contenha cena de estupro ou de estupro de vulnerável, ou que faça apologia ou induza a sua prática, ou, sem o consentimento da vítima, cena de sexo, nudez ou pornografia, é crime punido com reclusão de 4 a 10 anos, e multa (linha 'Pena').",
+          "cond": [
+            "registro que contenha cena de estupro ou de estupro de vulnerável, ou que faça apologia ou induza a sua prática",
+            "sem o consentimento da vítima, cena de sexo, nudez ou pornografia"
+          ],
+          "exc": [
+            "se o fato constitui crime mais grave"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Oferecer, trocar, disponibilizar, transmitir, vender ou expor à venda, distribuir, publicar ou divulgar, por qualquer meio"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o crime é praticado por agente que mantém ou tenha mantido relação íntima de afeto com a vítima, ou com o fim de vingança ou humilhação.",
+          "cond": [
+            "agente que mantém ou tenha mantido relação íntima de afeto com a vítima",
+            "fim de vingança ou humilhação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o crime é praticado por agente que mantém ou tenha mantido relação íntima de afeto com a vítima ou com o fim de vingança ou humilhação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente",
+          "what": "Não há crime quando o agente pratica as condutas do caput em publicação de natureza jornalística, científica, cultural ou acadêmica com a adoção de recurso que impossibilite a identificação da vítima; esse recurso é dispensado se a vítima, maior de 18 anos, autorizou previamente a identificação.",
+          "cond": [
+            "publicação de natureza jornalística, científica, cultural ou acadêmica",
+            "adoção de recurso que impossibilite a identificação da vítima, ressalvada a prévia autorização da vítima maior de 18 anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:218-C",
+              "path": ""
+            }
+          ],
+          "quote": "Não há crime quando o agente pratica as condutas descritas no caput deste artigo em publicação de natureza jornalística, científica, cultural ou acadêmica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

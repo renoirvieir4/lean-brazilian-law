@@ -1,0 +1,26 @@
+{
+  "art": "CP:82",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "condenado",
+          "what": "Expirado o prazo da suspensão sem revogação, considera-se extinta a pena privativa de liberdade.",
+          "cond": [
+            "prazo expirado sem revogação"
+          ],
+          "exc": [],
+          "when": "ao expirar o prazo da suspensão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Expirado o prazo sem que tenha havido revogação, considera-se extinta a pena privativa de liberdade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

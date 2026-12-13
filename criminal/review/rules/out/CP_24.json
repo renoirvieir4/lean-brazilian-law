@@ -1,0 +1,75 @@
+{
+ "art": "CP:24",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "agente",
+     "what": "Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade nem podia de outro modo evitar, direito próprio ou alheio cujo sacrifício, nas circunstâncias, não era razoável exigir-se.",
+     "cond": [
+      "perigo atual não provocado por sua vontade",
+      "impossibilidade de evitar de outro modo",
+      "sacrifício do direito não razoável de exigir-se"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "agente que tinha o dever legal de enfrentar o perigo",
+     "what": "Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.",
+     "cond": [
+      "dever legal de enfrentar o perigo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:24",
+       "path": ""
+      }
+     ],
+     "quote": "Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena pode ser reduzida de um a dois terços.",
+     "cond": [
+      "sacrifício do direito ameaçado razoável de exigir-se"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

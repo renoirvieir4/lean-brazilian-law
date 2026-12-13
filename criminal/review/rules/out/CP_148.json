@@ -1,0 +1,195 @@
+{
+  "art": "CP:148",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "Privar alguém de sua liberdade, mediante sequestro ou cárcere privado, é crime punido com reclusão de um a três anos.",
+          "cond": [
+            "mediante sequestro ou cárcere privado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de um a três anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Privar alguém de sua liberdade, mediante seqüestro ou cárcere privado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "Privar alguém de liberdade, mediante sequestro ou cárcere privado, nas hipóteses dos incisos I a V, é punido com reclusão de dois a cinco anos.",
+          "cond": [
+            "hipóteses dos incisos I a V"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é de reclusão, de dois a cinco anos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "A privação de liberdade mediante sequestro ou cárcere privado é punida com reclusão de dois a cinco anos se a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 anos.",
+          "cond": [
+            "vítima ascendente, descendente, cônjuge ou companheiro do agente, ou maior de 60 (sessenta) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "se a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 (sessenta) anos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "A privação de liberdade mediante sequestro ou cárcere privado é punida com reclusão de dois a cinco anos se o crime é praticado mediante internação da vítima em casa de saúde ou hospital.",
+          "cond": [
+            "mediante internação da vítima em casa de saúde ou hospital"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "se o crime é praticado mediante internação da vítima em casa de saúde ou hospital;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "A privação de liberdade mediante sequestro ou cárcere privado é punida com reclusão de dois a cinco anos se a privação dura mais de quinze dias.",
+          "cond": [
+            "privação da liberdade dura mais de quinze dias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "se a privação da liberdade dura mais de quinze dias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "A privação de liberdade mediante sequestro ou cárcere privado é punida com reclusão de dois a cinco anos se o crime é praticado contra menor de 18 anos.",
+          "cond": [
+            "vítima menor de 18 (dezoito) anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "se o crime é praticado contra menor de 18 (dezoito) anos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "A privação de liberdade mediante sequestro ou cárcere privado é punida com reclusão de dois a cinco anos se o crime é praticado com fins libidinosos.",
+          "cond": [
+            "crime praticado com fins libidinosos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "se o crime é praticado com fins libidinosos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem priva a vítima de liberdade)",
+          "what": "Se resulta à vítima, em razão de maus-tratos ou da natureza da detenção, grave sofrimento físico ou moral, a pena é reclusão de dois a oito anos.",
+          "cond": [
+            "resulta grave sofrimento físico ou moral em razão de maus-tratos ou da natureza da detenção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de dois a oito anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se resulta à vítima, em razão de maus-tratos ou da natureza da detenção, grave sofrimento físico ou moral:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+          "what": "Privar alguém de liberdade, mediante sequestro ou cárcere privado, por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado, é punido com reclusão de doze a vinte anos.",
+          "cond": [
+            "cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+            "no contexto da atuação ou para a consecução das condutas do art. 2º da lei do marco legal do combate ao crime organizado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 12 (doze) a 20 (vinte) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada"
+        }
+      ],
+      "faults": [],
+      "note": "The machine citation 'art. 2º' resolved to CP:2 (caput), but the words cite art. 2º of the external marco legal do combate ao crime organizado; no corpus reference is given."
+    }
+  ]
+}

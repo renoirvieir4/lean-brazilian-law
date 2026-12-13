@@ -1,0 +1,148 @@
+{
+ "art": "CP:50",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "condenado",
+     "what": "A multa deve ser paga dentro de dez dias depois de transitada em julgado a sentença.",
+     "cond": [
+      "sentença transitada em julgado"
+     ],
+     "exc": [],
+     "when": "dez dias depois do trânsito em julgado",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A multa deve ser paga dentro de 10 (dez) dias depois de transitada em julgado a sentença."
+    },
+    {
+     "kind": "permission",
+     "who": "juiz; condenado",
+     "what": "A pedido do condenado e conforme as circunstâncias, o juiz pode permitir que o pagamento se realize em parcelas mensais.",
+     "cond": [
+      "requerimento do condenado",
+      "circunstâncias do caso"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A requerimento do condenado e conforme as circunstâncias, o juiz pode permitir que o pagamento se realize em parcelas mensais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; condenado",
+     "what": "A cobrança da multa pode ser feita mediante desconto no vencimento ou salário do condenado quando: a multa for aplicada isoladamente; for aplicada cumulativamente com pena restritiva de direitos; ou for concedida a suspensão condicional da pena.",
+     "cond": [
+      "multa aplicada isoladamente",
+      "multa aplicada cumulativamente com pena restritiva de direitos",
+      "suspensão condicional da pena concedida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A cobrança da multa pode efetuar-se mediante desconto no vencimento ou salário do condenado quando:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/a",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; condenado",
+     "what": "A cobrança da multa pode ser feita por desconto no vencimento ou salário do condenado quando a multa for aplicada isoladamente.",
+     "cond": [
+      "multa aplicada isoladamente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "aplicada isoladamente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/b",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; condenado",
+     "what": "A cobrança da multa pode ser feita por desconto no vencimento ou salário do condenado quando a multa for aplicada cumulativamente com pena restritiva de direitos.",
+     "cond": [
+      "multa aplicada cumulativamente com pena restritiva de direitos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "aplicada cumulativamente com pena restritiva de direitos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/c",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz; condenado",
+     "what": "A cobrança da multa pode ser feita por desconto no vencimento ou salário do condenado quando for concedida a suspensão condicional da pena.",
+     "cond": [
+      "suspensão condicional da pena concedida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "concedida a suspensão condicional da pena."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "juiz; Estado",
+     "what": "O desconto não deve incidir sobre os recursos indispensáveis ao sustento do condenado e de sua família.",
+     "cond": [
+      "desconto sobre vencimento ou salário do condenado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O desconto não deve incidir sobre os recursos indispensáveis ao sustento do condenado e de sua família."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

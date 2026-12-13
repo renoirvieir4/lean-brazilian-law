@@ -1,0 +1,109 @@
+{
+  "art": "CP:100",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público; ofendido",
+          "what": "A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.",
+          "cond": [],
+          "exc": [
+            "lei expressamente declara a ação privativa do ofendido"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público",
+          "what": "A ação pública é promovida pelo Ministério Público e, quando a lei o exige, depende de representação do ofendido ou de requisição do Ministro da Justiça.",
+          "cond": [
+            "quando a lei o exige"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação pública é promovida pelo Ministério Público, dependendo, quando a lei o exige, de representação do ofendido ou de requisição do Ministro da Justiça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido; quem tenha qualidade para representá-lo",
+          "what": "A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ofendido",
+          "what": "Nos crimes de ação pública, a ação de iniciativa privada pode ser intentada se o Ministério Público não oferece denúncia no prazo legal.",
+          "cond": [
+            "Ministério Público não oferece denúncia no prazo legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuge; ascendente; descendente; irmão",
+          "what": "Em caso de morte do ofendido ou de ser ele declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.",
+          "cond": [
+            "morte do ofendido",
+            "ofendido declarado ausente por decisão judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

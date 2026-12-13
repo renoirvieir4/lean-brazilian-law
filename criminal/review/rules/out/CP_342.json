@@ -1,0 +1,69 @@
+{
+  "art": "CP:342",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "testemunha, perito, contador, tradutor ou intérprete (agente)",
+          "what": "Fazer afirmação falsa, ou negar ou calar a verdade como testemunha, perito, contador, tradutor ou intérprete, em processo judicial ou administrativo, inquérito policial ou juízo arbitral, é crime (falso testemunho ou falsa perícia), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "em processo judicial ou administrativo, inquérito policial ou juízo arbitral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fazer afirmação falsa, ou negar ou calar a verdade como testemunha, perito, contador, tradutor ou intérprete em processo judicial, ou administrativo, inquérito policial, ou em juízo arbitral:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas do falso testemunho ou falsa perícia aumentam-se de um sexto a um terço se o crime é praticado mediante suborno, ou com o fim de obter prova destinada a produzir efeito em processo penal ou em processo civil em que seja parte entidade da administração pública direta ou indireta.",
+          "cond": [
+            "crime praticado mediante suborno",
+            "fim de obter prova destinada a produzir efeito em processo penal ou em processo civil com parte entidade da administração pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas aumentam-se de um sexto a um terço, se o crime é praticado mediante suborno ou se cometido com o fim de obter prova destinada a produzir efeito em processo penal, ou em processo civil em que for parte entidade da administração pública direta ou indireta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente (testemunha, perito, contador, tradutor ou intérprete)",
+          "what": "O fato deixa de ser punível se, antes da sentença no processo em que ocorreu o ilícito, o agente se retrata ou declara a verdade.",
+          "cond": [
+            "retratação ou declaração da verdade"
+          ],
+          "exc": [],
+          "when": "antes da sentença no processo em que ocorreu o ilícito",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O fato deixa de ser punível se, antes da sentença no processo em que ocorreu o ilícito, o agente se retrata ou declara a verdade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+ "art": "CP:183",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "juiz; agente dos crimes dos arts. 181 e 182",
+     "what": "Os arts. 181 e 182 não se aplicam nas hipóteses dos incisos I a III deste artigo (cláusula de exceção às isenções e às representações).",
+     "cond": [
+      "hipóteses dos incisos I a III"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:181",
+       "path": ""
+      },
+      {
+       "art": "CP:182",
+       "path": ""
+      }
+     ],
+     "quote": "Não se aplica o disposto nos dois artigos anteriores:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente dos crimes dos arts. 181 e 182",
+     "what": "Os arts. 181 e 182 não se aplicam quando o crime é de roubo ou de extorsão, ou, em geral, quando há emprego de grave ameaça ou violência à pessoa.",
+     "cond": [
+      "crime de roubo ou de extorsão",
+      "ou, em geral, emprego de grave ameaça ou violência à pessoa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:181",
+       "path": ""
+      },
+      {
+       "art": "CP:182",
+       "path": ""
+      }
+     ],
+     "quote": "se o crime é de roubo ou de extorsão, ou, em geral, quando haja emprego de grave ameaça ou violência à pessoa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente dos crimes dos arts. 181 e 182",
+     "what": "Os arts. 181 e 182 não se aplicam ao estranho que participa do crime.",
+     "cond": [
+      "estranho que participa do crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:181",
+       "path": ""
+      },
+      {
+       "art": "CP:182",
+       "path": ""
+      }
+     ],
+     "quote": "ao estranho que participa do crime."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente dos crimes dos arts. 181 e 182",
+     "what": "Os arts. 181 e 182 não se aplicam quando o crime é praticado contra pessoa com idade igual ou superior a 60 anos.",
+     "cond": [
+      "vítima com idade igual ou superior a 60 anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:181",
+       "path": ""
+      },
+      {
+       "art": "CP:182",
+       "path": ""
+      }
+     ],
+     "quote": "se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

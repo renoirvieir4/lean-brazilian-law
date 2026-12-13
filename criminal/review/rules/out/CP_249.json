@@ -1,0 +1,79 @@
+{
+  "art": "CP:249",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Subtrair menor de dezoito anos ou interdito ao poder de quem o tem sob sua guarda, em virtude de lei ou de ordem judicial, é crime punido com detenção de dois meses a dois anos, se o fato não constitui elemento de outro crime.",
+          "cond": [
+            "subtração de menor de dezoito anos ou interdito ao poder de quem o tem sob guarda por lei ou ordem judicial"
+          ],
+          "exc": [
+            "se o fato constitui elemento de outro crime"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Subtrair menor de dezoito anos ou interdito ao poder de quem o tem sob sua guarda em virtude de lei ou de ordem judicial:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "pai, tutor ou curador (agente)",
+          "what": "Ser o agente pai ou tutor do menor, ou curador do interdito, não o exime de pena se ele foi destituído ou temporariamente privado do poder familiar, da tutela, da curatela ou da guarda. Regra de não exoneração: não cria tipo nem pena.",
+          "cond": [
+            "destituição ou privação temporária do poder familiar, da tutela, da curatela ou da guarda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O fato de ser o agente pai ou tutor do menor ou curador do interdito não o exime de pena, se destituído ou temporariamente privado do pátrio poder, tutela, curatela ou guarda."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "pátrio poder",
+          "why": "'pátrio poder' was renamed 'poder familiar' by the Código Civil of 2002 (arts. 1.630 ff.); the institute no longer exists under this name, which is the same stale-name case as 'quadrilha ou bando' after Lei 12.850/2013.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz",
+          "what": "Se o menor ou o interdito é restituído e não sofreu maus-tratos ou privações, o juiz pode deixar de aplicar pena.",
+          "cond": [
+            "restituição do menor ou do interdito",
+            "não ter sofrido maus-tratos ou privações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de restituição do menor ou do interdito, se este não sofreu maus-tratos ou privações, o juiz pode deixar de aplicar pena."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

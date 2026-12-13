@@ -1,0 +1,73 @@
+{
+ "art": "CP:5",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "juiz",
+     "what": "Aplica-se a lei penal brasileira ao crime cometido no território nacional.",
+     "cond": [
+      "crime cometido no território nacional"
+     ],
+     "exc": [
+      "sem prejuízo de convenções, tratados e regras de direito internacional"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para os efeitos penais, são extensão do território nacional as embarcações e aeronaves brasileiras de natureza pública ou a serviço do governo brasileiro, onde quer que se encontrem, e as aeronaves e embarcações brasileiras mercantes ou de propriedade privada que se achem, respectivamente, no espaço aéreo correspondente (ao alto-mar) ou em alto-mar: as aeronaves no espaço aéreo, as embarcações em alto-mar.",
+     "cond": [
+      "embarcações e aeronaves públicas ou a serviço do governo: onde quer que se encontrem",
+      "aeronaves mercantes ou privadas: no espaço aéreo correspondente (ao alto-mar)",
+      "embarcações mercantes ou privadas: em alto-mar"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os efeitos penais",
+     "refs": [],
+     "quote": "Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "juiz; agente",
+     "what": "Aplica-se também a lei penal brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, quando aquelas estejam em pouso no território nacional ou em voo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil.",
+     "cond": [
+      "aeronaves estrangeiras privadas em pouso no território nacional ou em voo no espaço aéreo correspondente",
+      "embarcações estrangeiras privadas em porto ou mar territorial do Brasil"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em vôo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "art": "CP:337-K",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo é crime (afastamento de licitante), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "afastamento de licitante por violência, grave ameaça, fraude ou oferecimento de vantagem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena do caput quem se abstém ou desiste de licitar em razão de vantagem oferecida.",
+          "cond": [
+            "abstenção ou desistência de licitar em razão de vantagem oferecida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:337-K",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem se abstém ou desiste de licitar em razão de vantagem oferecida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+ "art": "CP:20",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "agente",
+     "what": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo.",
+     "cond": [
+      "erro sobre elemento constitutivo do tipo legal de crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo"
+    },
+    {
+     "kind": "permission",
+     "who": "Estado; juiz",
+     "what": "O erro sobre elemento do tipo permite a punição por crime culposo, se a lei o previr.",
+     "cond": [
+      "erro sobre elemento do tipo",
+      "crime culposo previsto em lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "mas permite a punição por crime culposo, se previsto em lei"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente",
+     "what": "É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima (descriminante putativa).",
+     "cond": [
+      "erro plenamente justificado pelas circunstâncias",
+      "suposição de situação de fato que tornaria a ação legítima"
+     ],
+     "exc": [
+      "erro que deriva de culpa, se o fato é punível como crime culposo"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "terceiro que determina o erro",
+     "what": "Responde pelo crime o terceiro que determina o erro do agente.",
+     "cond": [
+      "terceiro determina o erro do agente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Responde pelo crime o terceiro que determina o erro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena.",
+     "cond": [
+      "erro quanto à pessoa da vítima"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena."
+    },
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "No erro sobre a pessoa, consideram-se as condições ou qualidades da pessoa contra quem o agente queria praticar o crime, e não as da vítima efetiva.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "erro quanto à pessoa",
+     "refs": [],
+     "quote": "Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

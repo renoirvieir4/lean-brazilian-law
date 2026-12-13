@@ -1,0 +1,54 @@
+{
+ "art": "L8137:16",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "qualquer pessoa",
+     "what": "Qualquer pessoa pode provocar a iniciativa do Ministério Público nos crimes desta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, com indicação de tempo, lugar e elementos de convicção.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "co-autor ou partícipe que confessa e revela a trama delituosa",
+     "what": "Nos crimes desta lei cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que, por confissão espontânea, revela à autoridade toda a trama delituosa tem a pena reduzida de um a dois terços.",
+     "cond": [
+      "crime desta lei cometido em quadrilha ou co-autoria",
+      "confissão espontânea que revela à autoridade policial ou judicial toda a trama delituosa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "reduzida de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos crimes previstos nesta Lei, cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "staleName",
+     "why": "'Quadrilha' é o antigo crime do art. 288 do Código Penal ('quadrilha ou bando', mais de três pessoas), que a Lei 12.850/2013 renomeou 'associação criminosa' (três ou mais pessoas); este parágrafo, incluído pela Lei 9.080/1995, ainda usa o nome antigo.",
+     "quote": "cometidos em quadrilha ou co-autoria",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

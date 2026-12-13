@@ -1,0 +1,133 @@
+{
+  "art": "CP:146",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (constrangedor)",
+          "what": "Constranger alguém, mediante violência ou grave ameaça, ou depois de lhe reduzir, por qualquer outro meio, a capacidade de resistência, a não fazer o que a lei permite ou a fazer o que ela não manda, é constrangimento ilegal, punido com detenção de três meses a um ano, ou multa.",
+          "cond": [
+            "mediante violência ou grave ameaça",
+            "depois de reduzir por qualquer outro meio a capacidade de resistência",
+            "a não fazer o que a lei permite ou a fazer o que ela não manda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de três meses a um ano, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Constranger alguém, mediante violência ou grave ameaça, ou depois de lhe haver reduzido, por qualquer outro meio, a capacidade de resistência, a não fazer o que a lei permite, ou a fazer o que ela não manda:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do constrangimento ilegal",
+          "what": "As penas do constrangimento ilegal aplicam-se cumulativamente e em dobro quando, para a execução do crime, se reúnem mais de três pessoas, ou há emprego de armas.",
+          "cond": [
+            "para a execução do crime se reúnem mais de três pessoas",
+            "há emprego de armas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "cumulativamente e em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas aplicam-se cumulativamente e em dobro, quando, para a execução do crime, se reúnem mais de três pessoas, ou há emprego de armas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do constrangimento ilegal",
+          "what": "Além das penas do constrangimento ilegal, aplicam-se as correspondentes à violência empregada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Além das penas cominadas, aplicam-se as correspondentes à violência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente",
+          "what": "Não se compreendem na disposição do art. 146 as hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não se compreendem na disposição deste artigo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "médico ou cirurgião",
+          "what": "A intervenção médica ou cirúrgica, sem o consentimento do paciente ou de seu representante legal, justificada por iminente perigo de vida, não constitui constrangimento ilegal.",
+          "cond": [
+            "sem o consentimento do paciente ou de seu representante legal",
+            "justificada por iminente perigo de vida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a intervenção médica ou cirúrgica, sem o consentimento do paciente ou de seu representante legal, se justificada por iminente perigo de vida;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "agente",
+          "what": "A coação exercida para impedir suicídio não constitui constrangimento ilegal.",
+          "cond": [
+            "coação exercida para impedir suicídio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a coação exercida para impedir suicídio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

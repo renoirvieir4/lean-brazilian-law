@@ -1,0 +1,162 @@
+{
+  "art": "CP:138",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (caluniador)",
+          "what": "Caluniar alguém, imputando-lhe falsamente fato definido como crime, é calúnia, punida com detenção de seis meses a dois anos, e multa.",
+          "cond": [
+            "imputação falsa de fato definido como crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de seis meses a dois anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Caluniar alguém, imputando-lhe falsamente fato definido como crime:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem propala ou divulga a imputação falsa",
+          "what": "Incorre na mesma pena da calúnia quem, sabendo falsa a imputação, a propala ou divulga.",
+          "cond": [
+            "sabendo falsa a imputação",
+            "propala ou divulga a imputação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a mesma pena do caput",
+          "scope": "",
+          "refs": [],
+          "quote": "Na mesma pena incorre quem, sabendo falsa a imputação, a propala ou divulga."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente da calúnia contra os mortos",
+          "what": "A calúnia contra os mortos é punível, com a pena do caput.",
+          "cond": [
+            "calúnia dirigida a pessoa morta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "a pena do caput",
+          "scope": "",
+          "refs": [],
+          "quote": "É punível a calúnia contra os mortos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "acusado de calúnia",
+          "what": "Admite-se a prova da verdade do fato imputado na calúnia, salvo nas hipóteses dos incisos I a III.",
+          "cond": [],
+          "exc": [
+            "crime de ação privada sem condenação irrecorrível do ofendido",
+            "imputação ao Presidente da República ou a chefe de governo estrangeiro (art. 141, I)",
+            "crime de ação pública do qual o ofendido foi absolvido por sentença irrecorrível"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Admite-se a prova da verdade, salvo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "acusado de calúnia",
+          "what": "Não se admite a prova da verdade se, constituindo o fato imputado crime de ação privada, o ofendido não foi condenado por sentença irrecorrível.",
+          "cond": [
+            "fato imputado constitui crime de ação privada",
+            "ofendido não foi condenado por sentença irrecorrível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se, constituindo o fato imputado crime de ação privada, o ofendido não foi condenado por sentença irrecorrível;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "acusado de calúnia",
+          "what": "Não se admite a prova da verdade se o fato é imputado a qualquer das pessoas indicadas no inciso I do art. 141.",
+          "cond": [
+            "fato imputado ao Presidente da República ou a chefe de governo estrangeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:141",
+              "path": "I"
+            }
+          ],
+          "quote": "se o fato é imputado a qualquer das pessoas indicadas no nº I do art. 141;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "acusado de calúnia",
+          "what": "Não se admite a prova da verdade se, do crime imputado, embora de ação pública, o ofendido foi absolvido por sentença irrecorrível.",
+          "cond": [
+            "crime imputado de ação pública",
+            "ofendido absolvido por sentença irrecorrível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se do crime imputado, embora de ação pública, o ofendido foi absolvido por sentença irrecorrível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "art": "CP:265",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Atentar contra a segurança ou o funcionamento de serviço de água, luz, força ou calor, ou qualquer outro de utilidade pública, é crime punido com reclusão de um a cinco anos, e multa.",
+          "cond": [
+            "atentado contra a segurança ou o funcionamento de serviço de utilidade pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Atentar contra a segurança ou o funcionamento de serviço de água, luz, força ou calor, ou qualquer outro de utilidade pública:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/3 (um terço) até a metade se o dano ocorrer em virtude de subtração de material essencial ao funcionamento dos serviços.",
+          "cond": [
+            "dano ocorrido em virtude de subtração de material essencial ao funcionamento dos serviços"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) até a metade",
+          "scope": "",
+          "refs": [],
+          "quote": "Aumentar-se-á a pena de 1/3 (um terço) até a metade, se o dano ocorrer em virtude de subtração de material essencial ao funcionamento dos serviços."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "art": "L7492:25",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "controlador e administradores de instituição financeira",
+          "what": "O controlador e os administradores de instituição financeira são penalmente responsáveis, nos termos desta lei, pelos crimes nela previstos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São penalmente responsáveis, nos termos desta lei, o controlador e os administradores de instituição financeira"
+        },
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Consideram-se administradores de instituição financeira os diretores e gerentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os efeitos desta lei",
+          "refs": [],
+          "quote": "assim considerados os diretores, gerentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "interventor, liquidante ou síndico",
+          "what": "Equiparam-se aos administradores de instituição financeira o interventor, o liquidante ou o síndico.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os efeitos desta lei",
+          "refs": [],
+          "quote": "Equiparam-se aos administradores de instituição financeira o interventor, o liqüidante ou o síndico."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; co-autor ou partícipe que confessa",
+          "what": "Nos crimes desta lei cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que, por confissão espontânea, revelar à autoridade policial ou judicial toda a trama delituosa tem a pena reduzida de um a dois terços.",
+          "cond": [
+            "crime previsto nesta lei",
+            "cometido em quadrilha ou co-autoria",
+            "confissão espontânea que revele à autoridade policial ou judicial toda a trama delituosa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um a dois terços",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos crimes previstos nesta Lei, cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "cometidos em quadrilha ou co-autoria",
+          "why": "'cometidos em quadrilha' usa o nome do crime do antigo art. 288 do CP ('quadrilha ou bando', mais de três pessoas), renomeado 'associação criminosa' pela Lei 12.850/2013 (três ou mais pessoas); o termo não nomeia mais crime algum do corpus.",
+          "other": [
+            {
+              "art": "CP:288",
+              "path": ""
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "art": "L12846:22",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "Poder Executivo federal (CNEP); órgãos e entidades sancionadores de todos os Poderes e esferas",
+          "what": "Cria, no Poder Executivo federal, o Cadastro Nacional de Empresas Punidas (CNEP), que reúne e dá publicidade às sanções aplicadas com base nesta Lei pelos órgãos e entidades de todos os Poderes e esferas de governo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica criado no âmbito do Poder Executivo federal o Cadastro Nacional de Empresas Punidas - CNEP"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "órgãos e entidades referidos no caput",
+          "what": "Os órgãos e entidades que aplicam sanções devem informar e manter atualizados no CNEP os dados das sanções que aplicam.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:22",
+              "path": ""
+            }
+          ],
+          "quote": "Os órgãos e entidades referidos no caput deverão informar e manter atualizados, no Cnep, os dados relativos às sanções por eles aplicadas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "CNEP",
+          "what": "O CNEP contém, entre outras, as informações sobre as sanções indicadas nos incisos I a III deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Cnep conterá, entre outras, as seguintes informações acerca das sanções aplicadas:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "CNEP",
+          "what": "O CNEP deve conter a razão social e o número de inscrição da pessoa jurídica ou entidade no CNPJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "razão social e número de inscrição da pessoa jurídica ou entidade no Cadastro Nacional da Pessoa Jurídica - CNPJ;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "CNEP",
+          "what": "O CNEP deve conter o tipo de sanção aplicada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tipo de sanção; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "CNEP",
+          "what": "O CNEP deve conter a data de aplicação e, quando for o caso, a data final da vigência do efeito limitador ou impeditivo da sanção.",
+          "cond": [],
+          "exc": [],
+          "when": "data final da vigência do efeito, quando houver",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "data de aplicação e data final da vigência do efeito limitador ou impeditivo da sanção, quando for o caso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autoridades competentes para celebrar acordos de leniência",
+          "what": "As autoridades que celebram acordos de leniência devem prestar e manter atualizadas no CNEP, após a efetivação do acordo, as informações sobre ele, salvo se causarem prejuízo às investigações e ao processo administrativo.",
+          "cond": [],
+          "exc": [
+            "prejuízo às investigações e ao processo administrativo"
+          ],
+          "when": "após a efetivação do respectivo acordo",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:16",
+              "path": ""
+            }
+          ],
+          "quote": "também deverão prestar e manter atualizadas no Cnep, após a efetivação do respectivo acordo, as informações acerca do acordo de leniência celebrado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "CNEP; autoridades sancionadoras",
+          "what": "Se a pessoa jurídica descumprir o acordo de leniência, o CNEP deve registrar o respectivo descumprimento, além das informações do § 3º.",
+          "cond": [
+            "descumprimento dos termos do acordo de leniência pela pessoa jurídica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:22",
+              "path": "p3"
+            }
+          ],
+          "quote": "Caso a pessoa jurídica não cumpra os termos do acordo de leniência, além das informações previstas no § 3º, deverá ser incluída no Cnep referência ao respectivo descumprimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "órgão ou entidade sancionadora",
+          "what": "Os registros de sanções e acordos de leniência são excluídos, mediante solicitação do órgão sancionador, depois de decorrido o prazo do ato sancionador ou de cumprido integralmente o acordo e reparado o dano.",
+          "cond": [
+            "mediante solicitação do órgão ou entidade sancionadora"
+          ],
+          "exc": [],
+          "when": "depois de decorrido o prazo do ato sancionador, ou do cumprimento integral do acordo e da reparação do dano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os registros das sanções e acordos de leniência serão excluídos depois de decorrido o prazo previamente estabelecido no ato sancionador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

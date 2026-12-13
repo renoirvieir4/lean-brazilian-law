@@ -1,0 +1,124 @@
+{
+ "art": "CP:175",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de atividade comercial que engana o adquirente ou consumidor",
+     "what": "Enganar, no exercício de atividade comercial, o adquirente ou consumidor, nas formas dos incisos I e II, é fraude no comércio, punida com a pena da linha 'pena' do art. 175.",
+     "cond": [
+      "exercício de atividade comercial",
+      "adquirente ou consumidor enganado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Enganar, no exercício de atividade comercial, o adquirente ou consumidor:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de atividade comercial que vende mercadoria falsificada ou deteriorada como perfeita",
+     "what": "Enganar, no exercício de atividade comercial, o adquirente ou consumidor, vendendo, como verdadeira ou perfeita, mercadoria falsificada ou deteriorada, é fraude no comércio, punida com a pena da linha 'pena' do art. 175.",
+     "cond": [
+      "venda como verdadeira ou perfeita de mercadoria falsificada ou deteriorada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vendendo, como verdadeira ou perfeita, mercadoria falsificada ou deteriorada;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de atividade comercial que entrega mercadoria por outra",
+     "what": "Enganar, no exercício de atividade comercial, o adquirente ou consumidor, entregando uma mercadoria por outra, é fraude no comércio, punida com a pena da linha 'pena' do art. 175.",
+     "cond": [
+      "entrega de uma mercadoria por outra"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "entregando uma mercadoria por outra:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem recebe encomenda de obra de metal ou pedra, ou vende pedra ou metal",
+     "what": "Alterar em obra encomendada a qualidade ou o peso de metal, substituir pedra verdadeira por falsa ou de menor valor, vender pedra falsa por verdadeira ou vender como precioso metal de outra qualidade, é crime punido com a pena da linha 'p1/pena'.",
+     "cond": [
+      "alterar, em obra que lhe é encomendada, a qualidade ou o peso de metal, ou substituir nela pedra verdadeira por falsa ou de menor valor",
+      "ou vender pedra falsa por verdadeira",
+      "ou vender, como precioso, metal de outra qualidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Alterar em obra que lhe é encomendada a qualidade ou o peso de metal ou substituir, no mesmo caso, pedra verdadeira por falsa ou por outra de menor valor; vender pedra falsa por verdadeira; vender, como precioso, metal de ou outra qualidade:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "extraWord",
+     "quote": "vender, como precioso, metal de ou outra qualidade:",
+     "other": [],
+     "why": "The last clause reads 'metal de ou outra qualidade': the stray word is 'ou' (the clause means 'vender, como precioso, metal de outra qualidade'); the meaning is clear.",
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "Aplica-se ao crime do art. 175 o privilégio do art. 155, § 2º (pequeno valor e primariedade).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:155",
+       "path": "p2"
+      }
+     ],
+     "quote": "É aplicável o disposto no art. 155, § 2º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

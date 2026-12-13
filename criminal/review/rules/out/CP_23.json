@@ -1,0 +1,121 @@
+{
+ "art": "CP:23",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "agente",
+     "what": "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito (incisos I a III).",
+     "cond": [
+      "fato praticado em uma das causas dos incisos I a III"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não há crime quando o agente pratica o fato:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "agente",
+     "what": "Não há crime quando o agente pratica o fato em estado de necessidade (art. 24).",
+     "cond": [
+      "estado de necessidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:24",
+       "path": ""
+      }
+     ],
+     "quote": "em estado de necessidade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "agente",
+     "what": "Não há crime quando o agente pratica o fato em legítima defesa (art. 25).",
+     "cond": [
+      "legítima defesa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:25",
+       "path": ""
+      }
+     ],
+     "quote": "em legítima defesa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "agente",
+     "what": "Não há crime quando o agente pratica o fato em estrito cumprimento de dever legal ou no exercício regular de direito.",
+     "cond": [
+      "estrito cumprimento de dever legal",
+      "exercício regular de direito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "em estrito cumprimento de dever legal ou no exercício regular de direito."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "agente",
+     "what": "Em qualquer das hipóteses do artigo, o agente responde pelo excesso, doloso ou culposo.",
+     "cond": [
+      "excesso nas hipóteses de exclusão de ilicitude"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

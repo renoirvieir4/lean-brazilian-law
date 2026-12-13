@@ -1,0 +1,71 @@
+{
+  "art": "L12846:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa jurídica",
+          "what": "A responsabilidade da pessoa jurídica subsiste após alteração contratual, transformação, incorporação, fusão ou cisão societária.",
+          "cond": [
+            "alteração contratual, transformação, incorporação, fusão ou cisão societária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Subsiste a responsabilidade da pessoa jurídica na hipótese de alteração contratual, transformação, incorporação, fusão ou cisão societária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "sucessora em fusão ou incorporação",
+          "what": "Na fusão e na incorporação, a sucessora responde somente pela multa e pela reparação integral do dano, até o limite do patrimônio transferido, e não pelas demais sanções decorrentes de atos e fatos anteriores à operação.",
+          "cond": [
+            "fusão ou incorporação",
+            "atos e fatos anteriores à data da operação"
+          ],
+          "exc": [
+            "simulação ou evidente intuito de fraude, devidamente comprovados"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a responsabilidade da sucessora será restrita à obrigação de pagamento de multa e reparação integral do dano causado, até o limite do patrimônio transferido"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "sociedades controladoras, controladas, coligadas e consorciadas",
+          "what": "As controladoras, controladas e coligadas, e, no âmbito do respectivo contrato, as consorciadas, respondem solidariamente pelos atos desta Lei, limitada a responsabilidade à multa e à reparação integral do dano.",
+          "cond": [
+            "vínculo de controle, coligação ou consórcio no âmbito do contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão solidariamente responsáveis pela prática dos atos previstos nesta Lei, restringindo-se tal responsabilidade à obrigação de pagamento de multa e reparação integral do dano causado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

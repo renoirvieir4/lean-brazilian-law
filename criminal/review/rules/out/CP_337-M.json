@@ -1,0 +1,94 @@
+{
+  "art": "CP:337-M",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Admitir à licitação empresa ou profissional declarado inidôneo é crime (contratação inidônea), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "empresa ou profissional declarado inidôneo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Admitir à licitação empresa ou profissional declarado inidôneo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Celebrar contrato com empresa ou profissional declarado inidôneo é crime, punido com a pena da linha 'Pena' do § 1º.",
+          "cond": [
+            "empresa ou profissional declarado inidôneo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Celebrar contrato com empresa ou profissional declarado inidôneo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "empresa ou profissional declarado inidôneo (agente)",
+          "what": "Quem, declarado inidôneo, venha a participar de licitação incide na mesma pena do caput do art. 337-M (admitir à licitação empresa ou profissional declarado inidôneo).",
+          "cond": [
+            "agente declarado inidôneo",
+            "participação em licitação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:337-M",
+              "path": ""
+            }
+          ],
+          "quote": "Incide na mesma pena do caput deste artigo aquele que, declarado inidôneo, venha a participar de licitação"
+        },
+        {
+          "kind": "crime",
+          "who": "empresa ou profissional declarado inidôneo (agente)",
+          "what": "Quem, declarado inidôneo, venha a contratar com a Administração Pública incide na mesma pena do § 1º do art. 337-M (celebrar contrato com empresa ou profissional declarado inidôneo).",
+          "cond": [
+            "agente declarado inidôneo",
+            "contratação com a Administração Pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:337-M",
+              "path": "p1"
+            }
+          ],
+          "quote": "na mesma pena do § 1º deste artigo, aquele que, declarado inidôneo, venha a contratar com a Administração Pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

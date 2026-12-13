@@ -1,0 +1,51 @@
+{
+ "art": "CP:73",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "agente (erro na execução)",
+     "what": "Quando, por acidente ou erro no uso dos meios de execução, o agente atinge pessoa diversa da pretendida, responde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no § 3º do art. 20.",
+     "cond": [
+      "acidente ou erro no uso dos meios de execução",
+      "atinge pessoa diversa da pretendida"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:20",
+       "path": "p3"
+      }
+     ],
+     "quote": "Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código."
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Se também é atingida a pessoa que o agente pretendia ofender, aplica-se a regra do concurso formal (art. 70).",
+     "cond": [
+      "também atingida a pessoa que o agente pretendia ofender"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:70",
+       "path": ""
+      }
+     ],
+     "quote": "No caso de ser também atingida a pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

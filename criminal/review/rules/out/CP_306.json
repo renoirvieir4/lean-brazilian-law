@@ -1,0 +1,50 @@
+{
+ "art": "CP:306",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-o ou alterando-o, marca ou sinal do poder público usado no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal dessa natureza falsificado por outrem, é crime, punido com reclusão de dois a seis anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Falsificar, fabricando-o ou alterando-o, marca ou sinal empregado pelo poder público no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal dessa natureza, falsificado por outrem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Se a marca ou sinal falsificado é o que a autoridade pública usa para fiscalização sanitária, para autenticar ou encerrar determinados objetos, ou para comprovar o cumprimento de formalidade legal, falsificá-lo (fabricando-o ou alterando-o) ou usá-lo, falsificado por outrem, é punido com reclusão ou detenção de um a três anos e multa (linha \"Pena\" do parágrafo único).",
+     "cond": [
+      "marca ou sinal que a autoridade pública usa para fiscalização sanitária, para autenticar ou encerrar determinados objetos, ou para comprovar o cumprimento de formalidade legal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:306",
+       "path": ""
+      }
+     ],
+     "quote": "Se a marca ou sinal falsificado é o que usa a autoridade pública para o fim de fiscalização sanitária, ou para autenticar ou encerrar determinados objetos, ou comprovar o cumprimento de formalidade legal:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

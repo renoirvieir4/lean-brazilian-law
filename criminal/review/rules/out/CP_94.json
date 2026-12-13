@@ -1,0 +1,112 @@
+{
+  "art": "CP:94",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condenado",
+          "what": "A reabilitação pode ser requerida pelo condenado decorridos dois anos da extinção da pena, por qualquer modo, ou do término de sua execução, computando-se o período de prova da suspensão e o do livramento condicional, se não sobrevier revogação, desde que atendidos os requisitos dos incisos.",
+          "cond": [
+            "atendimento dos requisitos dos incisos I a III"
+          ],
+          "exc": [],
+          "when": "decorridos 2 (dois) anos da extinção da pena ou do término de sua execução",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A reabilitação poderá ser requerida, decorridos 2 (dois) anos do dia em que for extinta, de qualquer modo, a pena ou terminar sua execução, computando-se o período de prova da suspensão e o do livramento condicional, se não sobrevier revogação, desde que o condenado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condenado",
+          "what": "Para requerer a reabilitação (caput), o condenado deve ter tido domicílio no País no prazo de dois anos referido no caput.",
+          "cond": [
+            "domicílio no País no prazo de dois anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tenha tido domicílio no País no prazo acima referido;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condenado",
+          "what": "Para requerer a reabilitação (caput), o condenado deve ter dado, durante esse tempo, demonstração efetiva e constante de bom comportamento público e privado.",
+          "cond": [
+            "demonstração efetiva e constante de bom comportamento público e privado durante esse tempo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tenha dado, durante esse tempo, demonstração efetiva e constante de bom comportamento público e privado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condenado",
+          "what": "Para requerer a reabilitação (caput), o condenado deve ter ressarcido o dano causado pelo crime, ou demonstrar a absoluta impossibilidade de fazê-lo, até o dia do pedido, ou exibir documento que comprove a renúncia da vítima ou a novação da dívida.",
+          "cond": [
+            "ressarcimento do dano causado pelo crime até o dia do pedido",
+            "demonstração de absoluta impossibilidade de ressarcir o dano até o dia do pedido",
+            "documento que comprove a renúncia da vítima ou novação da dívida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tenha ressarcido o dano causado pelo crime ou demonstre a absoluta impossibilidade de o fazer, até o dia do pedido, ou exiba documento que comprove a renúncia da vítima ou novação da dívida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "condenado",
+          "what": "Negada a reabilitação, o condenado pode requerê-la a qualquer tempo, desde que o pedido seja instruído com novos elementos comprobatórios dos requisitos necessários.",
+          "cond": [
+            "pedido instruído com novos elementos comprobatórios dos requisitos necessários"
+          ],
+          "exc": [],
+          "when": "a qualquer tempo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Negada a reabilitação, poderá ser requerida, a qualquer tempo, desde que o pedido seja instruído com novos elementos comprobatórios dos requisitos necessários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "art": "L8176:1",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Constitui crime contra a ordem econômica:'. As condutas punidas estão nos incisos I e II."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem adquire, distribui ou revende combustíveis ou derivados",
+          "what": "Adquirir, distribuir e revender derivados de petróleo, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis líquidos carburantes, em desacordo com as normas estabelecidas na forma da lei, é crime contra a ordem econômica, punido com detenção de um a cinco anos (linha 'Pena' do caput).",
+          "cond": [
+            "em desacordo com as normas estabelecidas na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "adquirir, distribuir e revender derivados de petróleo, gás natural e suas frações recuperáveis, álcool etílico, hidratado carburante e demais combustíveis líquidos carburantes, em desacordo com as normas estabelecidas na forma da lei;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "álcool etílico, hidratado carburante",
+          "why": "A vírgula separa 'álcool etílico' de 'hidratado carburante', que é um só nome de produto (os arts. 1º-A e 1º-B escrevem 'álcool etílico hidratado carburante', sem vírgula); o sentido é claro.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem usa gás liquefeito de petróleo para fins automotivos",
+          "what": "Usar gás liquefeito de petróleo para fins automotivos, em desacordo com as normas estabelecidas na forma da lei, é crime contra a ordem econômica, punido com detenção de um a cinco anos (linha 'Pena' do caput).",
+          "cond": [
+            "em desacordo com as normas estabelecidas na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "usar gás liquefeito de petróleo para fins automotivos, em desacordo com as normas estabelecidas na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

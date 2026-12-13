@@ -1,0 +1,91 @@
+{
+ "art": "CP:34",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "condenado; administração penitenciária",
+     "what": "No início do cumprimento da pena em regime fechado, o condenado será submetido a exame criminológico de classificação para individualização da execução.",
+     "cond": [
+      "início do cumprimento da pena em regime fechado"
+     ],
+     "exc": [],
+     "when": "no início do cumprimento da pena",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O condenado será submetido, no início do cumprimento da pena, a exame criminológico de classificação para individualização da execução."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "condenado",
+     "what": "No regime fechado, o condenado fica sujeito a trabalho no período diurno e a isolamento durante o repouso noturno.",
+     "cond": [
+      "regime fechado"
+     ],
+     "exc": [],
+     "when": "período diurno e repouso noturno",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O condenado fica sujeito a trabalho no período diurno e a isolamento durante o repouso noturno."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "condenado",
+     "what": "No regime fechado, o trabalho é em comum dentro do estabelecimento, conforme as aptidões ou ocupações anteriores do condenado, desde que compatíveis com a execução da pena.",
+     "cond": [
+      "regime fechado",
+      "aptidões ou ocupações anteriores compatíveis com a execução da pena"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O trabalho será em comum dentro do estabelecimento, na conformidade das aptidões ou ocupações anteriores do condenado, desde que compatíveis com a execução da pena."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "condenado",
+     "what": "No regime fechado, é admissível o trabalho externo em serviços ou obras públicas.",
+     "cond": [
+      "regime fechado",
+      "serviços ou obras públicas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O trabalho externo é admissível, no regime fechado, em serviços ou obras públicas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

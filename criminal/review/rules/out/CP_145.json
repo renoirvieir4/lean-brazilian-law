@@ -1,0 +1,67 @@
+{
+  "art": "CP:145",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "ofendido (ação penal)",
+          "what": "Nos crimes contra a honra deste Capítulo somente se procede mediante queixa, salvo quando, no caso do art. 140, § 2º, a violência resulta lesão corporal.",
+          "cond": [],
+          "exc": [
+            "violência do art. 140, § 2º que resulta lesão corporal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:140",
+              "path": "p2"
+            }
+          ],
+          "quote": "Nos crimes previstos neste Capítulo somente se procede mediante queixa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministro da Justiça; ofendido",
+          "what": "Procede-se mediante requisição do Ministro da Justiça no caso do inciso I do caput do art. 141, e mediante representação do ofendido no caso do inciso II do mesmo artigo e no caso do § 3º do art. 140.",
+          "cond": [
+            "crime do inciso I do art. 141 (requisição)",
+            "crime do inciso II do art. 141 (representação)",
+            "crime do § 3º do art. 140 (representação)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:141",
+              "path": "I"
+            },
+            {
+              "art": "CP:141",
+              "path": "II"
+            },
+            {
+              "art": "CP:140",
+              "path": "p3"
+            }
+          ],
+          "quote": "Procede-se mediante requisição do Ministro da Justiça, no caso do inciso I do caput do art. 141 deste Código, e mediante representação do ofendido, no caso do inciso II do mesmo artigo, bem como no caso do § 3o do art. 140 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

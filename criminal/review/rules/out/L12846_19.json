@@ -1,0 +1,215 @@
+{
+  "art": "L12846:19",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União; Estados; Distrito Federal; Municípios; Advocacias Públicas ou órgãos de representação judicial; Ministério Público",
+          "what": "Por atos do art. 5º, os entes federados, por suas Advocacias Públicas ou órgãos equivalentes, e o Ministério Público podem propor ação para aplicar às pessoas jurídicas infratoras as sanções dos incisos I a IV.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:5",
+              "path": ""
+            }
+          ],
+          "quote": "poderão ajuizar ação com vistas à aplicação das seguintes sanções às pessoas jurídicas infratoras"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica infratora",
+          "what": "Sanção aplicável judicialmente à pessoa jurídica infratora por atos do art. 5º, em ação ajuizada pela União, Estados, Distrito Federal ou Municípios (por suas Advocacias Públicas ou órgãos de representação judicial) ou pelo Ministério Público: perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da infração, ressalvado o direito do lesado ou de terceiro de boa-fé.",
+          "cond": [],
+          "exc": [
+            "direito do lesado ou de terceiro de boa-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da infração, ressalvado o direito do lesado ou de terceiro de boa-fé;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica infratora",
+          "what": "Sanção aplicável judicialmente à pessoa jurídica infratora por atos do art. 5º, em ação ajuizada pela União, Estados, Distrito Federal ou Municípios (por suas Advocacias Públicas ou órgãos de representação judicial) ou pelo Ministério Público: suspensão ou interdição parcial de suas atividades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "suspensão ou interdição parcial de suas atividades;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica infratora",
+          "what": "Sanção aplicável judicialmente à pessoa jurídica infratora por atos do art. 5º, em ação ajuizada pela União, Estados, Distrito Federal ou Municípios (por suas Advocacias Públicas ou órgãos de representação judicial) ou pelo Ministério Público: dissolução compulsória da pessoa jurídica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dissolução compulsória da pessoa jurídica;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "pessoa jurídica infratora",
+          "what": "Sanção aplicável judicialmente à pessoa jurídica infratora por atos do art. 5º, em ação ajuizada pela União, Estados, Distrito Federal ou Municípios (por suas Advocacias Públicas ou órgãos de representação judicial) ou pelo Ministério Público: proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas ou controladas pelo poder público, pelo prazo de 1 a 5 anos.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo prazo mínimo de 1 (um) e máximo de 5 (cinco) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas ou controladas pelo poder público, pelo prazo mínimo de 1 (um) e máximo de 5 (cinco) anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juízo da ação",
+          "what": "A dissolução compulsória da pessoa jurídica é determinada quando comprovada uma das hipóteses dos incisos I e II deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A dissolução compulsória da pessoa jurídica será determinada quando comprovado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juízo da ação",
+          "what": "A dissolução é determinada quando comprovado que a personalidade jurídica foi utilizada de forma habitual para facilitar ou promover a prática de atos ilícitos.",
+          "cond": [
+            "uso habitual da personalidade jurídica para facilitar ou promover atos ilícitos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ter sido a personalidade jurídica utilizada de forma habitual para facilitar ou promover a prática de atos ilícitos; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juízo da ação",
+          "what": "A dissolução é determinada quando comprovado que a pessoa jurídica foi constituída para ocultar ou dissimular interesses ilícitos ou a identidade dos beneficiários dos atos praticados.",
+          "cond": [
+            "constituição para ocultar ou dissimular interesses ilícitos ou beneficiários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ter sido constituída para ocultar ou dissimular interesses ilícitos ou a identidade dos beneficiários dos atos praticados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juízo da ação",
+          "what": "As sanções podem ser aplicadas de forma isolada ou cumulativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As sanções poderão ser aplicadas de forma isolada ou cumulativa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério Público; Advocacia Pública ou órgão de representação judicial do ente público",
+          "what": "O Ministério Público, a Advocacia Pública ou o órgão de representação judicial do ente público podem requerer a indisponibilidade de bens, direitos ou valores necessários à garantia do pagamento da multa ou da reparação integral do dano causado.",
+          "cond": [
+            "necessários à garantia do pagamento da multa ou da reparação integral do dano"
+          ],
+          "exc": [
+            "direito do terceiro de boa-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:7",
+              "path": ""
+            }
+          ],
+          "quote": "poderá requerer a indisponibilidade de bens, direitos ou valores necessários à garantia do pagamento da multa ou da reparação integral do dano causado"
+        }
+      ],
+      "faults": [],
+      "note": "Remissão ao art. 7º, que enumera fatores de aplicação das sanções e não trata da indisponibilidade; a remissão é ambígua (pode referir o critério de dosagem). Não marcada como falha."
+    }
+  ]
+}

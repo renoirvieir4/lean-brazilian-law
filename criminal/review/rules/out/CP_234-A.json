@@ -1,0 +1,54 @@
+{
+  "art": "CP:234-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Nos crimes previstos neste Título a pena é aumentada:'): incisos I and II are vetoed; III and IV state the aggravations."
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de metade a dois terços se do crime resulta gravidez, nos crimes deste Título.",
+          "cond": [
+            "resulta gravidez"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "de metade a 2/3 (dois terços), se do crime resulta gravidez;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador, ou se a vítima é idosa ou pessoa com deficiência, nos crimes deste Título.",
+          "cond": [
+            "agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador",
+            "vítima idosa ou pessoa com deficiência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "de 1/3 (um terço) a 2/3 (dois terços), se o agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador, ou se a vítima é idosa ou pessoa com deficiência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

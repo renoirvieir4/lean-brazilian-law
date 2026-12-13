@@ -1,0 +1,77 @@
+{
+ "art": "CP:14",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'Diz-se o crime:': os incisos I e II definem o crime consumado e o tentado."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Diz-se o crime consumado quando nele se reúnem todos os elementos de sua definição legal.",
+     "cond": [
+      "reunião de todos os elementos da definição legal do crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "consumado, quando nele se reúnem todos os elementos de sua definição legal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Diz-se o crime tentado quando, iniciada a execução, ele não se consuma por circunstâncias alheias à vontade do agente.",
+     "cond": [
+      "execução iniciada",
+      "não consumação por circunstâncias alheias à vontade do agente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.",
+     "cond": [
+      "crime tentado"
+     ],
+     "exc": [
+      "disposição legal em contrário"
+     ],
+     "when": "",
+     "amt": "diminuída de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

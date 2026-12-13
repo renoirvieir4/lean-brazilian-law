@@ -1,0 +1,75 @@
+{
+ "art": "CP:18",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'Diz-se o crime:': os incisos I e II definem o crime doloso e o culposo."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "agente",
+     "what": "Diz-se o crime doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo.",
+     "cond": [
+      "agente quis o resultado",
+      "agente assumiu o risco de produzi-lo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "agente",
+     "what": "Diz-se o crime culposo quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.",
+     "cond": [
+      "resultado causado por imprudência, negligência ou imperícia"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "juiz; Estado",
+     "what": "Ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente, salvo nos casos expressos em lei.",
+     "cond": [],
+     "exc": [
+      "casos expressos em lei (punição por crime culposo)"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

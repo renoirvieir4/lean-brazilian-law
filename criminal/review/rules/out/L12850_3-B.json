@@ -1,0 +1,172 @@
+{
+  "art": "L12850:3-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O recebimento da proposta de acordo de colaboração demarca o início das negociações e constitui também marco de confidencialidade.",
+          "cond": [
+            "recebimento da proposta de acordo de colaboração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O recebimento da proposta para formalização de acordo de colaboração demarca o início das negociações e constitui também marco de confidencialidade"
+        },
+        {
+          "kind": "prohibition",
+          "who": "qualquer pessoa que divulgue as tratativas",
+          "what": "A divulgação das tratativas iniciais, ou do documento que as formalize, é violação de sigilo e quebra da confiança e da boa-fé até o levantamento do sigilo por decisão judicial.",
+          "cond": [],
+          "exc": [],
+          "when": "até o levantamento de sigilo por decisão judicial",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a divulgação de tais tratativas iniciais ou de documento que as formalize, até o levantamento de sigilo por decisão judicial"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "celebrante",
+          "what": "A proposta de acordo de colaboração premiada pode ser sumariamente indeferida, com a devida justificativa, cientificando-se o interessado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A proposta de acordo de colaboração premiada poderá ser sumariamente indeferida, com a devida justificativa, cientificando-se o interessado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "partes; órgãos envolvidos na negociação",
+          "what": "Não havendo indeferimento sumário, as partes devem firmar Termo de Confidencialidade para prosseguimento das tratativas.",
+          "cond": [
+            "não houve indeferimento sumário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as partes deverão firmar Termo de Confidencialidade para prosseguimento das tratativas"
+        },
+        {
+          "kind": "effect",
+          "who": "órgãos envolvidos na negociação",
+          "what": "O Termo de Confidencialidade vincula os órgãos envolvidos na negociação e impede o indeferimento posterior sem justa causa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o que vinculará os órgãos envolvidos na negociação e impedirá o indeferimento posterior sem justa causa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O recebimento da proposta para análise ou o Termo de Confidencialidade não implica, por si só, a suspensão da investigação.",
+          "cond": [],
+          "exc": [
+            "acordo em contrário quanto à propositura de medidas processuais penais cautelares e assecuratórias, bem como de medidas processuais cíveis admitidas pela legislação processual civil em vigor"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não implica, por si só, a suspensão da investigação, ressalvado acordo em contrário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "partes",
+          "what": "O acordo de colaboração premiada pode ser precedido de instrução, quando houver necessidade de identificação ou complementação de seu objeto, dos fatos narrados, de sua definição jurídica, relevância, utilidade e interesse público.",
+          "cond": [
+            "necessidade de identificação ou complementação de seu objeto, dos fatos narrados, sua definição jurídica, relevância, utilidade e interesse público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O acordo de colaboração premiada poderá ser precedido de instrução, quando houver necessidade de identificação ou complementação de seu objeto, dos fatos narrados, sua definição jurídica, relevância, utilidade e interesse público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "celebrante; colaborador; advogado ou defensor público",
+          "what": "Os termos de recebimento de proposta e de confidencialidade são elaborados pelo celebrante e assinados por ele, pelo colaborador e pelo advogado ou defensor público com poderes específicos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os termos de recebimento de proposta de colaboração e de confidencialidade serão elaborados pelo celebrante e assinados por ele, pelo colaborador e pelo advogado ou defensor público com poderes específicos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "celebrante",
+          "what": "Se o acordo não for celebrado por iniciativa do celebrante, este não pode usar as informações ou provas que o colaborador apresentou de boa-fé para qualquer outra finalidade.",
+          "cond": [
+            "acordo não celebrado por iniciativa do celebrante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na hipótese de não ser celebrado o acordo por iniciativa do celebrante, esse não poderá se valer de nenhuma das informações ou provas apresentadas pelo colaborador, de boa-fé, para qualquer outra finalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

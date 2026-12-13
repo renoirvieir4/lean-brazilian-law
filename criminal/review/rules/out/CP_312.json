@@ -1,0 +1,120 @@
+{
+ "art": "CP:312",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público (agente)",
+     "what": "O funcionário público que se apropria de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio ou alheio, comete peculato, punido com reclusão de dois a doze anos e multa (linha \"Pena\").",
+     "cond": [
+      "bem móvel, público ou particular, de que tem a posse em razão do cargo",
+      "em proveito próprio ou alheio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público (agente)",
+     "what": "Aplica-se a mesma pena ao funcionário público que, sem a posse do bem, o subtrai ou concorre para sua subtração, em proveito próprio ou alheio, valendo-se de facilidade que o cargo lhe proporciona.",
+     "cond": [
+      "sem a posse do bem",
+      "valendo-se de facilidade que lhe proporciona a qualidade de funcionário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:312",
+       "path": ""
+      }
+     ],
+     "quote": "Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário público (agente)",
+     "what": "Se o funcionário público concorre culposamente para o crime de outrem, é punido com detenção de três meses a um ano (linha \"Pena\" do § 2º) (peculato culposo).",
+     "cond": [
+      "concorre culposamente para o crime de outrem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o funcionário concorre culposamente para o crime de outrem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "funcionário público do peculato culposo",
+     "what": "No peculato culposo do § 2º, a reparação do dano anterior à sentença irrecorrível extingue a punibilidade.",
+     "cond": [
+      "reparação do dano antes da sentença irrecorrível"
+     ],
+     "exc": [],
+     "when": "antes da sentença irrecorrível",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:312",
+       "path": "p2"
+      }
+     ],
+     "quote": "a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade"
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; funcionário público do peculato culposo",
+     "what": "Se a reparação do dano é posterior à sentença irrecorrível, a pena imposta no caso do § 2º é reduzida de metade.",
+     "cond": [
+      "reparação do dano posterior à sentença irrecorrível"
+     ],
+     "exc": [],
+     "when": "posterior à sentença irrecorrível",
+     "amt": "metade",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:312",
+       "path": "p2"
+      }
+     ],
+     "quote": "se lhe é posterior, reduz de metade a pena imposta"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

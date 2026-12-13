@@ -1,0 +1,52 @@
+{
+ "art": "CP:332",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente que se apresenta como influente)",
+     "what": "Solicitar, exigir, cobrar ou obter vantagem ou promessa de vantagem a pretexto de influir em ato de funcionário público no exercício da função é tráfico de influência, punido com reclusão de dois a cinco anos e multa (linha \"Pena\").",
+     "cond": [
+      "a pretexto de influir em ato praticado por funcionário público no exercício da função"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente do tráfico de influência",
+     "what": "A pena é aumentada da metade se o agente alega ou insinua que a vantagem é também destinada ao funcionário.",
+     "cond": [
+      "o agente alega ou insinua que a vantagem é também destinada ao funcionário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "metade",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:332",
+       "path": ""
+      }
+     ],
+     "quote": "A pena é aumentada da metade, se o agente alega ou insinua que a vantagem é também destinada ao funcionário."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

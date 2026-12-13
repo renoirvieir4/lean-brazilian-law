@@ -1,0 +1,102 @@
+{
+  "art": "CP:266",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Interromper ou perturbar serviço telegráfico, radiotelegráfico ou telefônico, ou impedir ou dificultar-lhe o restabelecimento, é crime punido com reclusão de dois a quatro anos, e multa.",
+          "cond": [
+            "interrupção ou perturbação de serviço telegráfico, radiotelegráfico ou telefônico",
+            "impedimento ou dificultação do restabelecimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Interromper ou perturbar serviço telegráfico, radiotelegráfico ou telefônico, impedir ou dificultar-lhe o restabelecimento:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Incorre na mesma pena quem interrompe serviço telemático ou de informação de utilidade pública, ou impede ou dificulta-lhe o restabelecimento.",
+          "cond": [
+            "interrupção de serviço telemático ou de informação de utilidade pública",
+            "impedimento ou dificultação do restabelecimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:266",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem interrompe serviço telemático ou de informação de utilidade pública, ou impede ou dificulta-lhe o restabelecimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Aplicam-se as penas em dobro se o crime é cometido:'): incisos I and II state the circumstances that double the penalties."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Aplicam-se as penas em dobro se o crime é cometido por ocasião de calamidade pública.",
+          "cond": [
+            "por ocasião de calamidade pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "por ocasião de calamidade pública;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Aplicam-se as penas em dobro se o crime é cometido mediante subtração, dano ou destruição de equipamento instalado em estrutura utilizada para a prestação de serviços de telecomunicações.",
+          "cond": [
+            "subtração, dano ou destruição de equipamento instalado em estrutura de telecomunicações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante subtração, dano ou destruição de equipamento instalado em estrutura utilizada para a prestação de serviços de telecomunicações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

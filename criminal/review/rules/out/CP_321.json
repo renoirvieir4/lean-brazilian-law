@@ -1,0 +1,52 @@
+{
+ "art": "CP:321",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário (agente)",
+     "what": "O funcionário que patrocina, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário, é punido com detenção de um a três meses ou multa (linha \"Pena\") (advocacia administrativa).",
+     "cond": [
+      "valendo-se da qualidade de funcionário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário (agente)",
+     "what": "Se o interesse patrocinado é ilegítimo, a advocacia administrativa é punida com detenção de três meses a um ano e multa (linha \"Pena\" do parágrafo único).",
+     "cond": [
+      "o interesse é ilegítimo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:321",
+       "path": ""
+      }
+     ],
+     "quote": "Se o interesse é ilegítimo:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

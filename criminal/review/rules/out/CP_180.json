@@ -1,0 +1,192 @@
+{
+ "art": "CP:180",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem adquire, recebe ou oculta coisa que sabe ser produto de crime",
+     "what": "Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte, é receptação, punida com a pena da linha 'pena' do art. 180.",
+     "cond": [
+      "coisa que sabe ser produto de crime",
+      "adquirir, receber, transportar, conduzir ou ocultar a coisa, em proveito próprio ou alheio, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente comercial ou industrial que recebe coisa que deve saber ser produto de crime",
+     "what": "Receptação qualificada: quem adquire, recebe, transporta, conduz, oculta, tem em depósito, desmonta, monta, remonta, vende, expõe à venda ou de qualquer forma utiliza, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime, é punido com a pena da linha 'p1/pena'.",
+     "cond": [
+      "no exercício de atividade comercial ou industrial",
+      "coisa que deve saber ser produto de crime"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Equipara-se à atividade comercial, para efeito do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercício em residência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito do § 1º (receptação qualificada)",
+     "refs": [
+      {
+       "art": "CP:180",
+       "path": "p1"
+      }
+     ],
+     "quote": "Equipara-se à atividade comercial, para efeito do parágrafo anterior, qualquer forma de comércio irregular ou clandestino, inclusive o exercício em residência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem adquire ou recebe coisa de presumida origem criminosa",
+     "what": "Adquirir ou receber coisa que, por sua natureza, pela desproporção entre o valor e o preço ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso, é receptação culposa, punida com a pena da linha 'p3/pena'.",
+     "cond": [
+      "coisa que, por sua natureza, pela desproporção entre o valor e o preço ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "autor da receptação",
+     "what": "A receptação é punível mesmo que seja desconhecido ou isento de pena o autor do crime de que proveio a coisa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de receptação de bens públicos",
+     "what": "Receptação de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou concessionária de serviços públicos: a pena do caput é dobrada.",
+     "cond": [
+      "bens do patrimônio público ou de concessionária de serviços públicos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:180",
+       "path": ""
+      }
+     ],
+     "quote": "aplica-se em dobro a pena prevista no caput deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente de receptação de fios, cabos ou cargas",
+     "what": "Receptação de fios, cabos ou equipamentos de energia elétrica, telefonia ou transferência de dados, ou de cargas em modais ferroviários ou metroviários: a pena do caput ou do § 1º é dobrada, conforme o caso.",
+     "cond": [
+      "receptação de fios, cabos ou equipamentos utilizados para energia elétrica, telefonia ou transferência de dados",
+      "ou receptação de cargas transportadas em modais logísticos ferroviários ou metroviários"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:180",
+       "path": ""
+      },
+      {
+       "art": "CP:180",
+       "path": "p1"
+      }
+     ],
+     "quote": "aplica-se em dobro a pena prevista no caput ou no § 1º deste artigo, conforme o caso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+     "what": "Se os crimes de receptação são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas do marco legal do combate ao crime organizado, aumenta-se a pena em 2/3.",
+     "cond": [
+      "crimes de receptação cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada",
+      "no contexto da atuação ou para a consecução das condutas do marco legal do combate ao crime organizado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "em 2/3 (dois terços)",
+     "scope": "",
+     "refs": [],
+     "quote": "aumenta-se a respectiva pena em 2/3 (dois terços)."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

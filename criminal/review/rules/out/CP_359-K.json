@@ -1,0 +1,118 @@
+{
+  "art": "CP:359-K",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Entregar a governo estrangeiro, a seus agentes ou a organização criminosa estrangeira documento ou informação classificados como secretos ou ultrassecretos nos termos da lei, em desacordo com determinação legal ou regulamentar, é crime (espionagem), punido com a pena da linha 'Pena', quando a revelação possa colocar em perigo a preservação da ordem constitucional ou a soberania nacional.",
+          "cond": [
+            "em desacordo com determinação legal ou regulamentar",
+            "documento ou informação classificados como secretos ou ultrassecretos nos termos da lei",
+            "revelação que possa colocar em perigo a preservação da ordem constitucional ou a soberania nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Entregar a governo estrangeiro, a seus agentes, ou a organização criminosa estrangeira, em desacordo com determinação legal ou regulamentar, documento ou informação classificados como secretos ou ultrassecretos nos termos da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena quem presta auxílio a espião, conhecendo essa circunstância, para subtraí-lo à ação da autoridade pública.",
+          "cond": [
+            "conhecimento de que o auxiliado é espião",
+            "auxílio para subtraí-lo à ação da autoridade pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:359-K",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem presta auxílio a espião, conhecendo essa circunstância, para subtraí-lo à ação da autoridade pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Na espionagem do caput (entregar a governo estrangeiro, a seus agentes ou a organização criminosa estrangeira documento ou informação classificados como secretos ou ultrassecretos), se o documento, dado ou informação é transmitido ou revelado com violação do dever de sigilo, a pena é a da linha 'Pena' do § 2º.",
+          "cond": [
+            "transmissão ou revelação com violação do dever de sigilo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o documento, dado ou informação é transmitido ou revelado com violação do dever de sigilo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Facilitar a prática de qualquer dos crimes do artigo mediante atribuição, fornecimento ou empréstimo de senha, ou de outra forma de acesso de pessoas não autorizadas a sistemas de informações, é crime, punido com a pena da linha 'Pena' do § 3º.",
+          "cond": [
+            "atribuição, fornecimento ou empréstimo de senha, ou outra forma de acesso de pessoas não autorizadas a sistemas de informações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Facilitar a prática de qualquer dos crimes previstos neste artigo mediante atribuição, fornecimento ou empréstimo de senha, ou de qualquer outra forma de acesso de pessoas não autorizadas a sistemas de informações:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "quem comunica, entrega ou publica informações ou documentos",
+          "what": "Não constitui crime a comunicação, a entrega ou a publicação de informações ou de documentos com o fim de expor a prática de crime ou a violação de direitos humanos.",
+          "cond": [
+            "com o fim de expor a prática de crime ou a violação de direitos humanos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não constitui crime a comunicação, a entrega ou a publicação de informações ou de documentos com o fim de expor a prática de crime ou a violação de direitos humanos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

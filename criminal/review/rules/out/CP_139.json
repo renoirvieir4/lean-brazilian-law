@@ -1,0 +1,48 @@
+{
+  "art": "CP:139",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (difamador)",
+          "what": "Difamar alguém, imputando-lhe fato ofensivo à sua reputação, é crime punido com detenção de três meses a um ano, e multa.",
+          "cond": [
+            "imputação de fato ofensivo à reputação da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de três meses a um ano, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Difamar alguém, imputando-lhe fato ofensivo à sua reputação:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "acusado de difamação",
+          "what": "A exceção da verdade na difamação somente se admite se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções.",
+          "cond": [
+            "ofendido é funcionário público",
+            "ofensa relativa ao exercício de suas funções"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A exceção da verdade somente se admite se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

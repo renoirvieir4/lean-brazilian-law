@@ -1,0 +1,238 @@
+{
+ "art": "CP:33",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado; juiz",
+     "what": "A pena de reclusão deve ser cumprida em regime fechado, semi-aberto ou aberto.",
+     "cond": [
+      "pena de reclusão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena de reclusão deve ser cumprida em regime fechado, semi-aberto ou aberto."
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "condenado; juiz",
+     "what": "A pena de detenção deve ser cumprida em regime semi-aberto ou aberto, salvo necessidade de transferência a regime fechado.",
+     "cond": [
+      "pena de detenção"
+     ],
+     "exc": [
+      "necessidade de transferência a regime fechado"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A de detenção, em regime semi-aberto, ou aberto, salvo necessidade de transferência a regime fechado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in 'Considera-se:': as alíneas a a c definem os regimes de cumprimento da pena."
+  },
+  {
+   "path": "p1/a",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "condenado",
+     "what": "Regime fechado é a execução da pena em estabelecimento de segurança máxima ou média.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para a execução da pena privativa de liberdade",
+     "refs": [],
+     "quote": "regime fechado a execução da pena em estabelecimento de segurança máxima ou média;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/b",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "condenado",
+     "what": "Regime semi-aberto é a execução da pena em colônia agrícola, industrial ou estabelecimento similar.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para a execução da pena privativa de liberdade",
+     "refs": [],
+     "quote": "regime semi-aberto a execução da pena em colônia agrícola, industrial ou estabelecimento similar;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/c",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "condenado",
+     "what": "Regime aberto é a execução da pena em casa de albergado ou estabelecimento adequado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para a execução da pena privativa de liberdade",
+     "refs": [],
+     "quote": "regime aberto a execução da pena em casa de albergado ou estabelecimento adequado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; condenado",
+     "what": "As penas privativas de liberdade devem ser executadas de forma progressiva, segundo o mérito do condenado, observados os critérios das alíneas a a c e ressalvadas as hipóteses de transferência a regime mais rigoroso.",
+     "cond": [
+      "mérito do condenado"
+     ],
+     "exc": [
+      "ressalvadas as hipóteses de transferência a regime mais rigoroso"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "As penas privativas de liberdade deverão ser executadas em forma progressiva, segundo o mérito do condenado, observados os seguintes critérios e ressalvadas as hipóteses de transferência a regime mais rigoroso:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/a",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado",
+     "what": "Na execução progressiva, o condenado a pena superior a 8 anos deve começar a cumpri-la em regime fechado.",
+     "cond": [
+      "pena superior a 8 anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "superior a 8 anos",
+     "scope": "",
+     "refs": [],
+     "quote": "o condenado a pena superior a 8 (oito) anos deverá começar a cumpri-la em regime fechado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/b",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado não reincidente",
+     "what": "Na execução progressiva, o condenado não reincidente cuja pena seja superior a 4 anos e não exceda a 8 anos pode, desde o princípio, cumpri-la em regime semi-aberto.",
+     "cond": [
+      "não reincidente",
+      "pena superior a 4 anos e não excedente a 8 anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "superior a 4 e não excedente a 8 anos",
+     "scope": "",
+     "refs": [],
+     "quote": "o condenado não reincidente, cuja pena seja superior a 4 (quatro) anos e não exceda a 8 (oito), poderá, desde o princípio, cumpri-la em regime semi-aberto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/c",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado não reincidente",
+     "what": "Na execução progressiva, o condenado não reincidente cuja pena seja igual ou inferior a 4 anos pode, desde o início, cumpri-la em regime aberto.",
+     "cond": [
+      "não reincidente",
+      "pena igual ou inferior a 4 anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "igual ou inferior a 4 anos",
+     "scope": "",
+     "refs": [],
+     "quote": "o condenado não reincidente, cuja pena seja igual ou inferior a 4 (quatro) anos, poderá, desde o início, cumpri-la em regime aberto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A determinação do regime inicial de cumprimento da pena far-se-á com observância dos critérios do art. 59.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:59",
+       "path": ""
+      }
+     ],
+     "quote": "A determinação do regime inicial de cumprimento da pena far-se-á com observância dos critérios previstos no art. 59 deste Código."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "condenado por crime contra a administração pública",
+     "what": "A progressão de regime do condenado por crime contra a administração pública fica condicionada à reparação do dano que causou ou à devolução do produto do ilícito, com os acréscimos legais.",
+     "cond": [
+      "crime contra a administração pública"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O condenado por crime contra a administração pública terá a progressão de regime do cumprimento da pena condicionada à reparação do dano que causou, ou à devolução do produto do ilícito praticado, com os acréscimos legais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

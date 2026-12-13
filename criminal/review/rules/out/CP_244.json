@@ -1,0 +1,69 @@
+{
+  "art": "CP:244",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (obrigado a prover o sustento ou socorrer)",
+          "what": "Deixar, sem justa causa, de prover a subsistência do cônjuge, de filho menor de 18 anos ou inapto para o trabalho, ou de ascendente inválido ou maior de 60 anos, não lhes proporcionando os recursos necessários, ou faltando ao pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada, é crime de abandono material, punido com detenção de um a quatro anos e multa (linha 'Pena').",
+          "cond": [
+            "sem justa causa",
+            "não prover a subsistência do cônjuge, de filho menor ou inapto, ou de ascendente inválido ou maior de 60 anos, ou faltar ao pagamento de pensão alimentícia judicialmente fixada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Deixar, sem justa causa, de prover a subsistência do cônjuge, ou de filho menor de 18 (dezoito) anos ou inapto para o trabalho, ou de ascendente inválido ou maior de 60 (sessenta) anos, não lhes proporcionando os recursos necessários ou faltando ao pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada"
+        },
+        {
+          "kind": "crime",
+          "who": "agente (obrigado a socorrer)",
+          "what": "Deixar, sem justa causa, de socorrer descendente ou ascendente gravemente enfermo é crime de abandono material, punido com a pena do caput (linha 'Pena').",
+          "cond": [
+            "sem justa causa",
+            "descendente ou ascendente gravemente enfermo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deixar, sem justa causa, de socorrer descendente ou ascendente, gravemente enfermo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (devedor solvente)",
+          "what": "Incide nas mesmas penas quem, sendo solvente, frustra ou ilide, de qualquer modo, inclusive por abandono injustificado de emprego ou função, o pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada.",
+          "cond": [
+            "agente solvente",
+            "frustração ou ilisão do pagamento de pensão alimentícia judicialmente fixada, inclusive por abandono injustificado de emprego ou função"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:244",
+              "path": ""
+            }
+          ],
+          "quote": "Nas mesmas penas incide quem, sendo solvente, frustra ou ilide, de qualquer modo, inclusive por abandono injustificado de emprego ou função, o pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

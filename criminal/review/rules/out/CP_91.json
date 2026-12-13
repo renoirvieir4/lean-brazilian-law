@@ -1,0 +1,132 @@
+{
+  "art": "CP:91",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'São efeitos da condenação:'. The effects are in incisos I and II, each encoded with this lead-in."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado",
+          "what": "Como efeito da condenação, fica certa a obrigação de indenizar o dano causado pelo crime.",
+          "cond": [
+            "condenação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tornar certa a obrigação de indenizar o dano causado pelo crime;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'a perda em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé:'. The items are alíneas a) and b), each encoded with this lead-in and the effect of the caput."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado; União",
+          "what": "Como efeito da condenação, perdem-se em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé, os instrumentos do crime cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito.",
+          "cond": [
+            "instrumentos do crime consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito"
+          ],
+          "exc": [
+            "direito do lesado ou de terceiro de boa-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado; União",
+          "what": "Como efeito da condenação, perdem-se em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé, o produto do crime ou qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato criminoso.",
+          "cond": [
+            "produto do crime, ou bem ou valor que constitua proveito auferido pelo agente com o fato criminoso"
+          ],
+          "exc": [
+            "direito do lesado ou de terceiro de boa-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato criminoso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; condenado",
+          "what": "Pode ser decretada a perda de bens ou valores equivalentes ao produto ou proveito do crime.",
+          "cond": [
+            "produto ou proveito do crime não encontrado",
+            "produto ou proveito do crime localizado no exterior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderá ser decretada a perda de bens ou valores equivalentes ao produto ou proveito do crime quando estes não forem encontrados ou quando se localizarem no exterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; investigado; acusado",
+          "what": "Na hipótese do § 1º, as medidas assecuratórias previstas na legislação processual podem abranger bens ou valores equivalentes do investigado ou acusado, para posterior decretação de perda.",
+          "cond": [
+            "hipótese do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:91",
+              "path": "p1"
+            }
+          ],
+          "quote": "Na hipótese do § 1o, as medidas assecuratórias previstas na legislação processual poderão abranger bens ou valores equivalentes do investigado ou acusado para posterior decretação de perda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

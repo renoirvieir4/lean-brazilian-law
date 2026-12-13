@@ -1,0 +1,562 @@
+{
+  "art": "L9613:4-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público; parte interessada",
+          "what": "A alienação antecipada de bens sob constrição é decretada pelo juiz, de ofício, a requerimento do Ministério Público ou por solicitação da parte interessada, por petição autônoma, autuada em apartado e com tramitação separada do processo principal.",
+          "cond": [
+            "bens sob constrição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será decretada pelo juiz, de ofício, a requerimento do Ministério Público ou por solicitação da parte interessada, mediante petição autônoma"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "requerente da alienação",
+          "what": "O requerimento de alienação deve conter a relação de todos os demais bens, com a descrição e a especificação de cada um, e informações sobre quem os detém e onde se encontram.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O requerimento de alienação deverá conter a relação de todos os demais bens, com a descrição e a especificação de cada um deles, e informações sobre quem os detém e local onde se encontram."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "O juiz determina a avaliação dos bens nos autos apartados e intima o Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz determinará a avaliação dos bens, nos autos apartados, e intimará o Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "Feita a avaliação e dirimidas as divergências sobre o laudo, o juiz homologa por sentença o valor dos bens e determina a alienação em leilão ou pregão, preferencialmente eletrônico, por valor não inferior a 75% da avaliação.",
+          "cond": [
+            "avaliação feita e divergências sobre o laudo dirimidas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "não inferior a 75% (setenta e cinco por cento) da avaliação",
+          "scope": "",
+          "refs": [],
+          "quote": "homologará o valor atribuído aos bens e determinará sejam alienados em leilão ou pregão, preferencialmente eletrônico, por valor não inferior a 75% (setenta e cinco por cento) da avaliação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; instituição financeira depositária",
+          "what": "Realizado o leilão, a quantia apurada é depositada em conta judicial remunerada, observada a disciplina dos incisos I (Justiça Federal) e II (Justiças estaduais e do Distrito Federal).",
+          "cond": [
+            "leilão realizado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Realizado o leilão, a quantia apurada será depositada em conta judicial remunerada, adotando-se a seguinte disciplina:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'nos processos de competência da Justiça Federal:'; as alíneas a a c dizem o procedimento e cada uma o repete como condição."
+    },
+    {
+      "path": "p4/I/a",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Caixa Econômica Federal; instituição financeira pública",
+          "what": "Nos processos da Justiça Federal, os depósitos são feitos na Caixa Econômica Federal ou em instituição financeira pública, mediante documento adequado para essa finalidade.",
+          "cond": [
+            "processos de competência da Justiça Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os depósitos serão efetuados na Caixa Econômica Federal ou em instituição financeira pública, mediante documento adequado para essa finalidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I/b",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Caixa Econômica Federal; instituição financeira pública",
+          "what": "Nos processos da Justiça Federal, os depósitos são repassados para a Conta Única do Tesouro Nacional, sem qualquer formalidade, no prazo de 24 horas.",
+          "cond": [
+            "processos de competência da Justiça Federal"
+          ],
+          "exc": [],
+          "when": "no prazo de 24 (vinte e quatro) horas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os depósitos serão repassados pela Caixa Econômica Federal ou por outra instituição financeira pública para a Conta Única do Tesouro Nacional, independentemente de qualquer formalidade, no prazo de 24 (vinte e quatro) horas; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I/c",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Caixa Econômica Federal; instituição financeira pública",
+          "what": "Nos processos da Justiça Federal, os valores devolvidos pela Caixa Econômica Federal ou por instituição financeira pública são debitados à Conta Única do Tesouro Nacional, em subconta de restituição.",
+          "cond": [
+            "processos de competência da Justiça Federal",
+            "valores devolvidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os valores devolvidos pela Caixa Econômica Federal ou por instituição financeira pública serão debitados à Conta Única do Tesouro Nacional, em subconta de restituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'nos processos de competência da Justiça dos Estados e da Justiça do Distrito Federal:'; as alíneas a e b dizem o procedimento."
+    },
+    {
+      "path": "p4/II/a",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "instituição financeira designada em lei; União",
+          "what": "Nos processos das Justiças estaduais e do Distrito Federal, os depósitos são feitos em instituição financeira designada em lei, preferencialmente pública, de cada Estado ou, na sua ausência, em instituição financeira pública da União.",
+          "cond": [
+            "processos da Justiça dos Estados e da Justiça do Distrito Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os depósitos serão efetuados em instituição financeira designada em lei, preferencialmente pública, de cada Estado ou, na sua ausência, em instituição financeira pública da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II/b",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados; Distrito Federal",
+          "what": "Nos processos das Justiças estaduais e do Distrito Federal, os depósitos são repassados para a conta única de cada Estado ou do Distrito Federal, na forma da respectiva legislação.",
+          "cond": [
+            "processos da Justiça dos Estados e da Justiça do Distrito Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os depósitos serão repassados para a conta única de cada Estado ou do Distrito Federal, na forma da respectiva legislação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "Por ordem judicial, após o trânsito em julgado da sentença proferida na ação penal, o valor do depósito tem a destinação dos incisos I e II.",
+          "cond": [
+            "trânsito em julgado da sentença proferida na ação penal"
+          ],
+          "exc": [],
+          "when": "após o trânsito em julgado da sentença proferida na ação penal",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Mediante ordem da autoridade judicial, o valor do depósito, após o trânsito em julgado da sentença proferida na ação penal, será:"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "gap",
+          "quote": "o valor do depósito, após o trânsito em julgado da sentença proferida na ação penal, será:",
+          "other": [
+            {
+              "art": "L9613:4-A",
+              "path": "p5/I"
+            },
+            {
+              "art": "L9613:4-A",
+              "path": "p5/II"
+            }
+          ],
+          "why": "O § 5º destina o depósito após o trânsito em julgado de qualquer sentença da ação penal, mas os incisos só cobrem a condenatória (I) e a 'sentença absolutória extintiva de punibilidade' (II). A absolvição comum, sem extinção da punibilidade (p. ex. por falta de prova), não cai em nenhum dos dois, embora o parágrafo claramente queira devolver o valor ao réu absolvido; provável falta de 'ou' em 'absolutória [ou] extintiva de punibilidade'.",
+          "secondReading": "added"
+        }
+      ],
+      "note": "Os incisos cobrem a sentença condenatória (I) e a absolutória extintiva de punibilidade (II). A absolvição que não extingue a punibilidade não tem destino previsto neste parágrafo. Marcado como lacuna (gap) na segunda leitura."
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União; Estados; Distrito Federal",
+          "what": "Em caso de sentença condenatória, o valor depositado é incorporado definitivamente ao patrimônio da União, na Justiça Federal, ou ao patrimônio do respectivo ente federativo, na Justiça estadual e na do Distrito Federal.",
+          "cond": [
+            "sentença condenatória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em caso de sentença condenatória, nos processos de competência da Justiça Federal, incorporado definitivamente ao patrimônio da União, e, nos processos de competência da Justiça Estadual e da Justiça do Distrito Federal, incorporado ao patrimônio do respectivo ente federativo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "réu; instituição financeira",
+          "what": "Em caso de sentença absolutória extintiva de punibilidade, o valor depositado é colocado à disposição do réu pela instituição financeira, acrescido da remuneração da conta judicial.",
+          "cond": [
+            "sentença absolutória extintiva de punibilidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em caso de sentença absolutória extintiva de punibilidade, colocado à disposição do réu pela instituição financeira, acrescido da remuneração da conta judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "instituição financeira depositária",
+          "what": "A instituição financeira depositária mantém controle dos valores depositados ou devolvidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A instituição financeira depositária manterá controle dos valores depositados ou devolvidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo da alienação",
+          "what": "Do valor apurado no leilão são deduzidos todos os tributos e multas incidentes sobre o bem alienado.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo de iniciativas de cada ente da Federação que desonerem bens sob constrição judicial desses ônus"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Serão deduzidos da quantia apurada no leilão todos os tributos e multas incidentes sobre o bem alienado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo",
+          "what": "Feito o depósito do § 4º, os autos da alienação são apensados aos do processo principal.",
+          "cond": [
+            "depósito do § 4º feito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:4-A",
+              "path": "p4"
+            }
+          ],
+          "quote": "Feito o depósito a que se refere o § 4o deste artigo, os autos da alienação serão apensados aos do processo principal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo; partes recorrentes",
+          "what": "Os recursos contra decisões proferidas no curso do procedimento deste artigo têm apenas efeito devolutivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Terão apenas efeito devolutivo os recursos interpostos contra as decisões proferidas no curso do procedimento previsto neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; União; Estado; Distrito Federal",
+          "what": "Com o trânsito em julgado de sentença penal condenatória, o juiz decreta, em favor da União, do Estado ou do Distrito Federal, a perda dos bens e valores indicados nos incisos I a III.",
+          "cond": [
+            "trânsito em julgado de sentença penal condenatória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sobrevindo o trânsito em julgado de sentença penal condenatória, o juiz decretará, conforme o caso, em favor da União, do Estado ou do Distrito Federal:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União; Estado; Distrito Federal",
+          "what": "Com a condenação transitada em julgado, o juiz decreta, em favor da União, do Estado ou do Distrito Federal, a perda dos valores depositados na conta remunerada e da fiança.",
+          "cond": [
+            "condenação com trânsito em julgado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a perda dos valores depositados na conta remunerada e da fiança;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União; Estado; Distrito Federal",
+          "what": "Com a condenação transitada em julgado, o juiz decreta a perda dos bens não alienados antecipadamente e daqueles aos quais não foi dada destinação prévia.",
+          "cond": [
+            "condenação com trânsito em julgado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a perda dos bens não alienados antecipadamente e daqueles aos quais não foi dada destinação prévia; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União; Estado; Distrito Federal",
+          "what": "Com a condenação transitada em julgado, o juiz decreta a perda dos bens não reclamados no prazo de 90 dias após o trânsito em julgado, ressalvado o direito de lesado ou de terceiro de boa-fé.",
+          "cond": [
+            "bens não reclamados"
+          ],
+          "exc": [
+            "direito de lesado ou terceiro de boa-fé"
+          ],
+          "when": "90 (noventa) dias após o trânsito em julgado da sentença condenatória",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a perda dos bens não reclamados no prazo de 90 (noventa) dias após o trânsito em julgado da sentença condenatória, ressalvado o direito de lesado ou terceiro de boa-fé."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; União; Estado; Distrito Federal",
+          "what": "Os bens dos incisos II e III do § 10 são adjudicados ou levados a leilão, depositando-se o saldo na conta única do respectivo ente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:4-A",
+              "path": "p10/II"
+            },
+            {
+              "art": "L9613:4-A",
+              "path": "p10/III"
+            }
+          ],
+          "quote": "Os bens a que se referem os incisos II e III do § 10 deste artigo serão adjudicados ou levados a leilão, depositando-se o saldo na conta única do respectivo ente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz; registro público competente",
+          "what": "O juiz determina ao registro público competente que emita documento de habilitação à circulação e utilização dos bens colocados sob uso e custódia das entidades do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:4-A",
+              "path": ""
+            }
+          ],
+          "quote": "O juiz determinará ao registro público competente que emita documento de habilitação à circulação e utilização dos bens colocados sob o uso e custódia das entidades a que se refere o caput deste artigo."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongReference",
+          "quote": "das entidades a que se refere o caput deste artigo",
+          "other": [
+            {
+              "art": "L9613:4-A",
+              "path": ""
+            }
+          ],
+          "why": "O caput do art. 4º-A trata só da alienação antecipada decretada pelo juiz, de ofício, a requerimento do Ministério Público ou da parte; não menciona entidade alguma nem bens postos sob uso e custódia de entidades. A remissão existe mas não pode ser a pretendida; a Lei 9.613 não tem dispositivo que regule esse uso e custódia.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo",
+          "what": "Os recursos da alienação antecipada de bens oriundos do tráfico ilícito de drogas, quando dissimulados e ocultados nos termos desta Lei, continuam submetidos à disciplina de lei específica.",
+          "cond": [
+            "recursos oriundos do crime de tráfico ilícito de drogas",
+            "bens dissimulados e ocultados nos termos desta Lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os recursos decorrentes da alienação antecipada de bens, direitos e valores oriundos do crime de tráfico ilícito de drogas e que tenham sido objeto de dissimulação e ocultação nos termos desta Lei permanecem submetidos à disciplina definida em lei específica."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

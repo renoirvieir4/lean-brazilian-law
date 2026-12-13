@@ -1,0 +1,73 @@
+{
+  "art": "CP:270",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Envenenar água potável, de uso comum ou particular, ou substância alimentícia ou medicinal destinada a consumo, é crime punido com reclusão de dez a quinze anos.",
+          "cond": [
+            "água potável, de uso comum ou particular, ou substância alimentícia ou medicinal destinada a consumo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Envenenar água potável, de uso comum ou particular, ou substância alimentícia ou medicinal destinada a consumo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem entrega ou deposita para distribuição)",
+          "what": "Está sujeito à mesma pena quem entrega a consumo ou tem em depósito, para o fim de ser distribuída, a água ou a substância envenenada.",
+          "cond": [
+            "entrega a consumo ou depósito, para distribuição, da água ou substância envenenada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:270",
+              "path": ""
+            }
+          ],
+          "quote": "Está sujeito à mesma pena quem entrega a consumo ou tem em depósito, para o fim de ser distribuída, a água ou a substância envenenada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de crime culposo de envenenamento, a pena é de detenção de seis meses a dois anos.",
+          "cond": [
+            "crime culposo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é culposo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "art": "CP:28",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Não excluem a imputabilidade penal a emoção, a paixão e a embriaguez voluntária ou culposa (incisos I e II).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não excluem a imputabilidade penal:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Não excluem a imputabilidade penal: a emoção ou a paixão.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a emoção ou a paixão;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "Não excluem a imputabilidade penal: a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos.",
+     "cond": [
+      "embriaguez voluntária ou culposa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente",
+     "what": "É isento de pena o agente que, por embriaguez completa proveniente de caso fortuito ou força maior, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+     "cond": [
+      "embriaguez completa proveniente de caso fortuito ou força maior",
+      "incapacidade total ao tempo do fato"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A pena pode ser reduzida de um a dois terços se o agente, por embriaguez proveniente de caso fortuito ou força maior, não tinha plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+     "cond": [
+      "embriaguez proveniente de caso fortuito ou força maior",
+      "capacidade não plena ao tempo do fato"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena pode ser reduzida de um a dois terços, se o agente, por embriaguez, proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

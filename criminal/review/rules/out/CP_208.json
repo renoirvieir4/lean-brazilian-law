@@ -1,0 +1,49 @@
+{
+  "art": "CP:208",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Escarnecer publicamente de alguém por motivo de crença ou função religiosa, impedir ou perturbar cerimônia ou prática de culto religioso, ou vilipendiar publicamente ato ou objeto de culto religioso, é crime de ultraje a culto, punido com detenção de um mês a um ano, ou multa.",
+          "cond": [
+            "escárnio público de alguém por motivo de crença ou função religiosa",
+            "impedimento ou perturbação de cerimônia ou prática de culto religioso",
+            "vilipêndio público de ato ou objeto de culto religioso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Escarnecer de alguém publicamente, por motivo de crença ou função religiosa; impedir ou perturbar cerimônia ou prática de culto religioso; vilipendiar publicamente ato ou objeto de culto religioso:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se há emprego de violência, a pena é aumentada de um terço, sem prejuízo da correspondente à violência.",
+          "cond": [
+            "emprego de violência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "Se há emprego de violência, a pena é aumentada de um terço, sem prejuízo da correspondente à violência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

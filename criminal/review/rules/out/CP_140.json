@@ -1,0 +1,132 @@
+{
+  "art": "CP:140",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (injuriador)",
+          "what": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro, é crime punido com detenção de um a seis meses, ou multa.",
+          "cond": [
+            "ofensa à dignidade ou ao decoro da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a seis meses, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz",
+          "what": "O juiz pode deixar de aplicar a pena da injúria nas hipóteses dos incisos I e II.",
+          "cond": [
+            "hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O juiz pode deixar de aplicar a pena:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz",
+          "what": "O juiz pode deixar de aplicar a pena da injúria quando o ofendido, de forma reprovável, provocou diretamente a injúria.",
+          "cond": [
+            "ofendido, de forma reprovável, provocou diretamente a injúria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando o ofendido, de forma reprovável, provocou diretamente a injúria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz",
+          "what": "O juiz pode deixar de aplicar a pena da injúria no caso de retorsão imediata que consista em outra injúria.",
+          "cond": [
+            "retorsão imediata que consista em outra injúria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no caso de retorsão imediata, que consista em outra injúria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (injúria por violência ou vias de fato)",
+          "what": "Se a injúria consiste em violência ou vias de fato que, pela natureza ou pelo meio empregado, se considerem aviltantes, é crime punido com detenção de três meses a um ano, e multa, além da pena correspondente à violência.",
+          "cond": [
+            "injúria consiste em violência ou vias de fato aviltantes pela natureza ou pelo meio empregado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de três meses a um ano, e multa, além da pena da violência",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a injúria consiste em violência ou vias de fato, que, por sua natureza ou pelo meio empregado, se considerem aviltantes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (injúria com elementos de religião, idoso ou deficiência)",
+          "what": "Se a injúria consiste na utilização de elementos referentes a religião ou à condição de pessoa idosa ou com deficiência, é crime punido com reclusão de um a três anos, e multa.",
+          "cond": [
+            "utilização de elementos referentes a religião",
+            "utilização de elementos referentes à condição de pessoa idosa ou com deficiência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "reclusão, de 1 (um) a 3 (três) anos, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a injúria consiste na utilização de elementos referentes a religião ou à condição de pessoa idosa ou com deficiência:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "art": "CP:135-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem exige a garantia ou o preenchimento prévio de formulários)",
+          "what": "Exigir cheque-caução, nota promissória ou qualquer garantia, bem como o preenchimento prévio de formulários administrativos, como condição para o atendimento médico-hospitalar emergencial, é crime punido com detenção de três meses a um ano, e multa.",
+          "cond": [
+            "condição para o atendimento médico-hospitalar emergencial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de 3 (três) meses a 1 (um) ano, e multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Exigir cheque-caução, nota promissória ou qualquer garantia, bem como o preenchimento prévio de formulários administrativos, como condição para o atendimento médico-hospitalar emergencial:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente da negativa de atendimento",
+          "what": "A pena do crime de condicionamento de atendimento é aumentada até o dobro se da negativa de atendimento resulta lesão corporal de natureza grave, e até o triplo se resulta a morte.",
+          "cond": [
+            "da negativa de atendimento resulta lesão corporal de natureza grave",
+            "resulta a morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o dobro (lesão grave); até o triplo (morte)",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada até o dobro se da negativa de atendimento resulta lesão corporal de natureza grave, e até o triplo se resulta a morte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "art": "L7492:22",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Efetuar operação de câmbio não autorizada, com o fim de promover evasão de divisas do País, é crime, punido com reclusão de dois a seis anos e multa (linha 'Pena').",
+          "cond": [
+            "operação de câmbio não autorizada",
+            "fim de promover evasão de divisas do País"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Efetuar operação de câmbio não autorizada, com o fim de promover evasão de divisas do País:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena quem, a qualquer título, promove, sem autorização legal, a saída de moeda ou divisa para o exterior, ou mantém no exterior depósitos não declarados à repartição federal competente.",
+          "cond": [
+            "promover, a qualquer título e sem autorização legal, a saída de moeda ou divisa para o exterior",
+            "ou manter no exterior depósitos não declarados à repartição federal competente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incorre na mesma pena quem, a qualquer título, promove, sem autorização legal, a saída de moeda ou divisa para o exterior, ou nele mantiver depósitos não declarados à repartição federal competente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

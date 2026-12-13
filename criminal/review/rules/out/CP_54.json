@@ -1,0 +1,40 @@
+{
+ "art": "CP:54",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "As penas restritivas de direitos são aplicáveis, independentemente de cominação na parte especial, em substituição à pena privativa de liberdade fixada em quantidade inferior a um ano, ou nos crimes culposos.",
+     "cond": [
+      "pena privativa fixada em quantidade inferior a um ano",
+      "crime culposo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "As penas restritivas de direitos são aplicáveis, independentemente de cominação na parte especial, em substituição à pena privativa de liberdade, fixada em quantidade inferior a 1 (um) ano, ou nos crimes culposos."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "quote": "fixada em quantidade inferior a 1 (um) ano",
+     "why": "O art. 54 (redação de 1984) admite as restritivas de direitos em substituição à pena privativa 'fixada em quantidade inferior a 1 (um) ano' (ou nos crimes culposos), enquanto o art. 44, I (Lei nº 9.714/1998) admite a mesma substituição para pena 'não superior a quatro anos': dois limites diferentes para a mesma substituição; o art. 54 conserva o limite do antigo art. 44.",
+     "other": [
+      {
+       "art": "CP:44",
+       "path": "I"
+      }
+     ],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

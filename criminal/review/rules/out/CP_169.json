@@ -1,0 +1,76 @@
+{
+ "art": "CP:169",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem se apropria de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza",
+     "what": "Apropriar-se alguém de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza é crime, punido com a pena da linha 'pena' do art. 169.",
+     "cond": [
+      "coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Apropriar-se alguém de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Na mesma pena incorre:' carries no conduct itself; the conduct is in incisos I and II, which are encoded."
+  },
+  {
+   "path": "pu/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem acha tesouro em prédio alheio",
+     "what": "Incorre na mesma pena quem acha tesouro em prédio alheio e se apropria, no todo ou em parte, da quota a que tem direito o proprietário do prédio (apropriação de tesouro).",
+     "cond": [
+      "achado de tesouro em prédio alheio",
+      "apropriação da quota do proprietário do prédio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "quem acha tesouro em prédio alheio e se apropria, no todo ou em parte, da quota a que tem direito o proprietário do prédio;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem acha coisa alheia perdida",
+     "what": "Incorre na mesma pena quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro do prazo de quinze dias (apropriação de coisa achada).",
+     "cond": [
+      "achado de coisa alheia perdida",
+      "não restituição ao dono ou legítimo possuidor, nem entrega à autoridade competente"
+     ],
+     "exc": [],
+     "when": "quinze dias",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro no prazo de quinze dias."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

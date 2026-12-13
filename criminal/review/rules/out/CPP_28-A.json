@@ -1,0 +1,540 @@
+{
+  "art": "CPP:28-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério Público",
+          "what": "Não sendo caso de arquivamento e confessada formal e circunstancialmente a infração, sem violência ou grave ameaça e com pena mínima inferior a 4 anos, o Ministério Público pode propor acordo de não persecução penal, com as condições dos incisos I a V, cumulativa e alternativamente.",
+          "cond": [
+            "não ser caso de arquivamento",
+            "confissão formal e circunstancial da infração",
+            "infração sem violência ou grave ameaça",
+            "pena mínima inferior a 4 anos",
+            "necessário e suficiente para reprovação e prevenção do crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá propor acordo de não persecução penal, desde que necessário e suficiente para reprovação e prevenção do crime"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "investigado",
+          "what": "Como condição do acordo, o investigado deve reparar o dano ou restituir a coisa à vítima.",
+          "cond": [],
+          "exc": [
+            "impossibilidade de reparar o dano ou restituir a coisa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reparar o dano ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "investigado",
+          "what": "Como condição do acordo, o investigado deve renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto ou proveito do crime.",
+          "cond": [
+            "bens e direitos indicados pelo Ministério Público como instrumentos, produto ou proveito do crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto ou proveito do crime;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "investigado",
+          "what": "Como condição do acordo, o investigado deve prestar serviço à comunidade ou a entidades públicas, em local indicado pelo juízo da execução, na forma do art. 46 do Código Penal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "pena mínima cominada ao delito diminuída de um a dois terços",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:46",
+              "path": ""
+            }
+          ],
+          "quote": "prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo juízo da execução, na forma do art. 46 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal);"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "investigado",
+          "what": "Como condição do acordo, o investigado deve pagar prestação pecuniária, nos termos do art. 45 do Código Penal, a entidade pública ou de interesse social indicada pelo juízo da execução, preferencialmente protetora de bens jurídicos iguais ou semelhantes aos aparentemente lesados pelo delito.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:45",
+              "path": ""
+            }
+          ],
+          "quote": "pagar prestação pecuniária, a ser estipulada nos termos do art. 45 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "investigado",
+          "what": "Como condição do acordo, o investigado deve cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, proporcional e compatível com a infração penal imputada.",
+          "cond": [
+            "proporcional e compatível com a infração penal imputada"
+          ],
+          "exc": [],
+          "when": "prazo determinado pelo Ministério Público",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, desde que proporcional e compatível com a infração penal imputada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para aferir a pena mínima cominada ao delito do caput, consideram-se as causas de aumento e de diminuição aplicáveis ao caso concreto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para aferição da pena mínima do acordo (caput)",
+          "refs": [
+            {
+              "art": "CPP:28-A",
+              "path": ""
+            }
+          ],
+          "quote": "Para aferição da pena mínima cominada ao delito a que se refere o caput deste artigo, serão consideradas as causas de aumento e diminuição aplicáveis ao caso concreto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Ministério Público",
+          "what": "O Ministério Público não pode propor o acordo de não persecução penal nas hipóteses dos incisos I a IV deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CPP:28-A",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto no caput deste artigo não se aplica nas seguintes hipóteses:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Ministério Público",
+          "what": "Não cabe o acordo quando for cabível transação penal de competência dos Juizados Especiais Criminais, nos termos da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9099:61",
+              "path": ""
+            }
+          ],
+          "quote": "se for cabível transação penal de competência dos Juizados Especiais Criminais, nos termos da lei;"
+        }
+      ],
+      "faults": [],
+      "note": "O cabimento da transação penal depende de a infração ser de menor potencial ofensivo (Lei nº 9.099/1995, art. 61); a exclusão segue essa faixa. Não conflita com a suspensão condicional do processo (Lei nº 9.099/1995, art. 89), que é outro benefício."
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Ministério Público",
+          "what": "Não cabe o acordo se o investigado for reincidente ou se houver elementos de conduta criminal habitual, reiterada ou profissional, salvo se insignificantes as infrações pretéritas.",
+          "cond": [
+            "investigado reincidente",
+            "ou elementos probatórios que indiquem conduta criminal habitual, reiterada ou profissional"
+          ],
+          "exc": [
+            "infrações penais pretéritas insignificantes"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o investigado for reincidente ou se houver elementos probatórios que indiquem conduta criminal habitual, reiterada ou profissional, exceto se insignificantes as infrações penais pretéritas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Ministério Público",
+          "what": "Não cabe o acordo se o agente foi beneficiado, nos 5 anos anteriores ao cometimento da infração, por acordo de não persecução penal, transação penal ou suspensão condicional do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "nos 5 (cinco) anos anteriores ao cometimento da infração",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9099:89",
+              "path": ""
+            }
+          ],
+          "quote": "ter sido o agente beneficiado nos 5 (cinco) anos anteriores ao cometimento da infração, em acordo de não persecução penal, transação penal ou suspensão condicional do processo; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Ministério Público",
+          "what": "Não cabe o acordo, em favor do agressor, nos crimes praticados no âmbito de violência doméstica ou familiar, ou praticados contra a mulher por razões da condição de sexo feminino.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos crimes praticados no âmbito de violência doméstica ou familiar, ou praticados contra a mulher por razões da condição de sexo feminino, em favor do agressor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público; investigado; defensor",
+          "what": "O acordo de não persecução penal é formalizado por escrito e firmado pelo membro do Ministério Público, pelo investigado e por seu defensor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O acordo de não persecução penal será formalizado por escrito e será firmado pelo membro do Ministério Público, pelo investigado e por seu defensor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz",
+          "what": "Para homologar o acordo, o juiz realiza audiência, na presença do defensor, para verificar a voluntariedade do investigado, ouvido por meio de oitiva, e a legalidade do acordo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para a homologação do acordo de não persecução penal, será realizada audiência na qual o juiz deverá verificar a sua voluntariedade, por meio da oitiva do investigado na presença do seu defensor, e sua legalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público; investigado e defensor",
+          "what": "Se o juiz considerar inadequadas, insuficientes ou abusivas as condições do acordo, devolve os autos ao Ministério Público para reformular a proposta, com concordância do investigado e de seu defensor.",
+          "cond": [
+            "condições inadequadas, insuficientes ou abusivas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o juiz considerar inadequadas, insuficientes ou abusivas as condições dispostas no acordo de não persecução penal, devolverá os autos ao Ministério Público para que seja reformulada a proposta de acordo, com concordância do investigado e seu defensor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público",
+          "what": "Homologado o acordo, o juiz devolve os autos ao Ministério Público para iniciar sua execução perante o juízo de execução penal.",
+          "cond": [
+            "acordo homologado judicialmente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Homologado judicialmente o acordo de não persecução penal, o juiz devolverá os autos ao Ministério Público para que inicie sua execução perante o juízo de execução penal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz pode recusar homologação à proposta que não atenda aos requisitos legais ou em que não se realize a adequação do § 5º.",
+          "cond": [
+            "proposta que não atenda aos requisitos legais",
+            "ou não realizada a adequação do § 5º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CPP:28-A",
+              "path": "p5"
+            }
+          ],
+          "quote": "O juiz poderá recusar homologação à proposta que não atender aos requisitos legais ou quando não for realizada a adequação a que se refere o § 5º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público",
+          "what": "Recusada a homologação, o juiz devolve os autos ao Ministério Público para analisar a necessidade de complementar as investigações ou oferecer denúncia.",
+          "cond": [
+            "homologação recusada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Recusada a homologação, o juiz devolverá os autos ao Ministério Público para a análise da necessidade de complementação das investigações ou o oferecimento da denúncia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "vítima",
+          "what": "A vítima é intimada da homologação do acordo e de seu descumprimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A vítima será intimada da homologação do acordo de não persecução penal e de seu descumprimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Ministério Público",
+          "what": "Descumprida qualquer condição do acordo, o Ministério Público deve comunicar ao juízo, para fins de rescisão e posterior oferecimento de denúncia.",
+          "cond": [
+            "descumprimento de qualquer das condições do acordo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Descumpridas quaisquer das condições estipuladas no acordo de não persecução penal, o Ministério Público deverá comunicar ao juízo, para fins de sua rescisão e posterior oferecimento de denúncia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Ministério Público",
+          "what": "O descumprimento do acordo pelo investigado pode ser usado pelo Ministério Público como justificativa para não oferecer suspensão condicional do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9099:89",
+              "path": ""
+            }
+          ],
+          "quote": "O descumprimento do acordo de não persecução penal pelo investigado também poderá ser utilizado pelo Ministério Público como justificativa para o eventual não oferecimento de suspensão condicional do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "exemption",
+          "who": "investigado",
+          "what": "A celebração e o cumprimento do acordo não constam de certidão de antecedentes criminais, salvo para os fins do inciso III do § 2º.",
+          "cond": [],
+          "exc": [
+            "fins previstos no inciso III do § 2º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CPP:28-A",
+              "path": "p2/III"
+            }
+          ],
+          "quote": "A celebração e o cumprimento do acordo de não persecução penal não constarão de certidão de antecedentes criminais, exceto para os fins previstos no inciso III do § 2º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juízo competente",
+          "what": "Cumprido integralmente o acordo, o juízo decreta a extinção da punibilidade.",
+          "cond": [
+            "cumprimento integral do acordo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cumprido integralmente o acordo de não persecução penal, o juízo competente decretará a extinção de punibilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "investigado",
+          "what": "Se o Ministério Público recusar propor o acordo, o investigado tem direito a requerer a remessa dos autos a órgão superior, na forma do art. 28 do CPP.",
+          "cond": [
+            "recusa do Ministério Público em propor o acordo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de recusa, por parte do Ministério Público, em propor o acordo de não persecução penal, o investigado poderá requerer a remessa dos autos a órgão superior, na forma do art. 28 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "art": "L12850:22",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público; partes",
+          "what": "Os crimes desta Lei e as infrações penais conexas são apurados pelo procedimento ordinário do Código de Processo Penal, observado o parágrafo único.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:22",
+              "path": "pu"
+            }
+          ],
+          "quote": "serão apurados mediante procedimento ordinário previsto no Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), observado o disposto no parágrafo único deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "A instrução criminal deve ser encerrada em prazo razoável, que não pode exceder 120 dias quando o réu estiver preso, prorrogáveis por igual período, por decisão fundamentada, pela complexidade da causa ou por fato procrastinatório atribuível ao réu.",
+          "cond": [
+            "réu preso",
+            "decisão fundamentada",
+            "complexidade da causa ou fato procrastinatório atribuível ao réu"
+          ],
+          "exc": [],
+          "when": "120 (cento e vinte) dias quando o réu estiver preso, prorrogáveis em até igual período",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A instrução criminal deverá ser encerrada em prazo razoável, o qual não poderá exceder a 120 (cento e vinte) dias quando o réu estiver preso"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

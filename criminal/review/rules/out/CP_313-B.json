@@ -1,0 +1,52 @@
+{
+ "art": "CP:313-B",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário",
+     "what": "O funcionário que modifica ou altera sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente é punido com detenção de três meses a dois anos e multa (linha \"Pena\").",
+     "cond": [
+      "sem autorização ou solicitação de autoridade competente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "funcionário",
+     "what": "As penas do caput são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado.",
+     "cond": [
+      "da modificação ou alteração resulta dano para a Administração Pública ou para o administrado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço até a metade",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:313-B",
+       "path": ""
+      }
+     ],
+     "quote": "As penas são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

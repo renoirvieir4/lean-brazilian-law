@@ -1,0 +1,100 @@
+{
+  "art": "CP:228",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem induz, atrai ou facilita)",
+          "what": "Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, ou impedir ou dificultar que alguém a abandone, é crime punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "induzir ou atrair à prostituição ou outra exploração sexual",
+            "facilitá-la",
+            "impedir ou dificultar que alguém a abandone"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, impedir ou dificultar que alguém a abandone:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (ascendente, tutor, empregador ou responsável)",
+          "what": "Se o agente é ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou se assumiu obrigação de cuidado, proteção ou vigilância, a pena é de reclusão de três a oito anos (linha 'Pena' de § 1º).",
+          "cond": [
+            "agente ascendente, padrasto ou madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima",
+            "agente que assumiu obrigação de cuidado, proteção ou vigilância"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o agente é ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou se assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem induz, atrai ou facilita)",
+          "what": "Se o crime é cometido com emprego de violência, grave ameaça ou fraude, a pena é de reclusão de quatro a dez anos, além da pena correspondente à violência (linha 'Pena' de § 2º).",
+          "cond": [
+            "emprego de violência, grave ameaça ou fraude"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime, é cometido com emprego de violência, grave ameaça ou fraude:"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "Se o crime, é cometido com emprego de violência, grave ameaça ou fraude:",
+          "why": "A stray comma separates the subject \"o crime\" from its verb \"é cometido\"; the sense is clear. The 1940 text reads \"Se o crime é cometido com emprego de violência, grave ameaça ou fraude:\" (data/source2/cp1940-original.html), so the comma is the compilation's slip.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se o crime é cometido com o fim de lucro, aplica-se também multa.",
+          "cond": [
+            "fim de lucro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é cometido com o fim de lucro, aplica-se também multa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

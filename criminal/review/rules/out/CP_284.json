@@ -1,0 +1,110 @@
+{
+  "art": "CP:284",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Exercer o curandeirismo:'): incisos I to III state the conducts, each punished with detenção de seis meses a dois anos (linha 'Pena')."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (curandeiro)",
+          "what": "Exercer o curandeirismo prescrevendo, ministrando ou aplicando, habitualmente, qualquer substância é crime punido com detenção de seis meses a dois anos.",
+          "cond": [
+            "prescrição, ministração ou aplicação habitual de qualquer substância"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:284",
+              "path": ""
+            }
+          ],
+          "quote": "prescrevendo, ministrando ou aplicando, habitualmente, qualquer substância;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (curandeiro)",
+          "what": "Exercer o curandeirismo usando gestos, palavras ou qualquer outro meio é crime punido com detenção de seis meses a dois anos.",
+          "cond": [
+            "uso de gestos, palavras ou qualquer outro meio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:284",
+              "path": ""
+            }
+          ],
+          "quote": "usando gestos, palavras ou qualquer outro meio;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (curandeiro)",
+          "what": "Exercer o curandeirismo fazendo diagnósticos é crime punido com detenção de seis meses a dois anos.",
+          "cond": [
+            "fazer diagnósticos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:284",
+              "path": ""
+            }
+          ],
+          "quote": "fazendo diagnósticos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se o crime é praticado mediante remuneração, o agente fica também sujeito à multa.",
+          "cond": [
+            "mediante remuneração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é praticado mediante remuneração, o agente fica também sujeito à multa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

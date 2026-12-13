@@ -1,0 +1,112 @@
+{
+  "art": "CP:106",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O perdão, no processo ou fora dele, expresso ou tácito:'. The effects are in incisos I to III, each encoded with this lead-in. §§ 1º and 2º are separate."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "querelados",
+          "what": "O perdão, no processo ou fora dele, expresso ou tácito, concedido a qualquer dos querelados aproveita a todos.",
+          "cond": [
+            "perdão concedido a qualquer dos querelados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se concedido a qualquer dos querelados, a todos aproveita;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ofendidos",
+          "what": "O perdão, no processo ou fora dele, expresso ou tácito, concedido por um dos ofendidos não prejudica o direito dos outros.",
+          "cond": [
+            "perdão concedido por um dos ofendidos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se concedido por um dos ofendidos, não prejudica o direito dos outros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "querelado",
+          "what": "O perdão, no processo ou fora dele, expresso ou tácito, recusado pelo querelado, não produz efeito.",
+          "cond": [
+            "querelado recusa o perdão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o querelado o recusa, não produz efeito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Perdão tácito é o que resulta da prática de ato incompatível com a vontade de prosseguir na ação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "perdão tácito do ofendido",
+          "refs": [],
+          "quote": "Perdão tácito é o que resulta da prática de ato incompatível com a vontade de prosseguir na ação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "-",
+          "what": "Não é admissível o perdão depois que passa em julgado a sentença condenatória.",
+          "cond": [],
+          "exc": [],
+          "when": "depois que passa em julgado a sentença condenatória",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não é admissível o perdão depois que passa em julgado a sentença condenatória."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

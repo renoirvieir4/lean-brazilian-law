@@ -1,0 +1,53 @@
+{
+  "art": "CP:197",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Constranger alguém, mediante violência ou grave ameaça:'): the conduct is completed by incisos I and II, each carrying the object of the constraint."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (constrangedor)",
+          "what": "Constranger alguém, mediante violência ou grave ameaça, a exercer ou não exercer arte, ofício, profissão ou indústria, ou a trabalhar ou não trabalhar durante certo período ou em determinados dias, é crime de atentado contra a liberdade de trabalho, punido com a pena da linha 'Pena' de I (detenção, de um mês a um ano, e multa), além da correspondente à violência.",
+          "cond": [
+            "constrangimento mediante violência ou grave ameaça"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a exercer ou não exercer arte, ofício, profissão ou indústria, ou a trabalhar ou não trabalhar durante certo período ou em determinados dias:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (constrangedor)",
+          "what": "Constranger alguém, mediante violência ou grave ameaça, a abrir ou fechar o seu estabelecimento de trabalho, ou a participar de parede ou paralisação de atividade econômica, é crime punido com a pena da linha 'Pena' de II (detenção, de três meses a um ano, e multa), além da correspondente à violência.",
+          "cond": [
+            "constrangimento mediante violência ou grave ameaça"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a abrir ou fechar o seu estabelecimento de trabalho, ou a participar de parede ou paralisação de atividade econômica:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

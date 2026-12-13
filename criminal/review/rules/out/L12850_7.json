@@ -1,0 +1,109 @@
+{
+  "art": "L12850:7",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo distribuidor",
+          "what": "O pedido de homologação do acordo é distribuído sigilosamente, com apenas informações que não identifiquem o colaborador nem o seu objeto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O pedido de homologação do acordo será sigilosamente distribuído, contendo apenas informações que não possam identificar o colaborador e o seu objeto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz a que recair a distribuição",
+          "what": "As informações pormenorizadas da colaboração são dirigidas diretamente ao juiz da distribuição, que deve decidir no prazo de 48 horas.",
+          "cond": [],
+          "exc": [],
+          "when": "48 (quarenta e oito) horas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As informações pormenorizadas da colaboração serão dirigidas diretamente ao juiz a que recair a distribuição, que decidirá no prazo de 48 (quarenta e oito) horas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público; delegado de polícia",
+          "what": "O acesso aos autos é restrito ao juiz, ao Ministério Público e ao delegado de polícia, para garantir o êxito das investigações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O acesso aos autos será restrito ao juiz, ao Ministério Público e ao delegado de polícia, como forma de garantir o êxito das investigações"
+        },
+        {
+          "kind": "right",
+          "who": "defensor do representado",
+          "what": "Ao defensor, no interesse do representado, é assegurado amplo acesso aos elementos de prova que digam respeito ao exercício do direito de defesa, devidamente precedido de autorização judicial.",
+          "cond": [
+            "autorização judicial prévia"
+          ],
+          "exc": [
+            "diligências em andamento"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurando-se ao defensor, no interesse do representado, amplo acesso aos elementos de prova que digam respeito ao exercício do direito de defesa, devidamente precedido de autorização judicial, ressalvados os referentes às diligências em andamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "O acordo de colaboração premiada e os depoimentos do colaborador são mantidos em sigilo até o recebimento da denúncia ou da queixa-crime.",
+          "cond": [],
+          "exc": [],
+          "when": "até o recebimento da denúncia ou da queixa-crime",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O acordo de colaboração premiada e os depoimentos do colaborador serão mantidos em sigilo até o recebimento da denúncia ou da queixa-crime"
+        },
+        {
+          "kind": "prohibition",
+          "who": "magistrado",
+          "what": "É vedado ao magistrado decidir pela publicidade do acordo e dos depoimentos, em qualquer hipótese.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo vedado ao magistrado decidir por sua publicidade em qualquer hipótese"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

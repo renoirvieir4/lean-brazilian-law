@@ -1,0 +1,114 @@
+{
+  "art": "CP:226",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('A pena é aumentada:'): incisos I, II and IV state the aggravations; III is revoked."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de um quarto se o crime é cometido com o concurso de duas ou mais pessoas.",
+          "cond": [
+            "concurso de 2 ou mais pessoas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um quarto (quarta parte)",
+          "scope": "",
+          "refs": [],
+          "quote": "de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de metade se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima, ou por qualquer outro título tiver autoridade sobre ela.",
+          "cond": [
+            "agente ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima, ou com autoridade sobre ela por outro título"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade",
+          "scope": "",
+          "refs": [],
+          "quote": "de metade, se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado:'): alíneas a and b state the aggravations."
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o crime é praticado mediante concurso de 2 ou mais agentes (estupro coletivo).",
+          "cond": [
+            "concurso de 2 ou mais agentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante concurso de 2 (dois) ou mais agentes;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "conflictingFigures",
+          "quote": "mediante concurso de 2 (dois) ou mais agentes;",
+          "why": "The same circumstance, the crime committed by two or more people, carries two different increases in the same article: inciso I (\"de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas\") and IV a) (\"de 1/3 a 2/3, se o crime é praticado mediante concurso de 2 ou mais agentes\"); every case of IV a) is also a case of I, and the law does not say which figure prevails.",
+          "other": [
+            {
+              "art": "CP:226",
+              "path": "I"
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o crime é praticado para controlar o comportamento social ou sexual da vítima (estupro corretivo).",
+          "cond": [
+            "para controlar o comportamento social ou sexual da vítima"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "para controlar o comportamento social ou sexual da vítima."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

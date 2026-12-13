@@ -1,0 +1,48 @@
+{
+  "art": "L12850:21",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "pessoa a quem se requisitam dados ou informações",
+          "what": "Recusar ou omitir dados cadastrais, registros, documentos e informações requisitados pelo juiz, pelo Ministério Público ou pelo delegado de polícia, no curso de investigação ou do processo, é crime, punido com a pena da linha Pena deste artigo.",
+          "cond": [
+            "requisição do juiz, do Ministério Público ou do delegado no curso de investigação ou processo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Recusar ou omitir dados cadastrais, registros, documentos e informações requisitadas pelo juiz, Ministério Público ou delegado de polícia, no curso de investigação ou do processo:"
+        }
+      ],
+      "faults": [],
+      "note": "CP:330 (desobediência a ordem legal de funcionário público, detenção de 15 dias a 6 meses) is generic and overlaps. This special refusal is narrower and carries a higher penalty in its own words; not flagged as a conflict."
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa",
+          "what": "Na mesma pena incorre quem, de forma indevida, se apossa, propala, divulga ou faz uso dos dados cadastrais de que trata esta Lei.",
+          "cond": [
+            "forma indevida",
+            "apossar-se, propalar, divulgar ou usar dados cadastrais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na mesma pena incorre quem, de forma indevida, se apossa, propala, divulga ou faz uso dos dados cadastrais de que trata esta Lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

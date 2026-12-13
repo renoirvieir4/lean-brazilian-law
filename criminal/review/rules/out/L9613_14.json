@@ -1,0 +1,100 @@
+{
+  "art": "L9613:14",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "COAF (Conselho de Controle de Atividades Financeiras)",
+          "what": "Cria-se o COAF, no âmbito do Ministério da Fazenda, com competência para disciplinar, aplicar penas administrativas, receber, examinar e identificar as ocorrências suspeitas de atividades ilícitas desta Lei, sem prejuízo da competência de outros órgãos e entidades.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da competência de outros órgãos e entidades"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "com a finalidade de disciplinar, aplicar penas administrativas, receber, examinar e identificar as ocorrências suspeitas de atividades ilícitas previstas nesta Lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "COAF",
+          "what": "O COAF expede as instruções do art. 10 para as pessoas do art. 9º que não tenham órgão próprio fiscalizador ou regulador, define essas pessoas e aplica-lhes as sanções do art. 12.",
+          "cond": [
+            "pessoas do art. 9º sem órgão próprio fiscalizador ou regulador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:10",
+              "path": ""
+            },
+            {
+              "art": "L9613:9",
+              "path": ""
+            },
+            {
+              "art": "L9613:12",
+              "path": ""
+            }
+          ],
+          "quote": "serão expedidas pelo COAF, competindo-lhe, para esses casos, a definição das pessoas abrangidas e a aplicação das sanções enumeradas no art. 12."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "COAF",
+          "what": "O COAF deve coordenar e propor mecanismos de cooperação e de troca de informações que viabilizem ações rápidas e eficientes no combate à ocultação ou dissimulação de bens, direitos e valores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O COAF deverá, ainda, coordenar e propor mecanismos de cooperação e de troca de informações que viabilizem ações rápidas e eficientes no combate à ocultação ou dissimulação de bens, direitos e valores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "COAF; órgãos da Administração Pública",
+          "what": "O COAF pode requerer aos órgãos da Administração Pública as informações cadastrais bancárias e financeiras de pessoas envolvidas em atividades suspeitas.",
+          "cond": [
+            "pessoas envolvidas em atividades suspeitas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O COAF poderá requerer aos órgãos da Administração Pública as informações cadastrais bancárias e financeiras de pessoas envolvidas em atividades suspeitas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

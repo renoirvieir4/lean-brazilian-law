@@ -1,0 +1,50 @@
+{
+ "art": "CP:328",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Usurpar o exercício de função pública é crime, punido com detenção de três meses a dois anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Usurpar o exercício de função pública:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Se do fato o agente aufere vantagem, a pena é reclusão de dois a cinco anos e multa (linha \"Pena\" do parágrafo único).",
+     "cond": [
+      "do fato o agente aufere vantagem"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:328",
+       "path": ""
+      }
+     ],
+     "quote": "Se do fato o agente aufere vantagem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

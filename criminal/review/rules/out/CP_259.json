@@ -1,0 +1,47 @@
+{
+  "art": "CP:259",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Difundir doença ou praga que possa causar dano a floresta, plantação ou animais de utilidade econômica é crime punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "doença ou praga que possa causar dano a floresta, plantação ou animais de utilidade econômica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Difundir doença ou praga que possa causar dano a floresta, plantação ou animais de utilidade econômica:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de culpa, a pena é de detenção de um a seis meses, ou multa.",
+          "cond": [
+            "culpa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de culpa, a pena é de detenção, de um a seis meses, ou multa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "art": "CP:134",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (mãe ou quem expõe ou abandona)",
+          "what": "Expor ou abandonar recém-nascido para ocultar desonra própria é crime punido com detenção de seis meses a dois anos.",
+          "cond": [
+            "para ocultar desonra própria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de seis meses a dois anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Expor ou abandonar recém-nascido, para ocultar desonra própria:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (mãe ou quem expõe ou abandona)",
+          "what": "Se do fato resulta lesão corporal de natureza grave, a pena é detenção de um a três anos.",
+          "cond": [
+            "do fato resulta lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de um a três anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se do fato resulta lesão corporal de natureza grave:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (mãe ou quem expõe ou abandona)",
+          "what": "Se do fato resulta morte, a pena é detenção de dois a seis anos.",
+          "cond": [
+            "do fato resulta morte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de dois a seis anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se resulta a morte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

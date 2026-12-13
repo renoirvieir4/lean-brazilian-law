@@ -1,0 +1,31 @@
+{
+ "art": "CP:57",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente (crime culposo de trânsito)",
+     "what": "A pena de interdição do inciso III do art. 47 aplica-se aos crimes culposos de trânsito.",
+     "cond": [
+      "crime culposo de trânsito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:47",
+       "path": "III"
+      }
+     ],
+     "quote": "A pena de interdição, prevista no inciso III do art. 47 deste Código, aplica-se aos crimes culposos de trânsito."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

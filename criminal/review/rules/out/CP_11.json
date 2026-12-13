@@ -1,0 +1,32 @@
+{
+ "art": "CP:11",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Na fixação da pena, desprezam-se as frações de dia nas penas privativas de liberdade e restritivas de direitos, e as frações da unidade monetária na pena de multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na pena de multa, as frações de cruzeiro."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "staleName",
+     "quote": "as frações de cruzeiro",
+     "why": "Manda desprezar, na multa, 'as frações de cruzeiro': o cruzeiro não é mais a moeda nacional (sucedido por cruzado, cruzado novo, cruzeiro de 1990 e cruzeiro real; a moeda é o real desde 1994). O sentido segue claro: desprezam-se as frações da unidade monetária (centavos de real).",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+  "art": "CP:234-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo e partes do processo",
+          "what": "Os processos por crimes definidos neste Título correm em segredo de justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sistema de consulta processual; juiz",
+          "what": "O sistema de consulta processual deve tornar de acesso público o nome completo do réu, seu CPF e a tipificação penal do fato, a partir da condenação em primeira instância pelos crimes dos arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230, com os dados da pena ou da medida de segurança imposta.",
+          "cond": [
+            "condenação em primeira instância pelos crimes dos arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230"
+          ],
+          "exc": [
+            "ressalvada a possibilidade de o juiz fundamentadamente determinar a manutenção do sigilo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:213",
+              "path": ""
+            },
+            {
+              "art": "CP:216-B",
+              "path": ""
+            },
+            {
+              "art": "CP:217-A",
+              "path": ""
+            },
+            {
+              "art": "CP:218-B",
+              "path": ""
+            },
+            {
+              "art": "CP:227",
+              "path": ""
+            },
+            {
+              "art": "CP:228",
+              "path": ""
+            },
+            {
+              "art": "CP:229",
+              "path": ""
+            },
+            {
+              "art": "CP:230",
+              "path": ""
+            }
+          ],
+          "quote": "O sistema de consulta processual tornará de acesso público o nome completo do réu, seu número de inscrição no Cadastro de Pessoas Físicas (CPF) e a tipificação penal do fato a partir da condenação em primeira instância"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz",
+          "what": "Se o réu for absolvido em grau recursal, o sigilo sobre as informações do § 1º é restabelecido.",
+          "cond": [
+            "absolvição do réu em grau recursal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:234-B",
+              "path": "p1"
+            }
+          ],
+          "quote": "Caso o réu seja absolvido em grau recursal, será restabelecido o sigilo sobre as informações a que se refere o § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "réu condenado",
+          "what": "O réu condenado passa a ser monitorado por dispositivo eletrônico.",
+          "cond": [
+            "condenação do réu"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O réu condenado passará a ser monitorado por dispositivo eletrônico."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

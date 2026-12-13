@@ -1,0 +1,52 @@
+{
+ "art": "CP:333",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (particular que oferece ou promete)",
+     "what": "Oferecer ou prometer vantagem indevida a funcionário público, para que pratique, omita ou retarde ato de ofício, é corrupção ativa, punida com reclusão de dois a doze anos e multa (linha \"Pena\").",
+     "cond": [
+      "para determiná-lo a praticar, omitir ou retardar ato de ofício"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "particular que oferece ou promete vantagem",
+     "what": "A pena é aumentada de um terço se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.",
+     "cond": [
+      "em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "um terço",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:333",
+       "path": ""
+      }
+     ],
+     "quote": "A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

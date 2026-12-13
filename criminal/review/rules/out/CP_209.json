@@ -1,0 +1,47 @@
+{
+  "art": "CP:209",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Impedir ou perturbar enterro ou cerimônia funerária é crime punido com detenção de um mês a um ano, ou multa.",
+          "cond": [
+            "impedimento ou perturbação de enterro ou cerimônia funerária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Impedir ou perturbar enterro ou cerimônia funerária:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se há emprego de violência, a pena é aumentada de um terço, sem prejuízo da correspondente à violência.",
+          "cond": [
+            "emprego de violência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "Se há emprego de violência, a pena é aumentada de um terço, sem prejuízo da correspondente à violência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

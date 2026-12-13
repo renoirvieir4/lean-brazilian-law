@@ -1,0 +1,53 @@
+{
+ "art": "L1521:27",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "Qualificado o réu e permitida sua declaração em defesa, o juiz abre os debates, dando a palavra ao Ministério Público e ao assistente, se houver, para a acusação, e ao defensor, para a defesa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o juiz abrirá os debates, dando a palavra ao órgão do Ministério Público e ao assistente, se houver, para dedução da acusação e ao defensor para produzir a defesa"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "why": "'Qualificado a réu' deveria ser 'Qualificado o réu' (concordância). O sentido é claro.",
+     "quote": "Qualificado a réu",
+     "other": [],
+     "secondReading": "confirmed"
+    },
+    {
+     "kind": "wrongWord",
+     "why": "'livro Il' é erro de digitação de 'livro II' (Código de Processo Penal). O sentido é claro.",
+     "quote": "do livro Il, tit. I do Código de Processo Penal",
+     "other": [],
+     "secondReading": "confirmed"
+    },
+    {
+     "kind": "wrongWord",
+     "why": "'Observada' não concorda com 'as formalidades' (feminino plural): deve ser 'observadas as formalidades processuais'. Está assim no texto de 1951; o sentido é claro.",
+     "quote": "observada as formalidades processuais",
+     "other": [],
+     "secondReading": "added"
+    },
+    {
+     "kind": "wrongReference",
+     "why": "A seção IV do capítulo II do título I do livro II do CPP existe, mas desde a Lei 11.689/2008 é 'Do Alistamento dos Jurados', que não pode ser a fonte das formalidades para qualificar o réu e abrir os debates em plenário; essas estão hoje nas seções XI ('Da Instrução em Plenário') e XII ('Dos Debates') do mesmo capítulo. O CPP, fora desses artigos, não está no corpus.",
+     "quote": "constantes da seção IV do cap. II do livro Il, tit. I do Código de Processo Penal",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

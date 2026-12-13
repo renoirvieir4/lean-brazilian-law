@@ -1,0 +1,37 @@
+{
+ "art": "CP:326",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo, é crime, punido com detenção de três meses a um ano e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "quote": "Devassar o sigilo de proposta de concorrência pública",
+     "why": "Art. 337-J (Lei 14.133/2021) repeats this conduct word for word (\"Devassar o sigilo de proposta ... ou proporcionar a terceiro o ensejo de devassá-lo\") for a proposta apresentada em processo licitatório, and a concorrência pública is a processo licitatório. So every act under art. 326 is also an act under art. 337-J: here detenção de três meses a um ano e multa, there detenção de dois a três anos e multa. Art. 326 adds no agent, purpose or object that sets the case apart (\"concorrência pública\" is the 1940 name for the bidding that 337-J calls processo licitatório). Neither unit yields to the other, and both are printed in force.",
+     "other": [
+      {
+       "art": "CP:337-J",
+       "path": ""
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

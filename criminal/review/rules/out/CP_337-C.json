@@ -1,0 +1,57 @@
+{
+ "art": "CP:337-C",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "particular (agente que solicita ou recebe vantagem)",
+     "what": "Solicitar, exigir, cobrar ou obter vantagem a pretexto de influir em ato de funcionário público estrangeiro relacionado a transação comercial internacional é tráfico de influência, punido com reclusão de dois a cinco anos e multa (linha \"Pena\").",
+     "cond": [
+      "a pretexto de influir em ato de funcionário público estrangeiro, relacionado a transação comercial internacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-D",
+       "path": ""
+      }
+     ],
+     "quote": "Solicitar, exigir, cobrar ou obter, para si ou para outrem, direta ou indiretamente, vantagem ou promessa de vantagem a pretexto de influir em ato praticado por funcionário público estrangeiro no exercício de suas funções, relacionado a transação comercial internacional:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente do tráfico de influência internacional",
+     "what": "A pena é aumentada da metade se o agente alega ou insinua que a vantagem é também destinada a funcionário estrangeiro.",
+     "cond": [
+      "o agente alega ou insinua que a vantagem é também destinada a funcionário estrangeiro"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "metade",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-C",
+       "path": ""
+      }
+     ],
+     "quote": "A pena é aumentada da metade, se o agente alega ou insinua que a vantagem é também destinada a funcionário estrangeiro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

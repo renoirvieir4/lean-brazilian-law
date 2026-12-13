@@ -1,0 +1,48 @@
+{
+  "art": "L12850:10-D",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "agentes e autoridades da operação",
+          "what": "Concluída a investigação, todos os atos eletrônicos praticados na operação devem ser registrados, gravados, armazenados e encaminhados ao juiz e ao Ministério Público, com relatório circunstanciado.",
+          "cond": [],
+          "exc": [],
+          "when": "após a conclusão da investigação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Concluída a investigação, todos os atos eletrônicos praticados durante a operação deverão ser registrados, gravados, armazenados e encaminhados ao juiz e ao Ministério Público, juntamente com relatório circunstanciado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo; autoridades processantes",
+          "what": "Os atos eletrônicos registrados são reunidos em autos apartados e apensados ao processo criminal com o inquérito policial, preservando-se a identidade do agente infiltrado e a intimidade dos envolvidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:10-D",
+              "path": ""
+            }
+          ],
+          "quote": "Os atos eletrônicos registrados citados no caput deste artigo serão reunidos em autos apartados e apensados ao processo criminal juntamente com o inquérito policial, assegurando-se a preservação da identidade do agente policial infiltrado e a intimidade dos envolvidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

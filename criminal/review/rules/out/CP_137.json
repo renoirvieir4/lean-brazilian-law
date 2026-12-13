@@ -1,0 +1,47 @@
+{
+  "art": "CP:137",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem participa de rixa",
+          "what": "Participar de rixa é crime punido com detenção de quinze dias a dois meses, ou multa, salvo para separar os contendores.",
+          "cond": [],
+          "exc": [
+            "salvo para separar os contendores"
+          ],
+          "when": "",
+          "amt": "detenção, de quinze dias a dois meses, ou multa",
+          "scope": "",
+          "refs": [],
+          "quote": "Participar de rixa, salvo para separar os contendores:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "quem participa de rixa",
+          "what": "Se ocorre morte ou lesão corporal de natureza grave na rixa, aplica-se, pelo fato da participação, a pena de detenção de seis meses a dois anos.",
+          "cond": [
+            "ocorre morte ou lesão corporal de natureza grave"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "detenção, de seis meses a dois anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Se ocorre morte ou lesão corporal de natureza grave, aplica-se, pelo fato da participação na rixa, a pena de detenção, de seis meses a dois anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

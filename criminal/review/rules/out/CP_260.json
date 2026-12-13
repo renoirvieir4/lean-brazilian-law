@@ -1,0 +1,183 @@
+{
+  "art": "CP:260",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Impedir ou perturbar serviço de estrada de ferro:'): incisos I to IV state the means; each is a conduct of the crime."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Impedir ou perturbar serviço de estrada de ferro destruindo, danificando ou desarranjando, total ou parcialmente, linha férrea, material rodante ou de tração, obra-de-arte ou instalação é crime punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "destruição, dano ou desarranjo, total ou parcial, de linha férrea, material rodante ou de tração, obra-de-arte ou instalação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:260",
+              "path": ""
+            }
+          ],
+          "quote": "destruindo, danificando ou desarranjando, total ou parcialmente, linha férrea, material rodante ou de tração, obra-de-arte ou instalação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Impedir ou perturbar serviço de estrada de ferro colocando obstáculo na linha é crime punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "colocação de obstáculo na linha"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:260",
+              "path": ""
+            }
+          ],
+          "quote": "colocando obstáculo na linha;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Impedir ou perturbar serviço de estrada de ferro transmitindo falso aviso acerca do movimento dos veículos, ou interrompendo ou embaraçando o funcionamento de telégrafo, telefone ou radiotelegrafia, é crime punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "transmissão de falso aviso acerca do movimento dos veículos",
+            "interrupção ou embaraço do funcionamento de telégrafo, telefone ou radiotelegrafia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:260",
+              "path": ""
+            }
+          ],
+          "quote": "transmitindo falso aviso acerca do movimento dos veículos ou interrompendo ou embaraçando o funcionamento de telégrafo, telefone ou radiotelegrafia;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Impedir ou perturbar serviço de estrada de ferro praticando outro ato de que possa resultar desastre é crime punido com reclusão de dois a cinco anos, e multa.",
+          "cond": [
+            "prática de outro ato de que possa resultar desastre"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:260",
+              "path": ""
+            }
+          ],
+          "quote": "praticando outro ato de que possa resultar desastre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se do fato resulta desastre, a pena é de reclusão de quatro a doze anos, e multa (linha 'Pena' de § 1º).",
+          "cond": [
+            "resulta desastre"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:260",
+              "path": ""
+            }
+          ],
+          "quote": "Se do fato resulta desastre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de culpa, ocorrendo desastre, a pena é de detenção de seis meses a dois anos.",
+          "cond": [
+            "culpa",
+            "ocorrência de desastre"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de culpa, ocorrendo desastre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Para os efeitos deste artigo, entende-se por estrada de ferro qualquer via de comunicação em que circulem veículos de tração mecânica, em trilhos ou por meio de cabo aéreo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os efeitos deste artigo",
+          "refs": [],
+          "quote": "Para os efeitos deste artigo, entende-se por estrada de ferro qualquer via de comunicação em que circulem veículos de tração mecânica, em trilhos ou por meio de cabo aéreo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

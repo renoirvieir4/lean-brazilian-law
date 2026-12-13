@@ -1,0 +1,91 @@
+{
+ "art": "CP:60",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Na fixação da pena de multa, o juiz deve atender principalmente à situação econômica do réu.",
+     "cond": [
+      "situação econômica do réu"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Na fixação da pena de multa o juiz deve atender, principalmente, à situação econômica do réu."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A multa pode ser aumentada até o triplo se o juiz considerar, em virtude da situação econômica do réu, que ela é ineficaz, embora aplicada no máximo.",
+     "cond": [
+      "situação econômica do réu torna a multa ineficaz",
+      "multa já aplicada no máximo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "até o triplo",
+     "scope": "",
+     "refs": [],
+     "quote": "A multa pode ser aumentada até o triplo, se o juiz considerar que, em virtude da situação econômica do réu, é ineficaz, embora aplicada no máximo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; condenado",
+     "what": "A pena privativa de liberdade aplicada, não superior a seis meses, pode ser substituída pela de multa, observados os critérios dos incisos II e III do art. 44.",
+     "cond": [
+      "pena privativa não superior a seis meses"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "não superior a seis meses",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:44",
+       "path": "II"
+      },
+      {
+       "art": "CP:44",
+       "path": "III"
+      }
+     ],
+     "quote": "A pena privativa de liberdade aplicada, não superior a 6 (seis) meses, pode ser substituída pela de multa, observados os critérios dos incisos II e III do art. 44 deste Código."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "conflictingFigures",
+     "quote": "não superior a 6 (seis) meses, pode ser substituída pela de multa",
+     "why": "O § 2º do art. 60 (redação de 1984) admite substituir por multa a pena privativa 'não superior a 6 (seis) meses', enquanto o § 2º do art. 44 (Lei nº 9.714/1998) admite a substituição por multa 'na condenação igual ou inferior a um ano': dois limites diferentes para a mesma substituição por multa.",
+     "other": [
+      {
+       "art": "CP:44",
+       "path": "p2"
+      }
+     ],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

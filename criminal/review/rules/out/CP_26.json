@@ -1,0 +1,49 @@
+{
+ "art": "CP:26",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente",
+     "what": "É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+     "cond": [
+      "doença mental ou desenvolvimento mental incompleto ou retardado",
+      "incapacidade total de entender ou de determinar-se ao tempo do fato"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "A pena pode ser reduzida de um a dois terços se o agente, por perturbação de saúde mental ou desenvolvimento mental incompleto ou retardado, não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+     "cond": [
+      "perturbação de saúde mental ou desenvolvimento incompleto ou retardado",
+      "capacidade não inteiramente plena ao tempo do fato"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "art": "CP:286",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incitar, publicamente, a prática de crime é crime punido com detenção de três a seis meses, ou multa.",
+          "cond": [
+            "incitação pública à prática de crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incitar, publicamente, a prática de crime:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena quem incita, publicamente, animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais, as instituições civis ou a sociedade.",
+          "cond": [
+            "incitação pública de animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais, as instituições civis ou a sociedade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:286",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem incita, publicamente, animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais, as instituições civis ou a sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "art": "L9613:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'O processo e julgamento dos crimes previstos nesta Lei:'; as regras estão nos incisos I a III."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz singular",
+          "what": "O processo e o julgamento dos crimes desta Lei obedecem ao procedimento comum dos crimes punidos com reclusão, da competência do juiz singular.",
+          "cond": [
+            "crimes punidos com reclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obedecem às disposições relativas ao procedimento comum dos crimes punidos com reclusão, da competência do juiz singular;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "staleName",
+          "quote": "procedimento comum dos crimes punidos com reclusão",
+          "other": [],
+          "why": "Nomeia um rito que o CPP já não tem: desde a Lei nº 11.719/2008 o art. 394 do CPP divide o procedimento comum em ordinário, sumário e sumaríssimo pela pena máxima cominada, não mais pela espécie (reclusão ou detenção). O sentido segue claro: hoje é o procedimento comum ordinário (pena máxima da lavagem: 10 anos).",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz competente",
+          "what": "O processo e o julgamento dos crimes desta Lei independem do processo e julgamento das infrações penais antecedentes, ainda que praticadas em outro país; cabe ao juiz competente decidir sobre a unidade de processo e julgamento.",
+          "cond": [
+            "infrações penais antecedentes, ainda que praticadas em outro país"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "independem do processo e julgamento das infrações penais antecedentes, ainda que praticados em outro país, cabendo ao juiz competente para os crimes previstos nesta Lei a decisão sobre a unidade de processo e julgamento;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "ainda que praticados em outro país",
+          "other": [],
+          "why": "'praticados' (masculino) não concorda com 'infrações penais antecedentes' (feminino), a que se refere. A redação de 1998 dizia 'dos crimes antecedentes referidos no artigo anterior, ainda que praticados em outro país'; a Lei 12.683/2012 trocou o substantivo e manteve o particípio. Deve ser 'praticadas'; o sentido (antecedente cometido no exterior) é claro.",
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça Federal",
+          "what": "A Justiça Federal é competente para o processo e o julgamento dos crimes desta Lei nos casos das alíneas a e b.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "são da competência da Justiça Federal:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça Federal",
+          "what": "A Justiça Federal é competente para os crimes desta Lei praticados contra o sistema financeiro e a ordem econômico-financeira, ou em detrimento de bens, serviços ou interesses da União, de suas entidades autárquicas ou empresas públicas.",
+          "cond": [
+            "crimes praticados contra o sistema financeiro e a ordem econômico-financeira",
+            "ou em detrimento de bens, serviços ou interesses da União ou de suas entidades autárquicas ou empresas públicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando praticados contra o sistema financeiro e a ordem econômico-financeira, ou em detrimento de bens, serviços ou interesses da União, ou de suas entidades autárquicas ou empresas públicas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça Federal",
+          "what": "A Justiça Federal é competente para os crimes desta Lei quando a infração penal antecedente for de sua competência.",
+          "cond": [
+            "infração penal antecedente de competência da Justiça Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando a infração penal antecedente for de competência da Justiça Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público",
+          "what": "A denúncia dos crimes desta Lei é instruída com indícios suficientes da existência da infração penal antecedente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A denúncia será instruída com indícios suficientes da existência da infração penal antecedente"
+        },
+        {
+          "kind": "effect",
+          "who": "autor dos fatos desta Lei",
+          "what": "Os fatos desta Lei são puníveis ainda que o autor da infração penal antecedente seja desconhecido ou isento de pena, ou que a punibilidade da antecedente esteja extinta.",
+          "cond": [
+            "autor da infração antecedente desconhecido ou isento de pena",
+            "ou punibilidade da infração antecedente extinta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo puníveis os fatos previstos nesta Lei, ainda que desconhecido ou isento de pena o autor, ou extinta a punibilidade da infração penal antecedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "acusado; juiz",
+          "what": "No processo por crime desta Lei não se aplica o art. 366 do Código de Processo Penal: o acusado que não comparece nem constitui advogado é citado por edital, prosseguindo o feito até o julgamento, com a nomeação de defensor dativo.",
+          "cond": [
+            "acusado que não comparece nem constitui advogado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No processo por crime previsto nesta Lei, não se aplica o disposto no art. 366 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), devendo o acusado que não comparecer nem constituir advogado ser citado por edital, prosseguindo o feito até o julgamento, com a nomeação de defensor dativo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

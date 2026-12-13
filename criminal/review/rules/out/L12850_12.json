@@ -1,0 +1,97 @@
+{
+  "art": "L12850:12",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízo distribuidor",
+          "what": "O pedido de infiltração é distribuído sigilosamente, sem informações que indiquem a operação a ser efetivada ou identifiquem o agente que será infiltrado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O pedido de infiltração será sigilosamente distribuído, de forma a não conter informações que possam indicar a operação a ser efetivada ou identificar o agente que será infiltrado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz competente",
+          "what": "As informações sobre a necessidade da operação de infiltração são dirigidas ao juiz competente, que decide no prazo de 24 horas, após manifestação do Ministério Público na hipótese de representação do delegado.",
+          "cond": [
+            "manifestação do Ministério Público na hipótese de representação do delegado"
+          ],
+          "exc": [],
+          "when": "24 (vinte e quatro) horas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As informações quanto à necessidade da operação de infiltração serão dirigidas diretamente ao juiz competente, que decidirá no prazo de 24 (vinte e quatro) horas"
+        },
+        {
+          "kind": "duty",
+          "who": "juiz; autoridades da investigação",
+          "what": "Devem ser adotadas as medidas necessárias para o êxito das investigações e a segurança do agente infiltrado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo-se adotar as medidas necessárias para o êxito das investigações e a segurança do agente infiltrado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juiz; Ministério Público; defesa",
+          "what": "Os autos da operação de infiltração acompanham a denúncia do Ministério Público, quando são disponibilizados à defesa, assegurada a preservação da identidade do agente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os autos contendo as informações da operação de infiltração acompanharão a denúncia do Ministério Público, quando serão disponibilizados à defesa, assegurando-se a preservação da identidade do agente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público; delegado de polícia; autoridade judicial",
+          "what": "Havendo indícios seguros de que o agente infiltrado sofre risco iminente, a operação é sustada mediante requisição do Ministério Público ou pelo delegado, com imediata ciência ao Ministério Público e à autoridade judicial.",
+          "cond": [
+            "indícios seguros de risco iminente ao agente infiltrado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Havendo indícios seguros de que o agente infiltrado sofre risco iminente, a operação será sustada mediante requisição do Ministério Público ou pelo delegado de polícia, dando-se imediata ciência ao Ministério Público e à autoridade judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

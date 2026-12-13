@@ -1,0 +1,114 @@
+{
+  "art": "L12846:10",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "comissão designada pela autoridade instauradora",
+          "what": "O processo administrativo de responsabilização de pessoa jurídica é conduzido por comissão designada pela autoridade instauradora e composta de dois ou mais servidores estáveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "2 (dois) ou mais servidores estáveis",
+          "scope": "",
+          "refs": [],
+          "quote": "O processo administrativo para apuração da responsabilidade de pessoa jurídica será conduzido por comissão designada pela autoridade instauradora e composta por 2 (dois) ou mais servidores estáveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "ente público; órgão de representação judicial",
+          "what": "A pedido da comissão, o ente público, por meio do órgão de representação judicial ou equivalente, pode requerer medidas judiciais necessárias à investigação e ao processamento das infrações, inclusive busca e apreensão.",
+          "cond": [
+            "a pedido da comissão processante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:10",
+              "path": ""
+            }
+          ],
+          "quote": "O ente público, por meio do seu órgão de representação judicial, ou equivalente, a pedido da comissão a que se refere o caput, poderá requerer as medidas judiciais necessárias para a investigação e o processamento das infrações, inclusive de busca e apreensão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "comissão",
+          "what": "A comissão pode, cautelarmente, propor à autoridade instauradora a suspensão dos efeitos do ato ou processo investigado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A comissão poderá, cautelarmente, propor à autoridade instauradora que suspenda os efeitos do ato ou processo objeto da investigação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "comissão",
+          "what": "A comissão deve concluir o processo no prazo de 180 dias contados da publicação do ato que a instituir e apresentar relatórios sobre os fatos apurados e a eventual responsabilidade da pessoa jurídica, sugerindo, de forma motivada, as sanções.",
+          "cond": [],
+          "exc": [],
+          "when": "180 (cento e oitenta) dias contados da publicação do ato que instituir a comissão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A comissão deverá concluir o processo no prazo de 180 (cento e oitenta) dias contados da data da publicação do ato que a instituir"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "autoridade instauradora",
+          "what": "O prazo do § 3º pode ser prorrogado, por ato fundamentado da autoridade instauradora.",
+          "cond": [
+            "mediante ato fundamentado da autoridade instauradora"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12846:10",
+              "path": "p3"
+            }
+          ],
+          "quote": "O prazo previsto no § 3º poderá ser prorrogado, mediante ato fundamentado da autoridade instauradora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

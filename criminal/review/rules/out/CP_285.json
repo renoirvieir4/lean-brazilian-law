@@ -1,0 +1,37 @@
+{
+  "art": "CP:285",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz",
+          "what": "Aplica-se o disposto no art. 258 aos crimes previstos neste Capítulo, salvo quanto ao definido no art. 267.",
+          "cond": [
+            "crimes previstos no Capítulo III do Título VIII (saúde pública)"
+          ],
+          "exc": [
+            "quanto ao crime definido no art. 267"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:258",
+              "path": ""
+            },
+            {
+              "art": "CP:267",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se o disposto no art. 258 aos crimes previstos neste Capítulo, salvo quanto ao definido no art. 267."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

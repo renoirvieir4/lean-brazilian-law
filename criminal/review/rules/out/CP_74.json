@@ -1,0 +1,53 @@
+{
+ "art": "CP:74",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "agente",
+     "what": "Fora dos casos do artigo anterior, quando sobrevém, por acidente ou erro na execução do crime, resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime culposo.",
+     "cond": [
+      "resultado diverso do pretendido por acidente ou erro na execução",
+      "fato previsto como crime culposo"
+     ],
+     "exc": [
+      "fora dos casos do art. 73 (erro na execução que atinge pessoa diversa)"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:73",
+       "path": ""
+      }
+     ],
+     "quote": "o agente responde por culpa, se o fato é previsto como crime culposo"
+    },
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Se também ocorre o resultado pretendido, aplica-se a regra do concurso formal (art. 70).",
+     "cond": [
+      "ocorrência também do resultado pretendido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:70",
+       "path": ""
+      }
+     ],
+     "quote": "se ocorre também o resultado pretendido, aplica-se a regra do art. 70 deste Código."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

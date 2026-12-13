@@ -1,0 +1,47 @@
+{
+  "art": "CP:343",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Dar, oferecer ou prometer dinheiro ou outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para que faça afirmação falsa, negue ou cale a verdade em depoimento, perícia, cálculos, tradução ou interpretação, é crime, punido com a pena da linha 'Pena'.",
+          "cond": [
+            "dinheiro ou outra vantagem dado, oferecido ou prometido para falsear depoimento, perícia, cálculos, tradução ou interpretação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "As penas do crime do caput aumentam-se de um sexto a um terço se o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal, ou em processo civil em que seja parte entidade da administração pública direta ou indireta.",
+          "cond": [
+            "fim de obter prova destinada a produzir efeito em processo penal, ou em processo civil com parte entidade da administração pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um sexto a um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas aumentam-se de um sexto a um terço, se o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal ou em processo civil em que for parte entidade da administração pública direta ou indireta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

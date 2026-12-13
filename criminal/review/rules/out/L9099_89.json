@@ -1,0 +1,267 @@
+{
+  "art": "L9099:89",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério Público (ao oferecer a denúncia)",
+          "what": "Nos crimes com pena mínima cominada igual ou inferior a 1 ano, o Ministério Público pode propor a suspensão do processo, por 2 a 4 anos, ao oferecer a denúncia, se o acusado não estiver sendo processado nem tiver sido condenado por outro crime, e estiverem presentes os requisitos da suspensão condicional da pena.",
+          "cond": [
+            "pena mínima cominada igual ou inferior a 1 ano",
+            "acusado não processado nem condenado por outro crime",
+            "presentes os requisitos da suspensão condicional da pena (art. 77 do CP)"
+          ],
+          "exc": [],
+          "when": "por 2 (dois) a 4 (quatro) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:77",
+              "path": ""
+            }
+          ],
+          "quote": "o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a quatro anos"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "abrangidas ou não por esta Lei",
+          "other": [],
+          "why": "'abrangidas' (feminine plural) agrees with no noun of the sentence: its antecedent is 'crimes' (masculine plural), so it should read 'abrangidos ou não por esta Lei'. The meaning (crimes whether or not within this Law) is clear.",
+          "secondReading": "added"
+        }
+      ],
+      "note": "Alternativa ao acordo de não persecução (CPP 28-A, pena mínima inferior a 4 anos): faixas de pena e benefícios distintos; sem conflito."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz (ao receber a denúncia)",
+          "what": "Aceita a proposta pelo acusado e seu defensor, na presença do juiz, o juiz, ao receber a denúncia, pode suspender o processo e submeter o acusado a período de prova, sob as condições seguintes.",
+          "cond": [
+            "aceitação da proposta pelo acusado e seu defensor, na presença do juiz",
+            "recebimento da denúncia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aceita a proposta pelo acusado e seu defensor, na presença do Juiz, este, recebendo a denúncia, poderá suspender o processo, submetendo o acusado a período de prova, sob as seguintes condições:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "acusado",
+          "what": "Como condição do período de prova, o acusado deve reparar o dano, salvo impossibilidade de fazê-lo.",
+          "cond": [],
+          "exc": [
+            "impossibilidade de reparar o dano"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reparação do dano, salvo impossibilidade de fazê-lo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "acusado",
+          "what": "Como condição do período de prova, o acusado não pode frequentar determinados lugares.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de freqüentar determinados lugares;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "acusado",
+          "what": "Como condição do período de prova, o acusado não pode ausentar-se da comarca onde reside sem autorização do juiz.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de ausentar-se da comarca onde reside, sem autorização do Juiz;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "acusado",
+          "what": "Como condição do período de prova, o acusado deve comparecer pessoal e obrigatoriamente a juízo, mensalmente, para informar e justificar suas atividades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comparecimento pessoal e obrigatório a juízo, mensalmente, para informar e justificar suas atividades."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "O juiz pode especificar outras condições da suspensão, desde que adequadas ao fato e à situação pessoal do acusado.",
+          "cond": [
+            "condições adequadas ao fato e à situação pessoal do acusado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Juiz poderá especificar outras condições a que fica subordinada a suspensão, desde que adequadas ao fato e à situação pessoal do acusado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "beneficiário da suspensão",
+          "what": "A suspensão é revogada se, no curso do prazo, o beneficiário for processado por outro crime ou não reparar o dano sem motivo justificado.",
+          "cond": [
+            "beneficiário processado por outro crime no curso do prazo",
+            "ou não reparação do dano, sem motivo justificado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A suspensão será revogada se, no curso do prazo, o beneficiário vier a ser processado por outro crime ou não efetuar, sem motivo justificado, a reparação do dano."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juiz",
+          "what": "A suspensão pode ser revogada se o acusado for processado, no curso do prazo, por contravenção, ou descumprir qualquer outra condição imposta.",
+          "cond": [
+            "acusado processado por contravenção no curso do prazo",
+            "ou descumprimento de qualquer outra condição imposta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A suspensão poderá ser revogada se o acusado vier a ser processado, no curso do prazo, por contravenção, ou descumprir qualquer outra condição imposta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "juiz",
+          "what": "Expirado o prazo sem revogação, o juiz declara extinta a punibilidade.",
+          "cond": [
+            "prazo da suspensão expirado sem revogação"
+          ],
+          "exc": [],
+          "when": "ao expirar o prazo da suspensão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Expirado o prazo sem revogação, o Juiz declarará extinta a punibilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Não corre a prescrição durante o prazo de suspensão do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não correrá a prescrição durante o prazo de suspensão do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "acusado; juiz",
+          "what": "Se o acusado não aceitar a proposta, o processo prossegue em seus ulteriores termos.",
+          "cond": [
+            "recusa da proposta pelo acusado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o acusado não aceitar a proposta prevista neste artigo, o processo prosseguirá em seus ulteriores termos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

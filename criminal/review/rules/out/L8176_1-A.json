@@ -1,0 +1,97 @@
+{
+  "art": "L8176:1-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que, em atividade comercial ou industrial, adquire, transporta, oculta, vende ou usa petróleo, derivados, gás natural, combustíveis ou óleos lubrificantes de origem criminosa",
+          "what": "Adquirir, receber, transportar ou contratar serviço de transporte, conduzir, ocultar, ter em depósito ou contratar serviço de armazenagem, vender, expor à venda, distribuir ou de qualquer forma utilizar ou manter em unidades produtoras, tanques de armazenamento de bases e terminais terrestres e aquaviários, dutos, vagões de ferrovias, caminhões-tanques, embarcações ou aeronaves, no exercício de atividade comercial ou industrial, petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, em proveito próprio ou alheio, sabendo ser produto de crime, é crime contra a ordem econômica, punido com reclusão de três a oito anos e multa (linha 'Pena').",
+          "cond": [
+            "no exercício de atividade comercial ou industrial",
+            "em proveito próprio ou alheio",
+            "sabendo ser produto de crime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constitui crime contra a ordem econômica adquirir, receber, transportar ou contratar serviço de transporte, conduzir, ocultar, ter em depósito ou contratar serviço de armazenagem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "comércio irregular ou clandestino",
+          "what": "Equipara-se à atividade comercial, para efeito do art. 1º-A, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em residência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito do art. 1º-A",
+          "refs": [
+            {
+              "art": "L8176:1-A",
+              "path": ""
+            }
+          ],
+          "quote": "Equipara-se à atividade comercial, para efeito deste artigo, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em residência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente do crime do caput",
+          "what": "O crime do caput é punível ainda que o autor do crime de que proveio a coisa seja desconhecido ou isento de pena.",
+          "cond": [
+            "autor do crime de que proveio a coisa desconhecido ou isento de pena"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L8176:1-A",
+              "path": ""
+            }
+          ],
+          "quote": "O crime previsto no caput deste artigo é punível ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "estabelecimento do condenado",
+          "what": "A condenação pelo crime do caput tem como efeito a interdição do estabelecimento pelo dobro do prazo da pena aplicada.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo dobro do prazo da pena aplicada",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Constitui efeito da condenação a interdição do estabelecimento pelo dobro do prazo da pena aplicada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

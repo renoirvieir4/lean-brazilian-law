@@ -1,0 +1,87 @@
+{
+  "art": "L7492:17",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "pessoa mencionada no art. 25 (controlador e administradores de instituição financeira)",
+          "what": "Tomar ou receber crédito, na qualidade de pessoa do art. 25, ou deferir operações de crédito vedadas, observado o art. 34 da Lei nº 4.595/1964, é crime, punido com reclusão de dois a seis anos e multa (linha 'Pena').",
+          "cond": [
+            "tomar ou receber crédito na qualidade de pessoa mencionada no art. 25",
+            "ou deferir operações de crédito vedadas",
+            "observado o disposto no art. 34 da Lei nº 4.595/1964"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:25",
+              "path": ""
+            }
+          ],
+          "quote": "Tomar ou receber crédito, na qualidade de qualquer das pessoas mencionadas no art. 25, ou deferir operações de crédito vedadas, observado o disposto no art. 34 da Lei no 4.595, de 31 de dezembro de 1964:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Incorre na mesma pena quem:'. As condutas estão nos incisos I e II."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "controlador ou administrador de instituição financeira (art. 25)",
+          "what": "Incorre na mesma pena quem, em nome próprio, como controlador ou na condição de administrador da sociedade, concede ou recebe adiantamento de honorários, remuneração, salário ou qualquer outro pagamento, nas condições do caput.",
+          "cond": [
+            "em nome próprio, como controlador ou administrador da sociedade",
+            "nas condições do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:17",
+              "path": ""
+            }
+          ],
+          "quote": "em nome próprio, como controlador ou na condição de administrador da sociedade, conceder ou receber adiantamento de honorários, remuneração, salário ou qualquer outro pagamento, nas condições referidas neste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Incorre na mesma pena quem, de forma disfarçada, promove a distribuição ou recebe lucros de instituição financeira.",
+          "cond": [
+            "de forma disfarçada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "de forma disfarçada, promover a distribuição ou receber lucros de instituição financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

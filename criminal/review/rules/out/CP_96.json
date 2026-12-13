@@ -1,0 +1,70 @@
+{
+  "art": "CP:96",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'As medidas de segurança são:'. The two species are incisos I and II, each encoded as a definition with this lead-in. The paragraph único is encoded separately."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A internação em hospital de custódia e tratamento psiquiátrico ou, à falta, em outro estabelecimento adequado é espécie de medida de segurança.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "espécies de medidas de segurança",
+          "refs": [],
+          "quote": "Internação em hospital de custódia e tratamento psiquiátrico ou, à falta, em outro estabelecimento adequado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "A sujeição a tratamento ambulatorial é espécie de medida de segurança.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "espécies de medidas de segurança",
+          "refs": [],
+          "quote": "sujeição a tratamento ambulatorial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "juiz; condenado",
+          "what": "Extinta a punibilidade, não se impõe medida de segurança e não subsiste a que tenha sido imposta.",
+          "cond": [
+            "punibilidade extinta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Extinta a punibilidade, não se impõe medida de segurança nem subsiste a que tenha sido imposta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

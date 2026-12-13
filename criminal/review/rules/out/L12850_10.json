@@ -1,0 +1,139 @@
+{
+  "art": "L12850:10",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "delegado de polícia; Ministério Público; juiz competente",
+          "what": "A infiltração de agentes de polícia em tarefas de investigação, representada pelo delegado ou requerida pelo Ministério Público, depende de autorização judicial circunstanciada, motivada e sigilosa, que estabelece seus limites.",
+          "cond": [
+            "representação do delegado ou requerimento do Ministério Público",
+            "manifestação técnica do delegado quando solicitada no curso de inquérito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será precedida de circunstanciada, motivada e sigilosa autorização judicial, que estabelecerá seus limites."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz competente",
+          "what": "Na hipótese de representação do delegado de polícia, o juiz competente, antes de decidir, ouve o Ministério Público.",
+          "cond": [
+            "representação do delegado de polícia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na hipótese de representação do delegado de polícia, o juiz competente, antes de decidir, ouvirá o Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Admite-se a infiltração se houver indícios de infração penal do art. 1º e se a prova não puder ser produzida por outros meios disponíveis.",
+          "cond": [
+            "indícios de infração penal de que trata o art. 1º",
+            "prova não produzível por outros meios disponíveis"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:1",
+              "path": ""
+            }
+          ],
+          "quote": "Será admitida a infiltração se houver indícios de infração penal de que trata o art. 1º e se a prova não puder ser produzida por outros meios disponíveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "A infiltração é autorizada pelo prazo de até 6 meses, sem prejuízo de eventuais renovações, desde que comprovada sua necessidade.",
+          "cond": [
+            "necessidade comprovada"
+          ],
+          "exc": [],
+          "when": "até 6 (seis) meses, com renovações",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A infiltração será autorizada pelo prazo de até 6 (seis) meses, sem prejuízo de eventuais renovações, desde que comprovada sua necessidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz competente; Ministério Público",
+          "what": "Findo o prazo do § 3º, o relatório circunstanciado é apresentado ao juiz competente, que imediatamente cientifica o Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L12850:10",
+              "path": "p3"
+            }
+          ],
+          "quote": "Findo o prazo previsto no § 3º, o relatório circunstanciado será apresentado ao juiz competente, que imediatamente cientificará o Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "delegado de polícia; Ministério Público",
+          "what": "No curso do inquérito policial, o delegado de polícia pode determinar aos seus agentes, e o Ministério Público pode requisitar, a qualquer tempo, relatório da atividade de infiltração.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No curso do inquérito policial, o delegado de polícia poderá determinar aos seus agentes, e o Ministério Público poderá requisitar, a qualquer tempo, relatório da atividade de infiltração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

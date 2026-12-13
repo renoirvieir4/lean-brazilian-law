@@ -1,0 +1,57 @@
+{
+  "art": "CP:103",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "ofendido",
+          "what": "Salvo disposição expressa em contrário, o ofendido decai do direito de queixa ou de representação se não o exerce dentro do prazo de seis meses, contado do dia em que vem a saber quem é o autor do crime ou, no caso do § 3º do art. 100, do dia em que se esgota o prazo para oferecimento da denúncia.",
+          "cond": [],
+          "exc": [
+            "disposição expressa em contrário"
+          ],
+          "when": "6 (seis) meses",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "o ofendido decai do direito de queixa ou de representação se não o exerce dentro do prazo de 6 (seis) meses"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "ofendida (vítima de violência doméstica e familiar)",
+          "what": "Nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decai do direito de queixa ou de representação se não o exerce no prazo de doze meses, contado do dia em que vem a saber quem é o autor do crime ou, no caso do § 3º do art. 100, do dia em que se esgota o prazo para oferecimento da denúncia.",
+          "cond": [
+            "crime praticado no âmbito de violência doméstica e familiar contra a mulher"
+          ],
+          "exc": [],
+          "when": "12 (doze) meses",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "a ofendida decai do direito de queixa ou de representação se não o exerce no prazo de 12 (doze) meses"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "art": "CP:107",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Extingue-se a punibilidade:'. Each inciso (I to VI and IX) is an extinction ground encoded with this lead-in. Incisos VII and VIII are revoked."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente",
+          "what": "Extingue-se a punibilidade pela morte do agente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela morte do agente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente",
+          "what": "Extingue-se a punibilidade pela anistia, graça ou indulto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela anistia, graça ou indulto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente",
+          "what": "Extingue-se a punibilidade pela retroatividade de lei que não mais considera o fato como criminoso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela retroatividade de lei que não mais considera o fato como criminoso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente",
+          "what": "Extingue-se a punibilidade pela prescrição, decadência ou perempção.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela prescrição, decadência ou perempção;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "ofendido; agente",
+          "what": "Extingue-se a punibilidade pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada.",
+          "cond": [
+            "crimes de ação privada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente",
+          "what": "Extingue-se a punibilidade pela retratação do agente, nos casos em que a lei a admite.",
+          "cond": [
+            "casos em que a lei admite a retratação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pela retratação do agente, nos casos em que a lei a admite;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "agente",
+          "what": "Extingue-se a punibilidade pelo perdão judicial, nos casos previstos em lei.",
+          "cond": [
+            "casos previstos em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo perdão judicial, nos casos previstos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

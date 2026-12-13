@@ -1,0 +1,143 @@
+{
+ "art": "CP:13",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "agente",
+     "what": "O resultado de que depende a existência do crime só é imputável a quem lhe deu causa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa."
+    },
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "exemption",
+     "who": "agente",
+     "what": "Exclui-se a imputação quando a causa relativamente independente superveniente, por si só, produziu o resultado.",
+     "cond": [
+      "superveniência de causa relativamente independente que, por si só, produziu o resultado"
+     ],
+     "exc": [
+      "os fatos anteriores imputam-se a quem os praticou"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "omitente",
+     "what": "A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado.",
+     "cond": [
+      "omitente devia e podia agir para evitar o resultado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/a",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "omitente",
+     "what": "Tem o dever de agir para evitar o resultado quem tenha por lei obrigação de cuidado, proteção ou vigilância.",
+     "cond": [
+      "obrigação legal de cuidado, proteção ou vigilância"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "tenha por lei obrigação de cuidado, proteção ou vigilância;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/b",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "omitente",
+     "what": "Tem o dever de agir para evitar o resultado quem, de outra forma, assumiu a responsabilidade de impedir o resultado.",
+     "cond": [
+      "assunção da responsabilidade de impedir o resultado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "de outra forma, assumiu a responsabilidade de impedir o resultado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/c",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "omitente",
+     "what": "Tem o dever de agir para evitar o resultado quem, com seu comportamento anterior, criou o risco da ocorrência do resultado.",
+     "cond": [
+      "comportamento anterior que criou o risco do resultado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com seu comportamento anterior, criou o risco da ocorrência do resultado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "art": "CP:337-O",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "projetista (agente)",
+          "what": "Omitir, modificar ou entregar à Administração Pública levantamento cadastral ou condição de contorno em relevante dissonância com a realidade, em frustração ao caráter competitivo da licitação ou em detrimento da seleção da proposta mais vantajosa, em contratação para projeto básico, projeto executivo, anteprojeto, diálogo competitivo ou procedimento de manifestação de interesse, é crime, punido com a pena da linha 'Pena'.",
+          "cond": [
+            "relevante dissonância com a realidade",
+            "em frustração ao caráter competitivo da licitação ou em detrimento da seleção da proposta mais vantajosa",
+            "em contratação para projeto básico, projeto executivo, anteprojeto, diálogo competitivo ou procedimento de manifestação de interesse"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Omitir, modificar ou entregar à Administração Pública levantamento cadastral ou condição de contorno em relevante dissonância com a realidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Consideram-se condição de contorno as informações e os levantamentos suficientes e necessários para que o licitante defina a solução de projeto e os respectivos preços, incluídos sondagens, topografia, estudos de demanda, condições ambientais e demais elementos ambientais impactantes, considerados requisitos mínimos ou obrigatórios em normas técnicas que orientam a elaboração de projetos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crime do caput deste artigo",
+          "refs": [],
+          "quote": "Consideram-se condição de contorno as informações e os levantamentos suficientes e necessários para a definição da solução de projeto e dos respectivos preços pelo licitante"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "Se o crime é praticado para obter benefício, direto ou indireto, próprio ou de outrem, a pena do caput é aplicada em dobro.",
+          "cond": [
+            "fim de obter benefício, direto ou indireto, próprio ou de outrem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:337-O",
+              "path": ""
+            }
+          ],
+          "quote": "Se o crime é praticado com o fim de obter benefício, direto ou indireto, próprio ou de outrem, aplica-se em dobro a pena prevista no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

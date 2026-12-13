@@ -1,0 +1,169 @@
+{
+  "art": "CP:91-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado; juiz",
+          "what": "Na condenação por infrações cuja pena máxima seja superior a seis anos de reclusão, pode ser decretada a perda, como produto ou proveito do crime, dos bens correspondentes à diferença entre o valor do patrimônio do condenado e o compatível com o seu rendimento lícito.",
+          "cond": [
+            "condenação por infrações com pena máxima superior a 6 (seis) anos de reclusão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser decretada a perda, como produto ou proveito do crime, dos bens correspondentes à diferença entre o valor do patrimônio do condenado e aquele que seja compatível com o seu rendimento lícito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "juiz; condenado",
+          "what": "Para efeito da perda do caput, entende-se por patrimônio do condenado todos os bens que se enquadrem nos incisos I e II deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito da perda prevista no caput deste artigo",
+          "refs": [
+            {
+              "art": "CP:91-A",
+              "path": ""
+            }
+          ],
+          "quote": "entende-se por patrimônio do condenado todos os bens:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "condenado",
+          "what": "Para efeito da perda do caput, o patrimônio do condenado compreende os bens de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data da infração penal ou recebidos posteriormente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito da perda prevista no caput deste artigo",
+          "refs": [],
+          "quote": "de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data da infração penal ou recebidos posteriormente; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "condenado",
+          "what": "Para efeito da perda do caput, o patrimônio do condenado compreende os bens transferidos a terceiros a título gratuito ou mediante contraprestação irrisória, a partir do início da atividade criminal.",
+          "cond": [
+            "transferência a terceiros a título gratuito ou mediante contraprestação irrisória",
+            "a partir do início da atividade criminal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito da perda prevista no caput deste artigo",
+          "refs": [],
+          "quote": "transferidos a terceiros a título gratuito ou mediante contraprestação irrisória, a partir do início da atividade criminal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "condenado",
+          "what": "O condenado pode demonstrar a inexistência da incompatibilidade ou a procedência lícita do patrimônio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O condenado poderá demonstrar a inexistência da incompatibilidade ou a procedência lícita do patrimônio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministério Público; juiz",
+          "what": "A perda do art. 91-A deve ser requerida expressamente pelo Ministério Público no oferecimento da denúncia, com indicação da diferença apurada.",
+          "cond": [],
+          "exc": [],
+          "when": "por ocasião do oferecimento da denúncia",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A perda prevista neste artigo deverá ser requerida expressamente pelo Ministério Público, por ocasião do oferecimento da denúncia, com indicação da diferença apurada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "juiz",
+          "what": "Na sentença condenatória, o juiz deve declarar o valor da diferença apurada e especificar os bens cuja perda for decretada.",
+          "cond": [],
+          "exc": [],
+          "when": "na sentença condenatória",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na sentença condenatória, o juiz deve declarar o valor da diferença apurada e especificar os bens cuja perda for decretada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado; União; Estado; Distrito Federal",
+          "what": "Os instrumentos utilizados para a prática de crimes por organizações criminosas e milícias devem ser declarados perdidos em favor da União, do Estado ou do Distrito Federal, conforme a Justiça onde tramita a ação penal, ainda que não ponham em perigo a segurança das pessoas, a moral ou a ordem pública, nem ofereçam sério risco de ser utilizados para o cometimento de novos crimes.",
+          "cond": [
+            "instrumentos utilizados para a prática de crimes por organizações criminosas e milícias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os instrumentos utilizados para a prática de crimes por organizações criminosas e milícias deverão ser declarados perdidos em favor da União, do Estado ou do Distrito Federal, dependendo da Justiça onde tramita a ação penal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

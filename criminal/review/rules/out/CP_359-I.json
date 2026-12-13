@@ -1,0 +1,74 @@
+{
+  "art": "CP:359-I",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Negociar com governo ou grupo estrangeiro, ou com seus agentes, com o fim de provocar atos típicos de guerra contra o País ou de invadi-lo, é crime (atentado à soberania), punido com a pena da linha 'Pena'.",
+          "cond": [
+            "com o fim de provocar atos típicos de guerra contra o País ou invadi-lo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Negociar com governo ou grupo estrangeiro, ou seus agentes, com o fim de provocar atos típicos de guerra contra o País ou invadi-lo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena do caput aumenta-se de metade até o dobro se é declarada guerra em decorrência das condutas do caput.",
+          "cond": [
+            "declaração de guerra em decorrência das condutas do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de metade até o dobro",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:359-I",
+              "path": ""
+            }
+          ],
+          "quote": "Aumenta-se a pena de metade até o dobro, se declarada guerra em decorrência das condutas previstas no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Se o agente participa de operação bélica com o fim de submeter o território nacional, ou parte dele, ao domínio ou à soberania de outro país, é crime punido com a pena da linha 'Pena' do § 2º.",
+          "cond": [
+            "participação em operação bélica",
+            "fim de submeter o território nacional, ou parte dele, ao domínio ou à soberania de outro país"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o agente participa de operação bélica com o fim de submeter o território nacional, ou parte dele, ao domínio ou à soberania de outro país:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

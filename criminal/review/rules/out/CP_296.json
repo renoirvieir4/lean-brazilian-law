@@ -1,0 +1,179 @@
+{
+ "art": "CP:296",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar ou alterar os selos e sinais públicos dos incisos I e II é crime, punido com reclusão de dois a seis anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Falsificar, fabricando-os ou alterando-os:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-o ou alterando-o, selo público destinado a autenticar atos oficiais da União, de Estado ou de Município é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:296",
+       "path": ""
+      }
+     ],
+     "quote": "selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Falsificar, fabricando-o ou alterando-o, selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:296",
+       "path": ""
+      }
+     ],
+     "quote": "selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Incorre nas mesmas penas:\" (pena do caput). The conduct is in incisos I to III, each encoded below."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem faz uso de selo ou sinal falsificado",
+     "what": "Incorre nas mesmas penas do caput quem faz uso do selo ou sinal falsificado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:296",
+       "path": ""
+      }
+     ],
+     "quote": "quem faz uso do selo ou sinal falsificado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem utiliza indevidamente selo ou sinal verdadeiro",
+     "what": "Incorre nas mesmas penas do caput quem utiliza indevidamente o selo ou sinal verdadeiro, em prejuízo de outrem ou em proveito próprio ou alheio.",
+     "cond": [
+      "em prejuízo de outrem ou em proveito próprio ou alheio"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:296",
+       "path": ""
+      }
+     ],
+     "quote": "quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem altera, falsifica ou usa indevidamente marca ou símbolo de órgão público",
+     "what": "Incorre nas mesmas penas do caput quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou símbolos identificadores de órgãos ou entidades da Administração Pública.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:296",
+       "path": ""
+      }
+     ],
+     "quote": "quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "funcionário público (agente)",
+     "what": "Se o agente é funcionário público e comete o crime prevalecendo-se do cargo, a pena é aumentada de um sexto.",
+     "cond": [
+      "agente é funcionário público",
+      "comete o crime prevalecendo-se do cargo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "sexta parte (um sexto)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:296",
+       "path": ""
+      }
+     ],
+     "quote": "Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

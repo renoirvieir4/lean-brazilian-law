@@ -1,0 +1,139 @@
+{
+ "art": "CP:163",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem destrói, inutiliza ou deteriora coisa alheia",
+     "what": "Destruir, inutilizar ou deteriorar coisa alheia é dano, punido com a pena da linha 'pena' do art. 163.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Destruir, inutilizar ou deteriorar coisa alheia:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem comete dano nas formas qualificadas dos incisos I a IV",
+     "what": "Dano qualificado: o dano cometido nas formas dos incisos I a IV do parágrafo único é punido com a pena da linha 'pu/pena', além da pena correspondente à violência.",
+     "cond": [
+      "dano cometido nas formas dos incisos I a IV"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o crime é cometido:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de dano qualificado",
+     "what": "O dano (destruir, inutilizar ou deteriorar coisa alheia) cometido com violência à pessoa ou grave ameaça é dano qualificado, punido com a pena da linha 'pu/pena' (detenção, de seis meses a três anos, e multa, além da pena correspondente à violência).",
+     "cond": [
+      "violência à pessoa ou grave ameaça"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com violência à pessoa ou grave ameaça;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de dano qualificado",
+     "what": "O dano (destruir, inutilizar ou deteriorar coisa alheia) cometido com emprego de substância inflamável ou explosiva é dano qualificado, punido com a pena da linha 'pu/pena' (detenção, de seis meses a três anos, e multa, além da pena correspondente à violência), salvo se o fato constitui crime mais grave.",
+     "cond": [
+      "emprego de substância inflamável ou explosiva"
+     ],
+     "exc": [
+      "fato constitui crime mais grave"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "com emprego de substância inflamável ou explosiva, se o fato não constitui crime mais grave"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "com emprego de substância inflamável ou explosiva, se o fato não constitui crime mais grave",
+     "other": [],
+     "why": "Inciso II ends with no punctuation at all, where the list calls for ';' (incisos I and III end with ';', IV with ':' before the penalty line); the meaning is clear.",
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "pu/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de dano qualificado",
+     "what": "O dano (destruir, inutilizar ou deteriorar coisa alheia) cometido contra o patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos é dano qualificado, punido com a pena da linha 'pu/pena' (detenção, de seis meses a três anos, e multa, além da pena correspondente à violência).",
+     "cond": [
+      "coisa do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "contra o patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/IV",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente de dano qualificado",
+     "what": "O dano (destruir, inutilizar ou deteriorar coisa alheia) cometido por motivo egoístico ou com prejuízo considerável para a vítima é dano qualificado, punido com a pena da linha 'pu/pena' (detenção, de seis meses a três anos, e multa, além da pena correspondente à violência).",
+     "cond": [
+      "motivo egoístico ou prejuízo considerável para a vítima"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "por motivo egoístico ou com prejuízo considerável para a vítima:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "art": "CP:292",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "qualquer pessoa (agente)",
+     "what": "Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador, ou a que falte indicação do nome do beneficiário, é crime, punido com detenção de um a seis meses ou multa (linha \"Pena\").",
+     "cond": [
+      "sem permissão legal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem recebe ou utiliza como dinheiro os documentos do caput",
+     "what": "Quem recebe ou utiliza como dinheiro qualquer dos documentos do caput é punido com detenção de quinze dias a três meses ou multa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:292",
+       "path": ""
+      }
+     ],
+     "quote": "Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

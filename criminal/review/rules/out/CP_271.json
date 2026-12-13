@@ -1,0 +1,47 @@
+{
+  "art": "CP:271",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Corromper ou poluir água potável, de uso comum ou particular, tornando-a imprópria para consumo ou nociva à saúde, é crime punido com reclusão de dois a cinco anos.",
+          "cond": [
+            "tornar a água imprópria para consumo ou nociva à saúde"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Corromper ou poluir água potável, de uso comum ou particular, tornando-a imprópria para consumo ou nociva à saúde:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de crime culposo, a pena é de detenção de dois meses a um ano.",
+          "cond": [
+            "crime culposo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é culposo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

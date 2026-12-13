@@ -1,0 +1,27 @@
+{
+ "art": "CP:16",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; agente",
+     "what": "Nos crimes sem violência ou grave ameaça à pessoa, a pena é reduzida de um a dois terços se o agente, por ato voluntário, repara o dano ou restitui a coisa até o recebimento da denúncia ou da queixa (arrependimento posterior).",
+     "cond": [
+      "crime sem violência ou grave ameaça à pessoa",
+      "reparação do dano ou restituição da coisa por ato voluntário do agente"
+     ],
+     "exc": [],
+     "when": "até o recebimento da denúncia ou da queixa",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

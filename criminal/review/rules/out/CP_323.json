@@ -1,0 +1,78 @@
+{
+ "art": "CP:323",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário",
+     "what": "Abandonar cargo público, fora dos casos permitidos em lei, é crime, punido com detenção de quinze dias a um mês ou multa (linha \"Pena\").",
+     "cond": [
+      "fora dos casos permitidos em lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Abandonar cargo público, fora dos casos permitidos em lei:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário",
+     "what": "Se do abandono resulta prejuízo público, a pena é detenção de três meses a um ano e multa (linha \"Pena\" do § 1º).",
+     "cond": [
+      "do abandono resulta prejuízo público"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:323",
+       "path": ""
+      }
+     ],
+     "quote": "Se do fato resulta prejuízo público:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário",
+     "what": "Se o abandono ocorre em lugar compreendido na faixa de fronteira, a pena é detenção de um a três anos e multa (linha \"Pena\" do § 2º).",
+     "cond": [
+      "o fato ocorre em lugar compreendido na faixa de fronteira"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:323",
+       "path": ""
+      }
+     ],
+     "quote": "Se o fato ocorre em lugar compreendido na faixa de fronteira:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

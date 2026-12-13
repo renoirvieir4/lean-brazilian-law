@@ -1,0 +1,54 @@
+{
+  "art": "CP:216-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem produz ou registra)",
+          "what": "Produzir, fotografar, filmar ou registrar, por qualquer meio, conteúdo com cena de nudez ou ato sexual ou libidinoso de caráter íntimo e privado, sem autorização dos participantes, é crime de registro não autorizado da intimidade sexual, punido com detenção de seis meses a um ano, e multa.",
+          "cond": [
+            "cena de nudez ou ato sexual ou libidinoso de caráter íntimo e privado",
+            "sem autorização dos participantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Produzir, fotografar, filmar ou registrar, por qualquer meio, conteúdo com cena de nudez ou ato sexual ou libidinoso de caráter íntimo e privado sem autorização dos participantes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (quem faz a montagem)",
+          "what": "Incorre na mesma pena quem realiza montagem em fotografia, vídeo, áudio ou outro registro para incluir pessoa em cena de nudez ou ato sexual ou libidinoso de caráter íntimo.",
+          "cond": [
+            "montagem em fotografia, vídeo, áudio ou outro registro",
+            "fim de incluir pessoa em cena de nudez ou ato sexual ou libidinoso de caráter íntimo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:216-B",
+              "path": ""
+            }
+          ],
+          "quote": "Na mesma pena incorre quem realiza montagem em fotografia, vídeo, áudio ou qualquer outro registro com o fim de incluir pessoa em cena de nudez ou ato sexual ou libidinoso de caráter íntimo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

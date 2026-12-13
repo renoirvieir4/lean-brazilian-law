@@ -1,0 +1,47 @@
+{
+  "art": "CP:280",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Fornecer substância medicinal em desacordo com receita médica é crime punido com detenção de um a três anos, ou multa.",
+          "cond": [
+            "substância medicinal fornecida em desacordo com receita médica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Fornecer substância medicinal em desacordo com receita médica:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de crime culposo, a pena é de detenção de dois meses a um ano.",
+          "cond": [
+            "crime culposo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é culposo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+ "art": "L4729:5",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração: manda substituir os §§ 1º e 2º do art. 334 do Código Penal pelo texto que segue (que traz §§ 1º a 3º). Esse texto foi depois substituído pela Lei nº 13.008/2014, que separou descaminho (art. 334) e contrabando (art. 334-A); a regra vigente está no Código Penal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": ""
+      },
+      {
+       "art": "CP:334",
+       "path": "p1"
+      },
+      {
+       "art": "CP:334",
+       "path": "p2"
+      }
+     ],
+     "quote": "No art. 334, do Código Penal, substituam-se os §§ 1º e 2º pelos seguintes:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu ao § 1º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. Incorria na mesma pena quem praticasse as condutas das alíneas a a d. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 1º (descaminho), e o art. 334-A, § 1º (contrabando).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p1"
+      },
+      {
+       "art": "CP:334-A",
+       "path": "p1"
+      }
+     ],
+     "quote": "Incorre na mesma pena quem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/a",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu à alínea a do § 1º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. Incorria na pena quem praticasse navegação de cabotagem fora dos casos permitidos em lei. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 1º, I, com as mesmas palavras.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p1/I"
+      }
+     ],
+     "quote": "pratica navegação de cabotagem, fora dos casos permitidos em lei;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/b",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu à alínea b do § 1º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. Incorria na pena quem praticasse fato assimilado, em lei especial, a contrabando ou descaminho. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 1º, II (descaminho), e o art. 334-A, § 1º, I (contrabando).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p1/II"
+      },
+      {
+       "art": "CP:334-A",
+       "path": "p1/I"
+      }
+     ],
+     "quote": "pratica fato assimilado, em lei especial, a contrabando ou descaminho;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/c",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu à alínea c do § 1º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. Incorria na pena quem, no exercício de atividade comercial ou industrial, vendesse, expusesse à venda, mantivesse em depósito ou utilizasse mercadoria estrangeira introduzida clandestinamente ou importada fraudulentamente. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 1º, III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p1/III"
+      }
+     ],
+     "quote": "vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira que introduziu clandestinamente no País"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/d",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu à alínea d do § 1º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. Incorria na pena quem, no exercício de atividade comercial ou industrial, adquirisse, recebesse ou ocultasse mercadoria estrangeira sem documentação legal ou com documentos que sabe falsos. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 1º, IV.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p1/IV"
+      }
+     ],
+     "quote": "adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou Industrial, mercadoria de procedência estrangeira, desacompanhada de documentação legal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu ao § 2º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. Equiparava-se às atividades comerciais qualquer comércio irregular ou clandestino de mercadorias estrangeiras, inclusive em residências. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 2º, e o art. 334-A, § 2º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p2"
+      },
+      {
+       "art": "CP:334-A",
+       "path": "p2"
+      }
+     ],
+     "quote": "Equipara-se às atividades comerciais, para os efeitos dêste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Cláusula de alteração, não regra própria: texto que esta lei deu ao § 3º do art. 334 do Código Penal em 1965, quando o artigo tratava de contrabando ou descaminho. A pena aplicava-se em dobro se o contrabando ou descaminho fosse praticado em transporte aéreo. A Lei nº 13.008/2014 reescreveu o artigo; a regra vigente é o art. 334, § 3º, e o art. 334-A, § 3º (que dobram a pena também no transporte marítimo ou fluvial).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "dobro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:334",
+       "path": "p3"
+      },
+      {
+       "art": "CP:334-A",
+       "path": "p3"
+      }
+     ],
+     "quote": "A pena aplica-se em dôbro, se o crime de contrabando ou descaminho é praticado em transporte aéreo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

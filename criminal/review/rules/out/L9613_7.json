@@ -1,0 +1,115 @@
+{
+  "art": "L9613:7",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado",
+          "what": "Além dos efeitos previstos no Código Penal, são efeitos da condenação os dos incisos I e II (perda de bens e interdição de cargo, função ou gerência).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São efeitos da condenação, além dos previstos no Código Penal:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União; Estados; Distrito Federal",
+          "what": "Além dos efeitos do Código Penal, é efeito da condenação a perda, em favor da União ou dos Estados e do Distrito Federal na Justiça estadual e na do Distrito Federal, de todos os bens, direitos e valores relacionados, direta ou indiretamente, à prática dos crimes desta Lei, inclusive os usados para prestar fiança.",
+          "cond": [
+            "bens, direitos e valores relacionados, direta ou indiretamente, à prática dos crimes desta Lei"
+          ],
+          "exc": [
+            "direito do lesado ou de terceiro de boa-fé"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a perda, em favor da União, e, nos casos de competência da Justiça Estadual ou da Justiça do Distrito Federal, em favor dos Estados ou do Distrito Federal, de todos os bens, direitos e valores relacionados, direta ou indiretamente, à prática dos crimes previstos nesta Lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor público; diretor, membro de conselho de administração ou gerente de pessoa jurídica do art. 9º",
+          "what": "Além dos efeitos do Código Penal, é efeito da condenação a interdição do exercício de cargo ou função pública de qualquer natureza e de diretor, membro de conselho de administração ou gerente das pessoas jurídicas do art. 9º, pelo dobro do tempo da pena privativa de liberdade aplicada.",
+          "cond": [
+            "pessoas jurídicas referidas no art. 9º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "pelo dobro do tempo da pena privativa de liberdade aplicada",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:9",
+              "path": ""
+            }
+          ],
+          "quote": "a interdição do exercício de cargo ou função pública de qualquer natureza e de diretor, de membro de conselho de administração ou de gerência das pessoas jurídicas referidas no art. 9º, pelo dobro do tempo da pena privativa de liberdade aplicada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União; Estados; Distrito Federal",
+          "what": "A União, os Estados e o Distrito Federal regulam a forma de destinação dos bens cuja perda foi declarada, assegurada a utilização pelos órgãos federais nos processos da Justiça Federal e a preferência dos órgãos locais com idêntica função nos processos da Justiça estadual e do Distrito Federal.",
+          "cond": [
+            "perda de bens, direitos e valores declarada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União, os Estados e o Distrito Federal, no âmbito de suas competências, regulamentarão a forma de destinação dos bens, direitos e valores cuja perda houver sido declarada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União; Estado; Distrito Federal",
+          "what": "Os instrumentos do crime sem valor econômico cuja perda em favor da União, do Estado ou do Distrito Federal for decretada são inutilizados ou, se houver interesse na sua conservação, doados a museu criminal ou a entidade pública.",
+          "cond": [
+            "instrumentos do crime sem valor econômico cuja perda for decretada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os instrumentos do crime sem valor econômico cuja perda em favor da União, do Estado ou do Distrito Federal for decretada serão inutilizados ou doados a museu criminal ou a entidade pública, se houver interesse na sua conservação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "art": "L9613:12-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Executivo federal",
+          "what": "Ato do Poder Executivo federal regulamenta a disciplina e o funcionamento do Cadastro Nacional de Pessoas Expostas Politicamente (CNPEP), disponibilizado pelo Portal da Transparência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ato do Poder Executivo federal regulamentará a disciplina e o funcionamento do Cadastro Nacional de Pessoas Expostas Politicamente (CNPEP), disponibilizado pelo Portal da Transparência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "órgãos e entidades de quaisquer Poderes da União, dos Estados, do Distrito Federal e dos Municípios",
+          "what": "Os órgãos e entidades de quaisquer Poderes da União, dos Estados, do Distrito Federal e dos Municípios devem encaminhar ao gestor do CNPEP, na forma e periodicidade do regulamento, informações atualizadas sobre seus integrantes ou ex-integrantes classificados como pessoas expostas politicamente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:12-A",
+              "path": ""
+            }
+          ],
+          "quote": "deverão encaminhar ao gestor CNPEP, na forma e na periodicidade definidas no regulamento de que trata o caput deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "pessoas do art. 9º",
+          "what": "As pessoas do art. 9º devem incluir consulta ao CNPEP entre seus procedimentos para cumprir as obrigações dos arts. 10 e 11, sem prejuízo de outras diligências exigidas na forma da legislação.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo de outras diligências exigidas na forma da legislação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:9",
+              "path": ""
+            },
+            {
+              "art": "L9613:10",
+              "path": ""
+            },
+            {
+              "art": "L9613:11",
+              "path": ""
+            }
+          ],
+          "quote": "incluirão consulta ao CNPEP entre seus procedimentos para cumprimento das obrigações previstas nos arts. 10 e 11 desta Lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "órgão gestor do CNPEP",
+          "what": "O órgão gestor do CNPEP indica, em transparência ativa na internet, os órgãos e entidades que deixem de cumprir a obrigação do § 1º deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:12-A",
+              "path": "p1"
+            }
+          ],
+          "quote": "O órgão gestor do CNPEP indicará em transparência ativa, pela internet, órgãos e entidades que deixem de cumprir a obrigação prevista no § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

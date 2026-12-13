@@ -1,0 +1,70 @@
+{
+  "art": "CP:93",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado reabilitado",
+          "what": "A reabilitação alcança quaisquer penas aplicadas em sentença definitiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A reabilitação alcança quaisquer penas aplicadas em sentença definitiva"
+        },
+        {
+          "kind": "right",
+          "who": "condenado",
+          "what": "A reabilitação assegura ao condenado o sigilo dos registros sobre o seu processo e condenação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurando ao condenado o sigilo dos registros sobre o seu processo e condenação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "condenado reabilitado; juiz",
+          "what": "A reabilitação também pode atingir os efeitos da condenação previstos no art. 92, vedada a reintegração na situação anterior nos casos dos incisos I e II desse artigo.",
+          "cond": [],
+          "exc": [
+            "reintegração na situação anterior nos casos dos incisos I e II do art. 92"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:92",
+              "path": ""
+            },
+            {
+              "art": "CP:92",
+              "path": "I"
+            },
+            {
+              "art": "CP:92",
+              "path": "II"
+            }
+          ],
+          "quote": "A reabilitação poderá, também, atingir os efeitos da condenação, previstos no art. 92 deste Código, vedada reintegração na situação anterior, nos casos dos incisos I e II do mesmo artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

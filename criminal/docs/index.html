@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Código Penal em Lean — busca</title>
+<meta name="description" content="Busca no Código Penal brasileiro e nas leis de crimes de colarinho branco, financeiros e de lavagem, formalizados em Lean: texto, penas lidas pelo kernel, normas tipadas e defeitos.">
+<style>
+  :root { --bg:#fbfbf9; --fg:#1d1d1b; --muted:#6b6b66; --line:#e4e4de; --accent:#7a2e1f; --hit:#fff1a8; --warn:#a3410f; --ok:#0b6e4f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151614; --fg:#e8e8e3; --muted:#9b9b94; --line:#2c2d2a; --accent:#e58a73; --hit:#5a4b00; --warn:#f08a54; --ok:#4fc39a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  p.lede { color: var(--muted); margin: 0 0 18px; }
+  form { display: flex; gap: 8px; flex-wrap: wrap; }
+  input[type=search] { flex: 1 1 280px; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--fg); }
+  select { font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--fg); max-width: 100%; }
+  .count { color: var(--muted); margin: 14px 0 8px; font-size: .9rem; }
+  ol { list-style: none; padding: 0; margin: 0; }
+  li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .ref { font-weight: 600; }
+  .ref a { color: var(--accent); text-decoration: none; }
+  .ref a:hover { text-decoration: underline; }
+  .head { color: var(--muted); font-size: .82rem; }
+  .tag { display: inline-block; font-size: .75rem; padding: 0 6px; border: 1px solid var(--line); border-radius: 4px; margin-right: 4px; color: var(--muted); }
+  .tag.warn { color: var(--warn); border-color: var(--warn); }
+  .pen { margin-top: 4px; font-size: .92rem; }
+  .pen .tag.ok { color: var(--ok); border-color: var(--ok); }
+  mark { background: var(--hit); color: inherit; }
+  footer { margin-top: 32px; color: var(--muted); font-size: .85rem; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Código Penal em Lean — busca</h1>
+  <p class="lede">Código Penal (Decreto-Lei nº 2.848/1940) e as leis de crimes de colarinho branco, financeiros e de lavagem de dinheiro: texto compilado, penas lidas pelo kernel do Lean e o que decorre delas, normas tipadas e defeitos. Acentos e maiúsculas são ignorados. <em>Search the Brazilian Criminal Code and the white-collar crime laws: text, penalties read by the Lean kernel, typed rules, faults; accents and case are ignored.</em></p>
+  <form id="f" role="search">
+    <label for="q" hidden>Busca</label>
+    <input id="q" type="search" placeholder="ex.: lavagem, instituição financeira, peculato, tributo" autofocus>
+    <label for="field" hidden>Campo</label>
+    <select id="field">
+      <option value="w">Texto em vigor</option>
+      <option value="p">Penas</option>
+      <option value="r">Normas tipadas</option>
+      <option value="f">Defeitos</option>
+      <option value="all">Tudo</option>
+    </select>
+    <label for="ins" hidden>Diploma</label>
+    <select id="ins">
+      <option value="">Todos os diplomas</option>
+      <option value="wc">Colarinho branco (leis especiais)</option>
+      <option value="CP">Código Penal</option>
+      <option value="L7492">Lei 7.492/1986 (sistema financeiro)</option>
+      <option value="L9613">Lei 9.613/1998 (lavagem)</option>
+      <option value="L8137">Lei 8.137/1990 (ordem tributária e econômica)</option>
+      <option value="L6385">Lei 6.385/1976 (mercado de capitais)</option>
+      <option value="L12850">Lei 12.850/2013 (organizações criminosas)</option>
+      <option value="L8176">Lei 8.176/1991 (ordem econômica)</option>
+      <option value="L1521">Lei 1.521/1951 (economia popular)</option>
+      <option value="L4729">Lei 4.729/1965 (sonegação fiscal)</option>
+      <option value="L12846">Lei 12.846/2013 (anticorrupção)</option>
+      <option value="L9099">Lei 9.099/1995 (arts. 61, 89)</option>
+      <option value="CPP">CPP (arts. 28-A, 313)</option>
+    </select>
+  </form>
+  <div class="count" id="count" aria-live="polite">Carregando…</div>
+  <ol id="out"></ol>
+  <footer>Repositório: <a href="https://github.com/renoirvieir4/lean-brazilian-criminal-code">lean-brazilian-criminal-code</a> · cada artigo tem uma página em <code>index/artigos/</code> · tabela de colarinho branco em <a href="https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/main/index/colarinho-branco.md">index/colarinho-branco.md</a>.</footer>
+</main>
+<script>
+const REPO = "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/main/index/artigos/";
+const WC = new Set(["L7492", "L9613", "L8137", "L6385", "L12850", "L8176", "L1521", "L4729", "L12846"]);
+const fold = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let data = [], folded = [];
+function hl(text, q) {
+  if (!q) return esc(text);
+  const f = fold(text), i = f.indexOf(q);
+  if (i < 0) return esc(text.length > 320 ? text.slice(0, 320) + "…" : text);
+  const s = Math.max(0, i - 120), e = Math.min(text.length, i + q.length + 180);
+  return (s > 0 ? "…" : "") + esc(text.slice(s, i)) + "<mark>" + esc(text.slice(i, i + q.length)) + "</mark>" + esc(text.slice(i + q.length, e)) + (e < text.length ? "…" : "");
+}
+function pen(d) {
+  if (!d.p) return "";
+  const c = d.c, t = (b, l) => '<span class="tag' + (b ? " ok" : "") + '">' + l + (b ? " ✓" : " ✗") + "</span>";
+  return '<div class="pen">Pena: ' + esc(d.p) + (c ? "<br>" + '<span class="tag">prescrição ' + c.prescricao + " anos</span>" +
+    t(c.menorPotencial, "menor potencial") + t(c.suspensao, "suspensão do processo") + t(c.anpp, "ANPP (mín. &lt; 4 anos)") + t(c.preventiva, "preventiva (máx. &gt; 4 anos)") : "") + "</div>";
+}
+function run() {
+  const q = fold(document.getElementById("q").value.trim());
+  const field = document.getElementById("field").value;
+  const ins = document.getElementById("ins").value;
+  const out = document.getElementById("out");
+  const keep = d => !ins || (ins === "wc" ? WC.has(d.a.split(":")[0]) : d.a.split(":")[0] === ins);
+  if (!q && !ins) { out.innerHTML = ""; document.getElementById("count").textContent = data.length + " dispositivos indexados / units indexed"; return; }
+  const hits = [];
+  for (let k = 0; k < data.length && hits.length < 300; k++) {
+    const d = data[k], f = folded[k];
+    if (!keep(d)) continue;
+    if (!q) { if (field !== "p" || d.p) hits.push([d, field === "p" ? (d.p || "") : d.w]); continue; }
+    if ((field === "w" || field === "all") && f.w.includes(q)) hits.push([d, d.w]);
+    else if ((field === "p" || field === "all") && f.p.includes(q)) hits.push([d, d.p]);
+    else if ((field === "r" || field === "all") && f.r.includes(q)) hits.push([d, d.r.join(" · ")]);
+    else if ((field === "f" || field === "all") && f.f.includes(q)) hits.push([d, d.f.join(", ")]);
+  }
+  document.getElementById("count").textContent = hits.length + (hits.length === 300 ? "+" : "") + " resultado(s)";
+  out.innerHTML = hits.map(([d, text]) => {
+    const tags = (d.s !== "inForce" ? '<span class="tag">' + esc(d.s) + "</span>" : "") + d.f.map(k => '<span class="tag warn">' + esc(k) + "</span>").join("");
+    const [i, n] = d.a.split(":");
+    return '<li><div class="ref"><a href="' + REPO + i + "/" + n + '.md">' + esc(d.a) + "</a>, " + esc(d.u) + " " + tags + "</div>"
+      + '<div class="head">' + esc(d.h) + "</div><div>" + hl(text, q) + "</div>" + (field !== "p" ? pen(d) : (d.c ? pen(d).replace(/^<div class="pen">Pena: [^<]*<br>/, '<div class="pen">') : "")) + "</li>";
+  }).join("");
+}
+fetch("search.json").then(r => r.json()).then(j => {
+  data = j;
+  folded = j.map(d => ({ w: fold(d.w), r: fold(d.r.join(" ")), f: fold(d.f.join(" ")), p: fold(d.p) }));
+  run();
+});
+document.getElementById("q").addEventListener("input", run);
+document.getElementById("field").addEventListener("change", run);
+document.getElementById("ins").addEventListener("change", run);
+document.getElementById("f").addEventListener("submit", e => { e.preventDefault(); run(); });
+</script>
+</body>
+</html>

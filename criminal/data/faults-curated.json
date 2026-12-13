@@ -1,0 +1,650 @@
+{
+ "asOf": [
+  2026,
+  12,
+  9
+ ],
+ "faults": [
+  {
+   "id": "CP-S-216A-gap",
+   "kind": "designationGap",
+   "site": [
+    "CP:216-A",
+    "p2"
+   ],
+   "words": "A pena é aumentada em até um terço",
+   "evidence": {
+    "type": "gap"
+   },
+   "note": "art. 216-A (assédio sexual) has a § 2º and no § 1º: its parágrafo único was vetoed in 2001, and Lei nº 12.015/2009 added a § 2º",
+   "introducedBy": "Lei nº 12.015, de 2009",
+   "origin": "law",
+   "originReason": "Lei nº 12.015/2009 (data/source2/l12015.htm) adds \"§ 2o A pena é aumentada em até um terço\" to art. 216-A, which has no § 1º"
+  },
+  {
+   "id": "CP-S-216A-unique",
+   "kind": "draftingRule",
+   "site": [
+    "CP:216-A",
+    "p2"
+   ],
+   "words": "A pena é aumentada em até um terço",
+   "evidence": {
+    "type": "drafting",
+    "rule": "LC 95/1998, art. 10, III (único beside numbered)"
+   },
+   "note": "a (vetoed) parágrafo único beside a § 2º: LC 95/1998, art. 10, III writes a sole paragraph as \"parágrafo único\", so the two cannot stand together",
+   "introducedBy": "Lei nº 12.015, de 2009",
+   "origin": "law",
+   "originReason": "Lei nº 12.015/2009 (data/source2/l12015.htm) adds a § 2º beside the parágrafo único vetoed in Lei nº 10.224/2001"
+  },
+  {
+   "id": "CP-S-272-gap",
+   "kind": "designationGap",
+   "site": [
+    "CP:272",
+    "p1-A"
+   ],
+   "words": "Incorre nas penas deste artigo",
+   "evidence": {
+    "type": "gap"
+   },
+   "note": "art. 272 prints § 1º-A before § 1º: an added unit takes the number of the unit before it (LC 95/1998, art. 12, III, b), so § 1º-A comes after § 1º",
+   "introducedBy": "Lei nº 9.677, de 2.7.1998",
+   "origin": "law",
+   "originReason": "Lei nº 9.677/1998 (data/source2/l9677.htm) writes \"§ 1o-A. Incorre nas penas deste artigo ...\" and then \"§ 1o Está sujeito às mesmas penas ...\", in that order"
+  },
+  {
+   "id": "CP-S-168-lone",
+   "kind": "draftingRule",
+   "site": [
+    "CP:168",
+    "p1"
+   ],
+   "words": "A pena é aumentada de um terço, quando o agente recebeu a coisa:",
+   "evidence": {
+    "type": "drafting",
+    "rule": "LC 95/1998, art. 10, III (parágrafo único)"
+   },
+   "note": "art. 168 (apropriação indébita) has a § 1º and no § 2º. The text is of 1940, before LC 95/1998, but the Code itself writes a sole paragraph \"Parágrafo único\" in 88 articles",
+   "introducedBy": "Decreto-Lei nº 2.848, de 1940 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1940 (data/source2/cp1940-original.html) prints art. 168 with \"Aumento de pena § 1º A pena é aumentada de um terço\" and no § 2º"
+  },
+  {
+   "id": "L9613-S-10A",
+   "kind": "draftingRule",
+   "site": [
+    "L9613:10-A",
+    ""
+   ],
+   "words": "Art. 10A.",
+   "evidence": {
+    "type": "drafting",
+    "rule": "printed designation: number as the law numbers it"
+   },
+   "note": "\"Art. 10A.\", where every other article added to Lei nº 9.613/1998 is printed with a hyphen (\"Art. 4º-A\", \"Art. 11-A\", \"Art. 17-A\"): an inconsistency in the law's own numbering, not a breach of LC 95/1998, which does not prescribe the hyphen",
+   "introducedBy": "Lei nº 10.701, de 2003",
+   "origin": "law",
+   "originReason": "Lei nº 10.701/2003 (data/source2/l10701.htm): \"passa a vigorar acrescida do seguinte art. 10A: 'Art. 10A. O Banco Central manterá ...'\""
+  },
+  {
+   "id": "CP-S-121-pena2",
+   "kind": "duplicateDesignation",
+   "site": [
+    "CP:121",
+    "p2/pena2"
+   ],
+   "words": "reclusão, de doze a trinta anos.",
+   "evidence": {
+    "type": "drafting",
+    "rule": "penalty printed twice"
+   },
+   "note": "the penalty of qualified homicide (§ 2º) is printed twice, after inciso V and again after inciso X",
+   "introducedBy": "",
+   "origin": "compilation",
+   "originReason": "none of the laws that added incisos VI to X to § 2º prints the penalty line again (Leis nº 13.104/2015, 13.142/2015, 13.964/2019, 14.344/2022, 14.994/2024 and 15.159/2025, data/source2/): each keeps the rest of § 2º with a dotted line, so the second line is the compilation's"
+  },
+  {
+   "id": "CP-S-43-III",
+   "kind": "extraWord",
+   "site": [
+    "CP:43",
+    "III"
+   ],
+   "words": "limitação de fim de semana.",
+   "evidence": {
+    "type": "sameWords",
+    "other": [
+     "CP:43",
+     "VI"
+    ]
+   },
+   "note": "art. 43 lists \"limitação de fim de semana\" twice, as inciso III and as inciso VI. Lei nº 9.714/1998 rewrote the list with inciso III vetoed and the penalty moved to inciso VI; the compilation still prints the inciso III of 1984",
+   "introducedBy": "Lei nº 7.209, de 1984 (superseded by Lei nº 9.714, de 1998)",
+   "origin": "compilation",
+   "originReason": "Lei nº 9.714/1998 (data/source2/l9714.htm) writes art. 43 as \"I - prestação pecuniária; II - perda de bens e valores; III - (VETADO) IV - ...; V - ...; VI - limitação de fim de semana\"; the compilation prints III with its 1984 words and note"
+  },
+  {
+   "id": "CP-F-121-2D",
+   "kind": "punctuation",
+   "site": [
+    "CP:121",
+    "p2-D/pena"
+   ],
+   "words": "40 (quarenta anos)",
+   "evidence": {
+    "type": "figure",
+    "digits": "40",
+    "fig": "quarenta anos"
+   },
+   "note": "\"de 20 (vinte) a 40 (quarenta anos)\": the parenthesis that spells out the figure closes after the unit, so it reads \"40 (forty years)\" where the law writes \"40 (quarenta) anos\" everywhere else",
+   "introducedBy": "Lei nº 15.358, de 2026",
+   "origin": "law",
+   "originReason": "Lei nº 15.358/2026 (data/source2/l15358.htm) prints \"Pena - reclusão, de 20 (vinte) a 40 (quarenta anos).\" for § 2º-D of art. 121 (and \"40 (quarenta) anos\" correctly elsewhere)"
+  },
+  {
+   "id": "L8137-F-9III",
+   "kind": "punctuation",
+   "site": [
+    "L8137:9",
+    "III"
+   ],
+   "words": "1.000.000 (um milhão de BTN)",
+   "evidence": {
+    "type": "figure",
+    "digits": "1.000.000",
+    "fig": "um milhão de BTN"
+   },
+   "note": "\"1.000.000 (um milhão de BTN)\": the parenthesis closes after the unit",
+   "introducedBy": "",
+   "origin": "compilation",
+   "originReason": "the DOU text of 1990 (data/source2/l8137-original.html) prints \"1.000.000 (um milhão) de BTN\""
+  },
+  {
+   "id": "CP-C-129p5",
+   "kind": "staleName",
+   "site": [
+    "CP:129",
+    "p5"
+   ],
+   "words": "de duzentos mil réis a dois contos de réis",
+   "evidence": {
+    "type": "currency",
+    "term": "réis",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "a fine in réis and contos de réis, the currency of 1940. Lei nº 7.209/1984, art. 2º cancelled every fine amount in the Code's Special Part (\"substituindo-se a expressão multa de por multa\"); fines are now set in dias-multa (art. 49)",
+   "introducedBy": "Decreto-Lei nº 2.848, de 1940 (original text)",
+   "origin": "compilation",
+   "originReason": "the amount is the 1940 text's, and Lei nº 7.209/1984, art. 2º (data/source2/l7209.htm) cancelled it; the compilation removed such amounts elsewhere (art. 168: \"e multa\") but still prints this one, with no note. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "CP-C-153",
+   "kind": "staleName",
+   "site": [
+    "CP:153",
+    "pena"
+   ],
+   "words": "de trezentos mil réis a dois contos de réis",
+   "evidence": {
+    "type": "currency",
+    "term": "réis",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "a fine in réis, cancelled by Lei nº 7.209/1984, art. 2º and still printed",
+   "introducedBy": "Decreto-Lei nº 2.848, de 1940 (original text)",
+   "origin": "compilation",
+   "originReason": "the 1940 text's amount (data/source2/cp1940-original.html), cancelled by Lei nº 7.209/1984, art. 2º; the compilation prints it with no note. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "CP-C-154",
+   "kind": "staleName",
+   "site": [
+    "CP:154",
+    "pena"
+   ],
+   "words": "de um conto a dez contos de réis",
+   "evidence": {
+    "type": "currency",
+    "term": "réis",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "a fine in contos de réis, cancelled by Lei nº 7.209/1984, art. 2º and still printed",
+   "introducedBy": "Decreto-Lei nº 2.848, de 1940 (original text)",
+   "origin": "compilation",
+   "originReason": "the 1940 text's amount (data/source2/cp1940-original.html), cancelled by Lei nº 7.209/1984, art. 2º; the compilation prints it with no note. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "CP-C-299",
+   "kind": "staleName",
+   "site": [
+    "CP:299",
+    "pena"
+   ],
+   "words": "de quinhentos mil réis a cinco contos de réis",
+   "evidence": {
+    "type": "currency",
+    "term": "réis",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "art. 299 (falsidade ideológica) prints the fine for a private document in réis while the fine for a public document has lost its amount: the compilation applied Lei nº 7.209/1984, art. 2º to one half of the line only",
+   "introducedBy": "Decreto-Lei nº 2.848, de 1940 (original text)",
+   "origin": "compilation",
+   "originReason": "the 1940 text (data/source2/cp1940-original.html) reads \"e multa, de um a dez contos de réis, se o documento é público, e reclusão, de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis\"; the compilation dropped the first amount and kept the second. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "CP-C-11",
+   "kind": "staleName",
+   "site": [
+    "CP:11",
+    ""
+   ],
+   "words": "as frações de cruzeiro",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiro",
+    "cancelledBy": "Lei nº 9.069/1995 (the real)"
+   },
+   "note": "fractions of the cruzeiro, the currency of 1984; Brazil's currency has been the real since 1994",
+   "introducedBy": "Lei nº 7.209, de 11.7.1984",
+   "origin": "law",
+   "originReason": "Lei nº 7.209/1984 (data/source2/l7209.htm) writes \"na pena de multa, as frações de cruzeiro\""
+  },
+  {
+   "id": "L1521-C-2",
+   "kind": "staleName",
+   "site": [
+    "L1521:2",
+    "pena"
+   ],
+   "words": "de dois mil a cinqüenta mil cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "a fine in cruzeiros of 1951; Lei nº 7.209/1984, art. 2º cancelled fine amounts in the special laws too",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "compilation",
+   "originReason": "the 1951 text's amount, cancelled by Lei nº 7.209/1984, art. 2º (\"nas leis especiais alcançadas pelo art. 12 do Código Penal\"); the page prints it with no note. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "L1521-C-3",
+   "kind": "staleName",
+   "site": [
+    "L1521:3",
+    "pena"
+   ],
+   "words": "de vinte mil a cem mil cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "a fine in cruzeiros of 1951, cancelled by Lei nº 7.209/1984, art. 2º",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "compilation",
+   "originReason": "the 1951 text's amount, cancelled by Lei nº 7.209/1984, art. 2º; the page prints it with no note. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "L1521-C-4",
+   "kind": "staleName",
+   "site": [
+    "L1521:4",
+    "pena"
+   ],
+   "words": "de cinco mil a vinte mil cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "Lei nº 7.209/1984, art. 2º"
+   },
+   "note": "a fine in cruzeiros of 1951, cancelled by Lei nº 7.209/1984, art. 2º",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "compilation",
+   "originReason": "the 1951 text's amount, cancelled by Lei nº 7.209/1984, art. 2º; the page prints it with no note. The words were enacted; the law in force no longer has them, so printing them is the compilation's slip"
+  },
+  {
+   "id": "L1521-C-2IV",
+   "kind": "staleName",
+   "site": [
+    "L1521:2",
+    "IV"
+   ],
+   "words": "exceda de quinze cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "the currency reforms of 1967 to 1994 (the real, Lei nº 9.069/1995)"
+   },
+   "note": "an element of the crime set in cruzeiros of 1951 (a bill above fifteen cruzeiros): no amount in today's currency answers to it",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1951 (data/source2/l1521-original.html): \"dêsde que a importância exceda de quinze cruzeiros\""
+  },
+  {
+   "id": "L1521-C-2VII",
+   "kind": "staleName",
+   "site": [
+    "L1521:2",
+    "VII"
+   ],
+   "words": "exceda de dez cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "the currency reforms of 1967 to 1994 (the real, Lei nº 9.069/1995)"
+   },
+   "note": "an element of the crime set in cruzeiros of 1951 (a sale above ten cruzeiros)",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "law",
+   "originReason": "the 1951 text sets the threshold in cruzeiros; the currency no longer exists"
+  },
+  {
+   "id": "L1521-C-3X",
+   "kind": "staleName",
+   "site": [
+    "L1521:3",
+    "X"
+   ],
+   "words": "igual ou inferior a um mil cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "the currency reforms of 1967 to 1994 (the real, Lei nº 9.069/1995)"
+   },
+   "note": "an element of the crime set in cruzeiros of 1951 (shares or quotas of nominal value up to one thousand cruzeiros)",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1951 (data/source2/l1521-original.html) sets the threshold at \"Cr$1.000,00\", which the compilation spells out as \"um mil cruzeiros\"; the currency no longer exists"
+  },
+  {
+   "id": "L1521-E-32",
+   "kind": "expired",
+   "site": [
+    "L1521:32",
+    ""
+   ],
+   "words": "dois milhões de cruzeiros",
+   "evidence": {
+    "type": "currency",
+    "term": "cruzeiros",
+    "cancelledBy": "a one-off budget credit of 1951"
+   },
+   "note": "authorises a special credit of two million cruzeiros to set up the law in 1951: spent or lapsed long ago, still printed as a live provision",
+   "introducedBy": "Lei nº 1.521, de 1951 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1951 (data/source2/l1521-original.html): \"o crédito especial de Cr$2.000.000,00 (dois milhões de cruzeiros)\""
+  },
+  {
+   "id": "L8137-C-8",
+   "kind": "staleName",
+   "site": [
+    "L8137:8",
+    "pu"
+   ],
+   "words": "Bônus do Tesouro Nacional",
+   "evidence": {
+    "type": "currency",
+    "term": "BTN",
+    "cancelledBy": "Lei nº 8.177/1991, art. 3º (BTN extinct from 1 February 1991)"
+   },
+   "note": "the dia-multa is fixed in BTN, an index abolished five weeks after the law was enacted",
+   "introducedBy": "Lei nº 8.137, de 1990 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1990 (data/source2/l8137-original.html) fixes the dia-multa in \"Bônus do Tesouro Nacional - BTN\"; Lei nº 8.177/1991, art. 3º (data/source2/l8177.htm) abolished the BTN"
+  },
+  {
+   "id": "L8137-C-9I",
+   "kind": "staleName",
+   "site": [
+    "L8137:9",
+    "I"
+   ],
+   "words": "de BTN",
+   "evidence": {
+    "type": "currency",
+    "term": "BTN",
+    "cancelledBy": "Lei nº 8.177/1991, art. 3º"
+   },
+   "note": "the fine that replaces custody is set in BTN, abolished in 1991",
+   "introducedBy": "Lei nº 8.137, de 1990 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1990 (data/source2/l8137-original.html), art. 9º, I"
+  },
+  {
+   "id": "L8137-C-9II",
+   "kind": "staleName",
+   "site": [
+    "L8137:9",
+    "II"
+   ],
+   "words": "BTN",
+   "evidence": {
+    "type": "currency",
+    "term": "BTN",
+    "cancelledBy": "Lei nº 8.177/1991, art. 3º"
+   },
+   "note": "the fine that replaces custody is set in BTN, abolished in 1991",
+   "introducedBy": "Lei nº 8.137, de 1990 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1990 (data/source2/l8137-original.html), art. 9º, II"
+  },
+  {
+   "id": "L8137-C-9III",
+   "kind": "staleName",
+   "site": [
+    "L8137:9",
+    "III"
+   ],
+   "words": "BTN",
+   "evidence": {
+    "type": "currency",
+    "term": "BTN",
+    "cancelledBy": "Lei nº 8.177/1991, art. 3º"
+   },
+   "note": "the fine that replaces custody is set in BTN, abolished in 1991",
+   "introducedBy": "Lei nº 8.137, de 1990 (original text)",
+   "origin": "law",
+   "originReason": "the DOU text of 1990 (data/source2/l8137-original.html), art. 9º, III"
+  },
+  {
+   "id": "L8176-C-2p3",
+   "kind": "staleName",
+   "site": [
+    "L8176:2",
+    "p3"
+   ],
+   "words": "Bônus do Tesouro Nacional (BTN)",
+   "evidence": {
+    "type": "currency",
+    "term": "BTN",
+    "cancelledBy": "Medida Provisória nº 294/1991, converted into Lei nº 8.177/1991, art. 3º (BTN extinct from 1 February 1991)"
+   },
+   "note": "Lei nº 8.176 of 8 February 1991 fixes the dia-multa in BTN, abolished from 1 February 1991: stale on the day it was enacted",
+   "introducedBy": "Lei nº 8.176, de 1991 (original text)",
+   "origin": "law",
+   "originReason": "the words are the law's own (no amendment note); Lei nº 8.177/1991, art. 3º (data/source2/l8177.htm): \"Ficam extintos a partir de 1° de fevereiro de 1991 ... o Bônus do Tesouro Nacional (BTN)\""
+  },
+  {
+   "id": "L9613-H-17D",
+   "kind": "heldUnconstitutional",
+   "site": [
+    "L9613:17-D",
+    ""
+   ],
+   "words": "Em caso de indiciamento de servidor público, este será afastado",
+   "evidence": {
+    "type": "held",
+    "case": "ADIN 4911",
+    "holding": "STF, Plenário, ADI 4.911 (sessão virtual de 13 a 20.11.2020, red. p/ acórdão Min. Alexandre de Moraes): art. 17-D declared unconstitutional; a public servant cannot be removed automatically upon indictment by the police"
+   },
+   "note": "the automatic removal of an indicted public servant, held unconstitutional in 2020, is still printed in force (with a bare \"Vide ADIN 4911\")",
+   "introducedBy": "Lei nº 12.683, de 2012",
+   "origin": "law",
+   "originReason": "the words are those of Lei nº 12.683/2012; the holding is the STF's (ADI 4.911), and the compilation's note cites the case without saying the article fell"
+  }
+ ],
+ "originOverrides": [
+  {
+   "site": [
+    "L1521:6",
+    ""
+   ],
+   "origin": "law",
+   "originReason": "the DOU text of 1951 (data/source2/l1521-original.html) cites \"artigo 69, nº IV, do Código Penal\" (the interdiction of rights of the 1940 Code, data/source2/cp1940-original.html); the compilation writes it \"art. 69, IV\". Lei nº 7.209/1984 rewrote art. 69 (concurso material), which has no incisos"
+  },
+  {
+   "site": [
+    "CP:58",
+    "pu"
+   ],
+   "origin": "law",
+   "originReason": "Lei nº 7.209/1984 (data/source2/l7209.htm) wrote \"A multa prevista no parágrafo único do art. 44\" when art. 44 had a parágrafo único; Lei nº 9.714/1998 (data/source2/l9714.htm) rewrote art. 44 with numbered paragraphs, and art. 58 was left citing the old one"
+  },
+  {
+   "site": [
+    "L8137:9",
+    "II"
+   ],
+   "origin": "law",
+   "originReason": "the DOU text of 1990 (data/source2/l8137-original.html) cites \"arts. 5º e 6º\"; Lei nº 12.529/2011 revoked both and left art. 9º, II citing them"
+  },
+  {
+   "site": [
+    "L1521:2",
+    "V"
+   ],
+   "origin": "law",
+   "originReason": "the DOU text of 1951 (data/source2/l1521-original.html) reads \"ministrar gêneros e mercadorias de espécies diferentes, expô-los à venda ou vendê-los como puros; misturar gêneros e mercadorias de qualidade desiguais para expô-los à venda ou vendê-los por preço marcado para os de mais alto custo\", where the compilation prints \"misturar\" for the first verb; the second clause, which Lei nº 8.137/1990, art. 7º, III repeats, is in both, so the conflict is the law's"
+  },
+  {
+   "site": [
+    "CP:54",
+    ""
+   ],
+   "origin": "law",
+   "originReason": "Lei nº 7.209/1984 (data/source2/l7209.htm) writes art. 54 with \"fixada em quantidade inferior a um ano\", which the compilation prints \"inferior a 1 (um) ano\"; Lei nº 9.714/1998 (data/source2/l9714.htm) raised art. 44, I to \"não superior a quatro anos\" and left art. 54 as it was: the two figures are the law's"
+  },
+  {
+   "site": [
+    "CP:60",
+    "p2"
+   ],
+   "origin": "law",
+   "originReason": "Lei nº 7.209/1984 (data/source2/l7209.htm) writes art. 60, § 2º with \"não superior a seis meses\", which the compilation prints \"6 (seis) meses\"; Lei nº 9.714/1998 (data/source2/l9714.htm) wrote art. 44, § 2º (\"igual ou inferior a um ano\") and left art. 60, § 2º: the two figures are the law's"
+  }
+ ],
+ "explained": [
+  {
+   "check": "check_sequence_CP",
+   "place": [
+    "CP:359-R",
+    "CP:359-T"
+   ],
+   "why": "art. 359-S is missing because Lei nº 14.197/2021 had its whole Chapter V vetoed; the law as published prints \"CAPÍTULO V (VETADO)\" between arts. 359-R and 359-T (data/source2/l14197.htm). Not a fault."
+  },
+  {
+   "check": "check_subLettered",
+   "place": [
+    "CP:359-M-A",
+    "CP:359-M-B"
+   ],
+   "why": "Lei nº 15.402/2026 adds arts. 359-M-A and 359-M-B between 359-M and 359-N, the first articles of the Code with a second letter. LC 95/1998, art. 12, III, b asks for the number of the article before followed by capital letters, which this form meets; listed, not counted as a fault."
+  }
+ ],
+ "modelUpgrades": [
+  {
+   "site": [
+    "CP:213",
+    "p1"
+   ],
+   "fromKinds": [
+    "wrongWord",
+    "vacuousCondition"
+   ],
+   "kind": "vacuousCondition",
+   "quote": "menor de 18 (dezoito) ou maior de 14 (catorze) anos",
+   "theorem": "BrPenal.Logic.asWritten_always",
+   "shape": "always true",
+   "severity": "high",
+   "featured": true,
+   "note": "Rape (art. 213) carries 8 to 12 years instead of 6 to 10 'se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos'. Joined by 'ou', the two bounds cover every age, so as written the qualified penalty reaches every victim and the restriction restricts nothing; the Code means 'e' (between 14 and 18), as arts. 218-B, § 2º, I, 227, § 1º and 230, § 1º write the same band. Proved: every age meets the condition as written (asWritten_always), and a victim of 30 meets it as written and not as meant (readings_differ)."
+  },
+  {
+   "site": [
+    "CP:337-P",
+    ""
+   ],
+   "fromKinds": [
+    "contradiction"
+   ],
+   "kind": "contradiction",
+   "quote": "não poderá ser inferior a 2% (dois por cento) do valor do contrato",
+   "theorem": "BrPenal.Logic.art337P_floor_above_cap",
+   "shape": "",
+   "severity": "high",
+   "featured": true,
+   "note": "Art. 337-P orders the procurement crimes' fine to follow the Code's dias-multa method and never to fall below 2% of the contract. The method caps a fine at 360 dias-multa (art. 49) of at most five minimum wages (art. 49, § 1º), tripled at most (art. 60, § 1º): 5,400 minimum wages. For a contract above 270,000 minimum wages the 2% floor is above that cap, and no fine can meet both rules; nothing says which wins. Proved: art337P_floor_above_cap."
+  },
+  {
+   "site": [
+    "CP:54",
+    ""
+   ],
+   "fromKinds": [
+    "conflictingFigures"
+   ],
+   "kind": "conflictingFigures",
+   "quote": "fixada em quantidade inferior a 1 (um) ano",
+   "theorem": "BrPenal.Logic.art54_vs_art44",
+   "shape": "two figures",
+   "severity": "medium",
+   "featured": true,
+   "note": "Restrictive penalties replace a custodial penalty 'fixada em quantidade inferior a 1 (um) ano' under art. 54, and one 'não superior a quatro anos' under art. 44, I. Lei nº 9.714/1998 raised the limit in art. 44 and left art. 54 as the 1984 reform wrote it, when the two agreed; both are printed in force and neither says which governs. Proved: for every penalty from one to four years, art. 44, I allows the substitution and art. 54 does not (art54_vs_art44)."
+  },
+  {
+   "site": [
+    "CP:60",
+    "p2"
+   ],
+   "fromKinds": [
+    "conflictingFigures"
+   ],
+   "kind": "conflictingFigures",
+   "quote": "não superior a 6 (seis) meses, pode ser substituída pela de multa",
+   "theorem": "BrPenal.Logic.art60p2_vs_art44p2",
+   "shape": "two figures",
+   "severity": "medium",
+   "featured": true,
+   "note": "A custodial penalty may be replaced by a fine when 'não superior a 6 (seis) meses' under art. 60, § 2º, and 'igual ou inferior a um ano' under art. 44, § 2º. Lei nº 9.714/1998 wrote the second and left the first; both are printed in force. Proved: for every penalty above six months up to a year the two rules part (art60p2_vs_art44p2)."
+  },
+  {
+   "site": [
+    "CP:226",
+    "IV/a"
+   ],
+   "fromKinds": [
+    "conflictingFigures"
+   ],
+   "kind": "conflictingFigures",
+   "quote": "mediante concurso de 2 (dois) ou mais agentes",
+   "theorem": "BrPenal.Logic.art226_disjoint",
+   "shape": "two figures",
+   "severity": "high",
+   "featured": true,
+   "note": "Art. 226 raises the penalty of the crimes against sexual dignity 'de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas' (I) and 'de 1/3 (um terço) a 2/3 (dois terços)' if committed 'mediante concurso de 2 (dois) ou mais agentes' (IV, a, Lei nº 13.718/2018). Every such crime meets both, the fractions do not overlap, and nothing says which applies. Proved: no increase is both a quarter and between a third and two thirds (art226_disjoint)."
+  }
+ ],
+ "suppressReading": [
+  {
+   "site": [
+    "CP:43",
+    "VI"
+   ],
+   "kind": "extraWord",
+   "why": "the same repetition as CP-S-43-III (proved: arts. 43, III and VI print the same words), read from the other side"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "art": "L7492:13",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente que desvia bem sob indisponibilidade legal",
+          "what": "Desviar bem alcançado pela indisponibilidade legal resultante de intervenção, liquidação extrajudicial ou falência de instituição financeira é crime, punido com reclusão de dois a seis anos e multa (linha 'Pena').",
+          "cond": [
+            "bem alcançado pela indisponibilidade legal resultante de intervenção, liquidação extrajudicial ou falência de instituição financeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Desviar bem alcançado pela indisponibilidade legal resultante de intervenção, liqüidação extrajudicial ou falência de instituição financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "interventor, liquidante ou síndico",
+          "what": "Incorre na mesma pena o interventor, o liquidante ou o síndico que se apropriar de bem abrangido pelo caput, ou desviá-lo em proveito próprio ou alheio.",
+          "cond": [
+            "bem abrangido pelo caput deste artigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L7492:13",
+              "path": ""
+            }
+          ],
+          "quote": "Na mesma pena incorra o interventor, o liqüidante ou o síndico que se apropriar de bem abrangido pelo caput deste artigo, ou desviá-lo em proveito próprio ou alheio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

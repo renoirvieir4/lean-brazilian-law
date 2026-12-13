@@ -1,0 +1,229 @@
+{
+ "art": "CP:154-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem invade dispositivo informático alheio",
+     "what": "Invadir dispositivo informático de uso alheio, conectado ou não à rede de computadores, com o fim de obter, adulterar ou destruir dados ou informações, ou de instalar vulnerabilidades para obter vantagem ilícita, é crime, punido com a pena da linha 'pena' do art. 154-A.",
+     "cond": [
+      "dispositivo informático de uso alheio",
+      "fim de obter, adulterar ou destruir dados ou informações, ou de instalar vulnerabilidades para obter vantagem ilícita"
+     ],
+     "exc": [
+      "autorização expressa ou tácita do usuário do dispositivo"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Invadir dispositivo informático de uso alheio, conectado ou não à rede de computadores, com o fim de obter, adulterar ou destruir dados ou informações sem autorização expressa ou tácita do usuário do dispositivo ou de instalar vulnerabilidades para obter vantagem ilícita:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem produz, oferece, distribui, vende ou difunde dispositivo ou programa de computador",
+     "what": "Incorre na mesma pena do caput quem produz, oferece, distribui, vende ou difunde dispositivo ou programa de computador com o intuito de permitir a prática da conduta definida no caput.",
+     "cond": [
+      "intuito de permitir a prática da conduta do caput"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:154-A",
+       "path": ""
+      }
+     ],
+     "quote": "Na mesma pena incorre quem produz, oferece, distribui, vende ou difunde dispositivo ou programa de computador com o intuito de permitir a prática da conduta definida no caput."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente da invasão",
+     "what": "Aumenta-se a pena de 1/3 a 2/3 se da invasão resulta prejuízo econômico.",
+     "cond": [
+      "da invasão resulta prejuízo econômico"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+     "scope": "",
+     "refs": [],
+     "quote": "Aumenta-se a pena de 1/3 (um terço) a 2/3 (dois terços) se da invasão resulta prejuízo econômico."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente da invasão",
+     "what": "Forma qualificada: se da invasão resulta obtenção de conteúdo de comunicações eletrônicas privadas, de segredos comerciais ou industriais, de informações sigilosas, assim definidas em lei, ou controle remoto não autorizado do dispositivo invadido, a pena é a da linha 'p3/pena'.",
+     "cond": [
+      "obtenção de conteúdo de comunicações eletrônicas privadas, de segredos comerciais ou industriais ou de informações sigilosas, ou controle remoto não autorizado do dispositivo invadido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Se da invasão resultar a obtenção de conteúdo de comunicações eletrônicas privadas, segredos comerciais ou industriais, informações sigilosas, assim definidas em lei, ou o controle remoto não autorizado do dispositivo invadido:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente da invasão",
+     "what": "Na hipótese do § 3º, a pena aumenta-se de um a dois terços se houver divulgação, comercialização ou transmissão a terceiro, a qualquer título, dos dados ou informações obtidos.",
+     "cond": [
+      "hipótese do § 3º",
+      "divulgação, comercialização ou transmissão a terceiro dos dados ou informações obtidos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um a dois terços",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:154-A",
+       "path": "p3"
+      }
+     ],
+     "quote": "Na hipótese do § 3o, aumenta-se a pena de um a dois terços se houver divulgação, comercialização ou transmissão a terceiro, a qualquer título, dos dados ou informações obtidos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "Aumenta-se a pena de um terço à metade se o crime é praticado contra as pessoas indicadas nos incisos I a IV do § 5º.",
+     "cond": [
+      "crime praticado contra as autoridades ou dirigentes dos incisos I a IV"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço à metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Aumenta-se a pena de um terço à metade se o crime for praticado contra:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "Aumenta-se a pena de um terço à metade se o crime é praticado contra o Presidente da República, governadores e prefeitos.",
+     "cond": [
+      "vítima é Presidente da República, governador ou prefeito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço à metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Presidente da República, governadores e prefeitos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "Aumenta-se a pena de um terço à metade se o crime é praticado contra o Presidente do Supremo Tribunal Federal.",
+     "cond": [
+      "vítima é Presidente do Supremo Tribunal Federal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço à metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Presidente do Supremo Tribunal Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "Aumenta-se a pena de um terço à metade se o crime é praticado contra presidente de casa legislativa federal, estadual, distrital ou municipal.",
+     "cond": [
+      "vítima é presidente de Câmara dos Deputados, Senado Federal, Assembleia Legislativa, Câmara Legislativa ou Câmara Municipal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço à metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Presidente da Câmara dos Deputados, do Senado Federal, de Assembleia Legislativa de Estado, da Câmara Legislativa do Distrito Federal ou de Câmara Municipal; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/IV",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "agente",
+     "what": "Aumenta-se a pena de um terço à metade se o crime é praticado contra dirigente máximo da administração direta e indireta federal, estadual, municipal ou do Distrito Federal.",
+     "cond": [
+      "vítima é dirigente máximo da administração direta ou indireta"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço à metade",
+     "scope": "",
+     "refs": [],
+     "quote": "dirigente máximo da administração direta e indireta federal, estadual, municipal ou do Distrito Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

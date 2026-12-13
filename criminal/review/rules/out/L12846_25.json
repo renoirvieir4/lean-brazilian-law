@@ -1,0 +1,45 @@
+{
+  "art": "L12846:25",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "extinction",
+          "who": "pessoa jurídica infratora",
+          "what": "As infrações desta Lei prescrevem em 5 anos, contados da ciência da infração ou, se permanente ou continuada, do dia em que tiver cessado.",
+          "cond": [],
+          "exc": [],
+          "when": "5 (cinco) anos contados da ciência da infração ou, se permanente ou continuada, do dia em que tiver cessado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Prescrevem em 5 (cinco) anos as infrações previstas nesta Lei, contados da data da ciência da infração ou, no caso de infração permanente ou continuada, do dia em que tiver cessado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "Na esfera administrativa ou judicial, a prescrição é interrompida com a instauração de processo que tenha por objeto apurar a infração.",
+          "cond": [
+            "instauração de processo que apure a infração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na esfera administrativa ou judicial, a prescrição será interrompida com a instauração de processo que tenha por objeto a apuração da infração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

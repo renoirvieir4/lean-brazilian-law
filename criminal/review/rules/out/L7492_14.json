@@ -1,0 +1,47 @@
+{
+  "art": "L7492:14",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Apresentar, em liquidação extrajudicial ou em falência de instituição financeira, declaração de crédito ou reclamação falsa, ou juntar a elas título falso ou simulado, é crime, punido com reclusão de dois a oito anos e multa (linha 'Pena').",
+          "cond": [
+            "em liquidação extrajudicial ou em falência de instituição financeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Apresentar, em liquidação extrajudicial, ou em falência de instituição financeira, declaração de crédito ou reclamação falsa, ou juntar a elas título falso ou simulado:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "ex-administrador ou falido",
+          "what": "Incorre na mesma pena o ex-administrador ou falido que reconhecer, como verdadeiro, crédito que não o seja.",
+          "cond": [
+            "reconhecimento, como verdadeiro, de crédito que não o seja"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na mesma pena incorre o ex-administrador ou falido que reconhecer, como verdadeiro, crédito que não o seja."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

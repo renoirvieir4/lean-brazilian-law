@@ -1,0 +1,292 @@
+{
+  "art": "L9613:1",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal é crime de lavagem de dinheiro, punido com a pena da linha de pena (reclusão de 3 a 10 anos e multa).",
+          "cond": [
+            "bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal."
+        }
+      ],
+      "faults": [],
+      "note": "Comparado com a receptação (CP:180, reclusão de 2 a 6 anos), que também alcança ocultar coisa produto de crime: a lavagem exige ocultar ou dissimular natureza, origem, localização, disposição, movimentação ou propriedade dos bens. Não marcado como falta (concurso de normas, debate doutrinário)."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Quem, para ocultar ou dissimular a utilização de bens, direitos ou valores provenientes de infração penal, pratica uma das condutas dos incisos incorre na mesma pena do caput.",
+          "cond": [
+            "finalidade de ocultar ou dissimular a utilização de bens provenientes de infração penal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:1",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre na mesma pena quem, para ocultar ou dissimular a utilização de bens, direitos ou valores provenientes de infração penal:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Incorre na mesma pena do caput quem, para ocultar ou dissimular a utilização de bens, direitos ou valores provenientes de infração penal, os converte em ativos lícitos.",
+          "cond": [
+            "finalidade de ocultar ou dissimular a utilização de bens provenientes de infração penal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:1",
+              "path": ""
+            }
+          ],
+          "quote": "os converte em ativos lícitos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Incorre na mesma pena do caput quem, para ocultar ou dissimular a utilização de bens, direitos ou valores provenientes de infração penal, os adquire, recebe, troca, negocia, dá ou recebe em garantia, guarda, tem em depósito, movimenta ou transfere.",
+          "cond": [
+            "finalidade de ocultar ou dissimular a utilização de bens provenientes de infração penal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:1",
+              "path": ""
+            }
+          ],
+          "quote": "os adquire, recebe, troca, negocia, dá ou recebe em garantia, guarda, tem em depósito, movimenta ou transfere;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Incorre na mesma pena do caput quem, para ocultar ou dissimular a utilização de bens, direitos ou valores provenientes de infração penal, importa ou exporta bens com valores não correspondentes aos verdadeiros.",
+          "cond": [
+            "finalidade de ocultar ou dissimular a utilização de bens provenientes de infração penal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:1",
+              "path": ""
+            }
+          ],
+          "quote": "importa ou exporta bens com valores não correspondentes aos verdadeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in 'Incorre, ainda, na mesma pena quem:' sem conduta própria; as condutas estão nos incisos I e II, que repetem o efeito de mesma pena."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Incorre, ainda, na mesma pena do caput quem utiliza, na atividade econômica ou financeira, bens, direitos ou valores provenientes de infração penal.",
+          "cond": [
+            "uso na atividade econômica ou financeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:1",
+              "path": ""
+            }
+          ],
+          "quote": "utiliza, na atividade econômica ou financeira, bens, direitos ou valores provenientes de infração penal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (qualquer pessoa)",
+          "what": "Incorre, ainda, na mesma pena do caput quem participa de grupo, associação ou escritório tendo conhecimento de que sua atividade principal ou secundária é dirigida à prática de crimes previstos nesta Lei.",
+          "cond": [
+            "conhecimento de que a atividade do grupo, associação ou escritório é dirigida à prática de crimes desta Lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "L9613:1",
+              "path": ""
+            }
+          ],
+          "quote": "participa de grupo, associação ou escritório tendo conhecimento de que sua atividade principal ou secundária é dirigida à prática de crimes previstos nesta Lei."
+        }
+      ],
+      "faults": [],
+      "note": "Comparado com a associação criminosa (CP:288, reclusão de 1 a 3 anos) e a organização criminosa (L12850:2, reclusão de 3 a 8 anos): conduta em parte sobreposta, mas não idêntica (grupo, associação ou escritório com finalidade de lavagem e conhecimento do agente). Não marcado como falta."
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente da tentativa",
+          "what": "A tentativa dos crimes desta Lei é punida com a pena do crime consumado diminuída de um a dois terços, nos termos do parágrafo único do art. 14 do Código Penal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "de um a dois terços",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:14",
+              "path": "pu"
+            }
+          ],
+          "quote": "A tentativa é punida nos termos do parágrafo único do art. 14 do Código Penal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente",
+          "what": "A pena é aumentada de um terço a dois terços se os crimes desta Lei forem cometidos de forma reiterada, por intermédio de organização criminosa ou por meio da utilização de ativo virtual.",
+          "cond": [
+            "crimes desta Lei cometidos de forma reiterada",
+            "ou por intermédio de organização criminosa",
+            "ou por meio da utilização de ativo virtual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de 1/3 (um terço) a 2/3 (dois terços)",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena será aumentada de 1/3 (um terço) a 2/3 (dois terços) se os crimes definidos nesta Lei forem cometidos de forma reiterada, por intermédio de organização criminosa ou por meio da utilização de ativo virtual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; autor, coautor ou partícipe que colabora",
+          "what": "A pena pode ser reduzida de um a dois terços e cumprida em regime aberto ou semiaberto; o juiz pode também substituí-la, a qualquer tempo, por pena restritiva de direitos, se o autor, coautor ou partícipe colaborar espontaneamente com as autoridades.",
+          "cond": [
+            "colaboração espontânea com as autoridades",
+            "esclarecimentos que conduzam à apuração das infrações, à identificação dos autores, coautores e partícipes ou à localização dos bens, direitos ou valores objeto do crime"
+          ],
+          "exc": [],
+          "when": "a qualquer tempo (para a substituição por pena restritiva de direitos)",
+          "amt": "de um a dois terços",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena poderá ser reduzida de um a dois terços e ser cumprida em regime aberto ou semiaberto"
+        },
+        {
+          "kind": "extinction",
+          "who": "juiz; autor, coautor ou partícipe que colabora",
+          "what": "O juiz pode deixar de aplicar a pena ao autor, coautor ou partícipe que colabora espontaneamente com as autoridades, nos termos do parágrafo.",
+          "cond": [
+            "colaboração espontânea com as autoridades que conduza à apuração, identificação ou localização de bens"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultando-se ao juiz deixar de aplicá-la"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "autoridades de investigação; juiz",
+          "what": "Para apurar o crime de lavagem, admite-se a utilização da ação controlada e da infiltração de agentes.",
+          "cond": [
+            "apuração do crime de que trata este artigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para a apuração do crime de que trata este artigo, admite-se a utilização da ação controlada e da infiltração de agentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

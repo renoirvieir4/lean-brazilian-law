@@ -1,0 +1,109 @@
+{
+ "art": "CP:325",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário (agente)",
+     "what": "Revelar, ou facilitar a revelação de, fato de que tem ciência em razão do cargo e que deva permanecer em segredo é crime, punido com detenção de seis meses a dois anos ou multa, se o fato não constitui crime mais grave (linha \"Pena\").",
+     "cond": [
+      "fato de que tem ciência em razão do cargo",
+      "fato que deva permanecer em segredo"
+     ],
+     "exc": [
+      "se o fato não constitui crime mais grave"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Nas mesmas penas deste artigo incorre quem:\" (pena do caput). The conduct is in incisos I and II, each encoded below."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário com acesso a sistema da Administração Pública",
+     "what": "Incorre nas mesmas penas do caput quem permite ou facilita, mediante atribuição, fornecimento ou empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública.",
+     "cond": [
+      "mediante atribuição, fornecimento ou empréstimo de senha ou qualquer outra forma"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:325",
+       "path": ""
+      }
+     ],
+     "quote": "permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário",
+     "what": "Incorre nas mesmas penas do caput quem se utiliza indevidamente do acesso restrito.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:325",
+       "path": ""
+      }
+     ],
+     "quote": "se utiliza, indevidamente, do acesso restrito."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "funcionário",
+     "what": "Se da ação ou omissão resulta dano à Administração Pública ou a outrem, a pena é reclusão de dois a seis anos e multa (linha \"Pena\" do § 2º).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:325",
+       "path": ""
+      }
+     ],
+     "quote": "Se da ação ou omissão resulta dano à Administração Pública ou a outrem:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

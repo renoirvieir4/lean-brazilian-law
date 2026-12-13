@@ -1,0 +1,8274 @@
+{
+ "counts": {
+  "penalties": 416,
+  "custodial": 414,
+  "byReference": 1,
+  "fineOnly": 1,
+  "menorPotencial": 139,
+  "suspensaoProcesso": 245,
+  "anpp": 353,
+  "preventiva": 186
+ },
+ "prescription": {
+  "20": 28,
+  "8": 89,
+  "4": 109,
+  "12": 123,
+  "16": 35,
+  "3": 30
+ },
+ "byReference": [
+  [
+   "CP:304",
+   "pena",
+   "a cominada à falsificação ou à alteração."
+  ]
+ ],
+ "qualifiedChecked": [
+  [
+   "CP:121",
+   "p2/pena"
+  ],
+  [
+   "CP:121",
+   "p2/pena2"
+  ],
+  [
+   "CP:155",
+   "p4"
+  ],
+  [
+   "CP:163",
+   "pu/pena"
+  ],
+  [
+   "CP:180",
+   "p1/pena"
+  ]
+ ],
+ "qualifiedBelowBase": [],
+ "negligentChecked": [
+  [
+   "CP:121",
+   "p3/pena"
+  ],
+  [
+   "CP:129",
+   "p6/pena"
+  ],
+  [
+   "CP:250",
+   "p2"
+  ],
+  [
+   "CP:251",
+   "p3"
+  ],
+  [
+   "CP:252",
+   "pu/pena"
+  ],
+  [
+   "CP:256",
+   "pu/pena"
+  ],
+  [
+   "CP:259",
+   "pu"
+  ],
+  [
+   "CP:261",
+   "p3/pena"
+  ],
+  [
+   "CP:270",
+   "p2/pena"
+  ],
+  [
+   "CP:271",
+   "pu/pena"
+  ],
+  [
+   "CP:272",
+   "p2/pena"
+  ],
+  [
+   "CP:273",
+   "p2/pena"
+  ],
+  [
+   "CP:278",
+   "pu/pena"
+  ],
+  [
+   "CP:280",
+   "pu/pena"
+  ],
+  [
+   "CP:312",
+   "p2/pena"
+  ]
+ ],
+ "negligentAboveBase": [],
+ "whiteCollar": [
+  {
+   "art": "CP:168-A",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Apropriação indébita previdenciária",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "CP:171",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Estelionato",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "CP:171",
+   "path": "p2-A",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Fraude eletrônica",
+   "words": "A pena é de reclusão, de 4 (quatro) a 8 (oito) anos, e multa, se a fraude é cometida com a utilização de informações fornecidas pela vítima ou por terceiro induzido a erro por meio de redes sociais, contatos telefônicos, envio de correio eletrônico fraudulento, duplicação de dispositivo eletrônico ou aplicação de internet, ou por qualquer outro meio fraudulento análogo."
+  },
+  {
+   "art": "CP:177",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Fraudes e abusos na fundação ou administração de sociedade por ações",
+   "words": "reclusão, de um a quatro anos, e multa, se o fato não constitui crime contra a economia popular."
+  },
+  {
+   "art": "CP:177",
+   "path": "p2",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Fraudes e abusos na fundação ou administração de sociedade por ações",
+   "words": "Incorre na pena de detenção, de seis meses a dois anos, e multa, o acionista que, a fim de obter vantagem para si ou para outrem, negocia o voto nas deliberações de assembléia geral."
+  },
+  {
+   "art": "CP:288",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Associação Criminosa",
+   "words": "reclusão, de 1 (um) a 3 (três) anos."
+  },
+  {
+   "art": "CP:297",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Falsificação de documento público",
+   "words": "reclusão, de dois a seis anos, e multa."
+  },
+  {
+   "art": "CP:298",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Falsificação de documento particular",
+   "words": "reclusão, de um a cinco anos, e multa."
+  },
+  {
+   "art": "CP:299",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Falsidade ideológica",
+   "words": "reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis, se o documento é particular."
+  },
+  {
+   "art": "CP:312",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Peculato",
+   "words": "reclusão, de dois a doze anos, e multa."
+  },
+  {
+   "art": "CP:312",
+   "path": "p2/pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Peculato culposo",
+   "words": "detenção, de três meses a um ano."
+  },
+  {
+   "art": "CP:313",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Peculato mediante erro de outrem",
+   "words": "reclusão, de um a quatro anos, e multa."
+  },
+  {
+   "art": "CP:313-A",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Inserção de dados falsos em sistema de informações",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "CP:313-B",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Modificação ou alteração não autorizada de sistema de informações",
+   "words": "detenção, de 3 (três) meses a 2 (dois) anos, e multa."
+  },
+  {
+   "art": "CP:316",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Concussão",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "CP:316",
+   "path": "p1/pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Excesso de exação",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "CP:316",
+   "path": "p2/pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Concussão",
+   "words": "reclusão, de dois a doze anos, e multa."
+  },
+  {
+   "art": "CP:317",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Corrupção passiva",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "CP:317",
+   "path": "p2/pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Corrupção passiva",
+   "words": "detenção, de três meses a um ano, ou multa."
+  },
+  {
+   "art": "CP:319",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Prevaricação",
+   "words": "detenção, de três meses a um ano, e multa."
+  },
+  {
+   "art": "CP:321",
+   "path": "pena",
+   "prescricao": 3,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Advocacia administrativa",
+   "words": "detenção, de um a três meses, ou multa."
+  },
+  {
+   "art": "CP:321",
+   "path": "pu/pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Advocacia administrativa",
+   "words": "detenção, de três meses a um ano, além da multa."
+  },
+  {
+   "art": "CP:332",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Tráfico de Influência",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "CP:333",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Corrupção ativa",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "CP:334",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Descaminho",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos."
+  },
+  {
+   "art": "CP:334-A",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Contrabando",
+   "words": "reclusão, de 2 (dois) a 5 ( cinco) anos."
+  },
+  {
+   "art": "CP:337-A",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Sonegação de contribuição previdenciária",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "CP:337-B",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Corrupção ativa em transação comercial internacional",
+   "words": "reclusão, de 1 (um) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "CP:337-C",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Tráfico de influência em transação comercial internacional",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "CP:337-E",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Contratação direta ilegal",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "CP:337-F",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Frustração do caráter competitivo de licitação",
+   "words": "reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "CP:337-G",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Patrocínio de contratação indevida",
+   "words": "reclusão, de 6 (seis) meses a 3 (três) anos, e multa."
+  },
+  {
+   "art": "CP:337-H",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Modificação ou pagamento irregular em contrato administrativo",
+   "words": "reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "CP:337-I",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Perturbação de processo licitatório",
+   "words": "detenção, de 6 (seis) meses a 3 (três) anos, e multa."
+  },
+  {
+   "art": "CP:337-J",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Violação de sigilo em licitação",
+   "words": "detenção, de 2 (dois) anos a 3 (três) anos, e multa."
+  },
+  {
+   "art": "CP:337-K",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Afastamento de licitante",
+   "words": "reclusão, de 3 (três) anos a 5 (cinco) anos, e multa, além da pena correspondente à violência."
+  },
+  {
+   "art": "CP:337-L",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Fraude em licitação ou contrato",
+   "words": "reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "CP:337-M",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Contratação inidônea",
+   "words": "reclusão, de 1 (um) ano a 3 (três) anos, e multa."
+  },
+  {
+   "art": "CP:337-M",
+   "path": "p1/pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Contratação inidônea",
+   "words": "reclusão, de 3 (três) anos a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "CP:337-N",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Impedimento indevido",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa."
+  },
+  {
+   "art": "CP:337-O",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Omissão grave de dado ou de informação por projetista",
+   "words": "reclusão, de 6 (seis) meses a 3 (três) anos, e multa."
+  },
+  {
+   "art": "CP:359-A",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Contratação de operação de crédito",
+   "words": "reclusão, de 1 (um) a 2 (dois) anos."
+  },
+  {
+   "art": "CP:359-B",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Inscrição de despesas não empenhadas em restos a pagar",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos."
+  },
+  {
+   "art": "CP:359-C",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Assunção de obrigação no último ano do mandato ou legislatura",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos."
+  },
+  {
+   "art": "CP:359-D",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Ordenação de despesa não autorizada",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos."
+  },
+  {
+   "art": "CP:359-E",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Prestação de garantia graciosa",
+   "words": "detenção, de 3 (três) meses a 1 (um) ano."
+  },
+  {
+   "art": "CP:359-F",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Não cancelamento de restos a pagar",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos."
+  },
+  {
+   "art": "CP:359-G",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Aumento de despesa total com pessoal no último ano do mandato ou legislatura",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos."
+  },
+  {
+   "art": "CP:359-H",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Oferta pública ou colocação de títulos no mercado",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos."
+  },
+  {
+   "art": "L7492:2",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "DOS CRIMES CONTRA O SISTEMA FINANCEIRO NACIONAL",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L7492:3",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:4",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 3 (três) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "L7492:4",
+   "path": "pu/pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L7492:5",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:6",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:7",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L7492:8",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L7492:9",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "L7492:10",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "L7492:11",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "L7492:12",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L7492:13",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:14",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L7492:15",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L7492:16",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L7492:17",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:18",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L7492:19",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:20",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:21",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Detenção, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L7492:22",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa."
+  },
+  {
+   "art": "L7492:23",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L9613:1",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "reclusão, de 3 (três) a 10 (dez) anos, e multa."
+  },
+  {
+   "art": "L8137:1",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "reclusão de 2 (dois) a 5 (cinco) anos, e multa."
+  },
+  {
+   "art": "L8137:2",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa."
+  },
+  {
+   "art": "L8137:3",
+   "path": "II",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L8137:3",
+   "path": "III",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L8137:4",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos e multa."
+  },
+  {
+   "art": "L8137:7",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "detenção, de 2 (dois) a 5 (cinco) anos, ou multa."
+  },
+  {
+   "art": "L6385:27-C",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Manipulação do Mercado",
+   "words": "reclusão, de 1 (um) a 8 (oito) anos, e multa de até 3 (três) vezes o montante da vantagem ilícita obtida em decorrência do crime."
+  },
+  {
+   "art": "L6385:27-D",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "Uso Indevido de Informação Privilegiada",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa de até 3 (três) vezes o montante da vantagem ilícita obtida em decorrência do crime."
+  },
+  {
+   "art": "L6385:27-E",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "Exercício Irregular de Cargo, Profissão, Atividade ou Função",
+   "words": "detenção de 6 (seis) meses a 2 (dois) anos, e multa."
+  },
+  {
+   "art": "L12850:2",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas."
+  },
+  {
+   "art": "L12850:18",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 3 (três) anos, e multa."
+  },
+  {
+   "art": "L12850:19",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L12850:20",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L12850:21",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa."
+  },
+  {
+   "art": "L12850:21-A",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Obstrução de ações contra o crime organizado",
+   "words": "reclusão, de 4 (quatro) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "L12850:21-B",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": false,
+   "preventiva": true,
+   "heading": "Conspiração para obstrução de ações contra o crime organizado",
+   "words": "reclusão, de 4 (quatro) a 12 (doze) anos, e multa."
+  },
+  {
+   "art": "L8176:1",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "detenção de um a cinco anos."
+  },
+  {
+   "art": "L8176:1-A",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa."
+  },
+  {
+   "art": "L8176:1-B",
+   "path": "pena",
+   "prescricao": 8,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+  },
+  {
+   "art": "L8176:2",
+   "path": "pena",
+   "prescricao": 12,
+   "menorPotencial": false,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "detenção, de um a cinco anos e multa."
+  },
+  {
+   "art": "L1521:2",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa, de dois mil a cinqüenta mil cruzeiros."
+  },
+  {
+   "art": "L1521:3",
+   "path": "pena",
+   "prescricao": 16,
+   "menorPotencial": false,
+   "suspensao": false,
+   "anpp": true,
+   "preventiva": true,
+   "heading": "",
+   "words": "detenção, de 2 (dois) anos a 10 (dez) anos, e multa, de vinte mil a cem mil cruzeiros."
+  },
+  {
+   "art": "L1521:4",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa, de cinco mil a vinte mil cruzeiros."
+  },
+  {
+   "art": "L4729:1",
+   "path": "pena",
+   "prescricao": 4,
+   "menorPotencial": true,
+   "suspensao": true,
+   "anpp": true,
+   "preventiva": false,
+   "heading": "",
+   "words": "Detenção, de seis meses a dois anos, e multa de duas a cinco vêzes o valor do tributo."
+  }
+ ],
+ "entries": [
+  {
+   "art": "CP:121",
+   "path": "pena",
+   "heading": "Homicídio simples",
+   "words": "reclusão, de seis a vinte anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 7200
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:121",
+   "path": "p2/pena",
+   "heading": "Homicídio qualificado",
+   "words": "reclusão, de doze a trinta anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 4320,
+      "hi": 10800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:121",
+   "path": "p2/pena2",
+   "heading": "Homicídio qualificado",
+   "words": "reclusão, de doze a trinta anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 4320,
+      "hi": 10800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:121",
+   "path": "p2-D/pena",
+   "heading": "Homicídio simples",
+   "words": "reclusão, de 20 (vinte) a 40 (quarenta anos).",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 7200,
+      "hi": 14400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:121",
+   "path": "p3/pena",
+   "heading": "Homicídio culposo",
+   "words": "detenção, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:121-A",
+   "path": "pena",
+   "heading": "Feminicídio",
+   "words": "reclusão, de 20 (vinte) a 40 (quarenta) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 7200,
+      "hi": 14400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:121-B",
+   "path": "pena",
+   "heading": "Vicaricídio",
+   "words": "reclusão, de 20 (vinte) a 40 (quarenta) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 7200,
+      "hi": 14400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:122",
+   "path": "pena",
+   "heading": "Induzimento, instigação ou auxílio a suicídio ou a automutilação",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:122",
+   "path": "p1/pena",
+   "heading": "Induzimento, instigação ou auxílio a suicídio ou a automutilação",
+   "words": "reclusão, de 1 (um) a 3 (três) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:122",
+   "path": "p2/pena",
+   "heading": "Induzimento, instigação ou auxílio a suicídio ou a automutilação",
+   "words": "reclusão, de 2 (dois) a 6 (seis) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:123",
+   "path": "pena",
+   "heading": "Infanticídio",
+   "words": "detenção, de dois a seis anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:124",
+   "path": "pena",
+   "heading": "Aborto provocado pela gestante ou com seu consentimento",
+   "words": "detenção, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:125",
+   "path": "pena",
+   "heading": "Aborto provocado por terceiro",
+   "words": "reclusão, de três a dez anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 3600
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:126",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de um a quatro anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "pena",
+   "heading": "Lesão corporal",
+   "words": "detenção, de três meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p1/pena",
+   "heading": "Lesão corporal de natureza grave",
+   "words": "reclusão, de um a cinco anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p2/pena",
+   "heading": "Lesão corporal",
+   "words": "reclusão, de dois a oito anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p3/pena",
+   "heading": "Lesão corporal seguida de morte",
+   "words": "reclusão, de quatro a doze anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p3-A/pena",
+   "heading": "Lesão corporal",
+   "words": "reclusão, de 20 (vinte) a 40 (quarenta) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 7200,
+      "hi": 14400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p6/pena",
+   "heading": "Lesão corporal culposa",
+   "words": "detenção, de dois meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p9/pena",
+   "heading": "Violência Doméstica",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:129",
+   "path": "p13/pena",
+   "heading": "Lesão corporal",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:130",
+   "path": "pena",
+   "heading": "Perigo de contágio venéreo",
+   "words": "detenção, de três meses a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:130",
+   "path": "p1/pena",
+   "heading": "Perigo de contágio venéreo",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:131",
+   "path": "pena",
+   "heading": "Perigo de contágio de moléstia grave",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:132",
+   "path": "pena",
+   "heading": "Perigo para a vida ou saúde de outrem",
+   "words": "detenção, de três meses a um ano, se o fato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:133",
+   "path": "pena",
+   "heading": "Abandono de incapaz",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:133",
+   "path": "p1/pena",
+   "heading": "Abandono de incapaz",
+   "words": "reclusão, de 3 (três) a 7 (sete) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2520
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:133",
+   "path": "p2/pena",
+   "heading": "Abandono de incapaz",
+   "words": "reclusão, de 8 (oito) a 14 (quatorze) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2880,
+      "hi": 5040
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:134",
+   "path": "pena",
+   "heading": "Exposição ou abandono de recém-nascido",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:134",
+   "path": "p1/pena",
+   "heading": "Exposição ou abandono de recém-nascido",
+   "words": "detenção, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:134",
+   "path": "p2/pena",
+   "heading": "Exposição ou abandono de recém-nascido",
+   "words": "detenção, de dois a seis anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:135",
+   "path": "pena",
+   "heading": "Omissão de socorro",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:135-A",
+   "path": "pena",
+   "heading": "Condicionamento de atendimento médico-hospitalar emergencial",
+   "words": "detenção, de 3 (três) meses a 1 (um) ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:136",
+   "path": "pena",
+   "heading": "Maus-tratos",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:136",
+   "path": "p1/pena",
+   "heading": "Maus-tratos",
+   "words": "reclusão, de 3 (três) a 7 (sete) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2520
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:136",
+   "path": "p2/pena",
+   "heading": "Maus-tratos",
+   "words": "reclusão, de 8 (oito) a 14 (quatorze) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2880,
+      "hi": 5040
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:137",
+   "path": "pena",
+   "heading": "Rixa",
+   "words": "detenção, de quinze dias a dois meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 60
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:137",
+   "path": "pu",
+   "heading": "Rixa",
+   "words": "Se ocorre morte ou lesão corporal de natureza grave, aplica-se, pelo fato da participação na rixa, a pena de detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:138",
+   "path": "pena",
+   "heading": "Calúnia",
+   "words": "detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:139",
+   "path": "pena",
+   "heading": "Difamação",
+   "words": "detenção, de três meses a um ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:140",
+   "path": "pena",
+   "heading": "Injúria",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:140",
+   "path": "p2/pena",
+   "heading": "Injúria",
+   "words": "detenção, de três meses a um ano, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:140",
+   "path": "p3/pena",
+   "heading": "Injúria",
+   "words": "reclusão, de 1 (um) a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:146",
+   "path": "pena",
+   "heading": "Constrangimento ilegal",
+   "words": "detenção, de três meses a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:146-A",
+   "path": "pena",
+   "heading": "Intimidação sistemática (bullying)",
+   "words": "multa, se a conduta não constituir crime mais grave.",
+   "sanction": {
+    "ranges": [],
+    "fine": "only"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:146-A",
+   "path": "pu/pena",
+   "heading": "Intimidação sistemática virtual (cyberbullying)",
+   "words": "reclusão, de 2 (dois) anos a 4 (quatro) anos, e multa, se a conduta não constituir crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:147",
+   "path": "pena",
+   "heading": "Ameaça",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:147-A",
+   "path": "pena",
+   "heading": "Perseguição",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:147-B",
+   "path": "pena",
+   "heading": "Violência psicológica contra a mulher",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa, se a conduta não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:147-C",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 3 (três) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:148",
+   "path": "pena",
+   "heading": "Seqüestro e cárcere privado",
+   "words": "reclusão, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:148",
+   "path": "p1",
+   "heading": "Seqüestro e cárcere privado",
+   "words": "A pena é de reclusão, de dois a cinco anos:",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:148",
+   "path": "p2/pena",
+   "heading": "Seqüestro e cárcere privado",
+   "words": "reclusão, de dois a oito anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:148",
+   "path": "p3/pena",
+   "heading": "Seqüestro e cárcere privado",
+   "words": "reclusão, de 12 (doze) a 20 (vinte) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 4320,
+      "hi": 7200
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:149",
+   "path": "pena",
+   "heading": "Redução a condição análoga à de escravo",
+   "words": "reclusão, de dois a oito anos, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:149-A",
+   "path": "pena",
+   "heading": "Tráfico de Pessoas",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:150",
+   "path": "pena",
+   "heading": "Violação de domicílio",
+   "words": "detenção, de um a três meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 90
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:150",
+   "path": "p1/pena",
+   "heading": "Violação de domicílio",
+   "words": "detenção, de seis meses a dois anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:151",
+   "path": "pena",
+   "heading": "Violação de correspondência",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:151",
+   "path": "p3/pena",
+   "heading": "Violação de correspondência",
+   "words": "detenção, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:152",
+   "path": "pena",
+   "heading": "Correspondência comercial",
+   "words": "detenção, de três meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:153",
+   "path": "pena",
+   "heading": "Divulgação de segredo",
+   "words": "detenção, de um a seis meses, ou multa, de trezentos mil réis a dois contos de réis.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:153",
+   "path": "p1-A/pena",
+   "heading": "Divulgação de segredo",
+   "words": "detenção, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:154",
+   "path": "pena",
+   "heading": "Violação do segredo profissional",
+   "words": "detenção, de três meses a um ano, ou multa de um conto a dez contos de réis.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:154-A",
+   "path": "pena",
+   "heading": "Invasão de dispositivo informático",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:154-A",
+   "path": "p3/pena",
+   "heading": "Invasão de dispositivo informático",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:155",
+   "path": "pena",
+   "heading": "Furto",
+   "words": "reclusão, de 1 (um) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:155",
+   "path": "p4",
+   "heading": "Furto qualificado",
+   "words": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se o crime é cometido:",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p4-A",
+   "heading": "Furto",
+   "words": "A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se houver emprego de explosivo ou de artefato análogo que cause perigo comum.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p4-B",
+   "heading": "Furto",
+   "words": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o furto mediante fraude é cometido por meio de dispositivo eletrônico ou informático, conectado ou não à rede de computadores, com ou sem a violação de mecanismo de segurança ou a utilização de programa malicioso, ou por qualquer outro meio fraudulento análogo.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p5",
+   "heading": "Furto",
+   "words": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p6",
+   "heading": "Furto",
+   "words": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p7",
+   "heading": "Furto",
+   "words": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p8",
+   "heading": "Furto",
+   "words": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários, aplicável, em qualquer caso, o disposto no § 2º deste artigo.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p9",
+   "heading": "Furto",
+   "words": "A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se a subtração, para si ou para outrem, de coisa alheia móvel é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:155",
+   "path": "p10",
+   "heading": "Furto",
+   "words": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, removidos dos estabelecimentos de produção ou de quaisquer instalações de armazenamento e de transporte de combustíveis, incluídos dutos e unidades de transporte em qualquer modal.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:156",
+   "path": "pena",
+   "heading": "Furto de coisa comum",
+   "words": "detenção, de seis meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:157",
+   "path": "pena",
+   "heading": "Roubo",
+   "words": "reclusão, de 6 (seis) a 10 (dez) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:157",
+   "path": "p1-A",
+   "heading": "Roubo",
+   "words": "A pena é de reclusão, de 6 (seis) a 12 (doze) anos, e multa, se a subtração for cometida contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços públicos essenciais.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:157",
+   "path": "p3/I",
+   "heading": "Roubo",
+   "words": "lesão corporal grave, a pena é de reclusão de 7 (sete) a 18 (dezoito) anos, e multa;",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2520,
+      "hi": 6480
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:157",
+   "path": "p3/II",
+   "heading": "Roubo",
+   "words": "morte, a pena é de reclusão, de 24 (vinte e quatro) a 30 (trinta) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 8640,
+      "hi": 10800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:157",
+   "path": "p5/pena",
+   "heading": "Roubo",
+   "words": "reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 7200,
+      "hi": 14400
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:158",
+   "path": "pena",
+   "heading": "Extorsão",
+   "words": "reclusão, de quatro a dez anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:158",
+   "path": "p3",
+   "heading": "Extorsão",
+   "words": "Se o crime é cometido mediante a restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica, a pena é de reclusão, de 6 (seis) a 12 (doze) anos, além da multa; se resulta lesão corporal grave ou morte, aplicam-se as penas previstas no art. 159, §§ 2o e 3o, respectivamente.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:159",
+   "path": "pena",
+   "heading": "Extorsão mediante seqüestro",
+   "words": "reclusão, de oito a quinze anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2880,
+      "hi": 5400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:159",
+   "path": "p1/pena",
+   "heading": "Extorsão mediante seqüestro",
+   "words": "reclusão, de doze a vinte anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 4320,
+      "hi": 7200
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:159",
+   "path": "p2/pena",
+   "heading": "Extorsão mediante seqüestro",
+   "words": "reclusão, de dezesseis a vinte e quatro anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 5760,
+      "hi": 8640
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:159",
+   "path": "p3/pena",
+   "heading": "Extorsão mediante seqüestro",
+   "words": "reclusão, de vinte e quatro a trinta anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 8640,
+      "hi": 10800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:160",
+   "path": "pena",
+   "heading": "Extorsão indireta",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:161",
+   "path": "pena",
+   "heading": "Alteração de limites",
+   "words": "detenção, de um a seis meses, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:162",
+   "path": "pena",
+   "heading": "Supressão ou alteração de marca em animais",
+   "words": "detenção, de seis meses a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:163",
+   "path": "pena",
+   "heading": "Dano",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:163",
+   "path": "pu/pena",
+   "heading": "Dano qualificado",
+   "words": "detenção, de seis meses a três anos, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:164",
+   "path": "pena",
+   "heading": "Introdução ou abandono de animais em propriedade alheia",
+   "words": "detenção, de quinze dias a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:165",
+   "path": "pena",
+   "heading": "Dano em coisa de valor artístico, arqueológico ou histórico",
+   "words": "detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:166",
+   "path": "pena",
+   "heading": "Alteração de local especialmente protegido",
+   "words": "detenção, de um mês a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:168",
+   "path": "pena",
+   "heading": "Apropriação indébita",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:168-A",
+   "path": "pena",
+   "heading": "Apropriação indébita previdenciária",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:169",
+   "path": "pena",
+   "heading": "Apropriação de coisa havida por erro, caso fortuito ou força da natureza",
+   "words": "detenção, de um mês a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:171",
+   "path": "pena",
+   "heading": "Estelionato",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:171",
+   "path": "p2-A",
+   "heading": "Fraude eletrônica",
+   "words": "A pena é de reclusão, de 4 (quatro) a 8 (oito) anos, e multa, se a fraude é cometida com a utilização de informações fornecidas pela vítima ou por terceiro induzido a erro por meio de redes sociais, contatos telefônicos, envio de correio eletrônico fraudulento, duplicação de dispositivo eletrônico ou aplicação de internet, ou por qualquer outro meio fraudulento análogo.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:171-A",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:172",
+   "path": "pena",
+   "heading": "Duplicata simulada",
+   "words": "detenção, de 2 (dois) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:173",
+   "path": "pena",
+   "heading": "Abuso de incapazes",
+   "words": "reclusão, de dois a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:174",
+   "path": "pena",
+   "heading": "Induzimento à especulação",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:175",
+   "path": "pena",
+   "heading": "Fraude no comércio",
+   "words": "detenção, de seis meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:175",
+   "path": "p1/pena",
+   "heading": "Fraude no comércio",
+   "words": "reclusão, de um a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:176",
+   "path": "pena",
+   "heading": "Outras fraudes",
+   "words": "detenção, de quinze dias a dois meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 60
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:177",
+   "path": "pena",
+   "heading": "Fraudes e abusos na fundação ou administração de sociedade por ações",
+   "words": "reclusão, de um a quatro anos, e multa, se o fato não constitui crime contra a economia popular.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:177",
+   "path": "p2",
+   "heading": "Fraudes e abusos na fundação ou administração de sociedade por ações",
+   "words": "Incorre na pena de detenção, de seis meses a dois anos, e multa, o acionista que, a fim de obter vantagem para si ou para outrem, negocia o voto nas deliberações de assembléia geral.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:178",
+   "path": "pena",
+   "heading": "Emissão irregular de conhecimento de depósito ou \"warrant\"",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:179",
+   "path": "pena",
+   "heading": "Fraude à execução",
+   "words": "detenção, de seis meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:180",
+   "path": "pena",
+   "heading": "Receptação",
+   "words": "reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:180",
+   "path": "p1/pena",
+   "heading": "Receptação qualificada",
+   "words": "reclusão, de três a oito anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:180",
+   "path": "p3/pena",
+   "heading": "Receptação",
+   "words": "detenção, de um mês a um ano, ou multa, ou ambas as penas.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:180-A",
+   "path": "pena",
+   "heading": "Receptação de animal",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:184",
+   "path": "pena",
+   "heading": "Violação de direito autoral",
+   "words": "detenção, de 3 (três) meses a 1 (um) ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:184",
+   "path": "p1/pena",
+   "heading": "Violação de direito autoral",
+   "words": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:184",
+   "path": "p3/pena",
+   "heading": "Violação de direito autoral",
+   "words": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:197",
+   "path": "I/pena",
+   "heading": "Atentado contra a liberdade de trabalho",
+   "words": "detenção, de um mês a um ano, e multa, além da pena correspondente à violência;",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:197",
+   "path": "II/pena",
+   "heading": "Atentado contra a liberdade de trabalho",
+   "words": "detenção, de três meses a um ano, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:198",
+   "path": "pena",
+   "heading": "Atentado contra a liberdade de contrato de trabalho e boicotagem violenta",
+   "words": "detenção, de um mês a um ano, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:199",
+   "path": "pena",
+   "heading": "Atentado contra a liberdade de associação",
+   "words": "detenção, de um mês a um ano, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:200",
+   "path": "pena",
+   "heading": "Paralisação de trabalho, seguida de violência ou perturbação da ordem",
+   "words": "detenção, de um mês a um ano, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:201",
+   "path": "pena",
+   "heading": "Paralisação de trabalho de interesse coletivo",
+   "words": "detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:202",
+   "path": "pena",
+   "heading": "Invasão de estabelecimento industrial, comercial ou agrícola. Sabotagem",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:203",
+   "path": "pena",
+   "heading": "Frustração de direito assegurado por lei trabalhista",
+   "words": "detenção de um ano a dois anos, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:204",
+   "path": "pena",
+   "heading": "Frustração de lei sobre a nacionalização do trabalho",
+   "words": "detenção, de um mês a um ano, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:205",
+   "path": "pena",
+   "heading": "Exercício de atividade com infração de decisão administrativa",
+   "words": "detenção, de três meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:206",
+   "path": "pena",
+   "heading": "Aliciamento para o fim de emigração",
+   "words": "detenção, de 1 (um) a 3 (três) anos e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:207",
+   "path": "pena",
+   "heading": "Aliciamento de trabalhadores de um local para outro do território nacional",
+   "words": "detenção de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:208",
+   "path": "pena",
+   "heading": "Ultraje a culto e impedimento ou perturbação de ato a ele relativo",
+   "words": "detenção, de um mês a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:209",
+   "path": "pena",
+   "heading": "Impedimento ou perturbação de cerimônia funerária",
+   "words": "detenção, de um mês a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:210",
+   "path": "pena",
+   "heading": "Violação de sepultura",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:211",
+   "path": "pena",
+   "heading": "Destruição, subtração ou ocultação de cadáver",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:212",
+   "path": "pena",
+   "heading": "Vilipêndio a cadáver",
+   "words": "detenção, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:213",
+   "path": "pena",
+   "heading": "Estupro",
+   "words": "reclusão, de 6 (seis) a 10 (dez) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 3600
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:213",
+   "path": "p1/pena",
+   "heading": "Estupro",
+   "words": "reclusão, de 8 (oito) a 12 (doze) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2880,
+      "hi": 4320
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:213",
+   "path": "p2/pena",
+   "heading": "Estupro",
+   "words": "reclusão, de 12 (doze) a 30 (trinta) anos",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 4320,
+      "hi": 10800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:215",
+   "path": "pena",
+   "heading": "Violação sexual mediante fraude",
+   "words": "reclusão, de 2 (dois) a 6 (seis) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:215-A",
+   "path": "pena",
+   "heading": "Importunação sexual",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, se o ato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:216-A",
+   "path": "pena",
+   "heading": "Assédio sexual",
+   "words": "detenção, de 1 (um) a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:216-B",
+   "path": "pena",
+   "heading": "Registro não autorizado da intimidade sexual",
+   "words": "detenção, de 6 (seis) meses a 1 (um) ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:217-A",
+   "path": "pena",
+   "heading": "Estupro de vulnerável",
+   "words": "reclusão, de 10 (dez) a 18 (dezoito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 3600,
+      "hi": 6480
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:217-A",
+   "path": "p3/pena",
+   "heading": "Estupro de vulnerável",
+   "words": "reclusão, de 12 (doze) a 24 (vinte e quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 4320,
+      "hi": 8640
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:217-A",
+   "path": "p4/pena",
+   "heading": "Estupro de vulnerável",
+   "words": "reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 7200,
+      "hi": 14400
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:218",
+   "path": "pena",
+   "heading": "Corrupção de menores",
+   "words": "reclusão, de 6 (seis) a 14 (quatorze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 5040
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:218-A",
+   "path": "pena",
+   "heading": "Satisfação de lascívia mediante presença de criança ou adolescente",
+   "words": "reclusão, de 5 (cinco) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1800,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:218-B",
+   "path": "pena",
+   "heading": "Favorecimento da prostituição ou de outra forma de exploração sexual de criança ou adolescente ou de vulnerável.",
+   "words": "reclusão, de 7 (sete) a 16 (dezesseis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2520,
+      "hi": 5760
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:218-C",
+   "path": "pena",
+   "heading": "Divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia",
+   "words": "reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o fato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:227",
+   "path": "pena",
+   "heading": "Mediação para servir a lascívia de outrem",
+   "words": "reclusão, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:227",
+   "path": "p1/pena",
+   "heading": "Mediação para servir a lascívia de outrem",
+   "words": "reclusão, de dois a cinco anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:227",
+   "path": "p2/pena",
+   "heading": "Mediação para servir a lascívia de outrem",
+   "words": "reclusão, de dois a oito anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:228",
+   "path": "pena",
+   "heading": "Favorecimento da prostituição ou outra forma de exploração sexual",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:228",
+   "path": "p1/pena",
+   "heading": "Favorecimento da prostituição ou outra forma de exploração sexual",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:228",
+   "path": "p2/pena",
+   "heading": "Favorecimento da prostituição ou outra forma de exploração sexual",
+   "words": "reclusão, de quatro a dez anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 3600
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:229",
+   "path": "pena",
+   "heading": "Casa de prostituição",
+   "words": "reclusão, de dois a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:230",
+   "path": "pena",
+   "heading": "Rufianismo",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:230",
+   "path": "p1/pena",
+   "heading": "Rufianismo",
+   "words": "reclusão, de 3 (três) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:230",
+   "path": "p2/pena",
+   "heading": "Rufianismo",
+   "words": "reclusão, de 2 (dois) a 8 (oito) anos, sem prejuízo da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:232-A",
+   "path": "pena",
+   "heading": "Promoção de migração ilegal",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:233",
+   "path": "pena",
+   "heading": "Ato obsceno",
+   "words": "detenção, de três meses a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:234",
+   "path": "pena",
+   "heading": "Escrito ou objeto obsceno",
+   "words": "detenção, de seis meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:235",
+   "path": "pena",
+   "heading": "Bigamia",
+   "words": "reclusão, de dois a seis anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:235",
+   "path": "p1",
+   "heading": "Bigamia",
+   "words": "Aquele que, não sendo casado, contrai casamento com pessoa casada, conhecendo essa circunstância, é punido com reclusão ou detenção, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusaoOuDetencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:236",
+   "path": "pena",
+   "heading": "Induzimento a erro essencial e ocultação de impedimento",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:237",
+   "path": "pena",
+   "heading": "Conhecimento prévio de impedimento",
+   "words": "detenção, de três meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:238",
+   "path": "pena",
+   "heading": "Simulação de autoridade para celebração de casamento",
+   "words": "detenção, de um a três anos, se o fato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:239",
+   "path": "pena",
+   "heading": "Simulação de casamento",
+   "words": "detenção, de um a três anos, se o fato não constitui elemento de crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:241",
+   "path": "pena",
+   "heading": "Registro de nascimento inexistente",
+   "words": "reclusão, de dois a seis anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:242",
+   "path": "pena",
+   "heading": "Parto suposto. Supressão ou alteração de direito inerente ao estado civil de recém-nascido",
+   "words": "reclusão, de dois a seis anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:242",
+   "path": "pu/pena",
+   "heading": "Parto suposto. Supressão ou alteração de direito inerente ao estado civil de recém-nascido",
+   "words": "detenção, de um a dois anos, podendo o juiz deixar de aplicar a pena.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:243",
+   "path": "pena",
+   "heading": "Sonegação de estado de filiação",
+   "words": "reclusão, de um a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:244",
+   "path": "pena",
+   "heading": "Abandono material",
+   "words": "detenção, de 1 (um) a 4 (quatro) anos e multa, de uma a dez vezes o maior salário mínimo vigente no País.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:245",
+   "path": "pena",
+   "heading": "Entrega de filho menor a pessoa inidônea",
+   "words": "detenção, de 1 (um) a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:246",
+   "path": "pena",
+   "heading": "Abandono intelectual",
+   "words": "detenção, de quinze dias a um mês, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 30
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:247",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de um a três meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 90
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:248",
+   "path": "pena",
+   "heading": "Induzimento a fuga, entrega arbitrária ou sonegação de incapazes",
+   "words": "detenção, de um mês a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:249",
+   "path": "pena",
+   "heading": "Subtração de incapazes",
+   "words": "detenção, de dois meses a dois anos, se o fato não constitui elemento de outro crime.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:250",
+   "path": "pena",
+   "heading": "Incêndio",
+   "words": "reclusão, de três a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:250",
+   "path": "p2",
+   "heading": "Incêndio culposo",
+   "words": "Se culposo o incêndio, é pena de detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:251",
+   "path": "pena",
+   "heading": "Explosão",
+   "words": "reclusão, de três a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:251",
+   "path": "p1/pena",
+   "heading": "Explosão",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:251",
+   "path": "p3",
+   "heading": "Modalidade culposa",
+   "words": "No caso de culpa, se a explosão é de dinamite ou substância de efeitos análogos, a pena é de detenção, de seis meses a dois anos; nos demais casos, é de detenção, de três meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     },
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:252",
+   "path": "pena",
+   "heading": "Uso de gás tóxico ou asfixiante",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:252",
+   "path": "pu/pena",
+   "heading": "Modalidade Culposa",
+   "words": "detenção, de três meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:253",
+   "path": "pena",
+   "heading": "Fabrico, fornecimento, aquisição posse ou transporte de explosivos ou gás tóxico, ou asfixiante",
+   "words": "detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:254",
+   "path": "pena",
+   "heading": "Inundação",
+   "words": "reclusão, de três a seis anos, e multa, no caso de dolo, ou detenção, de seis meses a dois anos, no caso de culpa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     },
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:255",
+   "path": "pena",
+   "heading": "Perigo de inundação",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:256",
+   "path": "pena",
+   "heading": "Desabamento ou desmoronamento",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:256",
+   "path": "pu/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de seis meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:257",
+   "path": "pena",
+   "heading": "Subtração, ocultação ou inutilização de material de salvamento",
+   "words": "reclusão, de dois a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:259",
+   "path": "pena",
+   "heading": "Difusão de doença ou praga",
+   "words": "reclusão, de dois a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:259",
+   "path": "pu",
+   "heading": "Modalidade culposa",
+   "words": "No caso de culpa, a pena é de detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:260",
+   "path": "pena",
+   "heading": "Perigo de desastre ferroviário",
+   "words": "reclusão, de dois a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:260",
+   "path": "p1/pena",
+   "heading": "Desastre ferroviário",
+   "words": "reclusão, de quatro a doze anos e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:260",
+   "path": "p2/pena",
+   "heading": "Perigo de desastre ferroviário",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:261",
+   "path": "pena",
+   "heading": "Atentado contra a segurança de transporte marítimo, fluvial ou aéreo",
+   "words": "reclusão, de dois a cinco anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:261",
+   "path": "p1/pena",
+   "heading": "Sinistro em transporte marítimo, fluvial ou aéreo",
+   "words": "reclusão, de quatro a doze anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:261",
+   "path": "p3/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:262",
+   "path": "pena",
+   "heading": "Atentado contra a segurança de outro meio de transporte",
+   "words": "detenção, de um a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:262",
+   "path": "p1",
+   "heading": "Atentado contra a segurança de outro meio de transporte",
+   "words": "Se do fato resulta desastre, a pena é de reclusão, de dois a cinco anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:262",
+   "path": "p2/pena",
+   "heading": "Atentado contra a segurança de outro meio de transporte",
+   "words": "detenção, de três meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:264",
+   "path": "pena",
+   "heading": "Arremesso de projétil",
+   "words": "detenção, de um a seis meses.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:264",
+   "path": "pu",
+   "heading": "Arremesso de projétil",
+   "words": "Se do fato resulta lesão corporal, a pena é de detenção, de seis meses a dois anos; se resulta morte, a pena é a do art. 121, § 3º, aumentada de um terço.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:265",
+   "path": "pena",
+   "heading": "Atentado contra a segurança de serviço de utilidade pública",
+   "words": "reclusão, de um a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:266",
+   "path": "pena",
+   "heading": "Interrupção ou perturbação de serviço telegráfico, telefônico, informático, telemático ou de informação de utilidade pública",
+   "words": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:267",
+   "path": "pena",
+   "heading": "Epidemia",
+   "words": "reclusão, de dez a quinze anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 3600,
+      "hi": 5400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:267",
+   "path": "p2",
+   "heading": "Epidemia",
+   "words": "No caso de culpa, a pena é de detenção, de um a dois anos, ou, se resulta morte, de dois a quatro anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     },
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:268",
+   "path": "pena",
+   "heading": "Infração de medida sanitária preventiva",
+   "words": "detenção, de um mês a um ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:269",
+   "path": "pena",
+   "heading": "Omissão de notificação de doença",
+   "words": "detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:270",
+   "path": "pena",
+   "heading": "Envenenamento de água potável ou de substância alimentícia ou medicinal",
+   "words": "reclusão, de dez a quinze anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 3600,
+      "hi": 5400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:270",
+   "path": "p2/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:271",
+   "path": "pena",
+   "heading": "Corrupção ou poluição de água potável",
+   "words": "reclusão, de dois a cinco anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:271",
+   "path": "pu/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de dois meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:272",
+   "path": "pena",
+   "heading": "Falsificação, corrupção, adulteração ou alteração de substância ou produtos alimentícios",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:272",
+   "path": "p2/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de 1 (um) a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:273",
+   "path": "pena",
+   "heading": "Falsificação, corrupção, adulteração ou alteração de produto destinado a fins terapêuticos ou medicinais",
+   "words": "reclusão, de 10 (dez) a 15 (quinze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 3600,
+      "hi": 5400
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:273",
+   "path": "p2/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de 1 (um) a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:274",
+   "path": "pena",
+   "heading": "Emprego de processo proibido ou de substância não permitida",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:275",
+   "path": "pena",
+   "heading": "Invólucro ou recipiente com falsa indicação",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:276",
+   "path": "pena",
+   "heading": "Produto ou substância nas condições dos dois artigos anteriores",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:277",
+   "path": "pena",
+   "heading": "Substância destinada à falsificação",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:278",
+   "path": "pena",
+   "heading": "Outras substâncias nocivas à saúde pública",
+   "words": "detenção, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:278",
+   "path": "pu/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de dois meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:280",
+   "path": "pena",
+   "heading": "Medicamento em desacordo com receita médica",
+   "words": "detenção, de um a três anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:280",
+   "path": "pu/pena",
+   "heading": "Modalidade culposa",
+   "words": "detenção, de dois meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:282",
+   "path": "pena",
+   "heading": "Exercício ilegal da medicina, medicina veterinária, arte dentária ou farmacêutica",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:283",
+   "path": "pena",
+   "heading": "Charlatanismo",
+   "words": "detenção, de três meses a um ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:284",
+   "path": "pena",
+   "heading": "Curandeirismo",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:286",
+   "path": "pena",
+   "heading": "Incitação ao crime",
+   "words": "detenção, de três a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:287",
+   "path": "pena",
+   "heading": "Apologia de crime ou criminoso",
+   "words": "detenção, de três a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:288",
+   "path": "pena",
+   "heading": "Associação Criminosa",
+   "words": "reclusão, de 1 (um) a 3 (três) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:288-A",
+   "path": "pena",
+   "heading": "Constituição de milícia privada",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:289",
+   "path": "pena",
+   "heading": "Moeda Falsa",
+   "words": "reclusão, de três a doze anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:289",
+   "path": "p2",
+   "heading": "Moeda Falsa",
+   "words": "Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:289",
+   "path": "p3",
+   "heading": "Moeda Falsa",
+   "words": "É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 5400
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:290",
+   "path": "pena",
+   "heading": "Crimes assimilados ao de moeda falsa",
+   "words": "reclusão, de dois a oito anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:291",
+   "path": "pena",
+   "heading": "Petrechos para falsificação de moeda",
+   "words": "reclusão, de dois a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:292",
+   "path": "pena",
+   "heading": "Emissão de título ao portador sem permissão legal",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:292",
+   "path": "pu",
+   "heading": "Emissão de título ao portador sem permissão legal",
+   "words": "Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 90
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:293",
+   "path": "pena",
+   "heading": "Falsificação de papéis públicos",
+   "words": "reclusão, de dois a oito anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:293",
+   "path": "p2/pena",
+   "heading": "Falsificação de papéis públicos",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:293",
+   "path": "p4",
+   "heading": "Falsificação de papéis públicos",
+   "words": "Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:294",
+   "path": "pena",
+   "heading": "Petrechos de falsificação",
+   "words": "reclusão, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:296",
+   "path": "pena",
+   "heading": "Falsificação do selo ou sinal público",
+   "words": "reclusão, de dois a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:297",
+   "path": "pena",
+   "heading": "Falsificação de documento público",
+   "words": "reclusão, de dois a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:298",
+   "path": "pena",
+   "heading": "Falsificação de documento particular",
+   "words": "reclusão, de um a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:299",
+   "path": "pena",
+   "heading": "Falsidade ideológica",
+   "words": "reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis, se o documento é particular.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     },
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:300",
+   "path": "pena",
+   "heading": "Falso reconhecimento de firma ou letra",
+   "words": "reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     },
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:301",
+   "path": "pena",
+   "heading": "Certidão ou atestado ideologicamente falso",
+   "words": "detenção, de dois meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:301",
+   "path": "p1/pena",
+   "heading": "Falsidade material de atestado ou certidão",
+   "words": "detenção, de três meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:302",
+   "path": "pena",
+   "heading": "Falsidade de atestado médico",
+   "words": "detenção, de um mês a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:303",
+   "path": "pena",
+   "heading": "Reprodução ou adulteração de selo ou peça filatélica",
+   "words": "detenção, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:304",
+   "path": "pena",
+   "heading": "Uso de documento falso",
+   "words": "a cominada à falsificação ou à alteração.",
+   "sanction": {
+    "ranges": [],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:305",
+   "path": "pena",
+   "heading": "Supressão de documento",
+   "words": "reclusão, de dois a seis anos, e multa, se o documento é público, e reclusão, de um a cinco anos, e multa, se o documento é particular.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     },
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:306",
+   "path": "pena",
+   "heading": "Falsificação do sinal empregado no contraste de metal precioso ou na fiscalização alfandegária, ou para outros fins",
+   "words": "reclusão, de dois a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:306",
+   "path": "pu/pena",
+   "heading": "Falsificação do sinal empregado no contraste de metal precioso ou na fiscalização alfandegária, ou para outros fins",
+   "words": "reclusão ou detenção, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusaoOuDetencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:307",
+   "path": "pena",
+   "heading": "Falsa identidade",
+   "words": "detenção, de três meses a um ano, ou multa, se o fato não constitui elemento de crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:308",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 120,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:309",
+   "path": "pena",
+   "heading": "Fraude de lei sobre estrangeiro",
+   "words": "detenção, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:309",
+   "path": "pu/pena",
+   "heading": "Fraude de lei sobre estrangeiro",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:310",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de seis meses a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:311",
+   "path": "pena",
+   "heading": "Adulteração de sinal identificador de veículo",
+   "words": "reclusão, de três a seis anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:311",
+   "path": "p3/pena",
+   "heading": "Adulteração de sinal identificador de veículo",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:311-A",
+   "path": "pena",
+   "heading": "Fraudes em certames de interesse público",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:311-A",
+   "path": "p2/pena",
+   "heading": "Fraudes em certames de interesse público",
+   "words": "reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:312",
+   "path": "pena",
+   "heading": "Peculato",
+   "words": "reclusão, de dois a doze anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:312",
+   "path": "p2/pena",
+   "heading": "Peculato culposo",
+   "words": "detenção, de três meses a um ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:313",
+   "path": "pena",
+   "heading": "Peculato mediante erro de outrem",
+   "words": "reclusão, de um a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:313-A",
+   "path": "pena",
+   "heading": "Inserção de dados falsos em sistema de informações",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:313-B",
+   "path": "pena",
+   "heading": "Modificação ou alteração não autorizada de sistema de informações",
+   "words": "detenção, de 3 (três) meses a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:314",
+   "path": "pena",
+   "heading": "Extravio, sonegação ou inutilização de livro ou documento",
+   "words": "reclusão, de um a quatro anos, se o fato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:315",
+   "path": "pena",
+   "heading": "Emprego irregular de verbas ou rendas públicas",
+   "words": "detenção, de um a três meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 90
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:316",
+   "path": "pena",
+   "heading": "Concussão",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:316",
+   "path": "p1/pena",
+   "heading": "Excesso de exação",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:316",
+   "path": "p2/pena",
+   "heading": "Concussão",
+   "words": "reclusão, de dois a doze anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:317",
+   "path": "pena",
+   "heading": "Corrupção passiva",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:317",
+   "path": "p2/pena",
+   "heading": "Corrupção passiva",
+   "words": "detenção, de três meses a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:318",
+   "path": "pena",
+   "heading": "Facilitação de contrabando ou descaminho",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:319",
+   "path": "pena",
+   "heading": "Prevaricação",
+   "words": "detenção, de três meses a um ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:319-A",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 3 (três) meses a 1 (um) ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:320",
+   "path": "pena",
+   "heading": "Condescendência criminosa",
+   "words": "detenção, de quinze dias a um mês, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 30
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:321",
+   "path": "pena",
+   "heading": "Advocacia administrativa",
+   "words": "detenção, de um a três meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 90
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:321",
+   "path": "pu/pena",
+   "heading": "Advocacia administrativa",
+   "words": "detenção, de três meses a um ano, além da multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:322",
+   "path": "pena",
+   "heading": "Violência arbitrária",
+   "words": "detenção, de seis meses a três anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:323",
+   "path": "pena",
+   "heading": "Abandono de função",
+   "words": "detenção, de quinze dias a um mês, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 30
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:323",
+   "path": "p1/pena",
+   "heading": "Abandono de função",
+   "words": "detenção, de três meses a um ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:323",
+   "path": "p2/pena",
+   "heading": "Abandono de função",
+   "words": "detenção, de um a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:324",
+   "path": "pena",
+   "heading": "Exercício funcional ilegalmente antecipado ou prolongado",
+   "words": "detenção, de quinze dias a um mês, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 30
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:325",
+   "path": "pena",
+   "heading": "Violação de sigilo funcional",
+   "words": "detenção, de seis meses a dois anos, ou multa, se o fato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:325",
+   "path": "p2/pena",
+   "heading": "Violação de sigilo funcional",
+   "words": "reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:326",
+   "path": "pena",
+   "heading": "Violação do sigilo de proposta de concorrência",
+   "words": "Detenção, de três meses a um ano, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:328",
+   "path": "pena",
+   "heading": "Usurpação de função pública",
+   "words": "detenção, de três meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:328",
+   "path": "pu/pena",
+   "heading": "Usurpação de função pública",
+   "words": "reclusão, de dois a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:329",
+   "path": "pena",
+   "heading": "Resistência",
+   "words": "detenção, de dois meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:329",
+   "path": "p1/pena",
+   "heading": "Resistência",
+   "words": "reclusão, de um a três anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:330",
+   "path": "pena",
+   "heading": "Desobediência",
+   "words": "detenção, de quinze dias a seis meses, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 180
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:331",
+   "path": "pena",
+   "heading": "Desacato",
+   "words": "detenção, de seis meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:332",
+   "path": "pena",
+   "heading": "Tráfico de Influência",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:333",
+   "path": "pena",
+   "heading": "Corrupção ativa",
+   "words": "reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:334",
+   "path": "pena",
+   "heading": "Descaminho",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:334-A",
+   "path": "pena",
+   "heading": "Contrabando",
+   "words": "reclusão, de 2 (dois) a 5 ( cinco) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:335",
+   "path": "pena",
+   "heading": "Impedimento, perturbação ou fraude de concorrência",
+   "words": "detenção, de seis meses a dois anos, ou multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:336",
+   "path": "pena",
+   "heading": "Inutilização de edital ou de sinal",
+   "words": "detenção, de um mês a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337",
+   "path": "pena",
+   "heading": "Subtração ou inutilização de livro ou documento",
+   "words": "reclusão, de dois a cinco anos, se o fato não constitui crime mais grave.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-A",
+   "path": "pena",
+   "heading": "Sonegação de contribuição previdenciária",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-B",
+   "path": "pena",
+   "heading": "Corrupção ativa em transação comercial internacional",
+   "words": "reclusão, de 1 (um) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-C",
+   "path": "pena",
+   "heading": "Tráfico de influência em transação comercial internacional",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-E",
+   "path": "pena",
+   "heading": "Contratação direta ilegal",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-F",
+   "path": "pena",
+   "heading": "Frustração do caráter competitivo de licitação",
+   "words": "reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-G",
+   "path": "pena",
+   "heading": "Patrocínio de contratação indevida",
+   "words": "reclusão, de 6 (seis) meses a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-H",
+   "path": "pena",
+   "heading": "Modificação ou pagamento irregular em contrato administrativo",
+   "words": "reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-I",
+   "path": "pena",
+   "heading": "Perturbação de processo licitatório",
+   "words": "detenção, de 6 (seis) meses a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-J",
+   "path": "pena",
+   "heading": "Violação de sigilo em licitação",
+   "words": "detenção, de 2 (dois) anos a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-K",
+   "path": "pena",
+   "heading": "Afastamento de licitante",
+   "words": "reclusão, de 3 (três) anos a 5 (cinco) anos, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-L",
+   "path": "pena",
+   "heading": "Fraude em licitação ou contrato",
+   "words": "reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-M",
+   "path": "pena",
+   "heading": "Contratação inidônea",
+   "words": "reclusão, de 1 (um) ano a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-M",
+   "path": "p1/pena",
+   "heading": "Contratação inidônea",
+   "words": "reclusão, de 3 (três) anos a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-N",
+   "path": "pena",
+   "heading": "Impedimento indevido",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:337-O",
+   "path": "pena",
+   "heading": "Omissão grave de dado ou de informação por projetista",
+   "words": "reclusão, de 6 (seis) meses a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:338",
+   "path": "pena",
+   "heading": "Reingresso de estrangeiro expulso",
+   "words": "reclusão, de um a quatro anos, sem prejuízo de nova expulsão após o cumprimento da pena.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:338-A",
+   "path": "pena",
+   "heading": "Descumprimento de medidas protetivas de urgência",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:339",
+   "path": "pena",
+   "heading": "Denunciação caluniosa",
+   "words": "reclusão, de dois a oito anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:340",
+   "path": "pena",
+   "heading": "Comunicação falsa de crime ou de contravenção",
+   "words": "detenção, de um a seis meses, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:341",
+   "path": "pena",
+   "heading": "Auto-acusação falsa",
+   "words": "detenção, de três meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:342",
+   "path": "pena",
+   "heading": "Falso testemunho ou falsa perícia",
+   "words": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:343",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de três a quatro anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:344",
+   "path": "pena",
+   "heading": "Coação no curso do processo",
+   "words": "reclusão, de um a quatro anos, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:345",
+   "path": "pena",
+   "heading": "Exercício arbitrário das próprias razões",
+   "words": "detenção, de quinze dias a um mês, ou multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 30
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:346",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de seis meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:347",
+   "path": "pena",
+   "heading": "Fraude processual",
+   "words": "detenção, de três meses a dois anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:348",
+   "path": "pena",
+   "heading": "Favorecimento pessoal",
+   "words": "detenção, de um a seis meses, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:348",
+   "path": "p1/pena",
+   "heading": "Favorecimento pessoal",
+   "words": "detenção, de quinze dias a três meses, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 15,
+      "hi": 90
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:349",
+   "path": "pena",
+   "heading": "Favorecimento real",
+   "words": "detenção, de um a seis meses, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 30,
+      "hi": 180
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:349-A",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 3 (três) meses a 1 (um) ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:351",
+   "path": "pena",
+   "heading": "Fuga de pessoa presa ou submetida a medida de segurança",
+   "words": "detenção, de seis meses a dois anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:351",
+   "path": "p1",
+   "heading": "Fuga de pessoa presa ou submetida a medida de segurança",
+   "words": "Se o crime é praticado a mão armada, ou por mais de uma pessoa, ou mediante arrombamento, a pena é de reclusão, de dois a seis anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:351",
+   "path": "p3",
+   "heading": "Fuga de pessoa presa ou submetida a medida de segurança",
+   "words": "A pena é de reclusão, de um a quatro anos, se o crime é praticado por pessoa sob cuja custódia ou guarda está o preso ou o internado.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:351",
+   "path": "p4",
+   "heading": "Fuga de pessoa presa ou submetida a medida de segurança",
+   "words": "No caso de culpa do funcionário incumbido da custódia ou guarda, aplica-se a pena de detenção, de três meses a um ano, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": true
+  },
+  {
+   "art": "CP:352",
+   "path": "pena",
+   "heading": "Evasão mediante violência contra a pessoa",
+   "words": "detenção, de três meses a um ano, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:353",
+   "path": "pena",
+   "heading": "Arrebatamento de preso",
+   "words": "reclusão, de um a quatro anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:354",
+   "path": "pena",
+   "heading": "Motim de presos",
+   "words": "detenção, de seis meses a dois anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:355",
+   "path": "pena",
+   "heading": "Patrocínio infiel",
+   "words": "detenção, de seis meses a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:356",
+   "path": "pena",
+   "heading": "Sonegação de papel ou objeto de valor probatório",
+   "words": "detenção, de seis meses a três anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:357",
+   "path": "pena",
+   "heading": "Exploração de prestígio",
+   "words": "reclusão, de um a cinco anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:358",
+   "path": "pena",
+   "heading": "Violência ou fraude em arrematação judicial",
+   "words": "detenção, de dois meses a um ano, ou multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 60,
+      "hi": 360
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359",
+   "path": "pena",
+   "heading": "Desobediência a decisão judicial sobre perda ou suspensão de direito",
+   "words": "detenção, de três meses a dois anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 720
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-A",
+   "path": "pena",
+   "heading": "Contratação de operação de crédito",
+   "words": "reclusão, de 1 (um) a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-B",
+   "path": "pena",
+   "heading": "Inscrição de despesas não empenhadas em restos a pagar",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-C",
+   "path": "pena",
+   "heading": "Assunção de obrigação no último ano do mandato ou legislatura",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-D",
+   "path": "pena",
+   "heading": "Ordenação de despesa não autorizada",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-E",
+   "path": "pena",
+   "heading": "Prestação de garantia graciosa",
+   "words": "detenção, de 3 (três) meses a 1 (um) ano.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 90,
+      "hi": 360
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-F",
+   "path": "pena",
+   "heading": "Não cancelamento de restos a pagar",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-G",
+   "path": "pena",
+   "heading": "Aumento de despesa total com pessoal no último ano do mandato ou legislatura",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-H",
+   "path": "pena",
+   "heading": "Oferta pública ou colocação de títulos no mercado",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-I",
+   "path": "pena",
+   "heading": "Atentado à soberania",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-I",
+   "path": "p2/pena",
+   "heading": "Atentado à soberania",
+   "words": "reclusão, de 4 (quatro) a 12 (doze) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-J",
+   "path": "pena",
+   "heading": "Atentado à integridade nacional",
+   "words": "reclusão, de 2 (dois) a 6 (seis) anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-K",
+   "path": "pena",
+   "heading": "Espionagem",
+   "words": "reclusão, de 3 (três) a 12 (doze) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 4320
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-K",
+   "path": "p2/pena",
+   "heading": "Espionagem",
+   "words": "reclusão, de 6 (seis) a 15 (quinze) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 2160,
+      "hi": 5400
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-K",
+   "path": "p3/pena",
+   "heading": "Espionagem",
+   "words": "detenção, de 1 (um) a 4 (quatro) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-L",
+   "path": "pena",
+   "heading": "Abolição violenta do Estado Democrático de Direito",
+   "words": "reclusão, de 4 (quatro) a 8 (oito) anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-M",
+   "path": "pena",
+   "heading": "Golpe de Estado",
+   "words": "reclusão, de 4 (quatro) a 12 (doze) anos, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-N",
+   "path": "pena",
+   "heading": "Interrupção do processo eleitoral",
+   "words": "reclusão, de 3 (três) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-P",
+   "path": "pena",
+   "heading": "Violência política",
+   "words": "reclusão, de 3 (três) a 6 (seis) anos, e multa, além da pena correspondente à violência.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "CP:359-R",
+   "path": "pena",
+   "heading": "Sabotagem",
+   "words": "reclusão, de 2 (dois) a 8 (oito) anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:2",
+   "path": "pena",
+   "heading": "DOS CRIMES CONTRA O SISTEMA FINANCEIRO NACIONAL",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:3",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:4",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 3 (três) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:4",
+   "path": "pu/pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:5",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:6",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:7",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:8",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:9",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:10",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:11",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:12",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:13",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:14",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:15",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:16",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:17",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:18",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:19",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:20",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:21",
+   "path": "pena",
+   "heading": "",
+   "words": "Detenção, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:22",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 2160
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L7492:23",
+   "path": "pena",
+   "heading": "",
+   "words": "Reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L9613:1",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 3 (três) a 10 (dez) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8137:1",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão de 2 (dois) a 5 (cinco) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8137:2",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8137:3",
+   "path": "II",
+   "heading": "",
+   "words": "exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "L8137:3",
+   "path": "III",
+   "heading": "",
+   "words": "patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": true
+  },
+  {
+   "art": "L8137:4",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 2 (dois) a 5 (cinco) anos e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8137:7",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 2 (dois) a 5 (cinco) anos, ou multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 1800
+     }
+    ],
+    "fine": "alternative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L6385:27-C",
+   "path": "pena",
+   "heading": "Manipulação do Mercado",
+   "words": "reclusão, de 1 (um) a 8 (oito) anos, e multa de até 3 (três) vezes o montante da vantagem ilícita obtida em decorrência do crime.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L6385:27-D",
+   "path": "pena",
+   "heading": "Uso Indevido de Informação Privilegiada",
+   "words": "reclusão, de 1 (um) a 5 (cinco) anos, e multa de até 3 (três) vezes o montante da vantagem ilícita obtida em decorrência do crime.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L6385:27-E",
+   "path": "pena",
+   "heading": "Exercício Irregular de Cargo, Profissão, Atividade ou Função",
+   "words": "detenção de 6 (seis) meses a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:2",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:18",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 3 (três) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1080
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:19",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:20",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:21",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 6 (seis) meses a 2 (dois) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:21-A",
+   "path": "pena",
+   "heading": "Obstrução de ações contra o crime organizado",
+   "words": "reclusão, de 4 (quatro) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L12850:21-B",
+   "path": "pena",
+   "heading": "Conspiração para obstrução de ações contra o crime organizado",
+   "words": "reclusão, de 4 (quatro) a 12 (doze) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1440,
+      "hi": 4320
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8176:1",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção de um a cinco anos.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "none"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8176:1-A",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 3 (três) a 8 (oito) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 1080,
+      "hi": 2880
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8176:1-B",
+   "path": "pena",
+   "heading": "",
+   "words": "reclusão, de 1 (um) a 4 (quatro) anos, e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "reclusao",
+      "lo": 360,
+      "hi": 1440
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L8176:2",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de um a cinco anos e multa.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 360,
+      "hi": 1800
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L1521:2",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa, de dois mil a cinqüenta mil cruzeiros.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L1521:3",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 2 (dois) anos a 10 (dez) anos, e multa, de vinte mil a cem mil cruzeiros.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 720,
+      "hi": 3600
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L1521:4",
+   "path": "pena",
+   "heading": "",
+   "words": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa, de cinco mil a vinte mil cruzeiros.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  },
+  {
+   "art": "L4729:1",
+   "path": "pena",
+   "heading": "",
+   "words": "Detenção, de seis meses a dois anos, e multa de duas a cinco vêzes o valor do tributo.",
+   "sanction": {
+    "ranges": [
+     {
+      "custody": "detencao",
+      "lo": 180,
+      "hi": 720
+     }
+    ],
+    "fine": "cumulative"
+   },
+   "inline": false
+  }
+ ]
+}

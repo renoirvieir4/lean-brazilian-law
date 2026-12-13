@@ -1,0 +1,69 @@
+{
+ "art": "CP:29",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "partícipe; coautor (quem concorre para o crime)",
+     "what": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.",
+     "cond": [
+      "concorrência para o crime, de qualquer modo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; partícipe",
+     "what": "Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço.",
+     "cond": [
+      "participação de menor importância"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um sexto a um terço",
+     "scope": "",
+     "refs": [],
+     "quote": "Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; concorrente",
+     "what": "Se algum concorrente quis participar de crime menos grave, aplica-se-lhe a pena deste; essa pena é aumentada até metade se o resultado mais grave era previsível.",
+     "cond": [
+      "concorrente quis participar de crime menos grave",
+      "resultado mais grave previsível"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "aumento até metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+import BrPenal.Kernel.Basic
+import BrPenal.Kernel.Words
+import BrPenal.Kernel.Numbering
+import BrPenal.Kernel.Fault
+import BrPenal.Kernel.Norm
+import BrPenal.Kernel.Penalty
+import BrPenal.Corpus
+import BrPenal.Refs
+import BrPenal.Checks
+import BrPenal.Penalties
+import BrPenal.Faults
+import BrPenal.Figures
+import BrPenal.Logic
+import BrPenal.Rules
+import BrPenal.Index
+import BrPenal.Cases

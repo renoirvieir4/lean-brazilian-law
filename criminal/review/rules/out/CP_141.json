@@ -1,0 +1,187 @@
+{
+  "art": "CP:141",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; agente dos crimes contra a honra",
+          "what": "As penas dos crimes contra a honra aumentam-se de um terço nas hipóteses dos incisos I a IV.",
+          "cond": [
+            "crime cometido nas hipóteses dos incisos I a IV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "As penas cominadas neste Capítulo aumentam-se de um terço, se qualquer dos crimes é cometido:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra",
+          "what": "As penas dos crimes contra a honra aumentam-se de um terço se o crime é cometido contra o Presidente da República ou contra chefe de governo estrangeiro.",
+          "cond": [
+            "vítima o Presidente da República ou chefe de governo estrangeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "contra o Presidente da República, ou contra chefe de governo estrangeiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra",
+          "what": "As penas dos crimes contra a honra aumentam-se de um terço se o crime é cometido contra funcionário público, em razão de suas funções, ou contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal.",
+          "cond": [
+            "vítima funcionário público, em razão de suas funções",
+            "vítima Presidente do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "contra funcionário público, em razão de suas funções, ou contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra",
+          "what": "As penas dos crimes contra a honra aumentam-se de um terço se o crime é cometido na presença de várias pessoas, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria.",
+          "cond": [
+            "na presença de várias pessoas",
+            "por meio que facilite a divulgação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [],
+          "quote": "na presença de várias pessoas, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra",
+          "what": "As penas dos crimes contra a honra aumentam-se de um terço se o crime é cometido contra criança, adolescente, pessoa maior de 60 anos ou pessoa com deficiência, exceto na hipótese do § 3º do art. 140.",
+          "cond": [
+            "vítima criança, adolescente, pessoa maior de 60 anos ou pessoa com deficiência"
+          ],
+          "exc": [
+            "hipótese prevista no § 3º do art. 140"
+          ],
+          "when": "",
+          "amt": "de um terço",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:140",
+              "path": "p3"
+            }
+          ],
+          "quote": "contra criança, adolescente, pessoa maior de 60 (sessenta) anos ou pessoa com deficiência, exceto na hipótese prevista no § 3º do art. 140 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra",
+          "what": "Se o crime contra a honra é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro.",
+          "cond": [
+            "mediante paga ou promessa de recompensa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra",
+          "what": "Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se em triplo a pena.",
+          "cond": [
+            "crime cometido ou divulgado em redes sociais da rede mundial de computadores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em triplo",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se em triplo a pena."
+        }
+      ],
+      "faults": [],
+      "note": "The III (+1/3 for meio que facilite a divulgação) also reaches a social-network dissemination; the words do not say whether this triple and that increase cumulate."
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente dos crimes contra a honra contra a mulher",
+          "what": "Se o crime é cometido contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A, aplica-se a pena em dobro.",
+          "cond": [
+            "crime contra a mulher por razões da condição do sexo feminino"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "em dobro",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:121-A",
+              "path": "p1"
+            }
+          ],
+          "quote": "Se o crime é cometido contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código, aplica-se a pena em dobro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

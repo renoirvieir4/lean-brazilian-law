@@ -1,0 +1,60 @@
+{
+  "art": "CP:86",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Revoga-se o livramento, se o liberado vem a ser condenado a pena privativa de liberdade, em sentença irrecorrível:'. The grounds are in incisos I and II, each encoded with this lead-in."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; liberado",
+          "what": "Revoga-se o livramento se o liberado é condenado, em sentença irrecorrível, a pena privativa de liberdade por crime cometido durante a vigência do benefício.",
+          "cond": [
+            "condenação em sentença irrecorrível a pena privativa de liberdade",
+            "crime cometido durante a vigência do benefício"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por crime cometido durante a vigência do benefício;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "juiz; liberado",
+          "what": "Revoga-se o livramento se o liberado é condenado, em sentença irrecorrível, a pena privativa de liberdade por crime anterior, observado o disposto no art. 84.",
+          "cond": [
+            "condenação em sentença irrecorrível a pena privativa de liberdade",
+            "crime anterior ao benefício"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:84",
+              "path": ""
+            }
+          ],
+          "quote": "por crime anterior, observado o disposto no art. 84 deste Código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

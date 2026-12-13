@@ -1,0 +1,275 @@
+{
+ "art": "CP:337-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "empregador ou responsável pela folha (agente)",
+     "what": "Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as condutas dos incisos I a III, é crime, punido com reclusão de dois a cinco anos e multa (linha \"Pena\").",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "empregador ou responsável pela folha (agente)",
+     "what": "Suprimir ou reduzir contribuição previdenciária, mediante omitir da folha de pagamento ou de documento de informações os segurados que lhe prestem serviços, é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": ""
+      }
+     ],
+     "quote": "omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "empregador ou responsável pela folha (agente)",
+     "what": "Suprimir ou reduzir contribuição previdenciária, mediante deixar de lançar mensalmente na contabilidade as quantias descontadas dos segurados ou devidas pelo empregador ou tomador de serviços, é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": ""
+      }
+     ],
+     "quote": "deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou pelo tomador de serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "empregador ou responsável pela folha (agente)",
+     "what": "Suprimir ou reduzir contribuição previdenciária, mediante omitir, total ou parcialmente, receitas ou lucros, remunerações e demais fatos geradores de contribuições previdenciárias, é conduta do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": ""
+      }
+     ],
+     "quote": "omitir, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que confessa a contribuição",
+     "what": "É extinta a punibilidade do agente que, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, antes do início da ação fiscal.",
+     "cond": [
+      "espontaneamente declara e confessa as contribuições, importâncias ou valores",
+      "presta as informações devidas à previdência social",
+      "antes do início da ação fiscal"
+     ],
+     "exc": [],
+     "when": "antes do início da ação fiscal",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": ""
+      }
+     ],
+     "quote": "É extinta a punibilidade se o agente, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "juiz; agente primário e de bons antecedentes",
+     "what": "O juiz pode deixar de aplicar a pena, ou aplicar somente a de multa, ao agente primário e de bons antecedentes, desde que se cumpra a condição do inciso II.",
+     "cond": [
+      "agente primário e de bons antecedentes",
+      "condição do inciso II (valor igual ou inferior ao mínimo para execução fiscal)"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": "p2/II"
+      }
+     ],
+     "quote": "É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:"
+    }
+   ],
+   "faults": [],
+   "note": "Inciso I vetado (não codificado); o único inciso em vigor é o II (p2/II)."
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "juiz",
+     "what": "Para o juiz deixar de aplicar a pena ou aplicar somente a multa (§ 2º), o valor das contribuições devidas, com acessórios, deve ser igual ou inferior ao mínimo que a previdência fixa administrativamente para ajuizar execuções fiscais.",
+     "cond": [
+      "valor das contribuições devidas, inclusive acessórios, igual ou inferior ao mínimo administrativo para ajuizamento de execuções fiscais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": "p2"
+      }
+     ],
+     "quote": "o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz; empregador que não é pessoa jurídica",
+     "what": "Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00, o juiz pode reduzir a pena de um terço até a metade ou aplicar apenas a de multa.",
+     "cond": [
+      "empregador não é pessoa jurídica",
+      "folha de pagamento mensal não ultrapassa R$ 1.510,00"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "de um terço até a metade",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "O valor de R$ 1.510,00 do § 3º é reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social (regra de atualização do limite, não é tipo nem pena).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": "p3"
+      }
+     ],
+     "quote": "O valor a que se refere o parágrafo anterior será reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "devedor contumaz",
+     "what": "A extinção de punibilidade do § 1º não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin.",
+     "cond": [],
+     "exc": [
+      "agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": "p1"
+      }
+     ],
+     "quote": "A extinção de punibilidade de que trata o § 1º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "devedor contumaz",
+     "what": "O fato de o agente deixar de ser devedor contumaz não afasta a exceção do § 5º quanto aos atos praticados no período em que era assim considerado.",
+     "cond": [],
+     "exc": [
+      "atos praticados no período em que o agente era considerado devedor contumaz"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:337-A",
+       "path": "p5"
+      }
+     ],
+     "quote": "O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

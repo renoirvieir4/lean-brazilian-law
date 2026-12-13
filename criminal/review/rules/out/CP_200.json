@@ -1,0 +1,48 @@
+{
+  "art": "CP:200",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer participante (empregado ou empregador) da suspensão ou abandono coletivo de trabalho",
+          "what": "Participar de suspensão ou abandono coletivo de trabalho, praticando violência contra pessoa ou contra coisa, é crime punido com detenção de um mês a um ano, e multa, além da pena da violência (linha 'Pena').",
+          "cond": [
+            "suspensão ou abandono coletivo de trabalho",
+            "violência contra pessoa ou contra coisa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Participar de suspensão ou abandono coletivo de trabalho, praticando violência contra pessoa ou contra coisa:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "empregados",
+          "what": "Para que se considere coletivo o abandono de trabalho é preciso o concurso de pelo menos três empregados.",
+          "cond": [
+            "concurso de pelo menos três empregados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "pelo menos três empregados",
+          "scope": "para o abandono coletivo de trabalho do caput",
+          "refs": [],
+          "quote": "Para que se considere coletivo o abandono de trabalho é indispensável o concurso de, pelo menos, três empregados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

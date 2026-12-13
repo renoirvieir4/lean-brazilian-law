@@ -1,0 +1,47 @@
+{
+  "art": "L7492:19",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "qualquer pessoa (agente)",
+          "what": "Obter, mediante fraude, financiamento em instituição financeira é crime, punido com reclusão de dois a seis anos e multa (linha 'Pena').",
+          "cond": [
+            "mediante fraude"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Obter, mediante fraude, financiamento em instituição financeira:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "penaltyChange",
+          "who": "agente do crime do caput",
+          "what": "A pena do crime do caput é aumentada de um terço se o crime é cometido em detrimento de instituição financeira oficial ou por ela credenciada para o repasse de financiamento.",
+          "cond": [
+            "crime cometido em detrimento de instituição financeira oficial ou credenciada para repasse de financiamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/3 (um terço)",
+          "scope": "",
+          "refs": [],
+          "quote": "A pena é aumentada de 1/3 (um terço) se o crime é cometido em detrimento de instituição financeira oficial ou por ela credenciada para o repasse de financiamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

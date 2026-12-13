@@ -1,0 +1,46 @@
+{
+ "art": "L1521:24",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Ministério Público; réu; defensor",
+     "what": "O Ministério Público, o réu e seu defensor são intimados do dia designado para o julgamento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O órgão do Ministério Público, o réu e o seu defensor, serão intimados do dia designado para o julgamento."
+    },
+    {
+     "kind": "procedure",
+     "who": "juiz",
+     "what": "O réu solto que deixa de comparecer sem justa causa é julgado à revelia.",
+     "cond": [
+      "réu solto que deixa de comparecer sem justa causa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Será julgado à revelia o réu sôlto que deixar de comparecer sem justa causa."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "why": "A vírgula depois de 'defensor' separa o sujeito composto do verbo ('serão intimados'). O sentido é claro.",
+     "quote": "O órgão do Ministério Público, o réu e o seu defensor, serão intimados",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

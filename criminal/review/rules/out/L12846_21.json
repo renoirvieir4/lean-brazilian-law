@@ -1,0 +1,45 @@
+{
+  "art": "L12846:21",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Nas ações de responsabilização judicial adota-se o rito da Lei nº 7.347/1985 (ação civil pública).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nas ações de responsabilização judicial, será adotado o rito previsto na Lei nº 7.347, de 24 de julho de 1985."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoa jurídica",
+          "what": "A condenação torna certa a obrigação de reparar integralmente o dano causado pelo ilícito; o valor é apurado em liquidação posterior, se não constar expressamente da sentença.",
+          "cond": [
+            "valor não constante expressamente da sentença"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A condenação torna certa a obrigação de reparar, integralmente, o dano causado pelo ilícito, cujo valor será apurado em posterior liquidação, se não constar expressamente da sentença."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

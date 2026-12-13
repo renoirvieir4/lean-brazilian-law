@@ -1,0 +1,251 @@
+{
+ "art": "L1521:4",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "agente que pratica usura pecuniária ou real",
+     "what": "A usura pecuniária ou real, nas hipóteses das alíneas a e b, é crime contra a economia popular (da mesma natureza dos arts. 2º e 3º), punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Constitui crime da mesma natureza a usura pecuniária ou real, assim se considerando:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "a",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "credor que cobra juros ou ágio acima da taxa legal",
+     "what": "Cobrar juros, comissões ou descontos percentuais sobre dívidas em dinheiro acima da taxa permitida por lei é usura, crime contra a economia popular punido com a pena da linha Pena deste artigo.",
+     "cond": [
+      "dívidas em dinheiro",
+      "taxa acima da permitida por lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cobrar juros, comissões ou descontos percentuais, sobre dívidas em dinheiro superiores à taxa permitida por lei"
+    },
+    {
+     "kind": "crime",
+     "who": "cambista que cobra ágio acima da taxa oficial",
+     "what": "Cobrar ágio acima da taxa oficial de câmbio sobre quantia permutada por moeda estrangeira é usura, crime contra a economia popular punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cobrar ágio superior à taxa oficial de câmbio, sobre quantia permutada por moeda estrangeira"
+    },
+    {
+     "kind": "crime",
+     "who": "credor que empresta sob penhor privativo de instituição oficial",
+     "what": "Emprestar sob penhor que seja privativo de instituição oficial de crédito é usura, crime contra a economia popular punido com a pena da linha Pena deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "emprestar sob penhor que seja privativo de instituição oficial de crédito"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "b",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "parte que obtém lucro abusando da necessidade ou inexperiência da outra",
+     "what": "Obter ou estipular, em qualquer contrato, lucro patrimonial que exceda um quinto do valor corrente ou justo da prestação, abusando da premente necessidade, inexperiência ou leviandade da outra parte, é usura, crime contra a economia popular punido com a pena da linha Pena deste artigo.",
+     "cond": [
+      "abuso da premente necessidade, inexperiência ou leviandade da outra parte"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "lucro que exceda um quinto (1/5) do valor corrente ou justo",
+     "scope": "",
+     "refs": [],
+     "quote": "obter, ou estipular, em qualquer contrato, abusando da premente necessidade, inexperiência ou leviandade de outra parte, lucro patrimonial que exceda o quinto do valor corrente ou justo da prestação feita ou prometida."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "procurador, mandatário, mediador ou cessionário de crédito usurário",
+     "what": "Incorrem nas mesmas penas da usura os procuradores, mandatários ou mediadores que intervierem na operação, e os cessionários de crédito usurário que, cientes de sua natureza ilícita, o fizerem valer em sucessiva transmissão ou execução judicial.",
+     "cond": [
+      "cessionário que conhece a natureza ilícita do crédito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nas mesmas penas incorrerão os procuradores, mandatários ou mediadores que intervierem na operação usuária, bem como os cessionários de crédito usurário que, cientes de sua natureza ilícita, o fizerem valer em sucessiva transmissão ou execução judicial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "São agravantes do crime de usura as circunstâncias enumeradas nos incisos I a IV.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São circunstâncias agravantes do crime de usura:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Ser o crime de usura cometido em época de grave crise econômica é circunstância agravante.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ser cometido em época de grave crise econômica;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Ocasionar grave dano individual é circunstância agravante do crime de usura.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ocasionar grave dano individual;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "Dissimular a natureza usurária do contrato é circunstância agravante do crime de usura.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "dissimular-se a natureza usurária do contrato;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "O crime de usura é agravado quando cometido nas hipóteses das alíneas a e b do inciso IV.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "quando cometido:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV/a",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "O crime de usura é agravado quando cometido por militar, funcionário público ou ministro de culto religioso, ou por pessoa de condição econômico-social manifestamente superior à da vítima.",
+     "cond": [
+      "agente militar, funcionário público ou ministro de culto religioso",
+      "agente de condição econômico-social manifestamente superior à da vítima"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "por militar, funcionário público, ministro de culto religioso; por pessoa cuja condição econômico-social seja manifestamente superior à da vítima;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV/b",
+   "rules": [
+    {
+     "kind": "penaltyChange",
+     "who": "juiz",
+     "what": "O crime de usura é agravado quando cometido em detrimento de operário ou agricultor, de menor de 18 anos ou de deficiente mental, interditado ou não.",
+     "cond": [
+      "vítima operário ou agricultor",
+      "vítima menor de 18 anos ou deficiente mental, interditado ou não"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "em detrimento de operário ou de agricultor; de menor de 18 (dezoito) anos ou de deficiente mental, interditado ou não."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

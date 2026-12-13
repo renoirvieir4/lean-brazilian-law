@@ -1,0 +1,264 @@
+{
+ "art": "CP:168-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem deixa de repassar à previdência social contribuições recolhidas dos contribuintes",
+     "what": "Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional, é apropriação indébita previdenciária, punida com a pena da linha 'pena' do art. 168-A.",
+     "cond": [
+      "contribuições recolhidas dos contribuintes",
+      "não repasse no prazo e forma legal ou convencional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'Nas mesmas penas incorre quem deixar de:' carries no conduct itself; the conduct is in incisos I to III, which are encoded."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem deixa de recolher contribuição descontada ou arrecadada",
+     "what": "Nas mesmas penas incorre quem deixa de recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público.",
+     "cond": [
+      "contribuição descontada de pagamento a segurados ou a terceiros, ou arrecadada do público"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem deixa de recolher contribuições integradas a custos ou despesas",
+     "what": "Nas mesmas penas incorre quem deixa de recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços.",
+     "cond": [
+      "contribuições que tenham integrado despesas contábeis ou custos relativos à venda ou à prestação de serviços"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "crime",
+     "who": "quem deixa de pagar benefício já reembolsado à empresa",
+     "what": "Nas mesmas penas incorre quem deixa de pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.",
+     "cond": [
+      "benefício devido a segurado já reembolsado à empresa pela previdência social"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que confessa e paga antes da ação fiscal",
+     "what": "É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, antes do início da ação fiscal.",
+     "cond": [
+      "declaração e confissão espontâneas",
+      "pagamento das contribuições, importâncias ou valores",
+      "prestação das informações devidas à previdência social",
+      "antes do início da ação fiscal"
+     ],
+     "exc": [],
+     "when": "antes do início da ação fiscal",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "juiz; agente primário e de bons antecedentes",
+     "what": "O juiz pode deixar de aplicar a pena, ou aplicar somente a de multa, se o agente é primário e de bons antecedentes, desde que se verifique uma das hipóteses dos incisos I e II do § 3º.",
+     "cond": [
+      "agente primário e de bons antecedentes",
+      "uma das hipóteses dos incisos I e II do § 3º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que paga após a ação fiscal",
+     "what": "É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes e tiver promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios.",
+     "cond": [
+      "agente primário e de bons antecedentes",
+      "pagamento da contribuição social previdenciária, inclusive acessórios, após o início da ação fiscal e antes de oferecida a denúncia"
+     ],
+     "exc": [],
+     "when": "após o início da ação fiscal e antes de oferecida a denúncia",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente cujo débito é igual ou inferior ao mínimo para execução fiscal",
+     "what": "É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes e o valor das contribuições devidas, inclusive acessórios, for igual ou inferior ao mínimo que a previdência social estabelece administrativamente para o ajuizamento de suas execuções fiscais.",
+     "cond": [
+      "agente primário e de bons antecedentes",
+      "valor das contribuições devidas, inclusive acessórios, igual ou inferior ao mínimo para execução fiscal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente com parcelamento acima do mínimo para execução fiscal",
+     "what": "A faculdade de deixar de aplicar a pena do § 3º não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior ao mínimo para o ajuizamento de execuções fiscais.",
+     "cond": [],
+     "exc": [
+      "parcelamento de contribuições com valor superior ao mínimo para execução fiscal"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:168-A",
+       "path": "p3"
+      }
+     ],
+     "quote": "A faculdade prevista no § 3o deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente declarado devedor contumaz",
+     "what": "A extinção de punibilidade do § 2º não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin.",
+     "cond": [],
+     "exc": [
+      "agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:168-A",
+       "path": "p2"
+      }
+     ],
+     "quote": "A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "extinction",
+     "who": "agente que deixa de ser devedor contumaz",
+     "what": "O fato de o agente deixar de ser considerado devedor contumaz não afasta a exclusão do § 5º quanto aos atos praticados no período em que era assim considerado.",
+     "cond": [
+      "atos praticados no período em que o agente era devedor contumaz"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CP:168-A",
+       "path": "p5"
+      }
+     ],
+     "quote": "O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

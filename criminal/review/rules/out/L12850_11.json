@@ -1,0 +1,49 @@
+{
+  "art": "L12850:11",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Ministério Público; delegado de polícia",
+          "what": "O requerimento do Ministério Público ou a representação do delegado para a infiltração de agentes devem conter a demonstração da necessidade da medida, o alcance das tarefas dos agentes e, quando possível, os nomes ou apelidos das pessoas investigadas e o local da infiltração.",
+          "cond": [
+            "quando possível: os nomes ou apelidos das pessoas investigadas e o local da infiltração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O requerimento do Ministério Público ou a representação do delegado de polícia para a infiltração de agentes conterão a demonstração da necessidade da medida, o alcance das tarefas dos agentes e, quando possível, os nomes ou apelidos das pessoas investigadas e o local da infiltração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "órgãos de registro e cadastro público",
+          "what": "Os órgãos de registro e cadastro público podem incluir nos bancos de dados próprios, mediante procedimento sigiloso e requisição da autoridade judicial, as informações necessárias à efetividade da identidade fictícia criada, na infiltração de agentes na internet.",
+          "cond": [
+            "procedimento sigiloso",
+            "requisição da autoridade judicial",
+            "infiltração de agentes na internet"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os órgãos de registro e cadastro público poderão incluir nos bancos de dados próprios, mediante procedimento sigiloso e requisição da autoridade judicial, as informações necessárias à efetividade da identidade fictícia criada, nos casos de infiltração de agentes na internet."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

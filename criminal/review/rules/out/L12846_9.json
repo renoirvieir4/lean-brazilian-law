@@ -1,0 +1,26 @@
+{
+  "art": "L12846:9",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Controladoria-Geral da União - CGU",
+          "what": "Compete à CGU apurar, processar e julgar os atos ilícitos desta Lei praticados contra a administração pública estrangeira, observado o disposto no art. 4 da Convenção citada no texto (promulgada pelo Decreto nº 3.678/2000).",
+          "cond": [
+            "atos praticados contra a administração pública estrangeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Competem à Controladoria-Geral da União - CGU a apuração, o processo e o julgamento dos atos ilícitos previstos nesta Lei, praticados contra a administração pública estrangeira"
+        }
+      ],
+      "faults": [],
+      "note": "\"Artigo 4\" aqui remete à Convenção sobre o Combate da Corrupção de Funcionários Públicos Estrangeiros (Decreto nº 3.678/2000), fora do corpus. O resolvedor ligou a citação ao art. 4 desta Lei (L12846:4 caput), o que não é o sentido do texto. O erro é de resolução, não do texto da lei; por isso não marcado como falha, e a citação não entra em refs."
+    }
+  ]
+}

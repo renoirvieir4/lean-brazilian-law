@@ -1,0 +1,108 @@
+{
+  "art": "CP:272",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Corromper, adulterar, falsificar ou alterar substância ou produto alimentício destinado a consumo, tornando-o nociva à saúde ou reduzindo-lhe o valor nutritivo, é crime punido com reclusão de quatro a oito anos, e multa.",
+          "cond": [
+            "substância ou produto alimentício destinado a consumo",
+            "tornando-o nociva à saúde ou reduzindo-lhe o valor nutritivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Corromper, adulterar, falsificar ou alterar substância ou produto alimentício destinado a consumo, tornando-o nociva à saúde ou reduzindo-lhe o valor nutritivo:"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "tornando-o nociva à saúde",
+          "why": "The adjective does not agree with its pronoun: \"tornando-o nociva\" should read \"tornando-o nocivo\" (o produto). The meaning is clear; Lei nº 9.677/1998 (data/source2/l9677.htm) prints \"tornando-o nocivo à saúde\", so \"nociva\" is the compilation's slip.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1-A",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (fabricante, vendedor ou distribuidor)",
+          "what": "Incorre nas penas do artigo quem fabrica, vende, expõe à venda, importa, tem em depósito para vender ou, de qualquer forma, distribui ou entrega a consumo a substância alimentícia ou o produto falsificado, corrompido ou adulterado.",
+          "cond": [
+            "fabricar, vender, expor à venda, importar, depositar para vender ou distribuir a substância ou produto falsificado, corrompido ou adulterado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:272",
+              "path": ""
+            }
+          ],
+          "quote": "Incorre nas penas deste artigo quem fabrica, vende, expõe à venda, importa, tem em depósito para vender ou, de qualquer forma, distribui ou entrega a consumo a substância alimentícia ou o produto falsificado, corrompido ou adulterado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente",
+          "what": "Está sujeito às mesmas penas quem pratica as ações previstas no artigo em relação a bebidas, com ou sem teor alcoólico.",
+          "cond": [
+            "ações previstas no artigo em relação a bebidas, com ou sem teor alcoólico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CP:272",
+              "path": ""
+            }
+          ],
+          "quote": "Está sujeito às mesmas penas quem pratica as ações previstas neste artigo em relação a bebidas, com ou sem teor alcoólico."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "crime",
+          "who": "agente (culposo)",
+          "what": "No caso de crime culposo, a pena é de detenção de um a dois anos, e multa.",
+          "cond": [
+            "crime culposo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o crime é culposo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

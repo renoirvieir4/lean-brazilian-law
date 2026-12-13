@@ -1,0 +1,305 @@
+{
+  "art": "CF:158",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Pertencem aos Municípios:\" introduz os incisos I a IV, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Pertencem aos Municípios o produto da arrecadação do imposto da União sobre renda e proventos incidente na fonte sobre rendimentos pagos, a qualquer título, por eles, por suas autarquias e pelas fundações que instituírem e mantiverem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Pertencem aos Municípios cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural relativo aos imóveis neles situados, cabendo a totalidade se houver a opção do art. 153, § 4º, III.",
+          "cond": [
+            "hipótese de opção a que se refere o art. 153, § 4º, III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "50% (cinquenta por cento); totalidade na hipótese de opção",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "p4/III"
+            }
+          ],
+          "quote": "cinqüenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Pertencem a cada Município cinquenta por cento do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seu território e, quanto a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seu território.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "50% (cinquenta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seus territórios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Pertencem aos Municípios vinte e cinco por cento do produto das parcelas do Estado indicadas nas alíneas a e b deste inciso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "25% (vinte e cinco por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "25% (vinte e cinco por cento):"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Pertencem aos Municípios vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "25% (vinte e cinco por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Pertencem aos Municípios vinte e cinco por cento do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "25% (vinte e cinco por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            }
+          ],
+          "quote": "do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "As parcelas dos Municípios do inciso IV, \"a\", são creditadas conforme os critérios dos incisos I e II deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:158",
+              "path": "IV/a"
+            }
+          ],
+          "quote": "serão creditadas conforme os seguintes critérios:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Sessenta e cinco por cento, no mínimo, das parcelas do inciso IV, \"a\", são creditados na proporção do valor adicionado nas operações de circulação de mercadorias e nas prestações de serviços realizadas no território de cada Município.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "65% (sessenta e cinco por cento), no mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Até trinta e cinco por cento das parcelas do inciso IV, \"a\", são creditados conforme lei estadual, observada a distribuição de no mínimo dez pontos percentuais com base em indicadores educacionais de melhoria e de equidade.",
+          "cond": [
+            "conforme lei estadual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até 35% (trinta e cinco por cento); no mínimo 10 (dez) pontos percentuais por indicadores educacionais",
+          "scope": "",
+          "refs": [],
+          "quote": "até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "As parcelas dos Municípios do inciso IV, \"b\" (parcela do imposto do art. 156-A distribuída aos Estados), são creditadas conforme os incisos I a IV deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:158",
+              "path": "IV/b"
+            }
+          ],
+          "quote": "serão creditadas conforme os seguintes critérios:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Oitenta por cento das parcelas do inciso IV, \"b\", são creditados na proporção da população.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "80% (oitenta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "80% (oitenta por cento) na proporção da população;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Dez por cento das parcelas do inciso IV, \"b\", são creditados com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos, conforme lei estadual.",
+          "cond": [
+            "conforme lei estadual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "10% (dez por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "10% (dez por cento) com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos, de acordo com o que dispuser lei estadual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Cinco por cento das parcelas do inciso IV, \"b\", são creditados com base em indicadores de preservação ambiental, conforme lei estadual.",
+          "cond": [
+            "conforme lei estadual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "5% (cinco por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "5% (cinco por cento) com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios do Estado",
+          "what": "Cinco por cento das parcelas do inciso IV, \"b\", são creditados em montantes iguais para todos os Municípios do Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "5% (cinco por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "5% (cinco por cento) em montantes iguais para todos os Municípios do Estado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

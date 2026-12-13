@@ -1,0 +1,49 @@
+{
+  "art": "CF:106",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"São órgãos da Justiça Federal:\" introduz os incisos I e II, que enumeram os órgãos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais Regionais Federais",
+          "what": "Os Tribunais Regionais Federais são órgãos da Justiça Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais Regionais Federais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Juízes Federais",
+          "what": "Os Juízes Federais são órgãos da Justiça Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Juízes Federais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

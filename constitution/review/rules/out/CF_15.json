@@ -1,0 +1,162 @@
+{
+ "art": "CF:15",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Poder Público",
+     "what": "É vedada a cassação de direitos políticos; a perda ou a suspensão desses direitos só ocorre nos casos enumerados nos incisos I a V.",
+     "cond": [],
+     "exc": [
+      "perda ou suspensão nos casos dos incisos I a V"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "naturalizado cuja naturalização seja cancelada",
+     "what": "Há perda ou suspensão dos direitos políticos no caso de cancelamento da naturalização por sentença transitada em julgado.",
+     "cond": [
+      "cancelamento da naturalização por sentença transitada em julgado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cancelamento da naturalização por sentença transitada em julgado;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "pessoa com incapacidade civil absoluta",
+     "what": "Há perda ou suspensão dos direitos políticos no caso de incapacidade civil absoluta.",
+     "cond": [
+      "incapacidade civil absoluta"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "incapacidade civil absoluta;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "condenado por crime",
+     "what": "Há perda ou suspensão dos direitos políticos no caso de condenação criminal transitada em julgado, enquanto durarem seus efeitos.",
+     "cond": [
+      "condenação criminal transitada em julgado"
+     ],
+     "exc": [],
+     "when": "enquanto durarem seus efeitos",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "condenação criminal transitada em julgado, enquanto durarem seus efeitos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III-A",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "pessoa presa provisoriamente",
+     "what": "Há perda ou suspensão dos direitos políticos no caso de prisão provisória, durante o período de recolhimento.",
+     "cond": [
+      "prisão provisória"
+     ],
+     "exc": [],
+     "when": "durante o período de recolhimento",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "prisão provisória, durante o período de recolhimento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "pessoa que recusa obrigação legal a todos imposta ou prestação alternativa",
+     "what": "Há perda ou suspensão dos direitos políticos no caso de recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII.",
+     "cond": [
+      "recusa de cumprir obrigação a todos imposta ou prestação alternativa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:5",
+       "path": "VIII"
+      }
+     ],
+     "quote": "recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "V",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "agente de improbidade administrativa",
+     "what": "Há suspensão dos direitos políticos no caso de improbidade administrativa, nos termos do art. 37, § 4º.",
+     "cond": [
+      "improbidade administrativa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:37",
+       "path": "p4"
+      }
+     ],
+     "quote": "improbidade administrativa, nos termos do art. 37, § 4º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

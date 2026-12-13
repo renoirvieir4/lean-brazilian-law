@@ -1,0 +1,211 @@
+{
+  "art": "CF:66",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Casa do Congresso Nacional que concluiu a votação; Presidente da República",
+          "what": "A Casa do Congresso Nacional na qual se tenha concluído a votação do projeto de lei envia-o ao Presidente da República, que, aquiescendo, o sanciona.",
+          "cond": [
+            "votação do projeto concluída nessa Casa",
+            "aquiescência do Presidente da República (para a sanção)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A Casa na qual tenha sido concluída a votação enviará o projeto de lei ao Presidente da República, que, aquiescendo, o sancionará."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "Se considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, o Presidente deve vetá-lo, total ou parcialmente.",
+          "cond": [
+            "Presidente considera o projeto inconstitucional ou contrário ao interesse público, no todo ou em parte"
+          ],
+          "exc": [],
+          "when": "no prazo de quinze dias úteis, contados da data do recebimento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento"
+        },
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "O Presidente deve comunicar ao Presidente do Senado Federal os motivos do veto, em quarenta e oito horas.",
+          "cond": [],
+          "exc": [],
+          "when": "dentro de quarenta e oito horas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comunicará, dentro de quarenta e oito horas, ao Presidente do Senado Federal os motivos do veto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "O veto parcial não pode recair sobre parte de um dispositivo: abrange somente o texto integral de artigo, parágrafo, inciso ou alínea.",
+          "cond": [
+            "veto parcial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente da República",
+          "what": "Decorrido o prazo de quinze dias sem veto, o silêncio do Presidente importa sanção do projeto.",
+          "cond": [
+            "silêncio do Presidente após o prazo"
+          ],
+          "exc": [],
+          "when": "decorrido o prazo de quinze dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "Decorrido o prazo de quinze dias",
+          "why": "§ 3º calls the veto period 'o prazo de quinze dias', but § 1º fixes it as 'quinze dias úteis'; 'úteis' is missing (read literally, calendar days would end the period sooner). The definite article 'o prazo' points back to § 1º, so the meaning is clear; the slip is in the 1988 text.",
+          "other": [
+            {
+              "art": "CF:66",
+              "path": "p1"
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional, em sessão conjunta; Deputados e Senadores",
+          "what": "O veto é apreciado em sessão conjunta do Congresso no prazo de trinta dias a contar do recebimento e só pode ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores.",
+          "cond": [],
+          "exc": [],
+          "when": "dentro de trinta dias a contar de seu recebimento",
+          "amt": "maioria absoluta dos Deputados e Senadores",
+          "scope": "",
+          "refs": [],
+          "quote": "O veto será apreciado em sessão conjunta, dentro de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional; Presidente da República",
+          "what": "Se o veto não for mantido, o projeto é enviado ao Presidente da República para promulgação.",
+          "cond": [
+            "veto não mantido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se o veto não for mantido, será o projeto enviado, para promulgação, ao Presidente da República."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "Esgotado sem deliberação o prazo do § 4º, o veto é colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final.",
+          "cond": [
+            "prazo do § 4º esgotado sem deliberação"
+          ],
+          "exc": [],
+          "when": "na sessão imediata, até sua votação final",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:66",
+              "path": "p4"
+            }
+          ],
+          "quote": "Esgotado sem deliberação o prazo estabelecido no § 4º, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente do Senado Federal; Vice-Presidente do Senado Federal",
+          "what": "Se o Presidente da República não promulgar a lei, nos casos dos §§ 3º e 5º, cabe ao Presidente do Senado promulgá-la e, se este não o fizer no mesmo prazo, ao Vice-Presidente do Senado.",
+          "cond": [
+            "Presidente da República não promulga nos casos dos §§ 3º e 5º"
+          ],
+          "exc": [],
+          "when": "dentro de quarenta e oito horas",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:66",
+              "path": "p3"
+            },
+            {
+              "art": "CF:66",
+              "path": "p5"
+            }
+          ],
+          "quote": "Se a lei não for promulgada dentro de quarenta e oito horas pelo Presidente da República, nos casos dos § 3º e § 5º, o Presidente do Senado a promulgará, e, se este não o fizer em igual prazo, caberá ao Vice-Presidente do Senado fazê-lo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

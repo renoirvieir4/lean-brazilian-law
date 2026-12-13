@@ -1,0 +1,64 @@
+{
+ "art": "ADCT:135",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disciplina a utilização dos créditos, inclusive presumidos, do IPI (art. 153, IV) e das contribuições do art. 195, I, b e IV, e do PIS (art. 239) não apropriados ou não utilizados até a extinção desses tributos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "IV"
+      },
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      },
+      {
+       "art": "CF:195",
+       "path": "V"
+      }
+     ],
+     "quote": "Lei complementar disciplinará a forma de utilização dos créditos, inclusive presumidos, do imposto de que trata o art. 153, IV"
+    },
+    {
+     "kind": "permission",
+     "who": "contribuintes titulares de créditos",
+     "what": "Para os créditos que cumpram os requisitos da legislação vigente na data da extinção dos tributos, mantém-se a compensação com outros tributos federais, inclusive a CBS (art. 195, V), ou o ressarcimento em dinheiro.",
+     "cond": [
+      "créditos que cumpram os requisitos da legislação vigente na data da extinção dos tributos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "V"
+      }
+     ],
+     "quote": "mantendo-se, apenas para os créditos que cumpram os requisitos estabelecidos na legislação vigente na data da extinção de tais tributos, a permissão para compensação com outros tributos federais"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

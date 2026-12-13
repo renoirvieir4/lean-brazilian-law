@@ -1,0 +1,85 @@
+{
+ "art": "ADCT:41",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poderes Executivos da União, dos Estados, do DF e dos Municípios",
+     "what": "Os Poderes Executivos reavaliam todos os incentivos fiscais setoriais em vigor e propõem aos Poderes Legislativos as medidas cabíveis.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os Poderes Executivos da União, dos Estados, do Distrito Federal e dos Municípios reavaliarão todos os incentivos fiscais de natureza setorial ora em vigor, propondo aos Poderes Legislativos respectivos as medidas cabíveis."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "incentivos fiscais não confirmados por lei",
+     "what": "Consideram-se revogados, após dois anos da promulgação, os incentivos fiscais que não forem confirmados por lei.",
+     "cond": [
+      "incentivos não confirmados por lei"
+     ],
+     "exc": [],
+     "when": "após dois anos, a partir da promulgação da Constituição",
+     "amt": "dois anos",
+     "scope": "",
+     "refs": [],
+     "quote": "Considerar-se-ão revogados após dois anos, a partir da data da promulgação da Constituição, os incentivos que não forem confirmados por lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "beneficiários de incentivos concedidos sob condição e com prazo certo",
+     "what": "A revogação não prejudica os direitos já adquiridos, naquela data, em incentivos concedidos sob condição e com prazo certo.",
+     "cond": [
+      "incentivos concedidos sob condição e com prazo certo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A revogação não prejudicará os direitos que já tiverem sido adquiridos, àquela data, em relação a incentivos concedidos sob condição e com prazo certo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Estados",
+     "what": "Os incentivos concedidos por convênio entre Estados, nos termos do art. 23, § 6º, da Constituição de 1967, também devem ser reavaliados e reconfirmados nos prazos deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "nos prazos deste artigo",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os incentivos concedidos por convênio entre Estados, celebrados nos termos do art. 23, § 6º, da Constituição de 1967, com a redação da Emenda Constitucional nº 1, de 17 de outubro de 1969, também deverão ser reavaliados e reconfirmados nos prazos deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

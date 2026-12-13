@@ -1,0 +1,126 @@
+{
+  "art": "CF:33",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei (União)",
+          "what": "A lei dispõe sobre a organização administrativa e judiciária dos Territórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre a organização administrativa e judiciária dos Territórios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Territórios",
+          "what": "Os Territórios podem ser divididos em Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão ser divididos em Municípios"
+        },
+        {
+          "kind": "organization",
+          "who": "Municípios dos Territórios",
+          "what": "Aos Municípios dos Territórios aplica-se, no que couber, o disposto no Capítulo IV deste Título (arts. 29 a 31, Dos Municípios).",
+          "cond": [
+            "no que couber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29",
+              "path": ""
+            },
+            {
+              "art": "CF:29-A",
+              "path": ""
+            },
+            {
+              "art": "CF:30",
+              "path": ""
+            },
+            {
+              "art": "CF:31",
+              "path": ""
+            }
+          ],
+          "quote": "aos quais se aplicará, no que couber, o disposto no Capítulo IV deste Título"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Governo do Território; Congresso Nacional; Tribunal de Contas da União",
+          "what": "As contas do Governo do Território são submetidas ao Congresso Nacional, com parecer prévio do Tribunal de Contas da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As contas do Governo do Território serão submetidas ao Congresso Nacional, com parecer prévio do Tribunal de Contas da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Territórios Federais com mais de cem mil habitantes",
+          "what": "Nos Territórios Federais com mais de cem mil habitantes há órgãos judiciários de primeira e segunda instância, membros do Ministério Público e defensores públicos federais, além do Governador nomeado.",
+          "cond": [
+            "Território Federal com mais de cem mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais de cem mil habitantes",
+          "scope": "",
+          "refs": [],
+          "quote": "haverá órgãos judiciários de primeira e segunda instância, membros do Ministério Público e defensores públicos federais"
+        },
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei dispõe sobre as eleições para a Câmara Territorial e sobre a competência deliberativa dela.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a lei disporá sobre as eleições para a Câmara Territorial e sua competência deliberativa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

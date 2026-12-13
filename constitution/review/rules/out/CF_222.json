@@ -1,0 +1,160 @@
+{
+ "art": "CF:222",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "empresas jornalísticas e de radiodifusão sonora e de sons e imagens (proprietários)",
+     "what": "Só podem ser proprietárias dessas empresas pessoas que sejam brasileiras natas ou naturalizadas há mais de dez anos, ou pessoas jurídicas constituídas sob as leis brasileiras com sede no País.",
+     "cond": [
+      "brasileiro nato, ou naturalizado há mais de dez anos, ou pessoa jurídica constituída sob as leis brasileiras com sede no País"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "mais de dez anos de naturalização",
+     "scope": "",
+     "refs": [],
+     "quote": "A propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens é privativa de brasileiros natos ou naturalizados há mais de dez anos, ou de pessoas jurídicas constituídas sob as leis brasileiras e que tenham sede no País."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "empresas jornalísticas e de radiodifusão (sócios brasileiros)",
+     "what": "Em qualquer caso, pelo menos 70% do capital total e do capital votante dessas empresas deve pertencer, direta ou indiretamente, a brasileiros natos ou naturalizados há mais de dez anos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "pelo menos setenta por cento (70%) do capital total e do capital votante",
+     "scope": "",
+     "refs": [],
+     "quote": "pelo menos setenta por cento do capital total e do capital votante das empresas jornalísticas e de radiodifusão sonora e de sons e imagens deverá pertencer, direta ou indiretamente, a brasileiros natos ou naturalizados há mais de dez anos,"
+    },
+    {
+     "kind": "duty",
+     "who": "brasileiros natos ou naturalizados há mais de dez anos (sócios)",
+     "what": "Esses brasileiros exercem obrigatoriamente a gestão das atividades e estabelecem o conteúdo da programação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "que exercerão obrigatoriamente a gestão das atividades e estabelecerão o conteúdo da programação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiros natos ou naturalizados há mais de dez anos",
+     "what": "A responsabilidade editorial e as atividades de seleção e direção da programação veiculada são privativas de brasileiros natos ou naturalizados há mais de dez anos, em qualquer meio de comunicação social.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "mais de dez anos de naturalização",
+     "scope": "",
+     "refs": [],
+     "quote": "A responsabilidade editorial e as atividades de seleção e direção da programação veiculada são privativas de brasileiros natos ou naturalizados há mais de dez anos, em qualquer meio de comunicação social."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "meios de comunicação social eletrônica",
+     "what": "Os meios de comunicação social eletrônica devem observar os princípios do art. 221, independentemente da tecnologia utilizada para a prestação do serviço, na forma de lei específica.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:221",
+       "path": ""
+      }
+     ],
+     "quote": "deverão observar os princípios enunciados no art. 221, na forma de lei específica,"
+    },
+    {
+     "kind": "duty",
+     "who": "lei específica (legislador)",
+     "what": "Lei específica garantirá a prioridade de profissionais brasileiros na execução de produções nacionais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "que também garantirá a prioridade de profissionais brasileiros na execução de produções nacionais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei (legislador)",
+     "what": "Lei disciplinará a participação de capital estrangeiro nas empresas de que trata o § 1º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:222",
+       "path": "p1"
+      }
+     ],
+     "quote": "Lei disciplinará a participação de capital estrangeiro nas empresas de que trata o § 1º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "empresas de que trata o § 1º",
+     "what": "As alterações de controle societário dessas empresas são comunicadas ao Congresso Nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:222",
+       "path": "p1"
+      }
+     ],
+     "quote": "As alterações de controle societário das empresas de que trata o § 1º serão comunicadas ao Congresso Nacional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

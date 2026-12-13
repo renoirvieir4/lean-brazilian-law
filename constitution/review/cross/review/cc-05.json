@@ -1,0 +1,17 @@
+{
+ "batch": "cc-05",
+ "verdicts": [],
+ "added": [
+  {
+   "kind": "contradiction",
+   "site": {"art": "CC:732", "path": ""},
+   "quote": "desde que não contrariem as disposições deste Código, os preceitos constantes da legislação especial e de tratados e convenções internacionais",
+   "target": [
+    {"art": "CF:178", "path": "", "quote": "devendo, quanto à ordenação do transporte internacional, observar os acordos firmados pela União, atendido o princípio da reciprocidade"}
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CC 732 applies treaties and conventions to every transport contract only where they do not contradict the Code, so when a convention on international carriage departs from the Code (for example, on the carrier's liability or its limits), the Code's rule governs. CF 178 requires the law that orders transport to observe, for international transport, the agreements the Union has signed, subject to reciprocity. In an international carriage where such an agreement and the Code differ, the Code's priority clause and the Constitution's command cannot both be followed. The Constitution prevails, and the clause is unconstitutional as applied to international transport (the Code is of 2002). The severity is medium because the Supreme Court has read art. 178 to give the Warsaw and Montreal Conventions priority (RE 636.331 and ARE 766.618, Tema 210, against the consumer code), and practice follows that reading."
+  }
+ ]
+}

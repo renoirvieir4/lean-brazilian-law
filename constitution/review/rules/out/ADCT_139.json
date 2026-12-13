@@ -1,0 +1,102 @@
+{
+ "art": "ADCT:139",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Caput apenas introduz os incisos I a III, que enumeram as vedações."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "ente federativo",
+     "what": "É vedada a imposição de quaisquer limites à execução da programação orçamentária e financeira das fontes vinculadas aos fundos do § 11 do art. 144 CF e ao Funapol, salvo frustração na arrecadação das receitas correspondentes.",
+     "cond": [],
+     "exc": [
+      "exceto quando houver frustração na arrecadação das receitas correspondentes"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:144",
+       "path": "p11"
+      }
+     ],
+     "quote": "a imposição de quaisquer limites à execução da programação orçamentária e financeira relativa às fontes vinculadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "ente federativo",
+     "what": "É vedada a alocação orçamentária dos valores de fontes vinculadas aos fundos do inciso I em reservas de contingência de natureza primária ou financeira.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:139",
+       "path": "I"
+      }
+     ],
+     "quote": "a alocação orçamentária dos valores provenientes de fontes vinculadas aos fundos a que se refere o inciso I deste caput em reservas de contingência de natureza primária ou financeira; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "ente federativo",
+     "what": "É vedada a transposição dos recursos dos fundos do inciso I, inclusive os equivalentes estaduais e distritais, para o Tesouro do respectivo ente federativo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:139",
+       "path": "I"
+      }
+     ],
+     "quote": "a transposição dos recursos dos fundos a que se refere o inciso I deste caput, inclusive equivalentes em âmbito estadual e distrital, para o Tesouro do respectivo ente federativo"
+    },
+    {
+     "kind": "allocation",
+     "who": "ente federativo",
+     "what": "O saldo dos recursos dos fundos do inciso I fica creditado à conta do próprio fundo ao final do exercício.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:139",
+       "path": "I"
+      }
+     ],
+     "quote": "ficando o saldo creditado à conta do próprio fundo ao final do exercício."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+  "art": "CF:194",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Poderes Públicos e sociedade",
+          "what": "A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Público",
+          "what": "Compete ao Poder Público, nos termos da lei, organizar a seguridade social com base nos objetivos enumerados nos incisos deste parágrafo.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se a universalidade da cobertura e do atendimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "universalidade da cobertura e do atendimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se a uniformidade e a equivalência dos benefícios e serviços às populações urbanas e rurais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se a seletividade e a distributividade na prestação dos benefícios e serviços.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "seletividade e distributividade na prestação dos benefícios e serviços;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/IV",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se a irredutibilidade do valor dos benefícios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "irredutibilidade do valor dos benefícios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/V",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se a equidade na forma de participação no custeio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "eqüidade na forma de participação no custeio;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/VI",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se a diversidade da base de financiamento, com receitas e despesas da saúde, da previdência e da assistência social identificadas em rubricas contábeis específicas, preservado o caráter contributivo da previdência social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "diversidade da base de financiamento, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/VII",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na organização da seguridade social observa-se o caráter democrático e descentralizado da administração, com gestão quadripartite e participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:194",
+              "path": "pu"
+            }
+          ],
+          "quote": "caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

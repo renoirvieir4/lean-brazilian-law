@@ -1,0 +1,678 @@
+[
+ {
+  "art": "CF:43",
+  "path": "p3",
+  "citation": "§ 2º",
+  "verdict": "wrong",
+  "should": "CF:43 p2/IV",
+  "note": "Read as '§ 2º' → CF:43 p2; the words cite '§ 2º, IV' (the drought regions of inciso IV).",
+  "batch": "batch-04",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:43",
+  "path": "p4",
+  "citation": "§ 2º",
+  "verdict": "wrong",
+  "should": "CF:43 p2/III",
+  "note": "Read as '§ 2º' → CF:43 p2; the words cite '§ 2º, III' (the tax incentives of inciso III).",
+  "batch": "batch-04",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:48",
+  "path": "XV",
+  "citation": "153, § 2º, I",
+  "verdict": "wrong",
+  "should": "CF:153 p2/I",
+  "note": "Read as '§ 2º' → CF:39 p2 (contextual); the words cite art. 153, § 2º, I. The program now reads it as CF:153 p2/I. The same list's '150, II' and '153, III' were not read at all (should be CF:150 II, CF:153 III).",
+  "batch": "batch-05",
+  "status": "partial: the correction names part of a longer citation; not applied"
+ },
+ {
+  "art": "CF:54",
+  "path": "II/b",
+  "citation": "inciso I, \"a\"",
+  "verdict": "wrong",
+  "should": "CF:54 I/a",
+  "note": "Read as 'inciso I' → CF:54 I; the alínea \"a\" in quotes was dropped.",
+  "batch": "batch-05",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:54",
+  "path": "II/c",
+  "citation": "inciso I, \"a\"",
+  "verdict": "wrong",
+  "should": "CF:54 I/a",
+  "note": "Read as 'inciso I' → CF:54 I; the alínea \"a\" in quotes was dropped.",
+  "batch": "batch-05",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:77",
+  "path": "p5",
+  "citation": "parágrafos anteriores",
+  "verdict": "wrong",
+  "should": "CF:77 p3, CF:77 p4",
+  "note": "Plural 'parágrafos anteriores' read as § 4º only; the tie for second place arises in both § 3º (the two most voted go to the second round) and § 4º (the next most voted is called).",
+  "batch": "batch-06",
+  "status": "applied"
+ },
+ {
+  "art": "CF:93",
+  "path": "VIII-A",
+  "citation": "inciso II do caput",
+  "verdict": "wrong",
+  "should": "CF:93 II/a, CF:93 II/b, CF:93 II/c, CF:93 II/e",
+  "note": "The words cite 'alíneas \"a\", \"b\", \"c\" e \"e\" do inciso II do caput'; the alíneas were dropped and only CF:93 II was read.",
+  "batch": "batch-06",
+  "status": "applied"
+ },
+ {
+  "art": "CF:93",
+  "path": "VIII-B",
+  "citation": "inciso II do caput",
+  "verdict": "wrong",
+  "should": "CF:93 II/a, CF:93 II/b, CF:93 II/c, CF:93 II/e",
+  "note": "Same as VIII-A: the alíneas \"a\", \"b\", \"c\" e \"e\" were dropped.",
+  "batch": "batch-06",
+  "status": "applied"
+ },
+ {
+  "art": "CF:100",
+  "path": "p29",
+  "citation": "§§ 20 ou 23",
+  "verdict": "wrong",
+  "should": "CF:100 p20, CF:100 p23",
+  "note": "The machine read only '§§ 20' and resolved it to p20; the words cite §§ 20 ou 23, and § 23 was dropped.",
+  "batch": "batch-07",
+  "status": "applied"
+ },
+ {
+  "art": "CF:146",
+  "path": "p1",
+  "citation": "inciso III",
+  "verdict": "wrong",
+  "should": "CF:146 III/d",
+  "note": "Read as 'inciso III' -> CF:146 p1/III (the paragraph's own inciso); the words cite 'inciso III, d' of the caput (the lei complementar on micro and small enterprises).",
+  "batch": "batch-10",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:150",
+  "path": "p1",
+  "citation": "inciso III",
+  "verdict": "wrong",
+  "should": "CF:150 III/b, CF:150 III/c",
+  "note": "Both 'inciso III' read as CF:150 III; the words cite 'inciso III, b' and 'inciso III, c', and the alíneas were dropped.",
+  "batch": "batch-10",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "CF:150",
+  "path": "p2",
+  "citation": "inciso VI",
+  "verdict": "wrong",
+  "should": "CF:150 VI/a",
+  "note": "Read as CF:150 VI; the words cite 'inciso VI, \"a\"' and the alínea was dropped.",
+  "batch": "batch-10",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:150",
+  "path": "p3",
+  "citation": "inciso VI",
+  "verdict": "wrong",
+  "should": "CF:150 VI/a",
+  "note": "Read as CF:150 VI; the words cite 'inciso VI, \"a\"' and the alínea was dropped.",
+  "batch": "batch-10",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:150",
+  "path": "p4",
+  "citation": "inciso VI",
+  "verdict": "wrong",
+  "should": "CF:150 VI/b, CF:150 VI/c",
+  "note": "Read as CF:150 VI; the words cite 'inciso VI, alíneas \"b\" e \"c\"' and the alíneas were dropped.",
+  "batch": "batch-10",
+  "status": "applied"
+ },
+ {
+  "art": "CF:153",
+  "path": "p3",
+  "citation": "inciso IV",
+  "verdict": "wrong",
+  "should": "CF:153 IV",
+  "note": "Read as CF:153 p3/IV (the paragraph's own inciso); 'O imposto previsto no inciso IV' is the IPI of the caput's inciso IV, as § 2º cites inciso III and § 4º inciso VI.",
+  "batch": "batch-10",
+  "status": "applied"
+ },
+ {
+  "art": "CF:155",
+  "path": "p1",
+  "citation": "inciso I",
+  "verdict": "wrong",
+  "should": "CF:155 I",
+  "note": "'O imposto previsto no inciso I' é o ITCMD do caput, não o inciso I do próprio § 1º.",
+  "batch": "batch-11",
+  "status": "applied"
+ },
+ {
+  "art": "CF:155",
+  "path": "p2",
+  "citation": "inciso II",
+  "verdict": "wrong",
+  "should": "CF:155 II",
+  "note": "'O imposto previsto no inciso II' é o ICMS do caput, não o inciso II do próprio § 2º.",
+  "batch": "batch-11",
+  "status": "applied"
+ },
+ {
+  "art": "CF:155",
+  "path": "p6",
+  "citation": "inciso III",
+  "verdict": "wrong",
+  "should": "CF:155 III",
+  "note": "'O imposto previsto no inciso III' é o IPVA do caput, não o inciso III do próprio § 6º.",
+  "batch": "batch-11",
+  "status": "applied"
+ },
+ {
+  "art": "CF:156",
+  "path": "p1",
+  "citation": "inciso I",
+  "verdict": "wrong",
+  "should": "CF:156 I",
+  "note": "'o imposto previsto no inciso I' é o IPTU do caput, não o inciso I do próprio § 1º.",
+  "batch": "batch-11",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "CF:156",
+  "path": "p2",
+  "citation": "inciso II",
+  "verdict": "wrong",
+  "should": "CF:156 II",
+  "note": "'O imposto previsto no inciso II' é o ITBI do caput, não o inciso II do próprio § 2º.",
+  "batch": "batch-11",
+  "status": "applied"
+ },
+ {
+  "art": "CF:158",
+  "path": "p1",
+  "citation": "inciso IV",
+  "verdict": "wrong",
+  "should": "CF:158 IV/a",
+  "note": "Read as 'inciso IV' -> CF:158 IV; the words cite 'inciso IV, \"a\"' (the ICMS share) and the alínea was dropped.",
+  "batch": "batch-12",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:158",
+  "path": "p2",
+  "citation": "inciso IV",
+  "verdict": "wrong",
+  "should": "CF:158 IV/b",
+  "note": "Read as CF:158 p2/IV (the paragraph's own inciso IV); the words cite 'inciso IV, \"b\"' of the caput (the IBS share).",
+  "batch": "batch-12",
+  "status": "already read right"
+ },
+ {
+  "art": "CF:159",
+  "path": "III",
+  "citation": "inciso II",
+  "verdict": "wrong",
+  "should": "CF:177 p4/II/c, CF:177 p4/II/d",
+  "note": "Read as CF:159 II (sameArticle); the words cite 'as alíneas \"c\" e \"d\" do inciso II do referido parágrafo', i.e. art. 177, § 4º, II, c and d (CIDE destinations).",
+  "batch": "batch-12",
+  "status": "applied"
+ },
+ {
+  "art": "CF:165",
+  "path": "p7",
+  "citation": "§ 5º",
+  "verdict": "wrong",
+  "should": "CF:165 p5/I, CF:165 p5/II",
+  "note": "Read as CF:165 p5; the words cite '§ 5º, I e II' (orçamento fiscal and de investimento) and the incisos were dropped.",
+  "batch": "batch-12",
+  "status": "applied"
+ },
+ {
+  "art": "CF:167",
+  "path": "p4",
+  "citation": "inciso I",
+  "verdict": "wrong",
+  "should": "CF:159 I/a, CF:159 I/b, CF:159 I/d, CF:159 I/e, CF:159 I/f",
+  "note": "Read as CF:159 I; the words cite 'as alíneas \"a\", \"b\", \"d\", \"e\" e \"f\" do inciso I' (alínea c excluded) and the alíneas were dropped.",
+  "batch": "batch-12",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "CF:169",
+  "path": "p6",
+  "citation": "parágrafos anteriores",
+  "verdict": "wrong",
+  "should": "CF:169 p3, CF:169 p4",
+  "note": "Plural 'parágrafos anteriores' read as § 5º only; § 5º is the indemnity. The reduction of posts is in § 3º (exoneração of non-stable servants) and § 4º (loss of post by stable servants).",
+  "batch": "batch-12",
+  "status": "applied"
+ },
+ {
+  "art": "CF:177",
+  "path": "III",
+  "citation": "incisos anteriores",
+  "verdict": "wrong",
+  "should": "CF:177 I, CF:177 II",
+  "batch": "batch-13",
+  "status": "applied"
+ },
+ {
+  "art": "CF:195",
+  "path": "p9",
+  "citation": "inciso I do caput",
+  "verdict": "wrong",
+  "should": "CF:195 I/b, CF:195 I/c",
+  "note": "The second citation is 'alíneas \"b\" e \"c\" do inciso I do caput'; the alíneas were dropped and only CF:195 I was read (the first 'inciso I do caput' → CF:195 I is right).",
+  "batch": "batch-14",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "CF:195",
+  "path": "p12",
+  "citation": "incisos I",
+  "verdict": "wrong",
+  "should": "CF:195 I/b, CF:195 IV",
+  "note": "The words cite 'incisos I, b; e IV do capu t'; the alínea b was dropped and inciso IV was not read at all.",
+  "batch": "batch-14",
+  "status": "applied"
+ },
+ {
+  "art": "CF:195",
+  "path": "p16",
+  "citation": "§ 3º, § 5º",
+  "verdict": "wrong",
+  "should": "CF:156-A p3, CF:156-A p5/II, CF:156-A p5/III, CF:156-A p5/IV, CF:156-A p5/V, CF:156-A p5/VI, CF:156-A p5/IX",
+  "note": "Read as CF:195 p3, CF:195 p5 (sameArticle); the words cite art. 156-A, § 3º, and § 5º, II a VI e IX. The program now reads them right.",
+  "batch": "batch-14",
+  "status": "partial: the correction names part of a longer citation; not applied"
+ },
+ {
+  "art": "CF:195",
+  "path": "p16",
+  "citation": "§§ 6º a 11 e 13",
+  "verdict": "wrong",
+  "should": "CF:156-A p6, CF:156-A p7, CF:156-A p8, CF:156-A p9, CF:156-A p10, CF:156-A p11, CF:156-A p13",
+  "note": "Read as CF:195 p6, CF:195 p11, CF:195 p13 (sameArticle, the range's middle dropped and p13 revoked); the words cite art. 156-A, §§ 6º a 11 e 13. The program now reads them right.",
+  "batch": "batch-14",
+  "status": "partial: the correction names part of a longer citation; not applied"
+ },
+ {
+  "art": "CF:212-A",
+  "path": "II/c",
+  "citation": "inciso I",
+  "verdict": "wrong",
+  "should": "CF:159 I/a, CF:159 I/b",
+  "note": "Read as 'inciso I' -> CF:159 I (contextual); the words cite 'as alíneas \"a\" e \"b\" do inciso I ... do caput do art. 159', and the alíneas were dropped.",
+  "batch": "batch-15",
+  "status": "matches 3 citations"
+ },
+ {
+  "art": "CF:212-A",
+  "path": "XIV",
+  "citation": "inciso V",
+  "verdict": "wrong",
+  "should": "CF:212-A V/a, CF:212-A V/b, CF:212-A V/c",
+  "note": "The second of the two 'inciso V' readings: the words cite 'as alíneas \"a\", \"b\" e \"c\" do inciso V deste artigo', and the alíneas were dropped. The first ('inciso V docaput') is right as CF:212-A V.",
+  "batch": "batch-15",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "CF:223",
+  "path": "p3",
+  "citation": "parágrafos anteriores",
+  "verdict": "wrong",
+  "should": "CF:223 p1, CF:223 p2",
+  "note": "Plural 'parágrafos anteriores' read as § 2º only; the Congress deliberates on the act within the period of § 1º and by the quorum of § 2º.",
+  "batch": "batch-15",
+  "status": "applied"
+ },
+ {
+  "art": "CF:225",
+  "path": "p1/VIII",
+  "citation": "art. 195, I, \"b\"",
+  "verdict": "wrong",
+  "should": "CF:195 I/b, CF:195 IV, CF:195 V",
+  "note": "The words cite 'art. 195, I, \"b\", IV e V'; only I/b was read, and incisos IV and V of art. 195 (importer contribution and CBS) were dropped.",
+  "batch": "batch-15",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:10",
+  "path": "I",
+  "citation": "art. 6º",
+  "verdict": "wrong",
+  "should": "external (Lei nº 5.107, de 13 de setembro de 1966, art. 6º)",
+  "note": "Read as CF:6 caput; the words cite 'art. 6º, \"caput\" e § 1º, da Lei nº 5.107', a statute outside the corpus.",
+  "batch": "batch-17",
+  "status": "applied (external)"
+ },
+ {
+  "art": "ADCT:10",
+  "path": "I",
+  "citation": "caput",
+  "verdict": "wrong",
+  "should": "external (caput of art. 6º of Lei nº 5.107/1966)",
+  "note": "Read as ADCT:10 caput (sameArticle); the 'caput' is that of art. 6º of Lei nº 5.107/1966.",
+  "batch": "batch-17",
+  "status": "applied (external)"
+ },
+ {
+  "art": "ADCT:14",
+  "path": "p4",
+  "citation": "§ 2º",
+  "verdict": "wrong",
+  "should": "ADCT:34 p2/II",
+  "note": "Read as ADCT:14 p2/II (sameArticle, reported missing); the words cite 'arts. 159, I, \"a\", da Constituição, e 34, § 2º, II, deste Ato', i.e. ADCT:34 § 2º, II (the FPE phase-in), which exists.",
+  "batch": "batch-17",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:25",
+  "path": "p1/II",
+  "citation": "inciso anterior",
+  "verdict": "wrong",
+  "should": "ADCT:25 p1/I",
+  "note": "Classed as a revoking clause's citation because the caput begins 'Ficam revogados'; § 1º, II cites the period of § 1º, I.",
+  "batch": "batch-17",
+  "status": "already read right"
+ },
+ {
+  "art": "ADCT:25",
+  "path": "p1/III",
+  "citation": "incisos I e II",
+  "verdict": "wrong",
+  "should": "ADCT:25 p1/I, ADCT:25 p1/II",
+  "note": "Classed as a revoking clause's citation; it cites the two hypotheses of § 1º, I and II.",
+  "batch": "batch-17",
+  "status": "already read right"
+ },
+ {
+  "art": "ADCT:25",
+  "path": "p2",
+  "citation": "art. 62, parágrafo único",
+  "verdict": "wrong",
+  "should": "CF:62 pu (missing: the 1988 parágrafo único was replaced by §§ 1º to 12 by EC 32/2001)",
+  "note": "Classed as a revoking clause's citation; § 2º applies the rules of art. 62, parágrafo único, to the converted decretos-lei. Its target is missing, which is the program's pattern, so no fault is added.",
+  "batch": "batch-17",
+  "status": "should does not name units of the corpus"
+ },
+ {
+  "art": "ADCT:34",
+  "path": "p1",
+  "citation": "arts. 148, 149, 150, 154, I, 156, III, e 159, I, \"c\"",
+  "verdict": "wrong",
+  "should": "CF:148, CF:149, CF:150, CF:154 I, CF:159 I/c (the 1988 art. 156, III has no unit in force)",
+  "note": "'156, III' was resolved to CF:156 III, which since EC 3/1993 is the ISS (the 1988 inciso IV); in 1988 it was the municipal tax on retail sales of fuels, abolished by EC 3/1993. The other targets are right. Spent rule, so no fault is added.",
+  "batch": "batch-17",
+  "status": "excluded: the words cite art. 156, III as it stood in 1988 (the municipal tax on retail fuel sales, abolished by EC 3/1993); the citation is kept as the words read, not re-aimed at the provision meant then"
+ },
+ {
+  "art": "ADCT:34",
+  "path": "p2/II",
+  "citation": "art. 159, I",
+  "verdict": "wrong",
+  "should": "CF:159 I/a",
+  "note": "The words cite 'art. 159, I, \"a\"' (the FPE share); the alínea was dropped.",
+  "batch": "batch-17",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:34",
+  "path": "p6",
+  "citation": "arts. 155, I, \"a\" e \"b\", e 156, II e III",
+  "verdict": "wrong",
+  "should": "CF:155 I, CF:155 II, CF:156 II (the 1988 art. 156, III has no unit in force)",
+  "note": "The 1988 art. 155, I, a and b (ITCMD, ICMS) are today art. 155, I and II (EC 3/1993; reported missing by the program). '156, III' was resolved to CF:156 III, now the ISS; the 1988 inciso III (retail sales of fuels) was abolished by EC 3/1993. Spent rule (until 31 December 1989), so no fault is added.",
+  "batch": "batch-17",
+  "status": "excluded: the words cite art. 155, I, a and b, which EC 3/1993 restructured away; the citation is kept as the words read, and its missing target is reported"
+ },
+ {
+  "art": "ADCT:45",
+  "path": "",
+  "citation": "art. 43",
+  "verdict": "wrong",
+  "should": "external (Lei nº 2.004, de 3 de outubro de 1953, art. 43)",
+  "note": "Read as CF:43 caput; 'amparadas pelo art. 43 e nas condições do art. 45 da Lei nº 2.004' cites two articles of the same statute.",
+  "batch": "batch-17",
+  "status": "applied (external)"
+ },
+ {
+  "art": "ADCT:51",
+  "path": "p3",
+  "citation": "parágrafos anteriores",
+  "verdict": "wrong",
+  "should": "ADCT:51 p1, ADCT:51 p2",
+  "note": "Plural 'parágrafos anteriores' means both §§ 1º and 2º; the machine read resolved only p2.",
+  "batch": "batch-18",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:77",
+  "path": "II",
+  "citation": "inciso II",
+  "verdict": "wrong",
+  "should": "CF:159 II",
+  "note": "Part of 'arts. 157 e 159, inciso I, alínea a, e inciso II': art. 159, II, not ADCT 77 II.",
+  "batch": "batch-18",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:77",
+  "path": "III",
+  "citation": "arts. 158 e 159, inciso I",
+  "verdict": "wrong",
+  "should": "CF:158 caput, CF:159 I/b",
+  "note": "The words go on 'inciso I, alínea b': the FPM share, CF:159 I/b, not the whole inciso I.",
+  "batch": "batch-18",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:77",
+  "path": "III",
+  "citation": "§ 3º",
+  "verdict": "wrong",
+  "should": "CF:159 p3",
+  "note": "Part of 'arts. 158 e 159, inciso I, alínea b e § 3º': art. 159, § 3º, not ADCT 77 § 3º.",
+  "batch": "batch-18",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:92-B",
+  "path": "",
+  "citation": "arts. 126 a 129",
+  "verdict": "wrong",
+  "should": "ADCT:126, ADCT:127, ADCT:128, ADCT:129",
+  "note": "The range was read by its ends only (ADCT:126, ADCT:129); the interior arts. 127 and 128 were dropped (compare '§§ 23 a 30 do art. 100' in ADCT:101 § 6º, read with its interior).",
+  "batch": "batch-19",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:92-B",
+  "path": "p7",
+  "citation": "§ 3º",
+  "verdict": "wrong",
+  "should": "ADCT:92-B p3/I, ADCT:92-B p3/II",
+  "note": "The words cite '§ 3º, I e II'; read as p3/I only, inciso II dropped.",
+  "batch": "batch-19",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:97",
+  "path": "p6",
+  "citation": "§ 1º",
+  "verdict": "wrong",
+  "should": "CF:100 p1",
+  "note": "'respeitadas as preferências definidas no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100': 'do art. 100' serves both paragraphs; read as this article's § 1º, which defines no preference (the alimentary-debt preference is art. 100, § 1º).",
+  "batch": "batch-19",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "ADCT:115",
+  "path": "I",
+  "citation": "§§ 3º a 5º, 7º e 8º do art. 40",
+  "verdict": "wrong",
+  "should": "CF:40 p3, CF:40 p4, CF:40 p5, CF:40 p7, CF:40 p8",
+  "note": "The range '§§ 3º a 5º' was read by its ends only; § 4º (CF:40 p4) was dropped.",
+  "batch": "batch-19",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:116",
+  "path": "p3/V",
+  "citation": "incisos II, III",
+  "verdict": "wrong",
+  "should": "ADCT:116 p3/II, ADCT:116 p3/III, ADCT:116 p3/IV",
+  "note": "The words cite 'incisos II, III ou IV deste parágrafo'; inciso IV was dropped.",
+  "batch": "batch-20",
+  "status": "applied"
+ },
+ {
+  "art": "ADCT:124",
+  "path": "",
+  "citation": "arts. 125 a 133",
+  "verdict": "wrong",
+  "should": "ADCT:125, ADCT:126, ADCT:127, ADCT:128, ADCT:129, ADCT:130, ADCT:131, ADCT:132, ADCT:133",
+  "note": "A range read as its two ends (ADCT:125, ADCT:133); arts. 126 to 132 were dropped.",
+  "batch": "batch-20",
+  "status": "applied"
+ },
+ {
+  "art": "EC14:5",
+  "path": "",
+  "citation": "art. 60",
+  "verdict": "wrong",
+  "should": "ADCT:60",
+  "note": "The words say \"art. 60 do ADCT\"; the program resolved it to CF:60.",
+  "batch": "batch-21",
+  "status": "applied"
+ },
+ {
+  "art": "EC47:2",
+  "path": "",
+  "citation": "art. 7º",
+  "verdict": "wrong",
+  "should": "EC41:7",
+  "note": "\"o disposto no art. 7º da mesma Emenda\" is art. 7º of EC 41/2003 (named just before), not art. 7º of the Constitution.",
+  "batch": "batch-21",
+  "status": "applied"
+ },
+ {
+  "art": "EC103:3",
+  "path": "p3",
+  "citation": "art. 2º",
+  "verdict": "wrong",
+  "should": "EC41:2",
+  "note": "Read as EC103:2 caput (an amending clause of EC 103); the words cite 'no art. 2º, no § 1º do art. 3º ou no art. 6º da Emenda Constitucional nº 41, de 19 de dezembro de 2003'.",
+  "batch": "batch-22",
+  "status": "applied"
+ },
+ {
+  "art": "EC103:3",
+  "path": "p3",
+  "citation": "§ 1º do art. 3º",
+  "verdict": "wrong",
+  "should": "EC41:3 p1",
+  "note": "Read as EC103:3 p1 (this article's own § 1º); the words cite § 1º of art. 3º of EC 41/2003 (its abono de permanência).",
+  "batch": "batch-22",
+  "status": "matches 2 citations"
+ },
+ {
+  "art": "EC103:26",
+  "path": "p4",
+  "citation": "caput",
+  "verdict": "wrong",
+  "should": "EC103:26 p2",
+  "note": "'o valor apurado na forma do caput do § 2º deste artigo': the caput of § 2º (its lead-in), not the article's caput.",
+  "batch": "batch-23",
+  "status": "applied"
+ },
+ {
+  "art": "EC103:26",
+  "path": "p5",
+  "citation": "caput",
+  "verdict": "wrong",
+  "should": "EC103:26 p2",
+  "note": "'O acréscimo a que se refere o caput do § 2º': the caput of § 2º, not the article's caput.",
+  "batch": "batch-23",
+  "status": "applied"
+ },
+ {
+  "art": "EC108:3",
+  "path": "",
+  "citation": "inciso II do parágrafo único do art. 158",
+  "verdict": "wrong",
+  "should": "CF:158 p1/II",
+  "note": "Resolved to CF:158 pu/II, which no longer exists: EC 132/2023 renumbered the parágrafo único as § 1º; the state law of up to 35% is now § 1º, II.",
+  "batch": "batch-23",
+  "status": "applied"
+ },
+ {
+  "art": "EC109:4",
+  "path": "p2/I",
+  "citation": "parágrafo único do art. 146",
+  "verdict": "wrong",
+  "should": "CF:146 p1",
+  "note": "Resolved to CF:146 pu, which no longer exists: EC 132/2023 renumbered it as § 1º (same text: the regime único de arrecadação).",
+  "batch": "batch-23",
+  "status": "applied"
+ },
+ {
+  "art": "EC132:9",
+  "path": "p5/II",
+  "citation": "caput",
+  "verdict": "wrong",
+  "should": "EC132:9 p5",
+  "note": "'em razão do disposto no caput deste parágrafo' is the lead-in of § 5º (credit for purchases from rural producers who do not opt to be taxpayers), not the caput of art. 9º.",
+  "batch": "batch-24",
+  "status": "applied"
+ },
+ {
+  "art": "EC132:9",
+  "path": "p3/II/a",
+  "citation": "§ 1º",
+  "verdict": "wrong",
+  "should": "EC132:9 p1/III, EC132:9 p1/IV, EC132:9 p1/V, EC132:9 p1/VI",
+  "note": "The words cite '§ 1º, III a VI'; the range was read as p1/III only, and incisos IV, V and VI were dropped.",
+  "batch": "batch-24",
+  "status": "applied"
+ },
+ {
+  "art": "EC140:9",
+  "path": "I",
+  "citation": "arts. 3º, 4º ou 5º",
+  "verdict": "wrong",
+  "should": "EC140:3, EC140:4, EC140:5 (machine read only 'arts. 3º, 4º' and dropped art. 5º)",
+  "batch": "batch-25",
+  "status": "already read right"
+ },
+ {
+  "art": "EC140:9",
+  "path": "II",
+  "citation": "arts. 6º ou 7º",
+  "verdict": "wrong",
+  "should": "EC140:6, EC140:7 (machine read only 'arts. 6º' and dropped art. 7º)",
+  "batch": "batch-25",
+  "status": "already read right"
+ },
+ {
+  "art": "ECR1:2",
+  "path": "",
+  "citation": "§ 4.º do art. 2.º da Emenda Constitucional n.º 3, de 1993",
+  "verdict": "wrong",
+  "should": "EC3:2 p4 (read as external; EC 3/1993 art. 2º is in the corpus)",
+  "batch": "batch-25",
+  "status": "applied"
+ }
+]

@@ -1,0 +1,184 @@
+{
+  "art": "CF:36",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"A decretação da intervenção dependerá:\" introduz os incisos I a III, que trazem as condições."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Legislativo ou Poder Executivo coacto ou impedido; STF",
+          "what": "No caso do art. 34, IV, a decretação da intervenção depende de solicitação do Poder Legislativo ou do Poder Executivo coacto ou impedido, ou de requisição do STF se a coação for exercida contra o Poder Judiciário.",
+          "cond": [
+            "caso do art. 34, IV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:34",
+              "path": "IV"
+            }
+          ],
+          "quote": "no caso do art. 34, IV, de solicitação do Poder Legislativo ou do Poder Executivo coacto ou impedido, ou de requisição do Supremo Tribunal Federal, se a coação for exercida contra o Poder Judiciário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "STF, STJ ou TSE",
+          "what": "No caso de desobediência a ordem ou decisão judiciária, a decretação da intervenção depende de requisição do STF, do STJ ou do TSE.",
+          "cond": [
+            "desobediência a ordem ou decisão judiciária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no caso de desobediência a ordem ou decisão judiciária, de requisição do Supremo Tribunal Federal, do Superior Tribunal de Justiça ou do Tribunal Superior Eleitoral;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "STF; Procurador-Geral da República",
+          "what": "Na hipótese do art. 34, VII, e no caso de recusa à execução de lei federal, a decretação da intervenção depende de provimento, pelo STF, de representação do Procurador-Geral da República.",
+          "cond": [
+            "hipótese do art. 34, VII, ou caso de recusa à execução de lei federal (qualquer dos dois)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:34",
+              "path": "VII"
+            }
+          ],
+          "quote": "de provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República, na hipótese do art. 34, VII, e no caso de recusa à execução de lei federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional; Assembleia Legislativa do Estado",
+          "what": "O decreto de intervenção, que especifica amplitude, prazo e condições de execução e, se couber, nomeia o interventor, deve ser submetido à apreciação do Congresso Nacional ou da Assembleia Legislativa do Estado em vinte e quatro horas.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo de vinte e quatro horas",
+          "amt": "vinte e quatro horas",
+          "scope": "",
+          "refs": [],
+          "quote": "O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e que, se couber, nomeará o interventor, será submetido à apreciação do Congresso Nacional ou da Assembléia Legislativa do Estado, no prazo de vinte e quatro horas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional; Assembleia Legislativa",
+          "what": "Se o Congresso Nacional ou a Assembleia Legislativa não estiver funcionando, far-se-á convocação extraordinária no mesmo prazo de vinte e quatro horas.",
+          "cond": [
+            "não funcionamento do Congresso Nacional ou da Assembleia Legislativa"
+          ],
+          "exc": [],
+          "when": "no mesmo prazo de vinte e quatro horas",
+          "amt": "vinte e quatro horas",
+          "scope": "",
+          "refs": [],
+          "quote": "Se não estiver funcionando o Congresso Nacional ou a Assembléia Legislativa, far-se-á convocação extraordinária, no mesmo prazo de vinte e quatro horas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União ou Estado (decreto de intervenção)",
+          "what": "Nos casos do art. 34, VI e VII, ou do art. 35, IV, o decreto se limita a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade, sem apreciação pelo Congresso Nacional ou pela Assembleia Legislativa.",
+          "cond": [
+            "casos do art. 34, VI e VII, ou do art. 35, IV",
+            "essa medida bastar ao restabelecimento da normalidade"
+          ],
+          "exc": [
+            "dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:34",
+              "path": "VI"
+            },
+            {
+              "art": "CF:34",
+              "path": "VII"
+            },
+            {
+              "art": "CF:35",
+              "path": "IV"
+            }
+          ],
+          "quote": "Nos casos do art. 34, VI e VII, ou do art. 35, IV, dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "autoridades afastadas de seus cargos",
+          "what": "Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a eles retornam, salvo impedimento legal.",
+          "cond": [
+            "cessados os motivos da intervenção"
+          ],
+          "exc": [
+            "salvo impedimento legal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes voltarão, salvo impedimento legal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

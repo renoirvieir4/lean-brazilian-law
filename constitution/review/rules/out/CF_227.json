@@ -1,0 +1,415 @@
+{
+  "art": "CF:227",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "família, sociedade e Estado",
+          "what": "A família, a sociedade e o Estado devem assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, os direitos à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de os colocar a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida"
+        },
+        {
+          "kind": "right",
+          "who": "criança, adolescente e jovem",
+          "what": "Criança, adolescente e jovem têm direito, com absoluta prioridade, à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "O Estado deve promover programas de assistência integral à saúde da criança, do adolescente e do jovem, admitida a participação de entidades não governamentais, mediante políticas específicas e observados os preceitos dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Estado promoverá programas de assistência integral à saúde da criança, do adolescente e do jovem, admitida a participação de entidades não governamentais, mediante políticas específicas e obedecendo aos seguintes preceitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estado",
+          "what": "No âmbito dos programas de assistência integral à saúde da criança, do adolescente e do jovem (§ 1º), deve ser aplicado percentual dos recursos públicos destinados à saúde na assistência materno-infantil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "percentual dos recursos públicos de saúde (valor não fixado no texto)",
+          "scope": "",
+          "refs": [],
+          "quote": "aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "No âmbito dos programas de assistência integral à saúde (§ 1º), devem ser criados programas de prevenção e atendimento especializado para as pessoas portadoras de deficiência física, sensorial ou mental, bem como programas de integração social do adolescente e do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência e a facilitação do acesso aos bens e serviços coletivos, com a eliminação de obstáculos arquitetônicos e de todas as formas de discriminação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criação de programas de prevenção e atendimento especializado para as pessoas portadoras de deficiência física, sensorial ou mental"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve dispor sobre normas de construção de logradouros e de edifícios de uso público e de fabricação de veículos de transporte coletivo, a fim de garantir acesso adequado às pessoas portadoras de deficiência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre normas de construção dos logradouros e dos edifícios de uso público e de fabricação de veículos de transporte coletivo, a fim de garantir acesso adequado às pessoas portadoras de deficiência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o direito à proteção especial abrange os aspectos dos incisos I a VII, que trazem as regras."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empregadores",
+          "what": "No direito à proteção especial (§ 3º), não se admite ao trabalho quem tenha menos de quatorze anos, observado o disposto no art. 7º, XXXIII.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 7º, XXXIII"
+          ],
+          "when": "",
+          "amt": "quatorze anos (idade mínima para admissão ao trabalho)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "XXXIII"
+            }
+          ],
+          "quote": "idade mínima de quatorze anos para admissão ao trabalho, observado o disposto no art. 7º, XXXIII;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "adolescente e jovem trabalhador",
+          "what": "No direito à proteção especial (§ 3º), é garantido ao adolescente e ao jovem trabalhador o direito previdenciário e trabalhista.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "garantia de direitos previdenciários e trabalhistas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "adolescente e jovem trabalhador",
+          "what": "No direito à proteção especial (§ 3º), é garantido o acesso do trabalhador adolescente e jovem à escola.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "garantia de acesso do trabalhador adolescente e jovem à escola;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "adolescente a quem se atribua ato infracional",
+          "what": "No direito à proteção especial (§ 3º), é garantido ao adolescente a quem se atribua ato infracional o pleno e formal conhecimento da atribuição, a igualdade na relação processual e a defesa técnica por profissional habilitado, segundo a legislação tutelar específica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "garantia de pleno e formal conhecimento da atribuição de ato infracional, igualdade na relação processual e defesa técnica por profissional habilitado, segundo dispuser a legislação tutelar específica;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "autoridade que aplica medida privativa da liberdade",
+          "what": "No direito à proteção especial (§ 3º), ao aplicar qualquer medida privativa da liberdade, deve-se observar os princípios de brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obediência aos princípios de brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento, quando da aplicação de qualquer medida privativa da liberdade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Público",
+          "what": "No direito à proteção especial (§ 3º), o Poder Público deve estimular, por assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, o acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estímulo do Poder Público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Público",
+          "what": "No direito à proteção especial (§ 3º), devem ser mantidos programas de prevenção e atendimento especializado à criança, ao adolescente e ao jovem dependente de entorpecentes e drogas afins.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "programas de prevenção e atendimento especializado à criança, ao adolescente e ao jovem dependente de entorpecentes e drogas afins."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve punir severamente o abuso, a violência e a exploração sexual da criança e do adolescente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei punirá severamente o abuso, a violência e a exploração sexual da criança e do adolescente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Público",
+          "what": "A adoção deve ser assistida pelo Poder Público, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A adoção será assistida pelo Poder Público, na forma da lei, que estabelecerá casos e condições de sua efetivação por parte de estrangeiros."
+        },
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve estabelecer os casos e as condições em que a adoção por estrangeiros pode ser efetivada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A adoção será assistida pelo Poder Público, na forma da lei, que estabelecerá casos e condições de sua efetivação por parte de estrangeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "filhos (havidos ou não do casamento, ou por adoção)",
+          "what": "Os filhos, havidos ou não da relação de casamento, ou por adoção, têm os mesmos direitos e qualificações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terão os mesmos direitos e qualificações"
+        },
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "São proibidas quaisquer designações discriminatórias relativas à filiação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibidas quaisquer designações discriminatórias relativas à filiação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "No atendimento dos direitos da criança e do adolescente deve-se considerar o disposto no art. 204, que trata das ações governamentais de assistência social e de suas diretrizes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": ""
+            }
+          ],
+          "quote": "No atendimento dos direitos da criança e do adolescente levar-se- á em consideração o disposto no art. 204."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "levar-se- á",
+          "why": "Espaço espúrio depois do segundo hífen em \"levar-se- á\" (grafia: \"levar-se-á\"), dentro de uma mesma linha do texto compilado; o texto de 1988 (DOU) lê \"levar-se-á\". O sentido é claro; mesmo deslize de \"reger- se-á\" no art. 32.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a lei deve estabelecer o estatuto da juventude (inciso I) e o plano nacional de juventude (inciso II)."
+    },
+    {
+      "path": "p8/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve estabelecer o estatuto da juventude, destinado a regular os direitos dos jovens.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o estatuto da juventude, destinado a regular os direitos dos jovens;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve estabelecer o plano nacional de juventude, de duração decenal, para articular as várias esferas do poder público na execução de políticas públicas.",
+          "cond": [],
+          "exc": [],
+          "when": "duração decenal (dez anos)",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o plano nacional de juventude, de duração decenal, visando à articulação das várias esferas do poder público para a execução de políticas públicas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

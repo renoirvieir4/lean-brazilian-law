@@ -1,0 +1,83 @@
+{
+ "art": "EC103:27",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados de baixa renda com dependentes",
+     "what": "Até que lei discipline o acesso ao salário-família e ao auxílio-reclusão, esses benefícios são concedidos só a quem tenha renda bruta mensal igual ou inferior a R$ 1.364,43, valor corrigido pelos índices dos benefícios do RGPS.",
+     "cond": [
+      "até que lei discipline o acesso ao salário-família e ao auxílio-reclusão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "renda bruta mensal de R$ 1.364,43",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:201",
+       "path": "IV"
+      }
+     ],
+     "quote": "esses benefícios serão concedidos apenas àqueles que tenham renda bruta mensal igual ou inferior a R$ 1.364,43"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "dependentes do segurado (auxílio-reclusão)",
+     "what": "Até que lei discipline o valor do auxílio-reclusão, seu cálculo segue o da pensão por morte, sem exceder 1 salário-mínimo.",
+     "cond": [
+      "até que lei discipline o valor do auxílio-reclusão"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "1 (um) salário-mínimo (teto)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:201",
+       "path": "IV"
+      }
+     ],
+     "quote": "não podendo exceder o valor de 1 (um) salário-mínimo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados de baixa renda com filhos (salário-família)",
+     "what": "Até que lei discipline o valor do salário-família, seu valor é de R$ 46,54.",
+     "cond": [
+      "até que lei discipline o valor do salário-família"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "R$ 46,54",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:201",
+       "path": "IV"
+      }
+     ],
+     "quote": "seu valor será de R$ 46,54 (quarenta e seis reais e cinquenta e quatro centavos)"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

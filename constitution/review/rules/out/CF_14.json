@@ -1,0 +1,715 @@
+{
+ "art": "CF:14",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "cidadãos (eleitores)",
+     "what": "A soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, por plebiscito, referendo e iniciativa popular.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, mediante:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "cidadãos (eleitores)",
+     "what": "Nos termos da lei, a soberania popular é exercida mediante plebiscito.",
+     "cond": [
+      "nos termos da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "plebiscito;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "cidadãos (eleitores)",
+     "what": "Nos termos da lei, a soberania popular é exercida mediante referendo.",
+     "cond": [
+      "nos termos da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "referendo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "cidadãos (eleitores)",
+     "what": "Nos termos da lei, a soberania popular é exercida mediante iniciativa popular.",
+     "cond": [
+      "nos termos da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "iniciativa popular."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do § 1º: os incisos I e II dizem se o alistamento eleitoral e o voto são obrigatórios ou facultativos."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "maiores de dezoito anos (eleitores)",
+     "what": "O alistamento eleitoral e o voto são obrigatórios para os maiores de dezoito anos.",
+     "cond": [
+      "maior de dezoito anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "dezoito anos",
+     "scope": "",
+     "refs": [],
+     "quote": "obrigatórios para os maiores de dezoito anos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do inciso: as alíneas a a c enumeram os casos de voto facultativo."
+  },
+  {
+   "path": "p1/II/a",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "analfabetos (eleitores)",
+     "what": "O alistamento eleitoral e o voto são facultativos para os analfabetos.",
+     "cond": [
+      "analfabeto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os analfabetos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II/b",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "maiores de setenta anos (eleitores)",
+     "what": "O alistamento eleitoral e o voto são facultativos para os maiores de setenta anos.",
+     "cond": [
+      "maior de setenta anos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "setenta anos",
+     "scope": "",
+     "refs": [],
+     "quote": "os maiores de setenta anos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II/c",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "maiores de dezesseis e menores de dezoito anos",
+     "what": "O alistamento eleitoral e o voto são facultativos para os maiores de dezesseis e menores de dezoito anos.",
+     "cond": [
+      "idade de dezesseis anos a menor de dezoito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "dezesseis anos e menos de dezoito anos",
+     "scope": "",
+     "refs": [],
+     "quote": "os maiores de dezesseis e menores de dezoito anos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "estrangeiros",
+     "what": "Os estrangeiros não podem alistar-se como eleitores.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos."
+    },
+    {
+     "kind": "prohibition",
+     "who": "conscritos",
+     "what": "Os conscritos não podem alistar-se como eleitores durante o período do serviço militar obrigatório.",
+     "cond": [
+      "conscrito"
+     ],
+     "exc": [],
+     "when": "durante o período do serviço militar obrigatório",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do § 3º: os incisos I a VI enumeram as condições de elegibilidade, na forma da lei; a idade mínima está no inciso VI."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidatos a cargos eletivos",
+     "what": "São condições de elegibilidade, na forma da lei, a nacionalidade brasileira.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de elegibilidade (§ 3º)",
+     "refs": [],
+     "quote": "a nacionalidade brasileira;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidatos a cargos eletivos",
+     "what": "São condições de elegibilidade, na forma da lei, o pleno exercício dos direitos políticos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de elegibilidade (§ 3º)",
+     "refs": [],
+     "quote": "o pleno exercício dos direitos políticos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidatos a cargos eletivos",
+     "what": "São condições de elegibilidade, na forma da lei, o alistamento eleitoral.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de elegibilidade (§ 3º)",
+     "refs": [],
+     "quote": "o alistamento eleitoral;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidatos a cargos eletivos",
+     "what": "São condições de elegibilidade, na forma da lei, o domicílio eleitoral na circunscrição.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de elegibilidade (§ 3º)",
+     "refs": [],
+     "quote": "o domicílio eleitoral na circunscrição;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidatos a cargos eletivos",
+     "what": "São condições de elegibilidade, na forma da lei, a filiação partidária.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de elegibilidade (§ 3º)",
+     "refs": [],
+     "quote": "a filiação partidária;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VI",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do inciso: as alíneas a a d fixam a idade mínima de cada cargo."
+  },
+  {
+   "path": "p3/VI/a",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidato a Presidente, Vice-Presidente da República ou Senador",
+     "what": "É condição de elegibilidade para Presidente, Vice-Presidente da República e Senador ter a idade mínima de trinta e cinco anos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "trinta e cinco anos (idade mínima)",
+     "scope": "para efeito de elegibilidade (§ 3º, VI)",
+     "refs": [],
+     "quote": "trinta e cinco anos para Presidente e Vice-Presidente da República e Senador;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VI/b",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidato a Governador ou Vice-Governador de Estado ou do Distrito Federal",
+     "what": "É condição de elegibilidade para Governador e Vice-Governador de Estado e do Distrito Federal ter a idade mínima de trinta anos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "trinta anos (idade mínima)",
+     "scope": "para efeito de elegibilidade (§ 3º, VI)",
+     "refs": [],
+     "quote": "trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VI/c",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidato a Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito ou juiz de paz",
+     "what": "É condição de elegibilidade para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz ter a idade mínima de vinte e um anos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "vinte e um anos (idade mínima)",
+     "scope": "para efeito de elegibilidade (§ 3º, VI)",
+     "refs": [],
+     "quote": "vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VI/d",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "candidato a Vereador",
+     "what": "É condição de elegibilidade para Vereador ter a idade mínima de dezoito anos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "dezoito anos (idade mínima)",
+     "scope": "para efeito de elegibilidade (§ 3º, VI)",
+     "refs": [],
+     "quote": "dezoito anos para Vereador."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "inalistáveis e analfabetos",
+     "what": "São inelegíveis os inalistáveis e os analfabetos.",
+     "cond": [
+      "ser inalistável ou analfabeto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São inelegíveis os inalistáveis e os analfabetos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Presidente da República, Governadores de Estado e do Distrito Federal, Prefeitos e quem os houver sucedido ou substituído",
+     "what": "O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido ou substituído no curso do mandato podem ser reeleitos para um único período subsequente.",
+     "cond": [
+      "titular do cargo, ou quem o tenha sucedido ou substituído no curso do mandato"
+     ],
+     "exc": [],
+     "when": "um único período subseqüente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subseqüente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República, Governadores de Estado e do Distrito Federal e Prefeitos",
+     "what": "Para concorrer a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito.",
+     "cond": [
+      "candidatura a outros cargos"
+     ],
+     "exc": [],
+     "when": "até seis meses antes do pleito",
+     "amt": "seis meses",
+     "scope": "",
+     "refs": [],
+     "quote": "Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "cônjuge e parentes consanguíneos ou afins, até o segundo grau ou por adoção, do titular",
+     "what": "São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído nos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição.",
+     "cond": [
+      "no território de jurisdição do titular",
+      "parentesco até o segundo grau ou por adoção",
+      "titular ou quem o tenha substituído nos seis meses anteriores ao pleito"
+     ],
+     "exc": [
+      "se já titular de mandato eletivo e candidato à reeleição"
+     ],
+     "when": "nos seis meses anteriores ao pleito",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consangüíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "militar alistável",
+     "what": "O militar alistável é elegível, desde que atendidas as condições dos incisos I e II do § 8º.",
+     "cond": [
+      "atendidas as condições dos incisos I e II do § 8º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito de elegibilidade (§ 8º)",
+     "refs": [],
+     "quote": "O militar alistável é elegível, atendidas as seguintes condições:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "gap",
+     "quote": "O militar alistável é elegível, atendidas as seguintes condições:",
+     "why": "O caput sujeita a elegibilidade de todo militar alistável às condições dos incisos, mas o inciso I trata de quem conta menos de dez anos de serviço e o inciso II de quem conta mais de dez; o militar com exatamente dez anos de serviço não é alcançado por nenhum dos dois.",
+     "other": [
+      {
+       "art": "CF:14",
+       "path": "p8/I"
+      },
+      {
+       "art": "CF:14",
+       "path": "p8/II"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p8/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "militar alistável com menos de dez anos de serviço",
+     "what": "O militar alistável que contar menos de dez anos de serviço, para ser elegível, deve afastar-se da atividade.",
+     "cond": [
+      "menos de dez anos de serviço"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "dez anos de serviço",
+     "scope": "",
+     "refs": [],
+     "quote": "se contar menos de dez anos de serviço, deverá afastar-se da atividade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "autoridade superior",
+     "what": "O militar alistável que contar mais de dez anos de serviço, para ser elegível, será agregado pela autoridade superior.",
+     "cond": [
+      "mais de dez anos de serviço"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "dez anos de serviço",
+     "scope": "",
+     "refs": [],
+     "quote": "se contar mais de dez anos de serviço, será agregado pela autoridade superior"
+    },
+    {
+     "kind": "effect",
+     "who": "militar eleito com mais de dez anos de serviço",
+     "what": "Se eleito, o militar com mais de dez anos de serviço passa automaticamente à inatividade no ato da diplomação.",
+     "cond": [
+      "militar eleito",
+      "mais de dez anos de serviço"
+     ],
+     "exc": [],
+     "when": "no ato da diplomação",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Congresso Nacional (lei complementar)",
+     "what": "Lei complementar deve estabelecer outros casos de inelegibilidade e os prazos de sua cessação, para proteger a probidade administrativa, a moralidade para exercício de mandato (considerada a vida pregressa do candidato) e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Lei complementar estabelecerá outros casos de inelegibilidade e os prazos de sua cessação"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "quem propõe a impugnação do mandato",
+     "what": "O mandato eletivo pode ser impugnado perante a Justiça Eleitoral, no prazo de quinze dias contados da diplomação, com ação instruída com provas de abuso do poder econômico, corrupção ou fraude.",
+     "cond": [
+      "ação instruída com provas de abuso do poder econômico, corrupção ou fraude"
+     ],
+     "exc": [],
+     "when": "no prazo de quinze dias contados da diplomação",
+     "amt": "quinze dias",
+     "scope": "",
+     "refs": [],
+     "quote": "O mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Justiça Eleitoral",
+     "what": "A ação de impugnação de mandato tramita em segredo de justiça.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A ação de impugnação de mandato tramitará em segredo de justiça,"
+    },
+    {
+     "kind": "effect",
+     "who": "autor da ação de impugnação de mandato",
+     "what": "O autor responde, na forma da lei, se a ação for temerária ou de manifesta má-fé.",
+     "cond": [
+      "ação temerária ou de manifesta má-fé"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Câmaras Municipais e Justiça Eleitoral",
+     "what": "As consultas populares sobre questões locais, aprovadas pelas Câmaras Municipais e encaminhadas à Justiça Eleitoral até 90 (noventa) dias antes das eleições, são realizadas concomitantemente às eleições municipais, observados os limites operacionais relativos ao número de quesitos.",
+     "cond": [
+      "questões locais aprovadas pelas Câmaras Municipais",
+      "encaminhadas à Justiça Eleitoral"
+     ],
+     "exc": [
+      "observados os limites operacionais relativos ao número de quesitos"
+     ],
+     "when": "até 90 (noventa) dias antes da data das eleições",
+     "amt": "90 (noventa) dias",
+     "scope": "",
+     "refs": [],
+     "quote": "Serão realizadas concomitantemente às eleições municipais as consultas populares sobre questões locais aprovadas pelas Câmaras Municipais e encaminhadas à Justiça Eleitoral até 90 (noventa) dias antes da data das eleições, observados os limites operacionais relativos ao número de quesitos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p13",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "manifestantes sobre as consultas populares",
+     "what": "As manifestações favoráveis e contrárias às questões das consultas populares do § 12 ocorrem durante as campanhas eleitorais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:14",
+       "path": "p12"
+      }
+     ],
+     "quote": "As manifestações favoráveis e contrárias às questões submetidas às consultas populares nos termos do § 12 ocorrerão durante as campanhas eleitorais,"
+    },
+    {
+     "kind": "prohibition",
+     "who": "manifestantes sobre as consultas populares",
+     "what": "Essas manifestações não podem usar propaganda gratuita no rádio e na televisão.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sem a utilização de propaganda gratuita no rádio e na televisão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

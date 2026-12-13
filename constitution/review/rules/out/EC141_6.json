@@ -1,0 +1,54 @@
+{
+  "art": "EC141:6",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"A redução da duração do trabalho normal para 40 (quarenta) horas semanais será implementada de forma progressiva, observado o seguinte:\" introduces items I and II, which carry the phases."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "empregadores e empregados",
+          "what": "Dois meses após a publicação desta Emenda, na redução progressiva da duração do trabalho normal para 40 horas semanais, a duração não excederá 42 horas semanais.",
+          "cond": [],
+          "exc": [],
+          "when": "2 (dois) meses após a publicação desta Emenda Constitucional",
+          "amt": "42 (quarenta e duas) horas semanais",
+          "scope": "",
+          "refs": [],
+          "quote": "2 (dois) meses após a publicação desta Emenda Constitucional, a duração do trabalho normal não excederá a 42 (quarenta e duas) horas semanais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "empregadores e empregados",
+          "what": "Um ano após o decurso do prazo do inciso I, na redução progressiva para 40 horas semanais, a duração do trabalho normal não excederá 40 horas semanais.",
+          "cond": [],
+          "exc": [],
+          "when": "1 (um) ano após o decurso do prazo de que trata o inciso I deste artigo",
+          "amt": "40 (quarenta) horas semanais",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC141:6",
+              "path": "I"
+            }
+          ],
+          "quote": "1 (um) ano após o decurso do prazo de que trata o inciso I deste artigo, a duração do trabalho normal não excederá a 40 (quarenta) horas semanais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

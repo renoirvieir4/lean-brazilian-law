@@ -1,0 +1,274 @@
+{
+  "art": "ADCT:115",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios com regimes próprios de previdência",
+          "what": "Excepcionalmente, os entes podem parcelar as contribuições previdenciárias e demais débitos com seus regimes próprios de previdência, vencidos até 31 de agosto de 2025, em até 300 prestações mensais, desde que cumpram as condições dos incisos I a IV, cumulativamente.",
+          "cond": [
+            "lei específica do ente federativo autorizando o parcelamento",
+            "adesão ao Programa de Regularidade Previdenciária em até 15 meses após a promulgação da alteração do caput",
+            "alteração da legislação do regime próprio nas condições dos incisos I a IV, cumulativamente",
+            "débitos vencidos até 31 de agosto de 2025, inclusive os já parcelados"
+          ],
+          "exc": [],
+          "when": "vencimento até 31 de agosto de 2025; comprovação em até 15 (quinze) meses após a promulgação do caput",
+          "amt": "300 (trezentas) prestações mensais",
+          "scope": "",
+          "refs": [],
+          "quote": "Fica excepcionalmente autorizado o parcelamento das contribuições previdenciárias e dos demais débitos dos Estados, do Distrito Federal e dos Municípios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados, Distrito Federal e Municípios com regimes próprios de previdência",
+          "what": "É condição do parcelamento do caput que o ente tenha adotado regras de elegibilidade, de cálculo e de reajustamento dos benefícios assemelhadas às do regime próprio da União, nos termos dos incisos I e III do § 1º e dos §§ 3º a 5º, 7º e 8º do art. 40 da CF, que contribuam para o equilíbrio financeiro e atuarial.",
+          "cond": [
+            "regras que contribuam para o equilíbrio financeiro e atuarial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/I"
+            },
+            {
+              "art": "CF:40",
+              "path": "p1/III"
+            },
+            {
+              "art": "CF:40",
+              "path": "p3"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4"
+            },
+            {
+              "art": "CF:40",
+              "path": "p5"
+            },
+            {
+              "art": "CF:40",
+              "path": "p7"
+            },
+            {
+              "art": "CF:40",
+              "path": "p8"
+            }
+          ],
+          "quote": "adoção de regras de elegibilidade, de cálculo e de reajustamento dos benefícios que contemplem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados, Distrito Federal e Municípios com regimes próprios de previdência",
+          "what": "É condição do parcelamento do caput que o ente tenha adequado o rol de benefícios aos §§ 2º e 3º do art. 9º da EC 103/2019.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:9",
+              "path": "p2"
+            },
+            {
+              "art": "EC103:9",
+              "path": "p3"
+            }
+          ],
+          "quote": "adequação do rol de benefícios ao disposto nos §§ 2º e 3º do art. 9º da Emenda Constitucional nº 103, de 12 de novembro de 2019"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados, Distrito Federal e Municípios com regimes próprios de previdência",
+          "what": "É condição do parcelamento do caput que o ente tenha adequado a alíquota de contribuição dos servidores ao § 4º do art. 9º da EC 103/2019.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:9",
+              "path": "p4"
+            }
+          ],
+          "quote": "adequação da alíquota de contribuição devida pelos servidores, nos termos do § 4º do art. 9º da Emenda Constitucional nº 103, de 12 de novembro de 2019"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados, Distrito Federal e Municípios com regimes próprios de previdência",
+          "what": "É condição do parcelamento do caput que o ente tenha instituído o regime de previdência complementar e adequado o órgão ou entidade gestora do regime próprio, nos termos do § 6º do art. 9º da EC 103/2019.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:9",
+              "path": "p6"
+            }
+          ],
+          "quote": "instituição do regime de previdência complementar e adequação do órgão ou entidade gestora do regime próprio de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministério da Previdência Social",
+          "what": "Ato do Ministério da Previdência Social define os critérios do parcelamento, inclusive quanto aos incisos I a IV e à adesão ao Programa de Regularidade Previdenciária, que terá prazos e condições diferenciados para as exigências do Certificado de Regularidade Previdenciária e para a busca do equilíbrio financeiro e atuarial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:115",
+              "path": "I"
+            },
+            {
+              "art": "ADCT:115",
+              "path": "II"
+            },
+            {
+              "art": "ADCT:115",
+              "path": "III"
+            },
+            {
+              "art": "ADCT:115",
+              "path": "IV"
+            }
+          ],
+          "quote": "Ato do Ministério da Previdência Social, no âmbito de suas competências, definirá os critérios para o parcelamento previsto neste artigo"
+        },
+        {
+          "kind": "duty",
+          "who": "Ministério da Previdência Social",
+          "what": "O Ministério da Previdência Social disponibiliza aos entes informações sobre o montante das dívidas, as formas de parcelamento, juros e encargos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "disponibilizará as informações aos entes federativos subnacionais sobre o montante das dívidas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ente federativo que não comprovar as condições do caput",
+          "what": "O ente que não comprovar as condições do caput em 15 meses da promulgação deste parágrafo tem o parcelamento suspenso.",
+          "cond": [
+            "não comprovar as condições cumulativas do caput em até 15 meses da promulgação deste parágrafo"
+          ],
+          "exc": [],
+          "when": "em até 15 (quinze) meses após a data da promulgação deste parágrafo",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:115",
+              "path": ""
+            }
+          ],
+          "quote": "terá seu parcelamento suspenso"
+        },
+        {
+          "kind": "prohibition",
+          "who": "ente federativo que não comprovar as condições do caput",
+          "what": "O ente nessa situação não pode renegociar a dívida até cumprir as condições.",
+          "cond": [
+            "não comprovar as condições cumulativas do caput em até 15 meses da promulgação deste parágrafo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:115",
+              "path": ""
+            }
+          ],
+          "quote": "não poderá renegociar a respectiva dívida até ulterior cumprimento das condições"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ente federativo parcelador",
+          "what": "O parcelamento é suspenso por inadimplência de três meses consecutivos ou seis alternados das contribuições do caput, ou por descumprimento do Programa de Regularidade Previdenciária.",
+          "cond": [
+            "inadimplência das contribuições do caput ou descumprimento do Programa de Regularidade Previdenciária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "3 (três) meses consecutivos ou 6 (seis) meses alternados",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:115",
+              "path": ""
+            }
+          ],
+          "quote": "O parcelamento será suspenso na hipótese de inadimplência por 3 (três) meses consecutivos ou por 6 (seis) meses alternados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

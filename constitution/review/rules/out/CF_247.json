@@ -1,0 +1,68 @@
+{
+  "art": "CF:247",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (leis do art. 41, § 1º, III, e do art. 169, § 7º)",
+          "what": "As leis previstas no art. 41, § 1º, III, e no art. 169, § 7º devem estabelecer critérios e garantias especiais para a perda do cargo do servidor público estável que, em razão das atribuições de seu cargo efetivo, desenvolva atividades exclusivas de Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:41",
+              "path": "p1/III"
+            },
+            {
+              "art": "CF:169",
+              "path": "p7"
+            }
+          ],
+          "quote": "estabelecerão critérios e garantias especiais para a perda do cargo pelo servidor público estável"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Administração Pública",
+          "what": "Na hipótese de insuficiência de desempenho, o servidor público estável que, em decorrência das atribuições de seu cargo efetivo, desenvolva atividades exclusivas de Estado (caput) somente perde o cargo mediante processo administrativo.",
+          "cond": [
+            "insuficiência de desempenho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a perda do cargo somente ocorrerá mediante processo administrativo"
+        },
+        {
+          "kind": "right",
+          "who": "servidor público estável que desenvolva atividades exclusivas de Estado",
+          "what": "No processo administrativo de perda do cargo por insuficiência de desempenho, são assegurados a esse servidor (caput) o contraditório e a ampla defesa.",
+          "cond": [
+            "insuficiência de desempenho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em que lhe sejam assegurados o contraditório e a ampla defesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

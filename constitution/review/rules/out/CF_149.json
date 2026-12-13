@@ -1,0 +1,304 @@
+{
+  "art": "CF:149",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas.",
+          "cond": [
+            "como instrumento de sua atuação nas respectivas áreas"
+          ],
+          "exc": [
+            "observado o disposto nos arts. 146, III, e 150, I e III",
+            "sem prejuízo do previsto no art. 195, § 6º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:146",
+              "path": "III"
+            },
+            {
+              "art": "CF:150",
+              "path": "I"
+            },
+            {
+              "art": "CF:150",
+              "path": "III"
+            },
+            {
+              "art": "CF:195",
+              "path": "p6"
+            }
+          ],
+          "quote": "Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Por lei, os entes federados devem instituir contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas.",
+          "cond": [
+            "por meio de lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social"
+        },
+        {
+          "kind": "permission",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Essas contribuições podem ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.",
+          "cond": [
+            "de acordo com o valor da base de contribuição ou dos proventos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1-A",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "aposentados e pensionistas",
+          "what": "Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas pode incidir sobre a parcela dos proventos de aposentadoria e de pensões que supere o salário-mínimo.",
+          "cond": [
+            "quando houver deficit atuarial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "valor que supere o salário-mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1-B",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "Demonstrada a insuficiência da medida do § 1º-A para equacionar o deficit atuarial, a União pode instituir contribuição extraordinária dos servidores públicos ativos, dos aposentados e dos pensionistas.",
+          "cond": [
+            "demonstrada a insuficiência da medida do § 1º-A para equacionar o deficit atuarial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149",
+              "path": "p1-A"
+            }
+          ],
+          "quote": "Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o deficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1-C",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "A contribuição extraordinária do § 1º-B deve ser instituída simultaneamente com outras medidas para equacionar o deficit.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149",
+              "path": "p1-B"
+            }
+          ],
+          "quote": "deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit"
+        },
+        {
+          "kind": "procedure",
+          "who": "União",
+          "what": "A contribuição extraordinária vigora por período determinado, contado da data de sua instituição.",
+          "cond": [],
+          "exc": [],
+          "when": "por período determinado, contado da data de sua instituição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vigorará por período determinado, contado da data de sua instituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:' introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "contribuições do caput (exportação)",
+          "what": "As contribuições sociais e de intervenção no domínio econômico do caput não incidem sobre as receitas decorrentes de exportação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149",
+              "path": ""
+            }
+          ],
+          "quote": "não incidirão sobre as receitas decorrentes de exportação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "importador de produtos estrangeiros ou de serviços",
+          "what": "As contribuições do caput também incidem sobre a importação de produtos estrangeiros ou serviços.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149",
+              "path": ""
+            }
+          ],
+          "quote": "incidirão também sobre a importação de produtos estrangeiros ou serviços;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'poderão ter alíquotas:' introduz as alíneas a e b, que carregam as regras."
+    },
+    {
+      "path": "p2/III/a",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contribuições do caput",
+          "what": "As contribuições podem ter alíquota ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, na importação, o valor aduaneiro.",
+          "cond": [
+            "na importação, base no valor aduaneiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III/b",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contribuições do caput",
+          "what": "As contribuições podem ter alíquota específica, tendo por base a unidade de medida adotada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "específica, tendo por base a unidade de medida adotada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoa natural destinatária de operações de importação",
+          "what": "A pessoa natural destinatária das operações de importação pode ser equiparada a pessoa jurídica, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei deve definir as hipóteses em que as contribuições incidem uma única vez.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei definirá as hipóteses em que as contribuições incidirão uma única vez."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

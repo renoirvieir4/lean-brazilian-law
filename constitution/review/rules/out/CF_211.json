@@ -1,0 +1,188 @@
+{
+ "art": "CF:211",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "A União, os Estados, o Distrito Federal e os Municípios organizam, em regime de colaboração, seus sistemas de ensino.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A União, os Estados, o Distrito Federal e os Municípios organizarão em regime de colaboração seus sistemas de ensino."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "União",
+     "what": "A União organiza o sistema federal de ensino e o dos Territórios e financia as instituições de ensino públicas federais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A União organizará o sistema federal de ensino e o dos Territórios, financiará as instituições de ensino públicas federais"
+    },
+    {
+     "kind": "power",
+     "who": "União",
+     "what": "A União exerce, em matéria educacional, função redistributiva e supletiva, por meio de assistência técnica e financeira aos Estados, ao Distrito Federal e aos Municípios, para garantir equalização de oportunidades educacionais e padrão mínimo de qualidade do ensino.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "exercerá, em matéria educacional, função redistributiva e supletiva, de forma a garantir equalização de oportunidades educacionais e padrão mínimo de qualidade do ensino mediante assistência técnica e financeira aos Estados, ao Distrito Federal e aos Municípios;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "assistência técnica e financeira aos Estados, ao Distrito Federal e aos Municípios;",
+     "why": "§ 1º, a self-contained paragraph followed by § 2º, ends with a semicolon instead of a full stop (the only paragraph of the corpus to do so). The enacted EC 14/1996 ends it with a full stop ('aos Municípios.'), so the slip is in the official compiled text. Meaning clear.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Municípios",
+     "what": "Os Municípios atuam prioritariamente no ensino fundamental e na educação infantil.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "Os Estados e o Distrito Federal atuam prioritariamente no ensino fundamental e médio.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os Estados e o Distrito Federal atuarão prioritariamente no ensino fundamental e médio."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Na organização de seus sistemas de ensino, os entes definem formas de colaboração para assegurar a universalização, a qualidade e a equidade do ensino obrigatório.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Na organização de seus sistemas de ensino, a União, os Estados, o Distrito Federal e os Municípios definirão formas de colaboração, de forma a assegurar a universalização, a qualidade e a equidade do ensino obrigatório."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "redes públicas de educação básica",
+     "what": "A educação básica pública atende prioritariamente ao ensino regular.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A educação básica pública atenderá prioritariamente ao ensino regular."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Os entes federativos exercem ação redistributiva em relação às suas escolas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A União, os Estados, o Distrito Federal e os Municípios exercerão ação redistributiva em relação a suas escolas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "O padrão mínimo de qualidade do § 1º considera as condições adequadas de oferta e tem como referência o Custo Aluno Qualidade (CAQ), pactuado em regime de colaboração na forma de lei complementar.",
+     "cond": [
+      "na forma de lei complementar"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "padrão mínimo de qualidade de que trata o § 1º deste artigo",
+     "refs": [
+      {
+       "art": "CF:23",
+       "path": "pu"
+      },
+      {
+       "art": "CF:211",
+       "path": "p1"
+      }
+     ],
+     "quote": "terá como referência o Custo Aluno Qualidade (CAQ)"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

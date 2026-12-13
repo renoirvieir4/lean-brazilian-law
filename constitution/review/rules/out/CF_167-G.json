@@ -1,0 +1,171 @@
+{
+  "art": "CF:167-G",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "Na hipótese de calamidade pública do art. 167-B, aplicam-se à União, até o término da calamidade, as vedações do art. 167-A.",
+          "cond": [
+            "hipótese de que trata o art. 167-B"
+          ],
+          "exc": [],
+          "when": "até o término da calamidade pública",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-B",
+              "path": ""
+            },
+            {
+              "art": "CF:167-A",
+              "path": ""
+            }
+          ],
+          "quote": "Na hipótese de que trata o art. 167-B, aplicam-se à União, até o término da calamidade pública, as vedações previstas no art. 167-A desta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União",
+          "what": "Para medidas de combate à calamidade cuja vigência e efeitos não ultrapassem a sua duração, não se aplicam as vedações dos incisos II, IV, VII, IX e X do art. 167-A.",
+          "cond": [
+            "medidas de combate à calamidade pública cuja vigência e efeitos não ultrapassem a sua duração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": "II"
+            },
+            {
+              "art": "CF:167-A",
+              "path": "IV"
+            },
+            {
+              "art": "CF:167-A",
+              "path": "VII"
+            },
+            {
+              "art": "CF:167-A",
+              "path": "IX"
+            },
+            {
+              "art": "CF:167-A",
+              "path": "X"
+            }
+          ],
+          "quote": "Na hipótese de medidas de combate à calamidade pública cuja vigência e efeitos não ultrapassem a sua duração, não se aplicam as vedações referidas nos incisos II, IV, VII, IX e X do caput do art. 167-A desta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União",
+          "what": "Na hipótese do art. 167-B, não se aplica a alínea \"c\" do inciso I do art. 159 (fundo regional).",
+          "cond": [
+            "hipótese de que trata o art. 167-B"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:159",
+              "path": "I/c"
+            },
+            {
+              "art": "CF:167-B",
+              "path": ""
+            }
+          ],
+          "quote": "não se aplica a alínea \"c\" do inciso I do caput do art. 159 desta Constituição"
+        },
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Na hipótese do art. 167-B, a transferência da alínea c do inciso I do art. 159 deve ser feita nos mesmos montantes transferidos no exercício anterior à decretação da calamidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:159",
+              "path": "I/c"
+            },
+            {
+              "art": "CF:167-B",
+              "path": ""
+            }
+          ],
+          "quote": "devendo a transferência a que se refere aquele dispositivo ser efetuada nos mesmos montantes transferidos no exercício anterior à decretação da calamidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Estados, Distrito Federal e Municípios podem aplicar as vedações do caput, nos termos deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-G",
+              "path": ""
+            }
+          ],
+          "quote": "É facultada aos Estados, ao Distrito Federal e aos Municípios a aplicação das vedações referidas no caput, nos termos deste artigo"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados, Distrito Federal e Municípios que não tenham adotado as vedações na integralidade",
+          "what": "Até adotarem integralmente as vedações, esses entes ficam submetidos às restrições do § 6º do art. 167-A, enquanto perdurarem seus efeitos para a União.",
+          "cond": [
+            "até que tenham adotado as vedações na integralidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": "p6"
+            }
+          ],
+          "quote": "estarão submetidos às restrições do § 6º do art. 167-A desta Constituição, enquanto perdurarem seus efeitos para a União"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

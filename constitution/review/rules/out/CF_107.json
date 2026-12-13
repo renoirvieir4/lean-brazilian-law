@@ -1,0 +1,123 @@
+{
+  "art": "CF:107",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais Regionais Federais; Presidente da República",
+          "what": "Cada Tribunal Regional Federal tem no mínimo sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República entre brasileiros com mais de trinta e menos de setenta anos de idade, na forma dos incisos.",
+          "cond": [
+            "recrutamento na respectiva região, quando possível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "sete juízes, no mínimo; idade superior a trinta e inferior a setenta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Tribunais Regionais Federais compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados; membros do Ministério Público Federal",
+          "what": "Nos Tribunais Regionais Federais, um quinto dos juízes é escolhido entre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público Federal com mais de dez anos de carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um quinto; mais de dez anos",
+          "scope": "",
+          "refs": [],
+          "quote": "um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público Federal com mais de dez anos de carreira;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízes federais",
+          "what": "Os demais juízes dos Tribunais Regionais Federais são escolhidos mediante promoção de juízes federais com mais de cinco anos de exercício, por antiguidade e merecimento, alternadamente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais de cinco anos de exercício",
+          "scope": "",
+          "refs": [],
+          "quote": "os demais, mediante promoção de juízes federais com mais de cinco anos de exercício, por antigüidade e merecimento, alternadamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei federal)",
+          "what": "A lei deve disciplinar a remoção ou a permuta de juízes dos Tribunais Regionais Federais e determinar sua jurisdição e sede.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disciplinará a remoção ou a permuta de juízes dos Tribunais Regionais Federais e determinará sua jurisdição e sede."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunais Regionais Federais",
+          "what": "Os Tribunais Regionais Federais devem instalar a justiça itinerante, com audiências e demais funções jurisdicionais, servindo-se de equipamentos públicos e comunitários.",
+          "cond": [
+            "nos limites territoriais da respectiva jurisdição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Tribunais Regionais Federais instalarão a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Tribunais Regionais Federais",
+          "what": "Os Tribunais Regionais Federais podem funcionar descentralizadamente, constituindo Câmaras regionais, para assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Tribunais Regionais Federais poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

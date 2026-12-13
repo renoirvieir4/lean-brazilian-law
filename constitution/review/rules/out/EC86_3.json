@@ -1,0 +1,35 @@
+{
+  "art": "EC86:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "As despesas com ações e serviços públicos de saúde custeadas com a parcela da União da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural são computadas no cumprimento do mínimo do inciso I do § 2º do art. 198 da CF.",
+          "cond": [
+            "despesas custeadas com a parcela da União da participação no resultado ou compensação financeira pela exploração de petróleo e gás natural"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:20",
+              "path": "p1"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "serão computadas para fins de cumprimento do disposto no inciso I do § 2º do art. 198 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

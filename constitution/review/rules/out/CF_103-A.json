@@ -1,0 +1,118 @@
+{
+  "art": "CF:103-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "O STF pode, de ofício ou por provocação, aprovar súmula mediante decisão de dois terços de seus membros, após reiteradas decisões sobre matéria constitucional, e revê-la ou cancelá-la na forma da lei.",
+          "cond": [
+            "de ofício ou por provocação",
+            "após reiteradas decisões sobre matéria constitucional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "decisão de dois terços dos seus membros",
+          "scope": "",
+          "refs": [],
+          "quote": "O Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula"
+        },
+        {
+          "kind": "effect",
+          "who": "órgãos do Poder Judiciário e administração pública direta e indireta (esferas federal, estadual e municipal)",
+          "what": "A súmula aprovada tem efeito vinculante, a partir de sua publicação na imprensa oficial, em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de sua publicação na imprensa oficial",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "súmula vinculante",
+          "what": "A súmula tem por objetivo a validade, a interpretação e a eficácia de normas determinadas, acerca das quais haja controvérsia atual entre órgãos judiciários ou entre estes e a administração pública que cause grave insegurança jurídica e relevante multiplicação de processos sobre questão idêntica.",
+          "cond": [
+            "controvérsia atual entre órgãos judiciários ou entre estes e a administração pública",
+            "grave insegurança jurídica e relevante multiplicação de processos sobre questão idêntica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para as súmulas de que trata este artigo",
+          "refs": [],
+          "quote": "A súmula terá por objetivo a validade, a interpretação e a eficácia de normas determinadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "legitimados para a ação direta de inconstitucionalidade",
+          "what": "Sem prejuízo do que vier a ser estabelecido em lei, a aprovação, revisão ou cancelamento de súmula pode ser provocada por quem pode propor a ação direta de inconstitucionalidade.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo do que vier a ser estabelecido em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:103",
+              "path": ""
+            }
+          ],
+          "quote": "a aprovação, revisão ou cancelamento de súmula poderá ser provocada por aqueles que podem propor a ação direta de inconstitucionalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Do ato administrativo ou decisão judicial que contrariar a súmula aplicável ou que indevidamente a aplicar, cabe reclamação ao STF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "caberá reclamação ao Supremo Tribunal Federal"
+        },
+        {
+          "kind": "effect",
+          "who": "ato administrativo ou decisão judicial reclamada",
+          "what": "Julgada procedente a reclamação, o STF anula o ato administrativo ou cassa a decisão judicial reclamada e determina que outra seja proferida, com ou sem a aplicação da súmula, conforme o caso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que, julgando-a procedente, anulará o ato administrativo ou cassará a decisão judicial reclamada, e determinará que outra seja proferida com ou sem a aplicação da súmula, conforme o caso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

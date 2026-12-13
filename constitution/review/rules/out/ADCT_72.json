@@ -1,0 +1,351 @@
+{
+  "art": "ADCT:72",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Integram o Fundo Social de Emergência:'); the incisos I to VI carry the rules."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (imposto de renda retido na fonte de seus pagamentos)",
+          "what": "O produto do imposto de renda retido na fonte sobre pagamentos da União, inclusive de suas autarquias e fundações, integra o Fundo Social de Emergência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o produto da arrecadação do imposto sobre renda e proventos de qualquer natureza incidente na fonte sobre pagamentos efetuados, a qualquer título, pela União, inclusive suas autarquias e fundações;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (imposto de renda e IOF decorrentes das leis de 1994)",
+          "what": "Integra o Fundo parcela do imposto de renda e do IOF decorrente das alterações das Leis de 1994 e de suas modificações posteriores.",
+          "cond": [
+            "decorrente das alterações das leis de 1994"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a parcela do produto da arrecadação do imposto sobre renda e proventos de qualquer natureza e do imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos e valores mobiliários, decorrente das alterações produzidas pela Lei nº 8.894, de 21 de junho de 1994, e pelas Leis nºs 8.849 e 8.848, ambas de 28 de janeiro de 1994, e modificações posteriores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (contribuição social sobre o lucro)",
+          "what": "Integra o Fundo Social de Emergência a parcela da arrecadação resultante da elevação da alíquota da contribuição social sobre o lucro dos contribuintes a que se refere o § 1º do art. 22 da Lei nº 8.212/1991, alíquota que, nos exercícios de 1994 e 1995 e de 1º de janeiro de 1996 a 30 de junho de 1997, passa a ser de trinta por cento, sujeita a alteração por lei ordinária, mantidas as demais normas da Lei nº 7.689/1988.",
+          "cond": [
+            "contribuintes a que se refere o § 1º do art. 22 da Lei nº 8.212, de 1991"
+          ],
+          "exc": [],
+          "when": "exercícios de 1994 e 1995 e de 1º de janeiro de 1996 a 30 de junho de 1997",
+          "amt": "trinta por cento",
+          "scope": "",
+          "refs": [],
+          "quote": "passa a ser de trinta por cento, sujeita a alteração por lei ordinária, mantidas as demais normas da Lei nº 7.689, de 15 de dezembro de 1988;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (impostos e contribuições)",
+          "what": "Vinte por cento do produto de todos os impostos e contribuições da União, já instituídos ou a criar, integram o Fundo, excetuados os incisos I, II e III e observados os §§ 3º e 4º.",
+          "cond": [],
+          "exc": [
+            "incisos I, II e III"
+          ],
+          "when": "",
+          "amt": "vinte por cento",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "I"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "II"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "III"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "p3"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "p4"
+            }
+          ],
+          "quote": "vinte por cento do produto da arrecadação de todos os impostos e contribuições da União, já instituídos ou a serem criados, excetuado o previsto nos incisos I, II e III, observado o disposto nos §§ 3º e 4º;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "pessoas jurídicas do inciso III (contribuição da Lei Complementar nº 7)",
+          "what": "Integra o Fundo a contribuição da Lei Complementar nº 7 devida pelas pessoas do inciso III, calculada à alíquota de setenta e cinco centésimos por cento sobre a receita bruta operacional nos períodos indicados.",
+          "cond": [],
+          "exc": [],
+          "when": "exercícios de 1994 a 1995, 1º de janeiro de 1996 a 30 de junho de 1997 e 1º de julho de 1997 a 31 de dezembro de 1999",
+          "amt": "setenta e cinco centésimos por cento (0,75%) da receita bruta operacional",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "III"
+            }
+          ],
+          "quote": "mediante a aplicação da alíquota de setenta e cinco centésimos por cento, sujeita a alteração por lei ordinária posterior, sobre a receita bruta operacional"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "1ºde janeiro de 1996",
+          "why": "Missing space in '1ºde janeiro' ('1º de janeiro', as the same inciso writes '1º de julho'); the glued form is in EC 17/1997 as published and in the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "-",
+          "what": "Integram o Fundo outras receitas previstas em lei específica.",
+          "cond": [
+            "receitas previstas em lei específica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "outras receitas previstas em lei específica."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União (contribuintes dos incisos III e V)",
+          "what": "As alíquotas e a base de cálculo dos incisos III e V aplicam-se a partir do primeiro dia do mês seguinte aos noventa dias posteriores à promulgação da Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir do primeiro dia do mês seguinte aos noventa dias posteriores à promulgação da Emenda",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "III"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "V"
+            }
+          ],
+          "quote": "As alíquotas e a base de cálculo previstas nos incisos III e V aplicar-se-ão a partir do primeiro dia do mês seguinte aos noventa dias posteriores à promulgação desta Emenda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "As parcelas dos incisos I, II, III e V são deduzidas previamente da base de cálculo de qualquer vinculação ou participação constitucional ou legal, sem se aplicar o disposto nos arts. 159, 212 e 239 da Constituição.",
+          "cond": [],
+          "exc": [
+            "não se aplica o disposto nos arts. 159, 212 e 239 da Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "I"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "II"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "III"
+            },
+            {
+              "art": "ADCT:72",
+              "path": "V"
+            },
+            {
+              "art": "CF:159",
+              "path": ""
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "CF:239",
+              "path": ""
+            }
+          ],
+          "quote": "As parcelas de que tratam os incisos I, II, III e V serão previamente deduzidas da base de cálculo de qualquer vinculação ou participação constitucional ou legal, não se lhes aplicando o disposto nos artigos, 159, 212 e 239 da Constituição."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "nos artigos, 159, 212 e 239",
+          "why": "A comma after 'artigos' splits the noun from its numbers; EC 10/1996 as enacted reads 'nos arts. 159, 212 e 239', so the comma comes from the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A parcela do inciso IV é deduzida previamente da base de cálculo das vinculações e participações constitucionais dos arts. 153, § 5º, 157, II, 212 e 239.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "IV"
+            },
+            {
+              "art": "CF:153",
+              "path": "p5"
+            },
+            {
+              "art": "CF:157",
+              "path": "II"
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "CF:239",
+              "path": ""
+            }
+          ],
+          "quote": "A parcela de que trata o inciso IV será previamente deduzida da base de cálculo das vinculações ou participações constitucionais previstas nos artigos 153, § 5º, 157, II, 212 e 239 da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A dedução do parágrafo anterior não se aplica aos recursos dos arts. 158, II e 159 da Constituição.",
+          "cond": [],
+          "exc": [
+            "recursos dos arts. 158, II e 159 da Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "p3"
+            },
+            {
+              "art": "CF:158",
+              "path": "II"
+            },
+            {
+              "art": "CF:159",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto no parágrafo anterior não se aplica aos recursos previstos nos Artigos 158, II e 159 da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A parcela do imposto de renda destinada ao Fundo, pelo inciso II, não pode exceder cinco inteiros e seis décimos por cento do total do produto da arrecadação do imposto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "cinco inteiros e seis décimos por cento (5,6%) do total do produto da arrecadação do imposto de renda",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:72",
+              "path": "II"
+            }
+          ],
+          "quote": "não poderá exceder a cinco inteiros e seis décimos por cento do total do produto da sua arrecadação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

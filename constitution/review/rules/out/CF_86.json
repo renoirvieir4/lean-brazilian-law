@@ -1,0 +1,181 @@
+{
+  "art": "CF:86",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados",
+          "what": "A acusação contra o Presidente da República é admitida por dois terços da Câmara dos Deputados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços da Câmara dos Deputados",
+          "scope": "",
+          "refs": [],
+          "quote": "Admitida a acusação contra o Presidente da República, por dois terços da Câmara dos Deputados,"
+        },
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Admitida a acusação, o Presidente é submetido a julgamento pelo Supremo Tribunal Federal nas infrações penais comuns.",
+          "cond": [
+            "infrações penais comuns"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será ele submetido a julgamento perante o Supremo Tribunal Federal, nas infrações penais comuns"
+        },
+        {
+          "kind": "power",
+          "who": "Senado Federal",
+          "what": "Admitida a acusação, o Presidente é julgado pelo Senado Federal nos crimes de responsabilidade.",
+          "cond": [
+            "crimes de responsabilidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ou perante o Senado Federal, nos crimes de responsabilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente da República",
+          "what": "O Presidente fica suspenso de suas funções nas hipóteses dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente ficará suspenso de suas funções:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente da República",
+          "what": "O Presidente fica suspenso de suas funções, nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal.",
+          "cond": [
+            "infrações penais comuns",
+            "denúncia ou queixa-crime recebida pelo Supremo Tribunal Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente da República",
+          "what": "O Presidente fica suspenso de suas funções, nos crimes de responsabilidade, após a instauração do processo pelo Senado Federal.",
+          "cond": [
+            "crimes de responsabilidade",
+            "instauração do processo pelo Senado Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos crimes de responsabilidade, após a instauração do processo pelo Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente da República",
+          "what": "Se o julgamento não se concluir no prazo de cento e oitenta dias, cessa o afastamento do Presidente.",
+          "cond": [
+            "julgamento não concluído no prazo de cento e oitenta dias"
+          ],
+          "exc": [
+            "sem prejuízo do regular prosseguimento do processo"
+          ],
+          "when": "prazo de cento e oitenta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Presidente, sem prejuízo do regular prosseguimento do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Presidente da República",
+          "what": "Enquanto não houver sentença condenatória, nas infrações comuns, o Presidente não está sujeito a prisão.",
+          "cond": [
+            "inexistência de sentença condenatória",
+            "infrações comuns"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente da República não estará sujeito a prisão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Presidente da República",
+          "what": "Durante o mandato, o Presidente não pode ser responsabilizado por atos estranhos ao exercício de suas funções.",
+          "cond": [
+            "na vigência do mandato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

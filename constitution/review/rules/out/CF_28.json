@@ -1,0 +1,134 @@
+{
+  "art": "CF:28",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "eleitorado do Estado",
+          "what": "A eleição do Governador e do Vice-Governador de Estado realiza-se no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores.",
+          "cond": [],
+          "exc": [
+            "observado, quanto ao mais, o disposto no art. 77 desta Constituição"
+          ],
+          "when": "primeiro domingo de outubro (1º turno) e último domingo de outubro (2º turno, se houver) do ano anterior ao término do mandato dos antecessores",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:77",
+              "path": ""
+            }
+          ],
+          "quote": "realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores"
+        },
+        {
+          "kind": "organization",
+          "who": "Governador e Vice-Governador de Estado",
+          "what": "O mandato do Governador e do Vice-Governador de Estado é de quatro anos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de quatro anos",
+          "amt": "4 (quatro) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "para mandato de 4 (quatro) anos"
+        },
+        {
+          "kind": "procedure",
+          "who": "Estado (posse do Governador e do Vice-Governador)",
+          "what": "A posse do Governador e do Vice-Governador ocorre em 6 de janeiro do ano subsequente ao da eleição.",
+          "cond": [],
+          "exc": [],
+          "when": "6 de janeiro do ano subsequente à eleição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a posse ocorrerá em 6 de janeiro do ano subsequente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Governador",
+          "what": "Perde o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta.",
+          "cond": [
+            "assumir outro cargo ou função na administração pública direta ou indireta"
+          ],
+          "exc": [
+            "posse em virtude de concurso público",
+            "observado o disposto no art. 38, I, IV e V"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:38",
+              "path": "I"
+            },
+            {
+              "art": "CF:38",
+              "path": "IV"
+            },
+            {
+              "art": "CF:38",
+              "path": "V"
+            }
+          ],
+          "quote": "Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no art. 38, I, IV e V."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Assembleia Legislativa",
+          "what": "Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado são fixados por lei de iniciativa da Assembleia Legislativa.",
+          "cond": [],
+          "exc": [
+            "observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:39",
+              "path": "p4"
+            },
+            {
+              "art": "CF:150",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado serão fixados por lei de iniciativa da Assembléia Legislativa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "art": "EC41:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores públicos e seus dependentes",
+          "what": "Assegura-se a aposentadoria, a qualquer tempo, e a pensão aos dependentes, para quem cumpriu os requisitos até a publicação desta Emenda, pela legislação então vigente.",
+          "cond": [
+            "requisitos cumpridos até a data de publicação desta Emenda"
+          ],
+          "exc": [],
+          "when": "a qualquer tempo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurada a concessão, a qualquer tempo, de aposentadoria aos servidores públicos, bem como pensão aos seus dependentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor que completou a aposentadoria voluntária e permanece em atividade",
+          "what": "Faz jus a abono de permanência igual à sua contribuição previdenciária até a idade compulsória.",
+          "cond": [
+            "mínimo de vinte e cinco anos de contribuição (mulher) ou trinta anos (homem)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vinte e cinco anos de contribuição (mulher) ou trinta anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para aposentadoria compulsória contidas no art. 40, § 1º, II, da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidores públicos e pensionistas de quem trata o caput",
+          "what": "Os proventos da aposentadoria dos servidores referidos no caput, integrais ou proporcionais ao tempo de contribuição já exercido até a publicação desta Emenda, e as pensões de seus dependentes, são calculados pela legislação vigente à época em que atendidos os requisitos para a concessão, ou nas condições da legislação vigente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:3",
+              "path": ""
+            }
+          ],
+          "quote": "serão calculados de acordo com a legislação em vigor à época em que foram atendidos os requisitos nela estabelecidos para a concessão desses benefícios ou nas condições da legislação vigente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

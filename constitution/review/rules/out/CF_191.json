@@ -1,0 +1,49 @@
+{
+  "art": "CF:191",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "possuidor de área rural",
+          "what": "Quem não é proprietário de imóvel rural ou urbano e possui como seu, por cinco anos ininterruptos e sem oposição, área rural de até cinquenta hectares, tornando-a produtiva com seu trabalho ou de sua família e tendo nela sua moradia, adquire a propriedade.",
+          "cond": [
+            "não ser proprietário de imóvel rural ou urbano",
+            "posse como sua, sem oposição",
+            "área rural não superior a cinquenta hectares",
+            "tornar a área produtiva com trabalho próprio ou da família",
+            "ter nela a moradia"
+          ],
+          "exc": [],
+          "when": "por cinco anos ininterruptos",
+          "amt": "cinquenta hectares (área máxima)",
+          "scope": "",
+          "refs": [],
+          "quote": "possua como seu, por cinco anos ininterruptos, sem oposição, área de terra, em zona rural, não superior a cinqüenta hectares, tornando-a produtiva por seu trabalho ou de sua família, tendo nela sua moradia, adquirir-lhe-á a propriedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "imóveis públicos",
+          "what": "Imóveis públicos não podem ser adquiridos por usucapião.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os imóveis públicos não serão adquiridos por usucapião."
+        }
+      ],
+      "faults": [],
+      "note": "Mesma regra do art. 183, § 3º; repetição, não conflito."
+    }
+  ]
+}

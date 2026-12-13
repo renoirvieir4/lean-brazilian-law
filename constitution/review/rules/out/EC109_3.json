@@ -1,0 +1,201 @@
+{
+ "art": "EC109:3",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "proposições legislativas para o auxílio emergencial residual",
+     "what": "Em 2021, a proposição com o propósito exclusivo de conceder auxílio emergencial residual (pandemia de Covid-19) fica dispensada das limitações legais à criação ou expansão de despesa.",
+     "cond": [
+      "propósito exclusivo de conceder auxílio emergencial residual para enfrentar a pandemia da Covid-19"
+     ],
+     "exc": [],
+     "when": "exercício financeiro de 2021",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fica dispensada da observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "As despesas do auxílio realizadas em 2021 não são consideradas, até R$ 44 bilhões, para os fins dos incisos I e II.",
+     "cond": [
+      "despesas do auxílio realizadas no exercício financeiro de 2021"
+     ],
+     "exc": [],
+     "when": "exercício financeiro de 2021",
+     "amt": "R$ 44.000.000.000,00 (quarenta e quatro bilhões de reais)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:3",
+       "path": ""
+      }
+     ],
+     "quote": "não são consideradas, até o limite de R$ 44.000.000.000,00 (quarenta e quatro bilhões de reais), para fins de"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "As despesas do auxílio emergencial residual realizadas no exercício de 2021 não são consideradas, até o limite de R$ 44 bilhões, na apuração da meta de resultado primário estabelecida no caput do art. 2º da Lei nº 14.116/2020.",
+     "cond": [],
+     "exc": [],
+     "when": "exercício financeiro de 2021",
+     "amt": "até R$ 44.000.000.000,00 (quarenta e quatro bilhões de reais)",
+     "scope": "",
+     "refs": [],
+     "quote": "apuração da meta de resultado primário estabelecida no caput do art. 2º da Lei nº 14.116, de 31 de dezembro de 2020"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "As despesas do auxílio emergencial residual realizadas no exercício de 2021 não são consideradas, até o limite de R$ 44 bilhões, no limite para despesas primárias estabelecido no inciso I do caput do art. 107 do ADCT.",
+     "cond": [],
+     "exc": [],
+     "when": "exercício financeiro de 2021",
+     "amt": "até R$ 44.000.000.000,00 (quarenta e quatro bilhões de reais)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:107",
+       "path": ""
+      }
+     ],
+     "quote": "limite para despesas primárias estabelecido no inciso I do caput do art. 107 do Ato das Disposições Constitucionais Transitórias"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "As operações de crédito para custear o auxílio ficam ressalvadas do limite do inciso III do caput do art. 167 CF.",
+     "cond": [
+      "operações de crédito para custear o auxílio referido no caput"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "III"
+      },
+      {
+       "art": "EC109:3",
+       "path": ""
+      }
+     ],
+     "quote": "ficam ressalvadas do limite estabelecido no inciso III do caput do art. 167 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "União",
+     "what": "A despesa do auxílio deve ser atendida por crédito extraordinário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A despesa de que trata este artigo deve ser atendida por meio de crédito extraordinário"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "A abertura do crédito extraordinário do § 3º é feita sem observar os requisitos do § 3º do art. 167 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "p3"
+      },
+      {
+       "art": "EC109:3",
+       "path": "p3"
+      }
+     ],
+     "quote": "independentemente da observância dos requisitos exigidos no § 3º do art. 167 da Constituição Federal"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "dar-seá",
+     "why": "Falta o segundo hífen da mesóclise: 'dar-seá' por 'dar-se-á' (a forma correta aparece em EC113:4 p4). O texto publicado no DOU traz o mesmo erro, que é portanto do texto promulgado. Sentido claro.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "O disposto neste artigo é só da União; os Estados, o DF e os Municípios não podem adotá-lo.",
+     "cond": [
+      "aplicação deste artigo apenas à União"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vedada sua adoção pelos Estados, pelo Distrito Federal e pelos Municípios"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

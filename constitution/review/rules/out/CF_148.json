@@ -1,0 +1,81 @@
+{
+  "art": "CF:148",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A União, mediante lei complementar, poderá instituir empréstimos compulsórios:' introduz os incisos I e II, que carregam as regras; o parágrafo único trata da aplicação dos recursos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Mediante lei complementar, a União pode instituir empréstimos compulsórios para atender a despesas extraordinárias decorrentes de calamidade pública, de guerra externa ou de sua iminência.",
+          "cond": [
+            "mediante lei complementar",
+            "despesas extraordinárias decorrentes de calamidade pública, de guerra externa ou sua iminência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Mediante lei complementar, a União pode instituir empréstimos compulsórios no caso de investimento público de caráter urgente e de relevante interesse nacional.",
+          "cond": [
+            "mediante lei complementar",
+            "investimento público de caráter urgente e de relevante interesse nacional"
+          ],
+          "exc": [
+            "observado o disposto no art. 150, III, b (anterioridade anual)"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/b"
+            }
+          ],
+          "quote": "no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, \"b\"."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (aplicação dos recursos do empréstimo)",
+          "what": "Os recursos do empréstimo compulsório devem ser aplicados na despesa que fundamentou a sua instituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

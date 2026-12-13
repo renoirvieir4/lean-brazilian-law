@@ -1,0 +1,59 @@
+{
+  "art": "EC119:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entes subnacionais (Estados, Distrito Federal e Municípios)",
+          "what": "O caput do art. 119 do ADCT impede aplicar penalidades, sanções ou restrições aos entes subnacionais para fins cadastrais, de aprovação e de celebração de ajustes onerosos ou não, inclusive quanto à execução financeira desses ajustes e às transferências voluntárias da União.",
+          "cond": [
+            "fins cadastrais, de aprovação e de celebração de ajustes onerosos ou não"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:119",
+              "path": ""
+            }
+          ],
+          "quote": "impede a aplicação de quaisquer penalidades, sanções ou restrições aos entes subnacionais para fins cadastrais, de aprovação e de celebração de ajustes onerosos ou não"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entes subnacionais",
+          "what": "O caput do art. 119 do ADCT também impede que produzam efeitos o inciso III do caput do art. 35 da CF, que trata da intervenção estadual no Município.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:119",
+              "path": ""
+            },
+            {
+              "art": "CF:35",
+              "path": "III"
+            }
+          ],
+          "quote": "também obsta a ocorrência dos efeitos do inciso III do caput do art. 35 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

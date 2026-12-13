@@ -1,0 +1,319 @@
+{
+  "art": "CF:57",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "O Congresso Nacional reúne-se anualmente na Capital Federal de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.",
+          "cond": [],
+          "exc": [],
+          "when": "de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "As reuniões marcadas para as datas do caput são transferidas para o primeiro dia útil subsequente quando recaírem em sábados, domingos ou feriados.",
+          "cond": [
+            "datas que recaiam em sábado, domingo ou feriado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil subseqüente, quando recaírem em sábados, domingos ou feriados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "A sessão legislativa não pode ser interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias.",
+          "cond": [
+            "sem a aprovação do projeto de lei de diretrizes orçamentárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('reunir-se-ão em sessão conjunta para:', além de outros casos previstos na Constituição); os incisos I a IV trazem as finalidades."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados e Senado Federal",
+          "what": "A Câmara dos Deputados e o Senado Federal reúnem-se em sessão conjunta, além de outros casos previstos na Constituição, para inaugurar a sessão legislativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "inaugurar a sessão legislativa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados e Senado Federal",
+          "what": "A Câmara dos Deputados e o Senado Federal reúnem-se em sessão conjunta, além de outros casos previstos na Constituição, para elaborar o regimento comum e regular a criação de serviços comuns às duas Casas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "elaborar o regimento comum e regular a criação de serviços comuns às duas Casas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados e Senado Federal",
+          "what": "A Câmara dos Deputados e o Senado Federal reúnem-se em sessão conjunta, além de outros casos previstos na Constituição, para receber o compromisso do Presidente e do Vice-Presidente da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber o compromisso do Presidente e do Vice-Presidente da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados e Senado Federal",
+          "what": "A Câmara dos Deputados e o Senado Federal reúnem-se em sessão conjunta, além de outros casos previstos na Constituição, para conhecer do veto e sobre ele deliberar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "conhecer do veto e sobre ele deliberar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Cada Casa do Congresso Nacional",
+          "what": "Cada Casa reúne-se em sessões preparatórias, a partir de 1º de fevereiro do primeiro ano da legislatura, para a posse de seus membros e a eleição das respectivas Mesas.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de fevereiro do primeiro ano da legislatura",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reunir-se-á em sessões preparatórias, a partir de 1º de fevereiro, no primeiro ano da legislatura, para a posse de seus membros e eleição das respectivas Mesas"
+        },
+        {
+          "kind": "organization",
+          "who": "Mesas das Casas",
+          "what": "A Mesa de cada Casa é eleita para mandato de dois anos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de dois anos",
+          "amt": "dois anos",
+          "scope": "",
+          "refs": [],
+          "quote": "para mandato de 2 (dois) anos"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Membros das Mesas",
+          "what": "É vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.",
+          "cond": [
+            "eleição imediatamente subsequente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a recondução para o mesmo cargo na eleição imediatamente subseqüente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Congresso Nacional (Mesa do Congresso)",
+          "what": "A Mesa do Congresso Nacional é presidida pelo Presidente do Senado Federal, e os demais cargos são exercidos, alternadamente, pelos ocupantes de cargos equivalentes na Câmara dos Deputados e no Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A Mesa do Congresso Nacional será presidida pelo Presidente do Senado Federal, e os demais cargos serão exercidos, alternadamente, pelos ocupantes de cargos equivalentes na Câmara dos Deputados e no Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('A convocação extraordinária do Congresso Nacional far-se-á:'); os incisos I e II indicam quem convoca."
+    },
+    {
+      "path": "p6/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente do Senado Federal",
+          "what": "A convocação extraordinária do Congresso Nacional far-se-á pelo Presidente do Senado Federal em caso de decretação de estado de defesa ou de intervenção federal, de pedido de autorização para a decretação de estado de sítio e para o compromisso e a posse do Presidente e do Vice-Presidente da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo Presidente do Senado Federal, em caso de decretação de estado de defesa ou de intervenção federal, de pedido de autorização para a decretação de estado de sítio e para o compromisso e a posse do Presidente e do Vice-Presidente da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente da República; Presidentes da Câmara e do Senado; maioria dos membros de ambas as Casas",
+          "what": "A convocação extraordinária do Congresso Nacional far-se-á pelo Presidente da República, pelos Presidentes da Câmara dos Deputados e do Senado Federal ou a requerimento da maioria dos membros de ambas as Casas, em caso de urgência ou interesse público relevante, com aprovação da maioria absoluta de cada uma das Casas.",
+          "cond": [
+            "urgência ou interesse público relevante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta de cada uma das Casas",
+          "scope": "",
+          "refs": [],
+          "quote": "pelo Presidente da República, pelos Presidentes da Câmara dos Deputados e do Senado Federal ou a requerimento da maioria dos membros de ambas as Casas, em caso de urgência ou interesse público relevante, em todas as hipóteses deste inciso com a aprovação da maioria absoluta de cada uma das Casas do Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Na sessão legislativa extraordinária, o Congresso Nacional somente delibera sobre a matéria para a qual foi convocado.",
+          "cond": [],
+          "exc": [
+            "ressalvada a hipótese do § 8º deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:57",
+              "path": "p8"
+            }
+          ],
+          "quote": "somente deliberará sobre a matéria para a qual foi convocado, ressalvada a hipótese do § 8º deste artigo"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Na sessão legislativa extraordinária, é vedado o pagamento de parcela indenizatória em razão da convocação.",
+          "cond": [
+            "sessão legislativa extraordinária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedado o pagamento de parcela indenizatória, em razão da convocação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "Havendo medidas provisórias em vigor na data da convocação extraordinária, elas são automaticamente incluídas na pauta da convocação.",
+          "cond": [
+            "medidas provisórias em vigor na data da convocação extraordinária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Havendo medidas provisórias em vigor na data de convocação extraordinária do Congresso Nacional, serão elas automaticamente incluídas na pauta da convocação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

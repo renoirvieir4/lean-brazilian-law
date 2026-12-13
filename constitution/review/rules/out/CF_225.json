@@ -1,0 +1,430 @@
+{
+ "art": "CF:225",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "todos",
+     "what": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida,"
+    },
+    {
+     "kind": "duty",
+     "who": "Poder Público e coletividade",
+     "what": "O Poder Público e a coletividade têm o dever de defender e preservar o meio ambiente para as presentes e futuras gerações.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações."
+    }
+   ],
+   "faults": [],
+   "note": "O texto de origem traz 'preservá- lo' com espaço; é falha de impressão, não flagrada."
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: para assegurar a efetividade do direito, incumbe ao Poder Público as medidas dos incisos I a VIII; cada uma está no inciso correspondente."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público preservar a diversidade e a integridade do patrimônio genético do País e fiscalizar as entidades dedicadas à pesquisa e manipulação de material genético.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "preservar a diversidade e a integridade do patrimônio genético do País e fiscalizar as entidades dedicadas à pesquisa e manipulação de material genético;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público (em todas as unidades da Federação)",
+     "what": "Incumbe ao Poder Público definir, em todas as unidades da Federação, espaços territoriais e seus componentes a serem especialmente protegidos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "definir, em todas as unidades da Federação, espaços territoriais e seus componentes a serem especialmente protegidos,"
+    },
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "A alteração e a supressão desses espaços territoriais protegidos são permitidas somente por lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sendo a alteração e a supressão permitidas somente através de lei,"
+    },
+    {
+     "kind": "prohibition",
+     "who": "-",
+     "what": "É vedada qualquer utilização desses espaços que comprometa a integridade dos atributos que justificam sua proteção.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vedada qualquer utilização que comprometa a integridade dos atributos que justifiquem sua proteção;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público exigir, na forma da lei, estudo prévio de impacto ambiental, a que se dará publicidade, para obra ou atividade potencialmente causadora de significativa degradação do meio ambiente.",
+     "cond": [
+      "obra ou atividade potencialmente causadora de significativa degradação do meio ambiente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VI",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público proteger a fauna e a flora.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "proteger a fauna e a flora,"
+    },
+    {
+     "kind": "prohibition",
+     "who": "-",
+     "what": "São vedadas, na forma da lei, as práticas que coloquem em risco a função ecológica da fauna e da flora, provoquem a extinção de espécies ou submetam os animais a crueldade.",
+     "cond": [
+      "na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VIII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Incumbe ao Poder Público manter, na forma de lei complementar, regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, assegurando-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente quanto às contribuições do art. 195, I, b, IV e V, e do art. 239 e aos impostos dos arts. 155, II, e 156-A.",
+     "cond": [
+      "na forma de lei complementar"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      },
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "quem explora recursos minerais",
+     "what": "Quem explora recursos minerais fica obrigado a recuperar o meio ambiente degradado, conforme solução técnica exigida pelo órgão público competente, na forma da lei.",
+     "cond": [
+      "exploração de recursos minerais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "infratores (pessoas físicas ou jurídicas)",
+     "what": "Condutas e atividades lesivas ao meio ambiente sujeitam os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "os biomas listados no § 4º",
+     "refs": [],
+     "quote": "A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional,"
+    },
+    {
+     "kind": "duty",
+     "who": "-",
+     "what": "A utilização desses biomas far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.",
+     "cond": [
+      "na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Estados",
+     "what": "As terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais são indisponíveis, ou seja, não podem ser alienadas.",
+     "cond": [
+      "terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "São indisponíveis as terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei federal (legislador)",
+     "what": "A localização das usinas que operem com reator nuclear deve ser definida em lei federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "deverão ter sua localização definida em lei federal,"
+    },
+    {
+     "kind": "prohibition",
+     "who": "usinas que operem com reator nuclear",
+     "what": "Sem localização definida em lei federal, as usinas que operem com reator nuclear não podem ser instaladas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sem o que não poderão ser instaladas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "práticas desportivas que utilizem animais",
+     "what": "Não se consideram cruéis, para o fim do inciso VII do § 1º, as práticas desportivas que utilizem animais, desde que sejam manifestações culturais registradas como bem de natureza imaterial do patrimônio cultural brasileiro.",
+     "cond": [
+      "manifestações culturais, conforme o § 1º do art. 215",
+      "registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro",
+      "para fins do disposto na parte final do inciso VII do § 1º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:215",
+       "path": "p1"
+      },
+      {
+       "art": "CF:225",
+       "path": "p1/VII"
+      }
+     ],
+     "quote": "não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais,"
+    },
+    {
+     "kind": "duty",
+     "who": "lei específica (legislador)",
+     "what": "A prática desportiva com animais deve ser regulamentada por lei específica que assegure o bem-estar dos animais envolvidos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

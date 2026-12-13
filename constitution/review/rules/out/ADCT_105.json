@@ -1,0 +1,111 @@
+{
+  "art": "ADCT:105",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credores de precatórios (próprios ou de terceiros)",
+          "what": "Os credores de precatórios podem compensar seus créditos com débitos de natureza tributária ou outra inscritos na dívida ativa dos entes até 25 de março de 2015, observados os requisitos da lei própria do ente.",
+          "cond": [
+            "enquanto viger o regime de pagamento do art. 101",
+            "débitos inscritos na dívida ativa até 25 de março de 2015",
+            "observados os requisitos definidos em lei própria do ente federado"
+          ],
+          "exc": [],
+          "when": "enquanto viger o regime do art. 101; débitos inscritos até 25 de março de 2015",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:101",
+              "path": ""
+            }
+          ],
+          "quote": "é facultada aos credores de precatórios, próprios ou de terceiros, a compensação com débitos de natureza tributária ou de outra natureza que até 25 de março de 2015 tenham sido inscritos na dívida ativa dos Estados, do Distrito Federal ou dos Municípios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "compensações do caput",
+          "what": "As compensações do caput não se sujeitam a qualquer vinculação, como transferências a outros entes e destinações à educação, à saúde ou a outras finalidades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:105",
+              "path": ""
+            }
+          ],
+          "quote": "Não se aplica às compensações referidas no caput deste artigo qualquer tipo de vinculação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Os entes devem regulamentar em suas leis a compensação do caput em até cento e vinte dias a partir de 1º de janeiro de 2018.",
+          "cond": [],
+          "exc": [],
+          "when": "em até cento e vinte dias a partir de 1º de janeiro de 2018",
+          "amt": "120 (cento e vinte) dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:105",
+              "path": ""
+            }
+          ],
+          "quote": "regulamentarão nas respectivas leis o disposto no caput deste artigo em até cento e vinte dias a partir de 1º de janeiro de 2018"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credores de precatórios",
+          "what": "Decorrido o prazo do § 2º sem regulamentação, os credores ficam autorizados a exercer a compensação do caput.",
+          "cond": [
+            "decorrido o prazo do § 2º sem a regulamentação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:105",
+              "path": "p2"
+            },
+            {
+              "art": "ADCT:105",
+              "path": ""
+            }
+          ],
+          "quote": "ficam os credores de precatórios autorizados a exercer a faculdade a que se refere o caput deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

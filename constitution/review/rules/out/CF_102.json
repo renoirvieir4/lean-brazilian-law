@@ -1,0 +1,586 @@
+{
+  "art": "CF:102",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, precipuamente, a guarda da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"processar e julgar, originariamente:\" introduz as alineas a a r, que carregam as regras."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar, nas infrações penais comuns, o Presidente da República, o Vice-Presidente, os membros do Congresso Nacional, seus próprios Ministros e o Procurador-Geral da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nas infrações penais comuns, o Presidente da República, o Vice-Presidente, os membros do Congresso Nacional, seus próprios Ministros e o Procurador-Geral da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar, nas infrações penais comuns e nos crimes de responsabilidade, os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica, os membros dos Tribunais Superiores, os do Tribunal de Contas da União e os chefes de missão diplomática de caráter permanente.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no art. 52, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:52",
+              "path": "I"
+            }
+          ],
+          "quote": "nas infrações penais comuns e nos crimes de responsabilidade, os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar o habeas corpus, sendo paciente qualquer das pessoas referidas nas alíneas b e c; e o mandado de segurança e o habeas data contra atos do Presidente da República, das Mesas da Câmara dos Deputados e do Senado Federal, do Tribunal de Contas da União, do Procurador-Geral da República e do próprio STF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:102",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:102",
+              "path": "I/c"
+            }
+          ],
+          "quote": "o habeas corpus, sendo paciente qualquer das pessoas referidas nas alíneas anteriores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/e",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar o litígio entre Estado estrangeiro ou organismo internacional e a União, o Estado, o Distrito Federal ou o Território.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o litígio entre Estado estrangeiro ou organismo internacional e a União, o Estado, o Distrito Federal ou o Território;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/f",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive as respectivas entidades da administração indireta.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive as respectivas entidades da administração indireta;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/g",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar a extradição solicitada por Estado estrangeiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a extradição solicitada por Estado estrangeiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/i",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar o habeas corpus quando o coator for Tribunal Superior, ou quando o coator ou o paciente for autoridade ou funcionário cujos atos estejam sujeitos diretamente à jurisdição do STF, ou se trate de crime sujeito à mesma jurisdição em uma única instância.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o habeas corpus, quando o coator for Tribunal Superior ou quando o coator ou o paciente for autoridade ou funcionário cujos atos estejam sujeitos diretamente à jurisdição do Supremo Tribunal Federal, ou se trate de crime sujeito à mesma jurisdição em uma única instância;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/j",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar a revisão criminal e a ação rescisória de seus julgados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a revisão criminal e a ação rescisória de seus julgados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/l",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/m",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar a execução de sentença nas causas de sua competência originária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a execução de sentença nas causas de sua competência originária"
+        },
+        {
+          "kind": "permission",
+          "who": "Supremo Tribunal Federal",
+          "what": "O STF pode delegar atribuições para a prática de atos processuais na execução de sentença de sua competência originária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultada a delegação de atribuições para a prática de atos processuais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/n",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar a ação em que todos os membros da magistratura sejam direta ou indiretamente interessados, e aquela em que mais da metade dos membros do tribunal de origem estejam impedidos ou sejam direta ou indiretamente interessados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a ação em que todos os membros da magistratura sejam direta ou indiretamente interessados, e aquela em que mais da metade dos membros do tribunal de origem estejam impedidos ou sejam direta ou indiretamente interessados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/o",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar os conflitos de competência entre o Superior Tribunal de Justiça e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os conflitos de competência entre o Superior Tribunal de Justiça e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/p",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar o pedido de medida cautelar das ações diretas de inconstitucionalidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o pedido de medida cautelar das ações diretas de inconstitucionalidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/q",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar o mandado de injunção quando a elaboração da norma regulamentadora for atribuição do Presidente da República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas Casas Legislativas, do Tribunal de Contas da União, de um dos Tribunais Superiores ou do próprio STF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da República"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/r",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, originariamente, processar e julgar as ações contra o Conselho Nacional de Justiça e contra o Conselho Nacional do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ações contra o Conselho Nacional de Justiça e contra o Conselho Nacional do Ministério Público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"julgar, em recurso ordinário:\" introduz as alineas a e b, que carregam as regras."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, em recurso ordinário, julgar o habeas corpus, o mandado de segurança, o habeas data e o mandado de injunção decididos em única instância pelos Tribunais Superiores, quando a decisão for denegatória.",
+          "cond": [
+            "decisão denegatória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o habeas corpus, o mandado de segurança, o habeas data e o mandado de injunção decididos em única instância pelos Tribunais Superiores, se denegatória a decisão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, em recurso ordinário, julgar o crime político.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o crime político;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida:\" introduz as alineas a a d, que carregam as regras."
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, mediante recurso extraordinário, julgar as causas decididas em única ou última instância quando a decisão recorrida contrariar dispositivo da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contrariar dispositivo desta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, mediante recurso extraordinário, julgar as causas decididas em única ou última instância quando a decisão recorrida declarar a inconstitucionalidade de tratado ou lei federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "declarar a inconstitucionalidade de tratado ou lei federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, mediante recurso extraordinário, julgar as causas decididas em única ou última instância quando a decisão recorrida julgar válida lei ou ato de governo local contestado em face da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "julgar válida lei ou ato de governo local contestado em face desta Constituição."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "julgar válida lei ou ato de governo local contestado em face desta Constituição.",
+          "why": "Alínea c), the last of the list in 1988, keeps its full stop although alínea d) (added by EC 45/2004, which left c unchanged) continues the enumeration; alíneas a) and b) end with ';'. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "III/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Compete ao STF, mediante recurso extraordinário, julgar as causas decididas em única ou última instância quando a decisão recorrida julgar válida lei local contestada em face de lei federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "julgar válida lei local contestada em face de lei federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "A arguição de descumprimento de preceito fundamental, decorrente da Constituição, é apreciada pelo STF, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "decisões definitivas de mérito do STF nas ADI e ADC",
+          "what": "As decisões definitivas de mérito do STF nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzem eficácia contra todos e efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:102",
+              "path": "I/a"
+            }
+          ],
+          "quote": "produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "recorrente do recurso extraordinário",
+          "what": "No recurso extraordinário, o recorrente deve demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:102",
+              "path": "III"
+            }
+          ],
+          "quote": "o recorrente deverá demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei,"
+        },
+        {
+          "kind": "procedure",
+          "who": "Supremo Tribunal Federal",
+          "what": "O STF só pode recusar o recurso extraordinário por falta de repercussão geral pela manifestação de dois terços de seus membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços de seus membros",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:102",
+              "path": "III"
+            }
+          ],
+          "quote": "somente podendo recusá-lo pela manifestação de dois terços de seus membros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "art": "EC132:18",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O Poder Executivo deverá encaminhar ao Congresso Nacional:\" introduces items I to III (bills and deadlines), which carry the duties."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo deverá encaminhar ao Congresso Nacional, em até 90 dias após a promulgação desta Emenda, projeto de lei que reforme a tributação da renda, acompanhado das correspondentes estimativas e estudos de impactos orçamentários e financeiros.",
+          "cond": [],
+          "exc": [],
+          "when": "em até 90 (noventa) dias após a promulgação desta Emenda Constitucional",
+          "amt": "90 (noventa) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "em até 90 (noventa) dias após a promulgação desta Emenda Constitucional, projeto de lei que reforme a tributação da renda, acompanhado das correspondentes estimativas e estudos de impactos orçamentários e financeiros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo deverá encaminhar ao Congresso Nacional, em até 180 dias após a promulgação desta Emenda, os projetos de lei referidos nesta Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "em até 180 (cento e oitenta) dias após a promulgação desta Emenda Constitucional",
+          "amt": "180 (cento e oitenta) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "em até 180 (cento e oitenta) dias após a promulgação desta Emenda Constitucional, os projetos de lei referidos nesta Emenda Constitucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo deverá encaminhar ao Congresso Nacional, em até 90 dias após a promulgação desta Emenda, projeto de lei que reforme a tributação da folha de salários.",
+          "cond": [],
+          "exc": [],
+          "when": "em até 90 (noventa) dias após a promulgação desta Emenda Constitucional",
+          "amt": "90 (noventa) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "em até 90 (noventa) dias após a promulgação desta Emenda Constitucional, projeto de lei que reforme a tributação da folha de salários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "A arrecadação adicional da União decorrente da medida do inciso I poderá ser considerada fonte de compensação para redução da tributação sobre a folha de pagamentos e sobre o consumo de bens e serviços.",
+          "cond": [
+            "aprovação da medida de que trata o inciso I do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:18",
+              "path": "I"
+            }
+          ],
+          "quote": "poderá ser considerada como fonte de compensação para redução da tributação incidente sobre a folha de pagamentos e sobre o consumo de bens e serviços."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

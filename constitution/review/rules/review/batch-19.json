@@ -1,0 +1,988 @@
+{
+ "batch": "19",
+ "units": [
+  {
+   "art": "ADCT:85",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "I/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "I/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "I/c",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "II/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "II/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:85",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:86",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:87",
+   "path": "",
+   "verdict": "ok",
+   "note": "Encoding right. Note added: the '§ 4º do art. 100' meant in 2002 the anti-fractioning rule (EC 37/2002), now § 8º; the present § 4º (own laws, minimum = largest RGPS benefit) also fits the sentence, so not flagged."
+  },
+  {
+   "art": "ADCT:87",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:87",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:87",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:88",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:88",
+   "path": "I",
+   "verdict": "fixed",
+   "fields": [
+    "exc"
+   ],
+   "note": "A exceção expressa (serviços dos itens 32, 33 e 34 da lista anexa ao Decreto-Lei nº 406/1968) estava só no what; posta em exc."
+  },
+  {
+   "art": "ADCT:88",
+   "path": "II",
+   "verdict": "fixed",
+   "fields": [
+    "who"
+   ],
+   "note": "O ISS é de competência dos Municípios e do DF; só eles concedem seus benefícios (o who listava União e Estados)."
+  },
+  {
+   "art": "ADCT:89",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:89",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:89",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:90",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:90",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:90",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-A",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "refs"
+   ],
+   "note": "'arts. 126 a 129' cita também os arts. 127 e 128 (o intervalo foi lido só pelas pontas)."
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p3/I",
+   "verdict": "fixed",
+   "fields": [
+    "amt"
+   ],
+   "note": "As palavras não fixam montante (remetem à lei complementar); amt esvaziado."
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p3/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p4",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p5",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "who",
+    "what"
+   ],
+   "note": "Não é imunidade tributária: afasta, para os mecanismos do caput, a regra do art. 149-B, III e IV, de regras iguais do IBS e da CBS sobre regimes favorecidos e creditamento; reescrito como permission."
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p6",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p7",
+   "verdict": "fixed",
+   "fields": [
+    "refs"
+   ],
+   "note": "A primeira regra remete às áreas de livre comércio 'de que trata o caput' (ADCT:92-B caput faltava)."
+  },
+  {
+   "art": "ADCT:93",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:94",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:95",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "O what dizia só 'repartição consular'; as palavras dizem 'repartição diplomática ou consular brasileira competente'."
+  },
+  {
+   "art": "ADCT:96",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p1/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p1/II",
+   "verdict": "ok",
+   "note": "Encoding right; the first reader's open note settled: the deposit formula of the 15-year option and the IPCA update of § 16 (EC 136/2025) govern different things and periods."
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2/I/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2/I/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2/II/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p2/II/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p3",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "A definição serve aos Estados, DF e Municípios do regime (não à União); o what omitia 'outras receitas correntes' e as do § 1º do art. 20."
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p3/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p3/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p4",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p6",
+   "verdict": "ok",
+   "note": "Encoding right (refs already CF:100 p1); the flagged wrongReference is rejected."
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p7",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p8",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p8/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p8/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p8/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/V",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/VI",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/VII",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/VIII",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p9/IX",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/IV/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/IV/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p10/V",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p11",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "Faltava a segunda parte: a habilitação, por cada credor, do valor total a que tem direito."
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p12",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p12/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p12/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p13",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p14",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p15",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p16",
+   "verdict": "fixed",
+   "fields": [
+    "scope",
+    "what"
+   ],
+   "note": "scope é só para definições; o período 'da expedição até o efetivo pagamento' passou para o what."
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p16-A",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p17",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p18",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:98",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:98",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:98",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:99",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "scope",
+    "what"
+   ],
+   "note": "scope é só para definições; 'para efeito do art. 155, § 2º, VII' passou para o what."
+  },
+  {
+   "art": "ADCT:99",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:99",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:99",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:99",
+   "path": "IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:99",
+   "path": "V",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:100",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "cond",
+    "what",
+    "refs"
+   ],
+   "note": "Faltavam 'nas condições do art. 52 da Constituição Federal' em cond/what e CF:52 em refs; a falha marcada foi rejeitada."
+  },
+  {
+   "art": "ADCT:101",
+   "path": "",
+   "verdict": "ok",
+   "note": "Encoding right. Note added: EC136:7 makes the 31/12/2029 deadline inapplicable from EC 136/2025's promulgation; a later rule decides, so no conflict."
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p1/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p1/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2/II/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2/II/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p2/IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:101",
+   "path": "p6",
+   "verdict": "fixed",
+   "fields": [
+    "refs"
+   ],
+   "note": "As palavras citam o 'caput deste artigo' (ADCT:101 caput faltava em refs)."
+  },
+  {
+   "art": "ADCT:102",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "A primeira regra dizia só que os 50% 'são utilizados nos pagamentos'; as palavras exigem o pagamento segundo a ordem cronológica."
+  },
+  {
+   "art": "ADCT:102",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:102",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:103",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:103",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:104",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:104",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:104",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:104",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:104",
+   "path": "IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:104",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:105",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:105",
+   "path": "p1",
+   "verdict": "fixed",
+   "fields": [
+    "kind"
+   ],
+   "note": "Afastar vinculações e transferências da receita compensada é regra de destinação (allocation), não imunidade."
+  },
+  {
+   "art": "ADCT:105",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:105",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p4",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p5",
+   "verdict": "fixed",
+   "fields": [
+    "kind"
+   ],
+   "note": "Exclusão de despesas de um limite de gasto é allocation, não imunidade."
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p6",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what",
+    "refs"
+   ],
+   "note": "As palavras falam dos limites do art. 107 (revogado), não do caput; o what o trocava pelo caput. Kind allocation; ADCT:107 em refs."
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p7",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p8",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p8/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p8/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p8/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p8/IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:107-A",
+   "path": "p8/V",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:113",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:115",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:115",
+   "path": "I",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "Os incisos são condições cumulativas de elegibilidade ao parcelamento ('desde que comprovem ... para atendimento das seguintes condições'), não deveres: definition."
+  },
+  {
+   "art": "ADCT:115",
+   "path": "II",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "Condição de elegibilidade ao parcelamento, não dever: definition."
+  },
+  {
+   "art": "ADCT:115",
+   "path": "III",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "Condição de elegibilidade ao parcelamento, não dever: definition."
+  },
+  {
+   "art": "ADCT:115",
+   "path": "IV",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "Condição de elegibilidade ao parcelamento, não dever: definition."
+  },
+  {
+   "art": "ADCT:115",
+   "path": "p1",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "Faltavam os prazos e condições diferenciados do Programa de Regularidade Previdenciária (CRP e equilíbrio atuarial)."
+  },
+  {
+   "art": "ADCT:115",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "ADCT:115",
+   "path": "p3",
+   "verdict": "ok"
+  }
+ ],
+ "citations": [
+  {
+   "art": "ADCT:92-B",
+   "path": "",
+   "citation": "arts. 126 a 129",
+   "verdict": "wrong",
+   "should": "ADCT:126, ADCT:127, ADCT:128, ADCT:129",
+   "note": "The range was read by its ends only (ADCT:126, ADCT:129); the interior arts. 127 and 128 were dropped (compare '§§ 23 a 30 do art. 100' in ADCT:101 § 6º, read with its interior)."
+  },
+  {
+   "art": "ADCT:92-B",
+   "path": "p7",
+   "citation": "§ 3º",
+   "verdict": "wrong",
+   "should": "ADCT:92-B p3/I, ADCT:92-B p3/II",
+   "note": "The words cite '§ 3º, I e II'; read as p3/I only, inciso II dropped."
+  },
+  {
+   "art": "ADCT:97",
+   "path": "p6",
+   "citation": "§ 1º",
+   "verdict": "wrong",
+   "should": "CF:100 p1",
+   "note": "'respeitadas as preferências definidas no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100': 'do art. 100' serves both paragraphs; read as this article's § 1º, which defines no preference (the alimentary-debt preference is art. 100, § 1º)."
+  },
+  {
+   "art": "ADCT:115",
+   "path": "I",
+   "citation": "§§ 3º a 5º, 7º e 8º do art. 40",
+   "verdict": "wrong",
+   "should": "CF:40 p3, CF:40 p4, CF:40 p5, CF:40 p7, CF:40 p8",
+   "note": "The range '§§ 3º a 5º' was read by its ends only; § 4º (CF:40 p4) was dropped."
+  }
+ ],
+ "faults": [
+  {
+   "art": "ADCT:97",
+   "path": "p6",
+   "kind": "wrongReference",
+   "verdict": "rejected",
+   "why": "'no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100' is a distributive citation: 'do art. 100' governs both paragraphs, so the words cite art. 100, § 1º (the alimentary-debt preference), which is the provision meant. Only the program's resolution (to ADCT:97 § 1º) is wrong; logged under citations."
+  },
+  {
+   "art": "ADCT:100",
+   "path": "",
+   "kind": "wrongReference",
+   "verdict": "rejected",
+   "why": "Art. 52 is the provision meant: 'nas condições do art. 52' required the Ministers to pass a new Senate approval (art. 52, III, a and b) to stay to 75. The STF suspended the expression (ADI 5316), which is curated separately; the citation is not a slip."
+  }
+ ],
+ "summary": {
+  "units": 164,
+  "ok": 142,
+  "fixed": 22,
+  "faultsConfirmed": 0,
+  "faultsRejected": 2,
+  "faultsAdded": 0
+ }
+}

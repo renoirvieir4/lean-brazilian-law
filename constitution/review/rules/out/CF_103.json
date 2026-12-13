@@ -1,0 +1,241 @@
+{
+  "art": "CF:103",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade:\" introduz os incisos I a IX, que nomeiam os legitimados."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "O Presidente da República",
+          "what": "O Presidente da República pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "A Mesa do Senado Federal",
+          "what": "A Mesa do Senado Federal pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a Mesa do Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "A Mesa da Câmara dos Deputados",
+          "what": "A Mesa da Câmara dos Deputados pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a Mesa da Câmara dos Deputados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "A Mesa de Assembleia Legislativa ou da Câmara Legislativa do Distrito Federal",
+          "what": "A Mesa de Assembleia Legislativa ou da Câmara Legislativa do Distrito Federal pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "O Governador de Estado ou do Distrito Federal",
+          "what": "O Governador de Estado ou do Distrito Federal pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Governador de Estado ou do Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "O Procurador-Geral da República",
+          "what": "O Procurador-Geral da República pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Procurador-Geral da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "O Conselho Federal da Ordem dos Advogados do Brasil",
+          "what": "O Conselho Federal da Ordem dos Advogados do Brasil pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Conselho Federal da Ordem dos Advogados do Brasil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Partido político com representação no Congresso Nacional",
+          "what": "Partido político com representação no Congresso Nacional pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "partido político com representação no Congresso Nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Confederação sindical ou entidade de classe de âmbito nacional",
+          "what": "Confederação sindical ou entidade de classe de âmbito nacional pode propor ADI e ADC.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "confederação sindical ou entidade de classe de âmbito nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Procurador-Geral da República",
+          "what": "O PGR deve ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do STF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Procurador-Geral da República deverá ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder competente (ou órgão administrativo)",
+          "what": "Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, dá-se ciência ao Poder competente para as providências necessárias e, se órgão administrativo, para fazê-lo em trinta dias.",
+          "cond": [],
+          "exc": [],
+          "when": "trinta dias (órgão administrativo)",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "STF e Advogado-Geral da União",
+          "what": "Quando o STF apreciar, em tese, a inconstitucionalidade de norma legal ou ato normativo, deve citar previamente o Advogado-Geral da União, que defenderá o ato ou texto impugnado.",
+          "cond": [
+            "apreciação, em tese, da inconstitucionalidade de norma legal ou ato normativo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

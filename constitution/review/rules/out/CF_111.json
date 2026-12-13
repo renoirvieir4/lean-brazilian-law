@@ -1,0 +1,76 @@
+{
+  "art": "CF:111",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'São órgãos da Justiça do Trabalho:' introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Justiça do Trabalho",
+          "what": "O Tribunal Superior do Trabalho é órgão da Justiça do Trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Tribunal Superior do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Justiça do Trabalho",
+          "what": "Os Tribunais Regionais do Trabalho são órgãos da Justiça do Trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais Regionais do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Justiça do Trabalho",
+          "what": "Os juízes do trabalho são órgãos da Justiça do Trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Juizes do Trabalho."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "Juizes do Trabalho.",
+          "why": "'Juizes' is written without the accent of 'Juízes' (accented in the Seção V heading and in arts. 111-A and 115); the slip is in the text of EC 24/1999 itself as published, and the meaning is clear.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

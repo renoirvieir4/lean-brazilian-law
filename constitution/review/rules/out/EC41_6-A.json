@@ -1,0 +1,69 @@
+{
+  "art": "EC41:6-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor que ingressou até a EC 41/2003 e se aposenta por invalidez permanente",
+          "what": "Tem direito a proventos calculados com base na remuneração do cargo efetivo em que se der a aposentadoria.",
+          "cond": [
+            "aposentadoria por invalidez permanente com fundamento no inciso I do § 1º do art. 40"
+          ],
+          "exc": [
+            "não sendo aplicáveis as disposições dos §§ 3º, 8º e 17 do art. 40"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/I"
+            },
+            {
+              "art": "CF:40",
+              "path": "p3"
+            },
+            {
+              "art": "CF:40",
+              "path": "p8"
+            },
+            {
+              "art": "CF:40",
+              "path": "p17"
+            }
+          ],
+          "quote": "tem direito a proventos de aposentadoria calculados com base na remuneração do cargo efetivo em que se der a aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentados por invalidez permanente e pensionistas",
+          "what": "Os proventos desses aposentados são revistos conforme o art. 7º da EC 41/2003, com o mesmo critério para as pensões.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:7",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se ao valor dos proventos de aposentadorias concedidas com base no caput o disposto no art. 7º desta Emenda Constitucional, observando-se igual critério de revisão às pensões derivadas dos proventos desses servidores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

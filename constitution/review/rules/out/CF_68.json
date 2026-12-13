@@ -1,0 +1,166 @@
+{
+  "art": "CF:68",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente da República; Congresso Nacional",
+          "what": "As leis delegadas são elaboradas pelo Presidente da República, mediante delegação do Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As leis delegadas serão elaboradas pelo Presidente da República, que deverá solicitar a delegação ao Congresso Nacional."
+        },
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "O Presidente deve solicitar ao Congresso Nacional a delegação para elaborar leis delegadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que deverá solicitar a delegação ao Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional; Câmara dos Deputados; Senado Federal",
+          "what": "Não podem ser objeto de delegação os atos de competência exclusiva do Congresso Nacional, os de competência privativa da Câmara ou do Senado, a matéria reservada à lei complementar e a legislação sobre os temas dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não serão objeto de delegação os atos de competência exclusiva do Congresso Nacional, os de competência privativa da Câmara dos Deputados ou do Senado Federal, a matéria reservada à lei complementar, nem a legislação sobre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não pode ser objeto de delegação a legislação sobre organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não pode ser objeto de delegação a legislação sobre nacionalidade, cidadania, direitos individuais, políticos e eleitorais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nacionalidade, cidadania, direitos individuais, políticos e eleitorais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não pode ser objeto de delegação a legislação sobre planos plurianuais, diretrizes orçamentárias e orçamentos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "planos plurianuais, diretrizes orçamentárias e orçamentos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional; Presidente da República",
+          "what": "A delegação ao Presidente terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "Se a resolução determinar a apreciação do projeto pelo Congresso Nacional, este a fará em votação única.",
+          "cond": [
+            "resolução determina a apreciação do projeto pelo Congresso Nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se a resolução determinar a apreciação do projeto pelo Congresso Nacional, este a fará em votação única"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Nessa hipótese é vedada qualquer emenda ao projeto.",
+          "cond": [
+            "resolução determina a apreciação do projeto pelo Congresso Nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada qualquer emenda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

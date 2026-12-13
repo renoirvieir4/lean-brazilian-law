@@ -1,0 +1,251 @@
+{
+ "art": "CF:212",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União",
+     "what": "A União aplica anualmente, na manutenção e desenvolvimento do ensino, no mínimo dezoito por cento da receita resultante de impostos, compreendida a proveniente de transferências.",
+     "cond": [],
+     "exc": [],
+     "when": "anualmente",
+     "amt": "dezoito por cento, no mínimo (o texto diz 'nunca menos de dezoito', com 'por cento' elidido)",
+     "scope": "",
+     "refs": [],
+     "quote": "A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino."
+    },
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Estados, Distrito Federal e Municípios aplicam anualmente, na manutenção e desenvolvimento do ensino, no mínimo vinte e cinco por cento da receita resultante de impostos, compreendida a proveniente de transferências.",
+     "cond": [],
+     "exc": [],
+     "when": "anualmente",
+     "amt": "vinte e cinco por cento, no mínimo",
+     "scope": "",
+     "refs": [],
+     "quote": "os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "governo que transfere a parcela (União ou Estado)",
+     "what": "A parcela da arrecadação de impostos transferida a outro ente não é, para o cálculo do art. 212, receita do governo que a transfere.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cálculo previsto no art. 212 (caput)",
+     "refs": [],
+     "quote": "A parcela da arrecadação de impostos transferida pela União aos Estados, ao Distrito Federal e aos Municípios, ou pelos Estados aos respectivos Municípios, não é considerada, para efeito do cálculo previsto neste artigo, receita do governo que a transferir."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para cumprir o caput do art. 212, consideram-se os sistemas de ensino federal, estadual e municipal e os recursos aplicados na forma do art. 213.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cumprimento do caput do art. 212",
+     "refs": [
+      {
+       "art": "CF:212",
+       "path": ""
+      },
+      {
+       "art": "CF:213",
+       "path": ""
+      }
+     ],
+     "quote": "Para efeito do cumprimento do disposto no \"caput\" deste artigo, serão considerados os sistemas de ensino federal, estadual e municipal e os recursos aplicados na forma do art. 213."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Poder Público (distribuição de recursos públicos)",
+     "what": "A distribuição dos recursos públicos dá prioridade ao atendimento do ensino obrigatório, quanto à universalização, à garantia de padrão de qualidade e à equidade, nos termos do plano nacional de educação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessidades do ensino obrigatório, no que se refere a universalização, garantia de padrão de qualidade e equidade, nos termos do plano nacional de educação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "-",
+     "what": "Os programas suplementares de alimentação e de assistência à saúde do art. 208, VII, são financiados com contribuições sociais e outros recursos orçamentários.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:208",
+       "path": "VII"
+      }
+     ],
+     "quote": "Os programas suplementares de alimentação e assistência à saúde previstos no art. 208, VII, serão financiados com recursos provenientes de contribuições sociais e outros recursos orçamentários."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "empresas (contribuintes do salário-educação)",
+     "what": "O salário-educação, recolhido pelas empresas na forma da lei, é fonte adicional de financiamento da educação básica pública.",
+     "cond": [
+      "na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A educação básica pública terá como fonte adicional de financiamento a contribuição social do salário-educação, recolhida pelas empresas na forma da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados e Municípios (cotas do salário-educação)",
+     "what": "As cotas estaduais e municipais do salário-educação são distribuídas proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "As cotas estaduais e municipais da arrecadação da contribuição social do salário-educação serão distribuídas proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas de ensino."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "União, Estados, Distrito Federal e Municípios (aplicação dos recursos)",
+     "what": "É vedado usar os recursos do caput e dos §§ 5º e 6º para pagamento de aposentadorias e pensões.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:212",
+       "path": ""
+      },
+      {
+       "art": "CF:212",
+       "path": "p5"
+      },
+      {
+       "art": "CF:212",
+       "path": "p6"
+      }
+     ],
+     "quote": "É vedado o uso dos recursos referidos no caput e nos §§ 5º e 6º deste artigo para pagamento de aposentadorias e de pensões."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "-",
+     "what": "Se houver extinção ou substituição de impostos, os percentuais do caput e do inciso II do caput do art. 212-A devem ser redefinidos, de modo a manter recursos vinculados à educação e aos fundos em aplicações equivalentes às anteriores.",
+     "cond": [
+      "extinção ou substituição de impostos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:212",
+       "path": ""
+      },
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      },
+      {
+       "art": "CF:212-A",
+       "path": ""
+      }
+     ],
+     "quote": "Na hipótese de extinção ou de substituição de impostos, serão redefinidos os percentuais referidos no caput deste artigo e no inciso II do caput do art. 212-A,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei (legislador)",
+     "what": "A lei disporá sobre normas de fiscalização, avaliação e controle das despesas com educação nas esferas estadual, distrital e municipal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com educação nas esferas estadual, distrital e municipal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

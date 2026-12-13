@@ -1,0 +1,914 @@
+{
+  "art": "CF:195",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "sociedade; União, Estados, Distrito Federal e Municípios",
+          "what": "A seguridade social é financiada por toda a sociedade, de forma direta e indireta, com recursos dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios e com as contribuições sociais enumeradas nos incisos.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I"
+            },
+            {
+              "art": "CF:195",
+              "path": "II"
+            },
+            {
+              "art": "CF:195",
+              "path": "III"
+            },
+            {
+              "art": "CF:195",
+              "path": "IV"
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empregador, empresa e entidade a ela equiparada na forma da lei",
+          "what": "O empregador, a empresa e a entidade a ela equiparada na forma da lei contribuem para a seguridade social sobre as bases indicadas nas alíneas a, b e c.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:195",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:195",
+              "path": "I/c"
+            }
+          ],
+          "quote": "do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empregador, empresa e entidade equiparada",
+          "what": "A contribuição social do empregador, da empresa e da entidade a ela equiparada na forma da lei incide sobre a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I"
+            }
+          ],
+          "quote": "a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empregador, empresa e entidade equiparada",
+          "what": "A contribuição social do empregador, da empresa e da entidade a ela equiparada na forma da lei incide sobre a receita ou o faturamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I"
+            }
+          ],
+          "quote": "a receita ou o faturamento;"
+        }
+      ],
+      "faults": [],
+      "note": "A revogação desta alínea em 2027 (EC132:22 I), com a ressalva de EC132:11, não está nas suas palavras; fica em nota, não na regra."
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empregador, empresa e entidade equiparada",
+          "what": "A contribuição social do empregador, da empresa e da entidade a ela equiparada na forma da lei incide sobre o lucro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I"
+            }
+          ],
+          "quote": "o lucro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "trabalhador e demais segurados da previdência social",
+          "what": "O trabalhador e os demais segurados da previdência social contribuem para a seguridade social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do trabalhador e dos demais segurados da previdência social"
+        },
+        {
+          "kind": "permission",
+          "who": "legislador",
+          "what": "Podem ser adotadas alíquotas progressivas da contribuição do trabalhador e dos demais segurados, de acordo com o valor do salário de contribuição.",
+          "cond": [
+            "de acordo com o valor do salário de contribuição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição"
+        },
+        {
+          "kind": "immunity",
+          "who": "aposentadorias e pensões do Regime Geral de Previdência Social",
+          "what": "Não incide contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "promotores de concursos de prognósticos",
+          "what": "Incide contribuição social sobre a receita de concursos de prognósticos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sobre a receita de concursos de prognósticos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "importador de bens ou serviços do exterior, ou quem a lei a ele equiparar",
+          "what": "Incide contribuição do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar."
+        }
+      ],
+      "faults": [],
+      "note": "A revogação deste inciso em 2027 (EC132:22 I) não está nas suas palavras; fica em nota, não na regra."
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de bens e serviços",
+          "what": "Incide contribuição sobre bens e serviços, nos termos de lei complementar.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sobre bens e serviços, nos termos de lei complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "As receitas estaduais, distritais e municipais destinadas à seguridade social constam dos respectivos orçamentos e não integram o orçamento da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "órgãos responsáveis pela saúde, previdência social e assistência social",
+          "what": "A proposta de orçamento da seguridade social é elaborada de forma integrada pelos órgãos da saúde, da previdência social e da assistência social, tendo em vista as metas e prioridades da lei de diretrizes orçamentárias, cabendo a cada área a gestão de seus recursos.",
+          "cond": [
+            "tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoa jurídica em débito com a seguridade social",
+          "what": "A pessoa jurídica em débito com a seguridade social não pode contratar com o Poder Público nem receber dele benefícios ou incentivos fiscais ou creditícios.",
+          "cond": [
+            "em débito com o sistema da seguridade social, como estabelecido em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei (União)",
+          "what": "A lei pode instituir outras fontes para garantir a manutenção ou a expansão da seguridade social.",
+          "cond": [],
+          "exc": [
+            "obedecido o disposto no art. 154, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:154",
+              "path": "I"
+            }
+          ],
+          "quote": "A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Poder Público (criação e extensão de benefícios e serviços)",
+          "what": "Nenhum benefício ou serviço da seguridade social pode ser criado, majorado ou estendido sem a correspondente fonte de custeio total.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União (contribuições sociais do art. 195)",
+          "what": "As contribuições sociais deste artigo só podem ser exigidas após noventa dias da publicação da lei que as instituiu ou modificou.",
+          "cond": [],
+          "exc": [],
+          "when": "noventa dias após a publicação da lei",
+          "amt": "noventa dias",
+          "scope": "",
+          "refs": [],
+          "quote": "só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado"
+        },
+        {
+          "kind": "permission",
+          "who": "União (contribuições sociais do art. 195)",
+          "what": "As contribuições sociais deste artigo não se sujeitam à anterioridade de exercício do art. 150, III, b: podem ser exigidas no mesmo exercício financeiro da publicação da lei que as instituiu ou modificou, decorridos os noventa dias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/b"
+            }
+          ],
+          "quote": "não se lhes aplicando o disposto no art. 150, III, \"b\""
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entidades beneficentes de assistência social",
+          "what": "As entidades beneficentes de assistência social que atendam às exigências da lei são isentas de contribuição para a seguridade social.",
+          "cond": [
+            "atendam às exigências estabelecidas em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "produtor, parceiro, meeiro e arrendatário rurais, pescador artesanal e cônjuges (economia familiar, sem empregados permanentes)",
+          "what": "O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, e os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuem para a seguridade social com uma alíquota sobre o resultado da comercialização da produção.",
+          "cond": [
+            "exerçam suas atividades em regime de economia familiar",
+            "sem empregados permanentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção"
+        },
+        {
+          "kind": "right",
+          "who": "produtor, parceiro, meeiro e arrendatário rurais, pescador artesanal e cônjuges (economia familiar, sem empregados permanentes)",
+          "what": "O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, e os respectivos cônjuges, em regime de economia familiar sem empregados permanentes, fazem jus aos benefícios da seguridade social nos termos da lei.",
+          "cond": [
+            "exerçam suas atividades em regime de economia familiar",
+            "sem empregados permanentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "farão jus aos benefícios nos termos da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "legislador",
+          "what": "As contribuições do inciso I podem ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho.",
+          "cond": [
+            "em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I"
+            }
+          ],
+          "quote": "poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho"
+        },
+        {
+          "kind": "permission",
+          "who": "legislador",
+          "what": "Podem ser adotadas bases de cálculo diferenciadas apenas nas alíneas b e c do inciso I.",
+          "cond": [
+            "apenas no caso das alíneas b e c do inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:195",
+              "path": "I/c"
+            }
+          ],
+          "quote": "sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas \"b\" e \"c\" do inciso I do caput"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei define os critérios de transferência de recursos para o sistema único de saúde e para ações de assistência social da União aos Estados, ao Distrito Federal e aos Municípios, e dos Estados aos Municípios.",
+          "cond": [],
+          "exc": [
+            "observada a respectiva contrapartida de recursos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União (credora das contribuições do art. 195, I, a, e II)",
+          "what": "São vedados a moratória e o parcelamento das contribuições da alínea a do inciso I e do inciso II por prazo superior a sessenta meses.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "60 (sessenta) meses (prazo máximo do parcelamento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:195",
+              "path": "II"
+            }
+          ],
+          "quote": "São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses"
+        },
+        {
+          "kind": "prohibition",
+          "who": "União (credora das contribuições do art. 195, I, a, e II)",
+          "what": "A remissão e a anistia dessas contribuições são vedadas na forma de lei complementar.",
+          "cond": [
+            "na forma de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:195",
+              "path": "II"
+            }
+          ],
+          "quote": "na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea \"a\" do inciso I e o inciso II do caput"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei define os setores de atividade econômica para os quais as contribuições incidentes na forma do inciso I, alínea b, e do inciso IV do caput são não cumulativas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:195",
+              "path": "IV"
+            }
+          ],
+          "quote": "A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV"
+        }
+      ],
+      "faults": [],
+      "note": "A revogação deste parágrafo em 2027 (EC132:22 I) não está nas suas palavras; fica em nota, não na regra."
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "segurado do Regime Geral de Previdência Social",
+          "what": "Só se reconhece como tempo de contribuição ao RGPS a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para a categoria do segurado.",
+          "cond": [
+            "contribuição igual ou superior à contribuição mínima mensal da sua categoria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "contribuição mínima mensal exigida para a categoria",
+          "scope": "para efeito de tempo de contribuição ao RGPS",
+          "refs": [],
+          "quote": "somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria"
+        },
+        {
+          "kind": "right",
+          "who": "segurado do Regime Geral de Previdência Social",
+          "what": "Fica assegurado o agrupamento de contribuições para o reconhecimento do tempo de contribuição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurado o agrupamento de contribuições"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "legislador (lei ordinária)",
+          "what": "A alíquota da contribuição do inciso V pode ser fixada em lei ordinária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Norma de remissão: à contribuição do inciso V aplicam-se as regras do imposto sobre bens e serviços do art. 156-A indicadas no texto (§ 1º, incisos I a VI, VIII e X a XIII; § 3º; § 5º, incisos II a VI e IX; §§ 6º a 11 e 13).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p1/I"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/II"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/III"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/IV"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/V"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/VI"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/VIII"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/X"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/XI"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/XII"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p1/XIII"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p3"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p5/II"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p5/III"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p5/IV"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p5/V"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p5/VI"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p5/IX"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p6"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p7"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p8"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p9"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p10"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p11"
+            },
+            {
+              "art": "CF:156-A",
+              "path": "p13"
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p17",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "contribuição sobre bens e serviços (inciso V)",
+          "what": "A contribuição do inciso V não integra a sua própria base de cálculo nem a dos tributos indicados: os previstos nos arts. 153, VIII, 156-A e 195, I, b, e IV, e a contribuição para o PIS do art. 239.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "VIII"
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:195",
+              "path": "IV"
+            },
+            {
+              "art": "CF:239",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "Lei estabelece as hipóteses de devolução da contribuição do inciso V a pessoas físicas, com limites e beneficiários, para reduzir as desigualdades de renda.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p19",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (apuração da receita corrente líquida)",
+          "what": "A devolução do § 18 não entra na receita corrente líquida da União para os fins dos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "p18"
+            },
+            {
+              "art": "CF:100",
+              "path": "p15"
+            },
+            {
+              "art": "CF:166",
+              "path": "p9"
+            },
+            {
+              "art": "CF:166",
+              "path": "p12"
+            },
+            {
+              "art": "CF:166",
+              "path": "p17"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2"
+            }
+          ],
+          "quote": "A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongReference",
+          "quote": "receita corrente líquida da União para os fins do disposto nos arts. 100, § 15",
+          "why": "O § 19 exclui a devolução da CBS da receita corrente líquida da União 'para os fins do disposto no art. 100, § 15', mas o § 15 do art. 100 trata só do regime especial de precatórios de Estados, Distrito Federal e Municípios, com vinculações à receita corrente líquida desses entes; a receita corrente líquida da União não tem papel nele, e a remissão fica sem objeto. As demais remissões do § 19 (166, §§ 9º, 12 e 17; 198, § 2º) usam todas a receita corrente líquida da União; no art. 100, quem a usa é o § 17 (com a definição do § 18), provavelmente o pretendido.",
+          "other": [
+            {
+              "art": "CF:100",
+              "path": "p15"
+            },
+            {
+              "art": "CF:100",
+              "path": "p17"
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

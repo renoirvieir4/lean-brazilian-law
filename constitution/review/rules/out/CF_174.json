@@ -1,0 +1,114 @@
+{
+  "art": "CF:174",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado (agente normativo e regulador)",
+          "what": "O Estado, como agente normativo e regulador da atividade econômica, exerce, na forma da lei, as funções de fiscalização, incentivo e planejamento; o planejamento é determinante para o setor público e indicativo para o setor privado.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve fixar as diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, que incorpore e compatibilize os planos nacionais e regionais de desenvolvimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei estabelecerá as diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, o qual incorporará e compatibilizará os planos nacionais e regionais de desenvolvimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve apoiar e estimular o cooperativismo e outras formas de associativismo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei apoiará e estimulará o cooperativismo e outras formas de associativismo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "O Estado deve favorecer a organização da atividade garimpeira em cooperativas, considerando a proteção do meio ambiente e a promoção econômico-social dos garimpeiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Estado favorecerá a organização da atividade garimpeira em cooperativas, levando em conta a proteção do meio ambiente e a promoção econômico-social dos garimpeiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cooperativas de garimpeiros (as referidas no § 3º)",
+          "what": "As cooperativas de garimpeiros têm prioridade na autorização ou concessão para pesquisa e lavra de minerais garimpáveis, nas áreas onde estejam atuando e nas áreas fixadas de acordo com o art. 21, XXV, na forma da lei.",
+          "cond": [
+            "cooperativas a que se refere o § 3º",
+            "áreas onde estejam atuando ou fixadas nos termos do art. 21, XXV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:174",
+              "path": "p3"
+            },
+            {
+              "art": "CF:21",
+              "path": "XXV"
+            }
+          ],
+          "quote": "terão prioridade na autorização ou concessão para pesquisa e lavra dos recursos e jazidas de minerais garimpáveis, nas áreas onde estejam atuando, e naquelas fixadas de acordo com o art. 21, XXV, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+ "art": "EC113:4",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "Os limites decorrentes do inciso II do § 1º do art. 107 do ADCT são aplicáveis a partir do exercício de 2021, observado este artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir do exercício de 2021",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:107",
+       "path": ""
+      }
+     ],
+     "quote": "serão aplicáveis a partir do exercício de 2021, observado o disposto neste artigo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União",
+     "what": "No exercício de 2021, o eventual aumento dos limites do caput fica restrito a R$ 15 bilhões, destinados a vacinação contra a covid-19 ou a ações emergenciais e temporárias de caráter socioeconômico.",
+     "cond": [
+      "aumento dos limites do caput"
+     ],
+     "exc": [],
+     "when": "exercício de 2021",
+     "amt": "R$ 15.000.000.000,00 (quinze bilhões de reais)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC113:4",
+       "path": ""
+      }
+     ],
+     "quote": "fica restrito ao montante de até R$ 15.000.000.000,00 (quinze bilhões de reais), a ser destinado exclusivamente ao atendimento de despesas de vacinação contra a covid-19"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "As operações de crédito que custeiam o aumento do § 1º ficam ressalvadas do inciso III do caput do art. 167 CF.",
+     "cond": [
+      "operações de crédito para custear o aumento de limite do § 1º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "III"
+      },
+      {
+       "art": "EC113:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "ficam ressalvadas do estabelecido no inciso III do caput do art. 167 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "União",
+     "what": "As despesas do § 1º são atendidas por créditos extraordinários, com fonte no produto de operações de crédito.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC113:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "deverão ser atendidas por meio de créditos extraordinários e ter como fonte de recurso o produto de operações de crédito"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "A abertura dos créditos extraordinários do § 3º se faz sem observar os requisitos do § 3º do art. 167 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "p3"
+      },
+      {
+       "art": "EC113:4",
+       "path": "p3"
+      }
+     ],
+     "quote": "dar-se-á independentemente da observância dos requisitos exigidos no § 3º do art. 167 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União",
+     "what": "O aumento do limite do § 1º também se destina a despesas de programa de transferência de renda.",
+     "cond": [
+      "aumento do limite previsto no § 1º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC113:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "será destinado, ainda, ao atendimento de despesas de programa de transferência de renda"
+    }
+   ],
+   "faults": [],
+   "note": "Read with § 1º, which says \"exclusivamente\": § 5º (added by EC 114) adds a later and narrower destination, the transfer-of-income programme. Narrower rule governs; not treated as a contradiction."
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União",
+     "what": "O aumento decorrente do inciso II do § 1º do art. 107 do ADCT, no exercício de 2022, é destinado somente a programas sociais de combate à pobreza e à extrema pobreza, à saúde, à previdência e à assistência social.",
+     "cond": [
+      "aumento decorrente do inciso II do § 1º do art. 107 do ADCT"
+     ],
+     "exc": [],
+     "when": "exercício de 2022",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:107",
+       "path": ""
+      },
+      {
+       "art": "CF:6",
+       "path": "pu"
+      },
+      {
+       "art": "CF:203",
+       "path": "VI"
+      }
+     ],
+     "quote": "deverá, no exercício de 2022, ser destinado somente ao atendimento das despesas de ampliação de programas sociais de combate à pobreza e à extrema pobreza"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

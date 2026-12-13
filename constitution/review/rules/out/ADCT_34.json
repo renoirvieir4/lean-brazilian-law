@@ -1,0 +1,510 @@
+{
+ "art": "ADCT:34",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "sistema tributário nacional",
+     "what": "O sistema tributário nacional entra em vigor no primeiro dia do quinto mês seguinte à promulgação, mantido até então o da Constituição de 1967.",
+     "cond": [],
+     "exc": [],
+     "when": "primeiro dia do quinto mês seguinte ao da promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O sistema tributário nacional entrará em vigor a partir do primeiro dia do quinto mês seguinte ao da promulgação da Constituição, mantido, até então, o da Constituição de 1967, com a redação dada pela Emenda nº 1, de 1969, e pelas posteriores."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "Entram em vigor com a promulgação os arts. 148, 149, 150, 154, I, 156, III e 159, I, c, revogadas as disposições em contrário da Constituição de 1967 e das emendas que a modificaram.",
+     "cond": [],
+     "exc": [],
+     "when": "com a promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:148",
+       "path": ""
+      },
+      {
+       "art": "CF:149",
+       "path": ""
+      },
+      {
+       "art": "CF:150",
+       "path": ""
+      },
+      {
+       "art": "CF:154",
+       "path": "I"
+      },
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      }
+     ],
+     "quote": "Entrarão em vigor com a promulgação da Constituição os arts. 148, 149, 150, 154, I, 156, III, e 159, I, \"c\", revogadas as disposições em contrário da Constituição de 1967"
+    }
+   ],
+   "faults": [],
+   "note": "O \"156, III\" citado designava, no texto de 1988, o imposto municipal sobre vendas a varejo de combustíveis líquidos e gasosos, suprimido pela EC 3/1993; o atual art. 156, III, é o ISS (o inciso IV de 1988), que não é o visado, por isso não entra em refs. Regra de vigência gasta."
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: o FPE e o FPM obedecem às determinações dos incisos I a III, que trazem as regras."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União; Fundo de Participação dos Estados e do DF; Fundo de Participação dos Municípios",
+     "what": "A partir da promulgação, os Fundos de Participação recebem, respectivamente, 18% (FPE) e 20% (FPM) do produto do IR e do IPI.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir da promulgação da Constituição",
+     "amt": "18% (FPE) e 20% (FPM)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "III"
+      },
+      {
+       "art": "CF:153",
+       "path": "IV"
+      }
+     ],
+     "quote": "a partir da promulgação da Constituição, os percentuais serão, respectivamente, de dezoito por cento e de vinte por cento, calculados sobre o produto da arrecadação dos impostos referidos no art. 153, III e IV"
+    },
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "Os critérios atuais de rateio dos Fundos de Participação mantêm-se até a lei complementar do art. 161, II.",
+     "cond": [
+      "até a entrada em vigor da lei complementar do art. 161, II"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:161",
+       "path": "II"
+      }
+     ],
+     "quote": "mantidos os atuais critérios de rateio até a entrada em vigor da lei complementar a que se refere o art. 161, II"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União; Fundo de Participação dos Estados e do DF",
+     "what": "O percentual do FPE sobe um ponto em 1989 e meio ponto por exercício de 1990 a 1992, atingindo em 1993 o percentual do art. 159, I, a.",
+     "cond": [],
+     "exc": [],
+     "when": "1989 a 1993",
+     "amt": "+1 ponto (1989); +0,5 ponto por exercício (1990-1992); 21,5% em 1993",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/a"
+      }
+     ],
+     "quote": "o percentual relativo ao Fundo de Participação dos Estados e do Distrito Federal será acrescido de um ponto percentual no exercício financeiro de 1989 e, a partir de 1990, inclusive, à razão de meio ponto por exercício, até 1992, inclusive, atingindo em 1993 o percentual estabelecido no art. 159, I, \"a\";"
+    }
+   ],
+   "faults": [],
+   "note": "Aritmética: 18% + 1 (1989) + 0,5 x 3 (1990-1992) = 20,5% ao fim de 1992; o alvo de 21,5% em 1993 pede um último passo de um ponto, que o texto manda atingir (\"atingindo em 1993\") e não contradiz a taxa. Sem falha."
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União; Fundo de Participação dos Municípios",
+     "what": "O percentual do FPM sobe meio ponto por exercício a partir de 1989, até o percentual do art. 159, I, b.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 1989",
+     "amt": "meio ponto por exercício",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/b"
+      }
+     ],
+     "quote": "o percentual relativo ao Fundo de Participação dos Municípios, a partir de 1989, inclusive, será elevado à razão de meio ponto percentual por exercício financeiro, até atingir o estabelecido no art. 159, I, \"b\"."
+    }
+   ],
+   "faults": [],
+   "note": "Aritmética: 20% + 0,5 x 5 (1989-1993) = 22,5%, igual ao art. 159, I, b. Sem falha."
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "União; Estados; Distrito Federal; Municípios",
+     "what": "Promulgada a Constituição, os entes federativos podem editar as leis necessárias à aplicação do sistema tributário nacional.",
+     "cond": [
+      "promulgada a Constituição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Promulgada a Constituição, a União, os Estados, o Distrito Federal e os Municípios poderão editar as leis necessárias à aplicação do sistema tributário nacional nela previsto."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "leis editadas nos termos do § 3º",
+     "what": "As leis editadas nos termos do § 3º produzem efeitos a partir da entrada em vigor do sistema tributário nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir da entrada em vigor do sistema tributário nacional",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:34",
+       "path": "p3"
+      }
+     ],
+     "quote": "As leis editadas nos termos do parágrafo anterior produzirão efeitos a partir da entrada em vigor do sistema tributário nacional previsto na Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios (legislação tributária anterior)",
+     "what": "Vigente o novo sistema tributário, fica assegurada a aplicação da legislação anterior no que não seja incompatível com ele nem com as leis dos §§ 3º e 4º.",
+     "cond": [
+      "vigente o novo sistema tributário nacional"
+     ],
+     "exc": [
+      "no que seja incompatível com o novo sistema e com as leis dos §§ 3º e 4º"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:34",
+       "path": "p3"
+      },
+      {
+       "art": "ADCT:34",
+       "path": "p4"
+      }
+     ],
+     "quote": "Vigente o novo sistema tributário nacional, fica assegurada a aplicação da legislação anterior, no que não seja incompatível com ele e com a legislação referida nos §3º e § 4º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados, Distrito Federal e Municípios; contribuintes",
+     "what": "Até 31 de dezembro de 1989, a anterioridade do art. 150, III, b, não se aplica aos impostos dos arts. 155, I, a e b (de 1988: transmissão causa mortis e doação, e ICMS), e 156, II e III (de 1988: transmissão inter vivos e vendas a varejo de combustíveis).",
+     "cond": [],
+     "exc": [],
+     "when": "até 31 de dezembro de 1989",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:150",
+       "path": "III/b"
+      },
+      {
+       "art": "CF:155",
+       "path": "I"
+      },
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:156",
+       "path": "II"
+      }
+     ],
+     "quote": "o disposto no art. 150, III, \"b\", não se aplica aos impostos de que tratam os arts. 155, I, \"a\" e \"b\", e 156, II e III"
+    },
+    {
+     "kind": "permission",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Esses impostos podem ser cobrados trinta dias após a publicação da lei que os instituiu ou aumentou.",
+     "cond": [],
+     "exc": [],
+     "when": "até 31 de dezembro de 1989",
+     "amt": "trinta dias após a publicação da lei",
+     "scope": "",
+     "refs": [],
+     "quote": "que podem ser cobrados trinta dias após a publicação da lei que os tenha instituído ou aumentado."
+    }
+   ],
+   "faults": [],
+   "note": "Os arts. 155, I, a e b, de 1988 são hoje o art. 155, I e II (EC 3/1993), daí as refs; o art. 156, III, de 1988 (vendas a varejo de combustíveis) foi suprimido pela EC 3/1993 e o atual art. 156, III, é o ISS, que não é o visado. Regra gasta (31 de dezembro de 1989)."
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Municípios",
+     "what": "As alíquotas máximas do imposto municipal sobre vendas a varejo de combustíveis líquidos e gasosos não podem exceder três por cento, até a lei complementar.",
+     "cond": [
+      "até que lei complementar fixe as alíquotas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "três por cento",
+     "scope": "",
+     "refs": [],
+     "quote": "as alíquotas máximas do imposto municipal sobre vendas a varejo de combustíveis líquidos e gasosos não excederão a três por cento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "Não editada a lei complementar do imposto do art. 155, I, b, em sessenta dias, Estados e DF, por convênio nos termos da LC 24/1975, fixam normas provisórias.",
+     "cond": [
+      "não editada a lei complementar em sessenta dias da promulgação"
+     ],
+     "exc": [],
+     "when": "no prazo de sessenta dias contados da promulgação da Constituição",
+     "amt": "sessenta dias",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "fixarão normas para regular provisoriamente a matéria."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "empresas distribuidoras de energia elétrica",
+     "what": "As distribuidoras de energia elétrica são responsáveis pelo pagamento do ICMS sobre a energia, desde a produção ou importação até a última operação, até a lei complementar.",
+     "cond": [
+      "até que lei complementar disponha sobre a matéria"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as empresas distribuidoras de energia elétrica, na condição de contribuintes ou de substitutos tributários, serão as responsáveis"
+    }
+   ],
+   "faults": [],
+   "note": "Tensão, não falha: o § 9º manda recolher o ICMS \"ainda que destinado a outra unidade da Federação\", e o art. 155, § 2º, X, b, não faz incidir o imposto sobre energia destinada a outros Estados. A regra transitória é a mais específica, por isso prevalece pelo critério do especial; registrado para o segundo leitor."
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União; Regiões Norte, Nordeste e Centro-Oeste",
+     "what": "Até a lei do art. 159, I, c (promulgação até 31 de dezembro de 1989), os recursos desse dispositivo são aplicados nas regiões Norte, Nordeste e Centro-Oeste, nos percentuais dos incisos.",
+     "cond": [
+      "antes da entrada em vigor da lei do art. 159, I, c"
+     ],
+     "exc": [],
+     "when": "até a promulgação da lei do art. 159, I, c, cuja promulgação se dará até 31 de dezembro de 1989",
+     "amt": "3% (três por cento) no total, pelos incisos I a III",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      }
+     ],
+     "quote": "Enquanto não entrar em vigor a lei prevista no art. 159, I, \"c\", cuja promulgação se fará até 31 de dezembro de 1989, é assegurada a aplicação dos recursos previstos naquele dispositivo da seguinte maneira:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Região Norte; Banco da Amazônia S.A.",
+     "what": "Enquanto não entrar em vigor a lei do art. 159, I, c, dos recursos desse dispositivo aplicam-se seis décimos por cento na Região Norte, através do Banco da Amazônia S.A.",
+     "cond": [
+      "antes da entrada em vigor da lei do art. 159, I, c"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "0,6%",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      }
+     ],
+     "quote": "seis décimos por cento na Região Norte, através do Banco da Amazônia S.A.;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Região Nordeste; Banco do Nordeste do Brasil S.A.",
+     "what": "Enquanto não entrar em vigor a lei do art. 159, I, c, dos recursos desse dispositivo aplica-se um inteiro e oito décimos por cento na Região Nordeste, através do Banco do Nordeste do Brasil S.A.",
+     "cond": [
+      "antes da entrada em vigor da lei do art. 159, I, c"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "1,8%",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      }
+     ],
+     "quote": "um inteiro e oito décimos por cento na Região Nordeste, através do Banco do Nordeste do Brasil S.A.;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10/III",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Região Centro-Oeste; Banco do Brasil S.A.",
+     "what": "Enquanto não entrar em vigor a lei do art. 159, I, c, dos recursos desse dispositivo aplicam-se seis décimos por cento na Região Centro-Oeste, através do Banco do Brasil S.A.",
+     "cond": [
+      "antes da entrada em vigor da lei do art. 159, I, c"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "0,6%",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      }
+     ],
+     "quote": "seis décimos por cento na Região Centro-Oeste, através do Banco do Brasil S.A."
+    }
+   ],
+   "faults": [],
+   "note": "Somatório dos incisos I a III: 0,6 + 1,8 + 0,6 = 3,0%, igual ao \"três por cento\" do art. 159, I, c. Sem falha."
+  },
+  {
+   "path": "p11",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "União; Banco de Desenvolvimento do Centro-Oeste",
+     "what": "Fica criado, nos termos da lei, o Banco de Desenvolvimento do Centro-Oeste, para cumprir, na região, o art. 159, I, c.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      }
+     ],
+     "quote": "Fica criado, nos termos da lei, o Banco de Desenvolvimento do Centro-Oeste, para dar cumprimento, na referida região, ao que determinam os arts. 159, I, \"c\", e 192, § 2º, da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": "O art. 192, § 2º, citado junto ao art. 159, I, c, está revogado (o programa já o acusa); não é usado como referência aqui."
+  },
+  {
+   "path": "p12",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "Eletrobrás; União",
+     "what": "A urgência do art. 148, II, não impede a cobrança do empréstimo compulsório da Eletrobrás instituído pela Lei nº 4.156, de 1962.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:148",
+       "path": "II"
+      }
+     ],
+     "quote": "A urgência prevista no art. 148, II, não prejudica a cobrança do empréstimo compulsório instituído, em benefício das Centrais Elétricas Brasileiras S.A. (Eletrobrás)"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "art": "ADCT:25",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "órgãos do Poder Executivo que recebem competência do Congresso Nacional",
+     "what": "Revogam-se, a partir de cento e oitenta dias da promulgação, salvo prorrogação por lei, os dispositivos legais que atribuem ou delegam ao Poder Executivo competências do Congresso Nacional, especialmente as listadas nos incisos.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de cento e oitenta dias da promulgação da Constituição, prorrogável por lei",
+     "amt": "cento e oitenta dias",
+     "scope": "",
+     "refs": [],
+     "quote": "Ficam revogados, a partir de cento e oitenta dias da promulgação da Constituição, sujeito este prazo a prorrogação por lei, todos os dispositivos legais que atribuam ou deleguem a órgão do Poder Executivo competência assinalada pela Constituição ao Congresso Nacional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "órgãos do Poder Executivo",
+     "what": "Revogam-se, após cento e oitenta dias, os dispositivos que delegam ao Executivo a ação normativa de competência do Congresso Nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "após cento e oitenta dias da promulgação, prorrogável por lei",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ação normativa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "órgãos do Poder Executivo",
+     "what": "Revogam-se, após cento e oitenta dias, os dispositivos que delegam ao Executivo a alocação ou transferência de recursos de qualquer espécie de competência do Congresso Nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "após cento e oitenta dias da promulgação, prorrogável por lei",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "alocação ou transferência de recursos de qualquer espécie."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: fixa o regime dos decretos-lei em tramitação; os incisos I a III de § 1º trazem as regras."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Congresso Nacional",
+     "what": "Decretos-lei editados até 2 de setembro de 1988 são apreciados pelo Congresso Nacional em até cento e oitenta dias da promulgação, sem computar o recesso parlamentar.",
+     "cond": [
+      "decretos-lei editados até 2 de setembro de 1988"
+     ],
+     "exc": [],
+     "when": "até cento e oitenta dias a contar da promulgação da Constituição",
+     "amt": "cento e oitenta dias",
+     "scope": "",
+     "refs": [],
+     "quote": "se editados até 2 de setembro de 1988, serão apreciados pelo Congresso Nacional no prazo de até cento e oitenta dias a contar da promulgação da Constituição, não computado o recesso parlamentar;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "decretos-lei mencionados",
+     "what": "Decorrido o prazo do inciso I sem apreciação, os decretos-lei nele mencionados são considerados rejeitados.",
+     "cond": [
+      "não havendo apreciação no prazo do inciso I"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:25",
+       "path": "p1/I"
+      }
+     ],
+     "quote": "decorrido o prazo definido no inciso anterior, e não havendo apreciação, os decretos-lei alí mencionados serão considerados rejeitados;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "atos praticados na vigência dos decretos-lei",
+     "what": "Nas hipóteses dos incisos I e II, os atos praticados na vigência dos decretos-lei têm plena validade.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:25",
+       "path": "p1/I"
+      },
+      {
+       "art": "ADCT:25",
+       "path": "p1/II"
+      }
+     ],
+     "quote": "nas hipóteses definidas nos incisos I e II, terão plena validade os atos praticados na vigência dos respectivos decretos-lei"
+    },
+    {
+     "kind": "power",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional pode legislar sobre os efeitos remanescentes dos decretos-lei, se necessário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "podendo o Congresso Nacional, se necessário, legislar sobre os efeitos deles remanescentes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Presidência da República; Congresso Nacional",
+     "what": "Os decretos-lei editados entre 3 de setembro de 1988 e a promulgação da Constituição são convertidos, nessa data, em medidas provisórias, aplicando-se-lhes as regras do parágrafo único do art. 62.",
+     "cond": [],
+     "exc": [],
+     "when": "na data da promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os decretos-lei editados entre 3 de setembro de 1988 e a promulgação da Constituição serão convertidos, nesta data, em medidas provisórias"
+    }
+   ],
+   "faults": [],
+   "note": "A citação ao \"art. 62, parágrafo único\" não tem alvo no texto atual do art. 62 (renumerado); o programa não a resolveu, por isso não há referência."
+  }
+ ]
+}

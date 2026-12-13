@@ -1,0 +1,113 @@
+{
+  "art": "EC141:9",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "administração pública contratante (União, Estados, DF e Municípios)",
+          "what": "Nos contratos vigentes na publicação e com emprego direto de mão de obra, a redução da duração do trabalho normal só se aplica após aditamento para manutenção do equilíbrio econômico-financeiro, a ser formalizado no prazo máximo de um ano da publicação.",
+          "cond": [
+            "contratos vigentes na publicação desta Emenda",
+            "execução que envolva emprego direto de mão de obra"
+          ],
+          "exc": [],
+          "when": "prazo máximo de 1 (um) ano, contado da publicação desta Emenda",
+          "amt": "1 (um) ano",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos contratos celebrados pela administração pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "contratos regidos pela legislação de licitações e contratos administrativos",
+          "what": "Aplica-se o artigo aos contratos de licitações e contratos administrativos, de concessões e permissões de serviços e obras públicas, de parcerias público-privadas e de outros instrumentos de colaboração com a iniciativa privada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "contratos do caput deste artigo",
+          "refs": [
+            {
+              "art": "EC141:9",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto neste artigo aplica-se aos contratos regidos pela legislação de licitações e contratos administrativos, de concessões e permissões de serviços e obras públicas, de parcerias público-privadas e de outros instrumentos de colaboração com a iniciativa privada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "empregados alocados na execução dos contratos",
+          "what": "Os empregados alocados nos contratos passam a ser abrangidos pela redução da duração do trabalho normal na data da formalização do aditamento ou, independentemente dele, ao término do prazo do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC141:9",
+              "path": ""
+            }
+          ],
+          "quote": "passam a ser abrangidos pelas disposições desta Emenda Constitucional relativas à duração do trabalho normal na data da formalização do aditamento ou, independentemente deste, ao término do prazo previsto no caput deste artigo"
+        },
+        {
+          "kind": "right",
+          "who": "empregados alocados na execução dos contratos",
+          "what": "Aos empregados alocados nos contratos é assegurada a irredutibilidade salarial na mudança de jornada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC141:9",
+              "path": ""
+            }
+          ],
+          "quote": "assegurada a irredutibilidade salarial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contratos aditados no prazo de dois meses da publicação",
+          "what": "Os contratos aditados no prazo de dois meses da publicação devem observar a redução da duração do trabalho normal e o incremento do repouso semanal remunerado a partir do início das vigências instituídas nesta Emenda.",
+          "cond": [
+            "aditamento no prazo de dois meses da publicação"
+          ],
+          "exc": [],
+          "when": "a partir do respectivo início das vigências instituídas nesta Emenda",
+          "amt": "2 (dois) meses",
+          "scope": "",
+          "refs": [],
+          "quote": "Os contratos aditados no prazo de 2 (dois) meses da data de publicação desta Emenda Constitucional deverão observar as disposições sobre redução da duração do trabalho normal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

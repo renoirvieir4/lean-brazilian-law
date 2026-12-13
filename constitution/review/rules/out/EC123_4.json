@@ -1,0 +1,159 @@
+{
+  "art": "EC123:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União e Estados (alíquotas dos combustíveis fósseis e dos biocombustíveis)",
+          "what": "Enquanto não entrar em vigor a lei complementar do art. 225, § 1º, VIII, da CF, o diferencial competitivo dos biocombustíveis para consumo final é garantido pela manutenção, em termos percentuais, da diferença de alíquotas entre cada combustível fóssil e seus substitutos biocombustíveis, em patamar igual ou superior ao de 15 de maio de 2022.",
+          "cond": [
+            "enquanto não entrar em vigor a lei complementar do art. 225, § 1º, VIII, da CF"
+          ],
+          "exc": [],
+          "when": "enquanto não entrar em vigor a lei complementar do art. 225, § 1º, VIII, da CF",
+          "amt": "patamar igual ou superior ao vigente em 15 de maio de 2022",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:225",
+              "path": "p1/VIII"
+            }
+          ],
+          "quote": "será garantido pela manutenção, em termos percentuais, da diferença entre as alíquotas aplicáveis a cada combustível fóssil e aos biocombustíveis que lhe sejam substitutos em patamar igual ou superior ao vigente em 15 de maio de 2022"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entes que fixam as alíquotas dos combustíveis",
+          "what": "Alternativamente ao caput, quando o diferencial competitivo não for dado pelas alíquotas, ele é garantido pela manutenção do diferencial da carga tributária efetiva entre os combustíveis.",
+          "cond": [
+            "quando o diferencial competitivo não for determinado pelas alíquotas",
+            "enquanto não entrar em vigor a lei complementar do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC123:4",
+              "path": ""
+            }
+          ],
+          "quote": "Alternativamente ao disposto no caput deste artigo, quando o diferencial competitivo não for determinado pelas alíquotas, ele será garantido pela manutenção do diferencial da carga tributária efetiva entre os combustíveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "lei complementar federal",
+          "what": "Durante vinte anos após a promulgação da EC, a lei complementar federal não pode fixar diferencial competitivo dos biocombustíveis em patamar inferior ao do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "no período de 20 (vinte) anos após a promulgação desta Emenda Constitucional",
+          "amt": "20 (vinte) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC123:4",
+              "path": ""
+            }
+          ],
+          "quote": "a lei complementar federal não poderá estabelecer diferencial competitivo em patamar inferior ao referido no caput deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "biocombustíveis destinados ao consumo final",
+          "what": "Se a alíquota de um combustível fóssil for alterada por proposição legislativa, ou por decisão judicial com efeito erga omnes, as alíquotas dos biocombustíveis substitutos mudam automaticamente, mantendo ao menos a diferença anterior.",
+          "cond": [
+            "alteração das alíquotas de combustível fóssil por proposição legislativa estadual ou federal, ou por decisão judicial com efeito erga omnes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "implicará automática alteração das alíquotas aplicáveis aos biocombustíveis destinados ao consumo final que lhe sejam substitutos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar de que trata o art. 225, § 1º, VIII, da CF",
+          "what": "A lei complementar deve dispor sobre critérios ou mecanismos que assegurem o diferencial competitivo dos biocombustíveis, se for implantada, para o combustível fóssil substituído, a sistemática de recolhimento do art. 155, § 2º, XII, h, da CF.",
+          "cond": [
+            "hipótese de ser implantada a sistemática de recolhimento de que trata o art. 155, § 2º, XII, h, da CF"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:225",
+              "path": "p1/VIII"
+            },
+            {
+              "art": "CF:155",
+              "path": "p2/XII/h"
+            }
+          ],
+          "quote": "disporá sobre critérios ou mecanismos para assegurar o diferencial competitivo dos biocombustíveis destinados ao consumo final"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Estados e Distrito Federal",
+          "what": "Na aplicação deste artigo, não se observa a regra do art. 155, § 2º, VI, da CF, que impede alíquotas internas inferiores às interestaduais.",
+          "cond": [
+            "aplicação deste artigo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p2/VI"
+            }
+          ],
+          "quote": "é dispensada a observância do disposto no inciso VI do § 2º do art. 155 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "art": "CF:43",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "Para efeitos administrativos, a União pode articular sua ação em um mesmo complexo geoeconômico e social, visando ao desenvolvimento e à redução das desigualdades regionais.",
+          "cond": [
+            "para efeitos administrativos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para efeitos administrativos, a União poderá articular sua ação em um mesmo complexo geoeconômico e social, visando a seu desenvolvimento e à redução das desigualdades regionais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Lei complementar disporá sobre:\" introduz os incisos I e II, que trazem as matérias."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "A lei complementar dispõe sobre as condições para integração de regiões em desenvolvimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as condições para integração de regiões em desenvolvimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "organismos regionais",
+          "what": "A lei complementar dispõe sobre a composição dos organismos regionais que executam, na forma da lei, os planos regionais, integrados aos planos nacionais de desenvolvimento econômico e social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a composição dos organismos regionais que executarão, na forma da lei, os planos regionais, integrantes dos planos nacionais de desenvolvimento econômico e social, aprovados juntamente com estes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Os incentivos regionais compreenderão, além de outros, na forma da lei:\" introduz os incisos I a IV, que trazem os incentivos."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Entre os incentivos regionais está a igualdade de tarifas, fretes, seguros e outros itens de custos e preços que sejam de responsabilidade do Poder Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "igualdade de tarifas, fretes, seguros e outros itens de custos e preços de responsabilidade do Poder Público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Entre os incentivos regionais estão os juros favorecidos para financiamento de atividades prioritárias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "juros favorecidos para financiamento de atividades prioritárias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "pessoas físicas e jurídicas",
+          "what": "Entre os incentivos regionais estão as isenções, reduções ou diferimento temporário de tributos federais devidos por pessoas físicas ou jurídicas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "isenções, reduções ou diferimento temporário de tributos federais devidos por pessoas físicas ou jurídicas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Entre os incentivos regionais está a prioridade para o aproveitamento econômico e social dos rios e das massas de água represadas ou represáveis nas regiões de baixa renda sujeitas a secas periódicas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prioridade para o aproveitamento econômico e social dos rios e das massas de água represadas ou represáveis nas regiões de baixa renda, sujeitas a secas periódicas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Nas áreas do § 2º, IV, a União incentiva a recuperação de terras áridas e coopera com pequenos e médios proprietários rurais no estabelecimento de fontes de água e de pequena irrigação.",
+          "cond": [
+            "áreas a que se refere o § 2º, IV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:43",
+              "path": "p2/IV"
+            }
+          ],
+          "quote": "Nas áreas a que se refere o § 2º, IV, a União incentivará a recuperação de terras áridas e cooperará com os pequenos e médios proprietários rurais para o estabelecimento, em suas glebas, de fontes de água e de pequena irrigação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Sempre que possível, a concessão dos incentivos regionais do § 2º, III, considera critérios de sustentabilidade ambiental e redução das emissões de carbono.",
+          "cond": [
+            "sempre que possível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:43",
+              "path": "p2/III"
+            }
+          ],
+          "quote": "Sempre que possível, a concessão dos incentivos regionais a que se refere o § 2º, III, considerará critérios de sustentabilidade ambiental e redução das emissões de carbono."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

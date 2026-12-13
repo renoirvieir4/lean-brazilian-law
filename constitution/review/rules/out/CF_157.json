@@ -1,0 +1,54 @@
+{
+ "art": "CF:157",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Pertencem aos Estados e ao Distrito Federal:\" introduz os incisos I e II, que carregam as regras."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados e Distrito Federal",
+     "what": "Pertence aos Estados e ao Distrito Federal o produto da arrecadação do imposto da União sobre renda e proventos incidente na fonte sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados e Distrito Federal",
+     "what": "Pertencem aos Estados e ao Distrito Federal vinte por cento do produto da arrecadação do imposto que a União instituir no exercício da competência residual do art. 154, I.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "vinte por cento (20%)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:154",
+       "path": "I"
+      }
+     ],
+     "quote": "vinte por cento do produto da arrecadação do imposto que a União instituir no exercício da competência que lhe é atribuída pelo art. 154, I."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "art": "ADCT:121",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "União e interessados legítimos",
+     "what": "As contas dos patrimônios acumulados do § 2º do art. 239 CF, cujos recursos não foram reclamados por mais de 20 anos, são encerradas após 60 dias da publicação de aviso no Diário Oficial da União, ressalvada reivindicação do interessado legítimo dentro desse prazo.",
+     "cond": [
+      "recursos não reclamados por prazo superior a 20 (vinte) anos"
+     ],
+     "exc": [
+      "ressalvada reivindicação por eventual interessado legítimo dentro do referido prazo"
+     ],
+     "when": "",
+     "amt": "20 (vinte) anos; 60 (sessenta) dias",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:239",
+       "path": "p2"
+      }
+     ],
+     "quote": "serão encerradas após o prazo de 60 (sessenta) dias da publicação de aviso no Diário Oficial da União"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "titulares das contas encerradas",
+     "what": "Os valores das contas encerradas são tidos por abandonados nos termos do inciso III do caput do art. 1.275 do Código Civil.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:121",
+       "path": ""
+      }
+     ],
+     "quote": "serão tidos por abandonados, nos termos do inciso III do caput do art. 1.275 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil)"
+    },
+    {
+     "kind": "allocation",
+     "who": "Tesouro Nacional",
+     "what": "Os valores abandonados são apropriados pelo Tesouro Nacional como receita primária para despesas de investimento, que não se computam nos limites de despesas do art. 107 ADCT.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:121",
+       "path": ""
+      },
+      {
+       "art": "ADCT:107",
+       "path": ""
+      }
+     ],
+     "quote": "serão apropriados pelo Tesouro Nacional como receita primária para realização de despesas de investimento"
+    },
+    {
+     "kind": "right",
+     "who": "interessado",
+     "what": "O interessado pode reclamar ressarcimento à União no prazo de até cinco anos do encerramento das contas.",
+     "cond": [],
+     "exc": [],
+     "when": "prazo de até 5 (cinco) anos do encerramento das contas",
+     "amt": "5 (cinco) anos",
+     "scope": "",
+     "refs": [],
+     "quote": "podendo o interessado reclamar ressarcimento à União no prazo de até 5 (cinco) anos do encerramento das contas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

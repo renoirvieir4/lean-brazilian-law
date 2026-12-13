@@ -1,0 +1,481 @@
+{
+  "art": "CF:62",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Em caso de relevância e urgência, o Presidente da República pode adotar medidas provisórias, com força de lei.",
+          "cond": [
+            "relevância e urgência"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente da República poderá adotar medidas provisórias, com força de lei"
+        },
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "O Presidente da República deve submeter de imediato ao Congresso Nacional as medidas provisórias que adotar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo submetê-las de imediato ao Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('É vedada a edição de medidas provisórias sobre matéria:'); os incisos I a IV trazem as matérias."
+    },
+    {
+      "path": "p1/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('relativa a:'); as alíneas a) a d) trazem as matérias, com a mesma vedação."
+    },
+    {
+      "path": "p1/I/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria relativa a nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria relativa a direito penal, processual penal e processual civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "direito penal, processual penal e processual civil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I/c",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria relativa à organização do Poder Judiciário e do Ministério Público, à carreira e à garantia de seus membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I/d",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria relativa a planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o previsto no art. 167, § 3º.",
+          "cond": [],
+          "exc": [
+            "ressalvado o previsto no art. 167, § 3º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167",
+              "path": "p3"
+            }
+          ],
+          "quote": "planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o previsto no art. 167, § 3º;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria que vise a detenção ou seqüestro de bens, de poupança popular ou qualquer outro ativo financeiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que vise a detenção ou seqüestro de bens, de poupança popular ou qualquer outro ativo financeiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria reservada a lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reservada a lei complementar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória sobre matéria já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto do Presidente da República.",
+          "cond": [
+            "matéria já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto do Presidente da República."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Medida provisória que institua ou majore impostos",
+          "what": "A medida provisória que institua ou majore impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produz efeitos no exercício financeiro seguinte se for convertida em lei até o último dia do exercício em que foi editada.",
+          "cond": [
+            "medida provisória que implique instituição ou majoração de impostos"
+          ],
+          "exc": [
+            "exceto os impostos previstos nos arts. 153, I, II, IV, V, e 154, II"
+          ],
+          "when": "exercício financeiro seguinte, se convertida em lei até o último dia do exercício de edição",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "I"
+            },
+            {
+              "art": "CF:153",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "IV"
+            },
+            {
+              "art": "CF:153",
+              "path": "V"
+            },
+            {
+              "art": "CF:154",
+              "path": "II"
+            }
+          ],
+          "quote": "só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Medidas provisórias",
+          "what": "As medidas provisórias, ressalvado o disposto nos §§ 11 e 12, perdem eficácia desde a edição se não forem convertidas em lei no prazo de sessenta dias, prorrogável uma vez por igual período nos termos do § 7º.",
+          "cond": [
+            "não convertidas em lei no prazo"
+          ],
+          "exc": [
+            "ressalvado o disposto nos §§ 11 e 12"
+          ],
+          "when": "prazo de sessenta dias, prorrogável uma vez por igual período",
+          "amt": "sessenta dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:62",
+              "path": "p7"
+            },
+            {
+              "art": "CF:62",
+              "path": "p11"
+            },
+            {
+              "art": "CF:62",
+              "path": "p12"
+            }
+          ],
+          "quote": "perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período"
+        },
+        {
+          "kind": "duty",
+          "who": "Congresso Nacional",
+          "what": "O Congresso Nacional deve disciplinar, por decreto legislativo, as relações jurídicas decorrentes das medidas provisórias que perderem eficácia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia",
+          "why": "A vírgula que abre o adjunto intercalado 'ressalvado o disposto nos §§ 11 e 12' não se fecha antes de 'perderão'; o sentido é claro. O texto promulgado da EC 32/2001 já traz a falta.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "O prazo de sessenta dias do § 3º conta-se da publicação da medida provisória e fica suspenso durante os períodos de recesso do Congresso Nacional.",
+          "cond": [
+            "períodos de recesso do Congresso Nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:62",
+              "path": "p3"
+            }
+          ],
+          "quote": "O prazo a que se refere o § 3º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso do Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Cada Casa do Congresso Nacional",
+          "what": "A deliberação de cada Casa do Congresso Nacional sobre o mérito das medidas provisórias depende de juízo prévio sobre o atendimento de seus pressupostos constitucionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A deliberação de cada uma das Casas do Congresso Nacional sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Medida provisória não apreciada no prazo",
+          "what": "Se a medida provisória não for apreciada em até quarenta e cinco dias contados de sua publicação, entra em regime de urgência em cada Casa do Congresso Nacional, ficando sobrestadas as demais deliberações legislativas da Casa em que estiver tramitando até que se ultime a votação.",
+          "cond": [
+            "não apreciada em até quarenta e cinco dias contados da publicação"
+          ],
+          "exc": [],
+          "when": "quarenta e cinco dias contados da publicação",
+          "amt": "quarenta e cinco dias",
+          "scope": "",
+          "refs": [],
+          "quote": "ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas da Casa em que estiver tramitando."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Medida provisória",
+          "what": "A vigência da medida provisória que, em sessenta dias contados de sua publicação, não tiver a votação encerrada nas duas Casas é prorrogada uma única vez por igual período.",
+          "cond": [],
+          "exc": [],
+          "when": "sessenta dias contados da publicação",
+          "amt": "sessenta dias; prorrogação uma única vez por igual período",
+          "scope": "",
+          "refs": [],
+          "quote": "Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de sessenta dias, contado de sua publicação, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados",
+          "what": "A votação das medidas provisórias é iniciada na Câmara dos Deputados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As medidas provisórias terão sua votação iniciada na Câmara dos Deputados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "comissão mista de Deputados e Senadores",
+          "what": "Cabe à comissão mista de Deputados e Senadores examinar as medidas provisórias e emitir parecer sobre elas antes de serem apreciadas, em sessão separada, pelo plenário de cada Casa do Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a reedição, na mesma sessão legislativa, de medida provisória rejeitada ou que tenha perdido sua eficácia por decurso de prazo.",
+          "cond": [],
+          "exc": [],
+          "when": "na mesma sessão legislativa",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Relações jurídicas decorrentes de medida provisória",
+          "what": "Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia da medida provisória, as relações jurídicas constituídas e decorrentes de seus atos continuam por ela regidas.",
+          "cond": [
+            "não editado o decreto legislativo do § 3º"
+          ],
+          "exc": [],
+          "when": "sessenta dias após a rejeição ou perda de eficácia",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:62",
+              "path": "p3"
+            }
+          ],
+          "quote": "as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Medida provisória convertida com alteração",
+          "what": "Aprovado projeto de lei de conversão que altere o texto original da medida provisória, esta permanece integralmente em vigor até que o projeto seja sancionado ou vetado.",
+          "cond": [
+            "projeto de lei de conversão alterando o texto original"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

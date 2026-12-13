@@ -1,0 +1,123 @@
+{
+ "art": "EC113:3",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Fazenda Pública federal (requisitórios)",
+     "what": "Nos requisitórios contra a Fazenda Pública federal, desde a expedição até o efetivo pagamento, a atualização monetária é feita pela variação do IPCA.",
+     "cond": [
+      "requisitórios que envolvam a Fazenda Pública federal"
+     ],
+     "exc": [],
+     "when": "desde a expedição até o efetivo pagamento",
+     "amt": "variação do IPCA",
+     "scope": "",
+     "refs": [],
+     "quote": "a atualização monetária será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA)"
+    },
+    {
+     "kind": "procedure",
+     "who": "Fazenda Pública federal (requisitórios)",
+     "what": "Para compensar a mora, incidem juros simples de 2% ao ano sobre os requisitórios contra a Fazenda Pública federal.",
+     "cond": [
+      "requisitórios que envolvam a Fazenda Pública federal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "juros simples de 2% a.a. (dois por cento ao ano)",
+     "scope": "",
+     "refs": [],
+     "quote": "incidirão juros simples de 2% a.a. (dois por cento ao ano)"
+    },
+    {
+     "kind": "prohibition",
+     "who": "Fazenda Pública federal (requisitórios)",
+     "what": "É vedada a incidência de juros compensatórios sobre esses requisitórios.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vedada a incidência de juros compensatórios"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Fazenda Pública federal (requisitórios)",
+     "what": "Se o percentual de atualização e juros do caput for superior à variação da Selic no mesmo período, a Selic substitui esse percentual.",
+     "cond": [
+      "percentual de atualização e juros do caput superior à variação da Selic no mesmo período"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC113:3",
+       "path": ""
+      }
+     ],
+     "quote": "esta deve ser aplicada em substituição àquele"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Fazenda Pública (processos tributários)",
+     "what": "Nos processos tributários, aplicam-se os mesmos critérios de atualização e de remuneração da mora pelos quais a Fazenda Pública remunera seu crédito tributário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Nos processos de natureza tributária serão aplicados os mesmos critérios de atualização e remuneração da mora pelos quais a Fazenda Pública remunera seu crédito tributário"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "Fazenda Pública federal (precatórios pagos no período)",
+     "what": "Durante o período do § 5º do art. 100 CF, não incidem juros de mora sobre os precatórios pagos nesse período.",
+     "cond": [
+      "durante o período previsto no § 5º do art. 100 CF"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:100",
+       "path": "p5"
+      }
+     ],
+     "quote": "não incidem juros de mora sobre os precatórios que nele sejam pagos"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

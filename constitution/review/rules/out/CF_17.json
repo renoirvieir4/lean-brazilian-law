@@ -1,0 +1,431 @@
+{
+ "art": "CF:17",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "cidadãos (criação de partidos políticos)",
+     "what": "É livre a criação, fusão, incorporação e extinção de partidos políticos, ressalvados a soberania nacional, o regime democrático, o pluripartidarismo e os direitos fundamentais da pessoa humana, observados os preceitos dos incisos I a IV.",
+     "cond": [
+      "observância dos preceitos dos incisos I a IV"
+     ],
+     "exc": [
+      "soberania nacional, regime democrático, pluripartidarismo e direitos fundamentais da pessoa humana"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo, os direitos fundamentais da pessoa humana e observados os seguintes preceitos:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "partidos políticos",
+     "what": "Os partidos políticos, observados os preceitos constitucionais, devem ter caráter nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "caráter nacional;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "partidos políticos",
+     "what": "Os partidos políticos não podem receber recursos financeiros de entidade ou governo estrangeiros, nem ser subordinados a estes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "proibição de recebimento de recursos financeiros de entidade ou governo estrangeiros ou de subordinação a estes;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "partidos políticos",
+     "what": "Os partidos políticos devem prestar contas à Justiça Eleitoral.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "prestação de contas à Justiça Eleitoral;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "partidos políticos",
+     "what": "Os partidos políticos devem ter funcionamento parlamentar de acordo com a lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "funcionamento parlamentar de acordo com a lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "partidos políticos",
+     "what": "É assegurada aos partidos políticos autonomia para definir sua estrutura interna, estabelecer regras sobre escolha, formação e duração de seus órgãos permanentes e provisórios, sobre sua organização e funcionamento e para adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias.",
+     "cond": [],
+     "exc": [
+      "coligações vedadas nas eleições proporcionais"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É assegurada aos partidos políticos autonomia para definir sua estrutura interna e estabelecer regras sobre escolha, formação e duração de seus órgãos permanentes e provisórios e sobre sua organização e funcionamento e para adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias,"
+    },
+    {
+     "kind": "prohibition",
+     "who": "partidos políticos",
+     "what": "É vedada a celebração de coligações nas eleições proporcionais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vedada a sua celebração nas eleições proporcionais,"
+    },
+    {
+     "kind": "permission",
+     "who": "partidos políticos",
+     "what": "Nas coligações para as eleições majoritárias, os partidos não estão obrigados a vincular as candidaturas em âmbito nacional, estadual, distrital ou municipal.",
+     "cond": [
+      "coligações nas eleições majoritárias"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sem obrigatoriedade de vinculação entre as candidaturas em âmbito nacional, estadual, distrital ou municipal,"
+    },
+    {
+     "kind": "duty",
+     "who": "partidos políticos (estatutos)",
+     "what": "Os estatutos dos partidos políticos devem estabelecer normas de disciplina e fidelidade partidária.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "devendo seus estatutos estabelecer normas de disciplina e fidelidade partidária."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "partidos políticos",
+     "what": "Os partidos políticos, após adquirirem personalidade jurídica na forma da lei civil, devem registrar seus estatutos no Tribunal Superior Eleitoral.",
+     "cond": [
+      "personalidade jurídica adquirida na forma da lei civil"
+     ],
+     "exc": [],
+     "when": "após adquirirem personalidade jurídica",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os partidos políticos, após adquirirem personalidade jurídica, na forma da lei civil, registrarão seus estatutos no Tribunal Superior Eleitoral."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "partidos políticos",
+     "what": "Somente têm direito aos recursos do fundo partidário e ao acesso gratuito ao rádio e à televisão, na forma da lei, os partidos que atendam, alternativamente, aos requisitos dos incisos I ou II.",
+     "cond": [
+      "atendimento alternativo aos requisitos dos incisos I ou II"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Somente terão direito a recursos do fundo partidário e acesso gratuito ao rádio e à televisão, na forma da lei, os partidos políticos que alternativamente:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "partidos políticos",
+     "what": "Alternativamente ao inciso II, têm direito aos recursos do fundo partidário e ao acesso gratuito ao rádio e à televisão os partidos que obtiverem, nas eleições para a Câmara dos Deputados, no mínimo 3% dos votos válidos, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 2% dos votos válidos em cada uma delas.",
+     "cond": [
+      "votação na eleição para a Câmara dos Deputados",
+      "votos distribuídos em pelo menos um terço das unidades da Federação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "3% (três por cento) dos votos válidos, com mínimo de 2% (dois por cento) em cada unidade da Federação",
+     "scope": "para fins de recursos do fundo partidário e de acesso gratuito ao rádio e à televisão (§ 3º)",
+     "refs": [],
+     "quote": "obtiverem, nas eleições para a Câmara dos Deputados, no mínimo, 3% (três por cento) dos votos válidos, distribuídos em pelo menos um terço das unidades da Federação, com um mínimo de 2% (dois por cento) dos votos válidos em cada uma delas; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "partidos políticos",
+     "what": "Alternativamente ao inciso I, têm direito aos recursos do fundo partidário e ao acesso gratuito ao rádio e à televisão os partidos que tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo menos um terço das unidades da Federação.",
+     "cond": [
+      "quinze Deputados Federais eleitos",
+      "distribuídos em pelo menos um terço das unidades da Federação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "quinze Deputados Federais",
+     "scope": "para fins de recursos do fundo partidário e de acesso gratuito ao rádio e à televisão (§ 3º)",
+     "refs": [],
+     "quote": "tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo menos um terço das unidades da Federação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "partidos políticos",
+     "what": "É vedada aos partidos políticos a utilização de organização paramilitar.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É vedada a utilização pelos partidos políticos de organização paramilitar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "eleito por partido que não preencha os requisitos do § 3º",
+     "what": "Ao eleito por partido que não preencha os requisitos do § 3º é assegurado o mandato.",
+     "cond": [
+      "partido que não preencha os requisitos do § 3º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:17",
+       "path": "p3"
+      }
+     ],
+     "quote": "Ao eleito por partido que não preencher os requisitos previstos no § 3º deste artigo é assegurado o mandato"
+    },
+    {
+     "kind": "permission",
+     "who": "eleito por partido que não preencha os requisitos do § 3º",
+     "what": "Esse eleito pode filiar-se, sem perda do mandato, a outro partido que tenha atingido os requisitos do § 3º; essa filiação não conta para a distribuição dos recursos do fundo partidário nem para o tempo de rádio e de televisão.",
+     "cond": [
+      "outro partido que tenha atingido os requisitos do § 3º"
+     ],
+     "exc": [
+      "filiação não considerada para fins de distribuição dos recursos do fundo partidário e do tempo de rádio e de televisão"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:17",
+       "path": "p3"
+      }
+     ],
+     "quote": "facultada a filiação, sem perda do mandato, a outro partido que os tenha atingido, não sendo essa filiação considerada para fins de distribuição dos recursos do fundo partidário e de acesso gratuito ao tempo de rádio e de televisão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "Deputados Federais, Estaduais, Distritais e Vereadores que se desligarem do partido",
+     "what": "Os Deputados Federais, Estaduais e Distritais e os Vereadores que se desligarem do partido pelo qual foram eleitos perdem o mandato, salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei.",
+     "cond": [
+      "desligamento do partido pelo qual foi eleito"
+     ],
+     "exc": [
+      "anuência do partido",
+      "outras hipóteses de justa causa estabelecidas em lei"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "perderão o mandato, salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei,"
+    },
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão, não se computa a migração de partido.",
+     "cond": [
+      "migração de partido"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para fins de distribuição de recursos públicos e de acesso gratuito ao rádio e à televisão",
+     "refs": [],
+     "quote": "não computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "partidos políticos",
+     "what": "Os partidos políticos devem aplicar no mínimo 5% dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política das mulheres, conforme os interesses intrapartidários.",
+     "cond": [
+      "de acordo com os interesses intrapartidários"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "5% (cinco por cento) dos recursos do fundo partidário",
+     "scope": "",
+     "refs": [],
+     "quote": "Os partidos políticos devem aplicar no mínimo 5% (cinco por cento) dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política das mulheres, de acordo com os interesses intrapartidários."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "partidos políticos",
+     "what": "O montante do Fundo Especial de Financiamento de Campanha, da parcela do fundo partidário destinada a campanhas eleitorais e do tempo de propaganda gratuita no rádio e na televisão distribuído às candidatas deve ser de no mínimo 30% (trinta por cento), proporcional ao número de candidatas.",
+     "cond": [
+      "proporcional ao número de candidatas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "30% (trinta por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "O montante do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada a campanhas eleitorais, bem como o tempo de propaganda gratuita no rádio e na televisão a ser distribuído pelos partidos às respectivas candidatas, deverão ser de no mínimo 30% (trinta por cento), proporcional ao número de candidatas,"
+    },
+    {
+     "kind": "procedure",
+     "who": "órgãos de direção partidários",
+     "what": "A distribuição dos recursos e do tempo às candidatas deve seguir critérios definidos pelos órgãos de direção e pelas normas estatutárias de cada partido, considerados a autonomia e o interesse partidário.",
+     "cond": [
+      "considerados a autonomia e o interesse partidário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a distribuição deverá ser realizada conforme critérios definidos pelos respectivos órgãos de direção e pelas normas estatutárias, considerados a autonomia e o interesse partidário."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "partidos políticos",
+     "what": "Dos recursos do Fundo Especial de Financiamento de Campanha e do fundo partidário destinados às campanhas eleitorais, os partidos políticos devem aplicar 30% em candidaturas de pessoas pretas e pardas, nas circunscrições que melhor atendam aos interesses e às estratégias partidárias.",
+     "cond": [
+      "recursos destinados às campanhas eleitorais",
+      "circunscrições que melhor atendam aos interesses e às estratégias partidárias"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "30% (trinta por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "os partidos políticos devem, obrigatoriamente, aplicar 30% (trinta por cento) em candidaturas de pessoas pretas e pardas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

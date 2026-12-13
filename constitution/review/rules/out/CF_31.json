@@ -1,0 +1,114 @@
+{
+  "art": "CF:31",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Legislativo Municipal; sistemas de controle interno do Poder Executivo Municipal",
+          "what": "A fiscalização do Município cabe ao Poder Legislativo Municipal, mediante controle externo, e aos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal; Tribunais e Conselhos de Contas",
+          "what": "O controle externo da Câmara Municipal é exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município, ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver.",
+          "cond": [
+            "onde houver (Conselhos ou Tribunais de Contas dos Municípios)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados e Municípios (órgãos de contas)",
+          "what": "É vedada a extinção, a criação ou a instalação dos Conselhos ou Tribunais de Contas dos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada sua extinção, criação ou instalação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara Municipal",
+          "what": "O parecer prévio do órgão competente sobre as contas do Prefeito só deixa de prevalecer por decisão de dois terços dos membros da Câmara Municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços dos membros da Câmara Municipal",
+          "scope": "",
+          "refs": [],
+          "quote": "O parecer prévio, emitido pelo órgão competente sobre as contas que o Prefeito deve anualmente prestar, só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "qualquer contribuinte",
+          "what": "As contas dos Municípios ficam à disposição de qualquer contribuinte, durante sessenta dias por ano, para exame e apreciação, podendo ele questionar sua legitimidade nos termos da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "durante sessenta dias, anualmente",
+          "amt": "sessenta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "As contas dos Municípios ficarão, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Municípios",
+          "what": "Não se pode criar tribunais, conselhos ou órgãos de contas municipais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

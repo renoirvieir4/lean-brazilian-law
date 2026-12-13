@@ -1,0 +1,93 @@
+{
+  "art": "CF:236",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "delegatários dos serviços notariais e de registro",
+          "what": "Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve regular as atividades notariais e de registro, disciplinar a responsabilidade civil e criminal dos notários, dos oficiais de registro e de seus prepostos, e definir a fiscalização de seus atos pelo Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei regulará as atividades, disciplinará a responsabilidade civil e criminal dos notários, dos oficiais de registro e de seus prepostos, e definirá a fiscalização de seus atos pelo Poder Judiciário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União (lei federal)",
+          "what": "Lei federal deve estabelecer normas gerais para a fixação de emolumentos relativos aos atos praticados pelos serviços notariais e de registro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei federal estabelecerá normas gerais para fixação de emolumentos relativos aos atos praticados pelos serviços notariais e de registro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "candidatos ao ingresso na atividade notarial e de registro",
+          "what": "O ingresso na atividade notarial e de registro depende de concurso público de provas e títulos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O ingresso na atividade notarial e de registro depende de concurso público de provas e títulos"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Poder Público",
+          "what": "Não se permite que qualquer serventia fique vaga, sem abertura de concurso de provimento ou de remoção, por mais de seis meses.",
+          "cond": [],
+          "exc": [],
+          "when": "por mais de seis meses (prazo máximo de vacância sem abertura de concurso)",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não se permitindo que qualquer serventia fique vaga, sem abertura de concurso de provimento ou de remoção, por mais de seis meses"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

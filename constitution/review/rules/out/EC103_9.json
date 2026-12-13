@@ -1,0 +1,240 @@
+{
+  "art": "EC103:9",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "regimes próprios de previdência social dos entes federativos",
+          "what": "Até que lei complementar discipline o § 22 do art. 40 da CF, aplicam-se aos RPPS a Lei nº 9.717/1998 e este artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "até que entre em vigor a lei complementar do § 22 do art. 40 da CF",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p22"
+            }
+          ],
+          "quote": "Até que entre em vigor lei complementar que discipline o § 22 do art. 40 da Constituição Federal, aplicam-se aos regimes próprios de previdência social o disposto na Lei nº 9.717, de 27 de novembro de 1998, e o disposto neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "regimes próprios de previdência social",
+          "what": "O equilíbrio financeiro e atuarial do RPPS deve ser comprovado por garantia de equivalência, a valor presente, entre receitas estimadas e despesas projetadas, evidenciando solvência e liquidez do plano.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O equilíbrio financeiro e atuarial do regime próprio de previdência social deverá ser comprovado por meio de garantia de equivalência, a valor presente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "regimes próprios de previdência social",
+          "what": "O rol de benefícios dos RPPS fica limitado às aposentadorias e à pensão por morte.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O rol de benefícios dos regimes próprios de previdência social fica limitado às aposentadorias e à pensão por morte"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ente federativo empregador",
+          "what": "Os afastamentos por incapacidade temporária e o salário-maternidade são pagos diretamente pelo ente federativo e não correm à conta do RPPS.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão pagos diretamente pelo ente federativo e não correrão à conta do regime próprio de previdência social ao qual o servidor se vincula"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Não podem fixar alíquota de contribuição dos servidores inferior à da União, salvo se o RPPS não tiver déficit atuarial a equacionar, caso em que a alíquota não pode ser inferior à do RGPS.",
+          "cond": [],
+          "exc": [
+            "exceto se demonstrado que o respectivo regime próprio de previdência social não possui deficit atuarial a ser equacionado"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderão estabelecer alíquota inferior à da contribuição dos servidores da União"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "entes federativos com regime próprio",
+          "what": "Não se considera ausência de déficit a implementação de segregação da massa de segurados nem a previsão em lei de plano de equacionamento de déficit.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins do disposto no § 4º",
+          "refs": [
+            {
+              "art": "EC103:9",
+              "path": "p4"
+            }
+          ],
+          "quote": "não será considerada como ausência de deficit a implementação de segregação da massa de segurados ou a previsão em lei de plano de equacionamento de deficit"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "entes federativos com regime próprio",
+          "what": "Devem instituir o regime de previdência complementar (§§ 14 a 16 do art. 40 da CF) e adequar o órgão gestor do RPPS ao § 20 do art. 40 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo máximo de 2 (dois) anos da data de entrada em vigor desta Emenda Constitucional",
+          "amt": "2 (dois) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p14"
+            },
+            {
+              "art": "CF:40",
+              "path": "p15"
+            },
+            {
+              "art": "CF:40",
+              "path": "p16"
+            },
+            {
+              "art": "CF:40",
+              "path": "p20"
+            }
+          ],
+          "quote": "deverão ocorrer no prazo máximo de 2 (dois) anos da data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "regimes próprios de previdência social",
+          "what": "Os recursos dos RPPS podem ser aplicados em empréstimos consignados a seus segurados, observada a regulamentação do Conselho Monetário Nacional.",
+          "cond": [
+            "observada regulamentação específica do Conselho Monetário Nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os recursos de regime próprio de previdência social poderão ser aplicados na concessão de empréstimos a seus segurados, na modalidade de consignados, observada regulamentação específica estabelecida pelo Conselho Monetário Nacional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "entes federativos (por lei)",
+          "what": "Por lei pode ser instituída contribuição extraordinária, nos termos dos §§ 1º-B e 1º-C do art. 149 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo prazo máximo de 20 (vinte) anos",
+          "amt": "20 (vinte) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149",
+              "path": "p1-B"
+            },
+            {
+              "art": "CF:149",
+              "path": "p1-C"
+            }
+          ],
+          "quote": "Por meio de lei, poderá ser instituída contribuição extraordinária pelo prazo máximo de 20 (vinte) anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "entes federativos com seus regimes próprios",
+          "what": "O parcelamento ou a moratória de débitos dos entes com seus RPPS fica limitado ao prazo do § 11 do art. 195 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "ao prazo a que se refere o § 11 do art. 195 da CF",
+          "amt": "60 (sessenta) meses, nos termos do § 11 do art. 195 da CF",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "p11"
+            }
+          ],
+          "quote": "O parcelamento ou a moratória de débitos dos entes federativos com seus regimes próprios de previdência social fica limitado ao prazo a que se refere o § 11 do art. 195 da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "art": "CF:92",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'São órgãos do Poder Judiciário:'; the incisos name the organs."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Supremo Tribunal Federal",
+          "what": "O Supremo Tribunal Federal é órgão do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I-A",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O Conselho Nacional de Justiça é órgão do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Conselho Nacional de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Superior Tribunal de Justiça",
+          "what": "Superior Tribunal de Justiça é órgão do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Superior Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II-A",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunal Superior do Trabalho",
+          "what": "Tribunal Superior do Trabalho é órgão do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Tribunal Superior do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais Regionais Federais e Juízes Federais",
+          "what": "Os Tribunais Regionais Federais e os Juízes Federais são órgãos do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais Regionais Federais e Juízes Federais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais e Juízes do Trabalho",
+          "what": "Os Tribunais e Juízes do Trabalho são órgãos do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais e Juízes do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais e Juízes Eleitorais",
+          "what": "Os Tribunais e Juízes Eleitorais são órgãos do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais e Juízes Eleitorais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais e Juízes Militares",
+          "what": "Os Tribunais e Juízes Militares são órgãos do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais e Juízes Militares;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais e Juízes dos Estados e do Distrito Federal e Territórios",
+          "what": "Os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios são órgãos do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Supremo Tribunal Federal; Conselho Nacional de Justiça; Tribunais Superiores",
+          "what": "O STF, o CNJ e os Tribunais Superiores têm sede na Capital Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede na Capital Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal; Tribunais Superiores",
+          "what": "O STF e os Tribunais Superiores têm jurisdição em todo o território nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Supremo Tribunal Federal e os Tribunais Superiores têm jurisdição em todo o território nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

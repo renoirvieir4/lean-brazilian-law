@@ -1,0 +1,166 @@
+{
+  "art": "CF:145",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'poderão instituir os seguintes tributos:' introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "A União, os Estados, o Distrito Federal e os Municípios podem instituir impostos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "impostos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "A União, os Estados, o Distrito Federal e os Municípios podem instituir taxas em razão do exercício do poder de polícia ou da utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição.",
+          "cond": [
+            "em razão do exercício do poder de polícia",
+            "ou pela utilização, efetiva ou potencial, de serviço público específico e divisível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "A União, os Estados, o Distrito Federal e os Municípios podem instituir contribuição de melhoria decorrente de obras públicas.",
+          "cond": [
+            "decorrente de obras públicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contribuição de melhoria, decorrente de obras públicas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "entes tributantes (impostos)",
+          "what": "Sempre que possível, os impostos devem ter caráter pessoal e ser graduados segundo a capacidade econômica do contribuinte.",
+          "cond": [
+            "sempre que possível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte"
+        },
+        {
+          "kind": "permission",
+          "who": "administração tributária",
+          "what": "Para conferir efetividade a esses objetivos, a administração tributária pode identificar o patrimônio, os rendimentos e as atividades econômicas do contribuinte, respeitados os direitos individuais e nos termos da lei.",
+          "cond": [
+            "respeitados os direitos individuais",
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "As taxas não podem ter base de cálculo própria de impostos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As taxas não poderão ter base de cálculo própria de impostos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Sistema Tributário Nacional",
+          "what": "O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "legislação tributária",
+          "what": "As alterações na legislação tributária devem buscar atenuar efeitos regressivos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As alterações na legislação tributária buscarão atenuar efeitos regressivos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

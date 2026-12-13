@@ -1,0 +1,70 @@
+{
+ "art": "EC111:3",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "partidos políticos e Tribunal Superior Eleitoral",
+     "what": "Até que lei discipline cada matéria, observam-se os procedimentos dos incisos I (incorporação de partidos) e II (anotações de estatutos).",
+     "cond": [
+      "até que entre em vigor lei sobre cada matéria"
+     ],
+     "exc": [],
+     "when": "até que entre em vigor lei sobre cada matéria",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Até que entre em vigor lei que discipline cada uma das seguintes matérias, observar-se-ão os seguintes procedimentos"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "partido incorporador e seus novos dirigentes",
+     "what": "Nas incorporações de partidos, as sanções aplicadas aos órgãos regionais e municipais do partido incorporado, inclusive as de contas, não se aplicam ao partido incorporador nem a seus novos dirigentes.",
+     "cond": [
+      "processo de incorporação de partidos políticos"
+     ],
+     "exc": [
+      "exceto aos dirigentes que já integravam o partido incorporado"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "não serão aplicadas ao partido incorporador nem aos seus novos dirigentes, exceto aos que já integravam o partido incorporado"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Tribunal Superior Eleitoral",
+     "what": "Nas anotações de alterações dos estatutos partidários, o TSE analisa somente os dispositivos alterados.",
+     "cond": [
+      "anotações de alterações dos estatutos dos partidos políticos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão objeto de análise pelo Tribunal Superior Eleitoral apenas os dispositivos objeto de alteração"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

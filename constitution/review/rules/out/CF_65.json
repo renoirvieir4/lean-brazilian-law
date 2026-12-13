@@ -1,0 +1,43 @@
+{
+  "art": "CF:65",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Casa revisora",
+          "what": "O projeto de lei aprovado por uma Casa é revisto pela outra, em um só turno de discussão e votação, e enviado à sanção ou promulgação se a Casa revisora o aprovar, ou arquivado se o rejeitar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O projeto de lei aprovado por uma Casa será revisto pela outra, em um só turno de discussão e votação, e enviado à sanção ou promulgação, se a Casa revisora o aprovar, ou arquivado, se o rejeitar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Casa iniciadora",
+          "what": "Se o projeto for emendado pela Casa revisora, ele volta à Casa iniciadora.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Sendo o projeto emendado, voltará à Casa iniciadora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

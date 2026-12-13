@@ -1,0 +1,146 @@
+{
+  "art": "CF:149-C",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ente federativo contratante",
+          "what": "A arrecadação do imposto do art. 156-A e da contribuição do art. 195, V, sobre operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive importações, é integralmente destinada ao ente contratante.",
+          "cond": [
+            "operações contratadas pela administração pública direta, por autarquias e por fundações públicas",
+            "inclusive importações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "será integralmente destinado ao ente federativo contratante"
+        },
+        {
+          "kind": "allocation",
+          "who": "demais entes federativos e ente contratante",
+          "what": "A destinação se faz mediante redução a zero das alíquotas do imposto e da contribuição devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução a zero (0%) nas alíquotas dos demais entes; elevação equivalente na alíquota do ente contratante",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante redução a zero das alíquotas do imposto e da contribuição devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "operações contratadas pela administração pública",
+          "what": "As operações do caput podem ter alíquotas reduzidas de modo uniforme, nos termos de lei complementar.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149-C",
+              "path": ""
+            }
+          ],
+          "quote": "poderão ter alíquotas reduzidas de modo uniforme, nos termos de lei complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Lei complementar pode prever hipóteses em que não se aplicam o caput e o § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149-C",
+              "path": ""
+            },
+            {
+              "art": "CF:149-C",
+              "path": "p1"
+            }
+          ],
+          "quote": "Lei complementar poderá prever hipóteses em que não se aplicará o disposto no caput e no § 1º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "administração pública direta, autarquias e fundações públicas (importações)",
+          "what": "Nas importações dessas entidades, a imunidade do art. 150, VI, a é implementada pelo mecanismo do caput e do § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "VI/a"
+            },
+            {
+              "art": "CF:149-C",
+              "path": ""
+            },
+            {
+              "art": "CF:149-C",
+              "path": "p1"
+            }
+          ],
+          "quote": "o disposto no art. 150, VI, \"a\", será implementado na forma do disposto no caput e no § 1º"
+        },
+        {
+          "kind": "principle",
+          "who": "administração pública direta, autarquias e fundações públicas (importações)",
+          "what": "Nas importações dessas entidades, assegura-se igualdade de tratamento em relação às aquisições internas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurada a igualdade de tratamento em relação às aquisições internas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "art": "CF:115",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais Regionais do Trabalho; Presidente da República",
+          "what": "Cada Tribunal Regional do Trabalho tem no mínimo sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República entre brasileiros com mais de trinta e menos de setenta anos de idade, na forma dos incisos.",
+          "cond": [
+            "recrutamento na respectiva região, quando possível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "sete juízes, no mínimo; idade superior a trinta e inferior a setenta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados; membros do Ministério Público do Trabalho",
+          "what": "Nos Tribunais Regionais do Trabalho, um quinto dos juízes é escolhido entre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, observado o disposto no art. 94.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 94"
+          ],
+          "when": "",
+          "amt": "um quinto; mais de dez anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:94",
+              "path": ""
+            }
+          ],
+          "quote": "um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, observado o disposto no art. 94;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "juízes do trabalho",
+          "what": "Os demais juízes dos Tribunais Regionais do Trabalho são escolhidos mediante promoção de juízes do trabalho, por antiguidade e merecimento, alternadamente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os demais, mediante promoção de juízes do trabalho por antigüidade e merecimento, alternadamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunais Regionais do Trabalho",
+          "what": "Os Tribunais Regionais do Trabalho devem instalar a justiça itinerante, com audiências e demais funções de atividade jurisdicional, servindo-se de equipamentos públicos e comunitários.",
+          "cond": [
+            "nos limites territoriais da respectiva jurisdição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Tribunais Regionais do Trabalho instalarão a justiça itinerante, com a realização de audiências e demais funções de atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Tribunais Regionais do Trabalho",
+          "what": "Os Tribunais Regionais do Trabalho podem funcionar descentralizadamente, constituindo Câmaras regionais, para assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Tribunais Regionais do Trabalho poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

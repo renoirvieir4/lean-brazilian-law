@@ -1,0 +1,179 @@
+{
+  "art": "CF:167-F",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Durante a vigência da calamidade pública de âmbito nacional de que trata o art. 167-B desta Constituição:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União",
+          "what": "Durante a calamidade pública de âmbito nacional e na integralidade do exercício em que vigorar, são dispensados os limites, condições e demais restrições aplicáveis à União para contratação de operações de crédito, bem como sua verificação.",
+          "cond": [],
+          "exc": [],
+          "when": "durante a integralidade do exercício financeiro em que vigore a calamidade pública",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-B",
+              "path": ""
+            }
+          ],
+          "quote": "são dispensados, durante a integralidade do exercício financeiro em que vigore a calamidade pública, os limites, as condições e demais restrições aplicáveis à União para a contratação de operações de crédito, bem como sua verificação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "Durante a calamidade pública de âmbito nacional, o superávit financeiro apurado em 31 de dezembro do ano imediatamente anterior ao reconhecimento pode ser destinado às despesas de combate à calamidade e ao pagamento da dívida pública.",
+          "cond": [],
+          "exc": [],
+          "when": "superávit financeiro apurado em 31 de dezembro do ano imediatamente anterior ao reconhecimento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o superávit financeiro apurado em 31 de dezembro do ano imediatamente anterior ao reconhecimento pode ser destinado à cobertura de despesas oriundas das medidas de combate à calamidade pública de âmbito nacional e ao pagamento da dívida pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar",
+          "what": "Durante a calamidade pública de âmbito nacional, lei complementar pode definir outras suspensões, dispensas e afastamentos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar pode definir outras suspensões, dispensas e afastamentos aplicáveis durante a vigência do estado de calamidade pública de âmbito nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "Durante a calamidade pública de âmbito nacional, o superávit financeiro do inciso II do caput não pode ser destinado à cobertura das despesas de combate à calamidade nem ao pagamento da dívida pública quando provier das fontes de recursos listadas nos incisos deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-F",
+              "path": "II"
+            }
+          ],
+          "quote": "O disposto no inciso II do caput deste artigo não se aplica às fontes de recursos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "Durante a calamidade pública de âmbito nacional, o superávit financeiro do inciso II do caput não pode ser destinado à cobertura das despesas de combate à calamidade nem ao pagamento da dívida pública quando provier de fontes de recursos decorrentes de repartição de receitas a Estados, ao Distrito Federal e a Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "decorrentes de repartição de receitas a Estados, ao Distrito Federal e a Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "Durante a calamidade pública de âmbito nacional, o superávit financeiro do inciso II do caput não pode ser destinado à cobertura das despesas de combate à calamidade nem ao pagamento da dívida pública quando provier de fontes de recursos decorrentes das vinculações estabelecidas pelos arts. 195, 198, 201, 212, 212-A e 239.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": ""
+            },
+            {
+              "art": "CF:198",
+              "path": ""
+            },
+            {
+              "art": "CF:201",
+              "path": ""
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "CF:212-A",
+              "path": ""
+            },
+            {
+              "art": "CF:239",
+              "path": ""
+            }
+          ],
+          "quote": "decorrentes das vinculações estabelecidas pelos arts. 195, 198, 201, 212, 212-A e 239 desta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "Durante a calamidade pública de âmbito nacional, o superávit financeiro do inciso II do caput não pode ser destinado à cobertura das despesas de combate à calamidade nem ao pagamento da dívida pública quando provier de fontes destinadas ao registro de receitas de doações ou de empréstimos compulsórios, de transferências recebidas para finalidades determinadas ou de receitas de capital de operações de financiamento com finalidades contratualmente determinadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "destinadas ao registro de receitas oriundas da arrecadação de doações ou de empréstimos compulsórios, de transferências recebidas para o atendimento de finalidades determinadas ou das receitas de capital produto de operações de financiamento celebradas com finalidades contratualmente determinadas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

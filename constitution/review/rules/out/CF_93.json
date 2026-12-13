@@ -1,0 +1,684 @@
+{
+  "art": "CF:93",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Legislador complementar",
+          "what": "Lei complementar deve dispor sobre o Estatuto da Magistratura, observados os princípios dos incisos.",
+          "cond": [
+            "observados os princípios dos incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar, de iniciativa do Supremo Tribunal Federal, disporá sobre o Estatuto da Magistratura"
+        },
+        {
+          "kind": "procedure",
+          "who": "Supremo Tribunal Federal",
+          "what": "A lei complementar do Estatuto da Magistratura tem iniciativa do Supremo Tribunal Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "de iniciativa do Supremo Tribunal Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Candidatos à magistratura; tribunais",
+          "what": "O ingresso na carreira se dá no cargo inicial de juiz substituto, mediante concurso público de provas e títulos, com participação da OAB em todas as fases, e as nomeações obedecem à ordem de classificação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ingresso na carreira, cujo cargo inicial será o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases"
+        },
+        {
+          "kind": "definition",
+          "who": "Bacharel em direito candidato à magistratura",
+          "what": "Exige-se do bacharel em direito, para o ingresso na carreira, no mínimo, três anos de atividade jurídica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três anos de atividade jurídica",
+          "scope": "",
+          "refs": [],
+          "quote": "exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Juízes; tribunais",
+          "what": "A promoção de entrância para entrância é feita alternadamente por antiguidade e por merecimento, observadas as normas das alíneas a a e.",
+          "cond": [
+            "observadas as normas das alíneas a a e"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "promoção de entrância para entrância, alternadamente, por antigüidade e merecimento, atendidas as seguintes normas:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunal; juiz em lista de merecimento",
+          "what": "É obrigatória a promoção do juiz que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três vezes consecutivas ou cinco alternadas",
+          "scope": "",
+          "refs": [],
+          "quote": "é obrigatória a promoção do juiz que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Juiz; tribunal",
+          "what": "A promoção por merecimento pressupõe dois anos de exercício na respectiva entrância e que o juiz integre a primeira quinta parte da lista de antiguidade, salvo se não houver, com tais requisitos, quem aceite o lugar vago.",
+          "cond": [],
+          "exc": [
+            "salvo se não houver, com tais requisitos, quem aceite o lugar vago"
+          ],
+          "when": "",
+          "amt": "dois anos de exercício na entrância; primeira quinta parte da lista de antiguidade",
+          "scope": "",
+          "refs": [],
+          "quote": "a promoção por merecimento pressupõe dois anos de exercício na respectiva entrância e integrar o juiz a primeira quinta parte da lista de antigüidade desta, salvo se não houver com tais requisitos quem aceite o lugar vago;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/c",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal",
+          "what": "A aferição do merecimento considera o desempenho e critérios objetivos de produtividade e presteza no exercício da jurisdição, bem como a frequência e o aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade e presteza no exercício da jurisdição e pela freqüência e aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/d",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal; juiz mais antigo",
+          "what": "Na apuração de antiguidade, o tribunal só pode recusar o juiz mais antigo por voto fundamentado de dois terços de seus membros, conforme procedimento próprio, repetindo-se a votação até fixar-se a indicação.",
+          "cond": [
+            "voto fundamentado de dois terços de seus membros",
+            "ampla defesa assegurada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços de seus membros",
+          "scope": "",
+          "refs": [],
+          "quote": "na apuração de antigüidade, o tribunal somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/e",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Juiz que retém autos",
+          "what": "Não será promovido o juiz que, injustificadamente, retiver autos além do prazo legal.",
+          "cond": [
+            "retenção injustificada de autos além do prazo legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Juiz",
+          "what": "O juiz não pode devolver autos ao cartório sem o devido despacho ou decisão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não podendo devolvê-los ao cartório sem o devido despacho ou decisão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Juízes; tribunais de segundo grau",
+          "what": "O acesso aos tribunais de segundo grau se faz por antiguidade e merecimento, alternadamente, apurados na última ou única entrância.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o acesso aos tribunais de segundo grau far-se-á por antigüidade e merecimento, alternadamente, apurados na última ou única entrância;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Legislador (Estatuto da Magistratura)",
+          "what": "Deve haver previsão de cursos oficiais de preparação, aperfeiçoamento e promoção de magistrados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "previsão de cursos oficiais de preparação, aperfeiçoamento e promoção de magistrados"
+        },
+        {
+          "kind": "procedure",
+          "who": "Magistrados em vitaliciamento",
+          "what": "A participação em curso oficial ou reconhecido por escola nacional de formação e aperfeiçoamento de magistrados é etapa obrigatória do processo de vitaliciamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "constituindo etapa obrigatória do processo de vitaliciamento a participação em curso oficial ou reconhecido por escola nacional de formação e aperfeiçoamento de magistrados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Ministros dos Tribunais Superiores",
+          "what": "O subsídio dos Ministros dos Tribunais Superiores corresponde a noventa e cinco por cento do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal.",
+          "cond": [],
+          "exc": [
+            "obedecido, em qualquer caso, o disposto nos arts. 37, XI, e 39, § 4º"
+          ],
+          "when": "",
+          "amt": "noventa e cinco por cento",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:39",
+              "path": "p4"
+            }
+          ],
+          "quote": "o subsídio dos Ministros dos Tribunais Superiores corresponderá a noventa e cinco por cento do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal"
+        },
+        {
+          "kind": "allocation",
+          "who": "Demais magistrados",
+          "what": "Os subsídios dos demais magistrados são fixados em lei e escalonados por categoria da estrutura judiciária; a diferença entre categorias fica entre cinco e dez por cento, sem exceder noventa e cinco por cento do subsídio dos Ministros dos Tribunais Superiores.",
+          "cond": [],
+          "exc": [
+            "obedecido, em qualquer caso, o disposto nos arts. 37, XI, e 39, § 4º"
+          ],
+          "when": "",
+          "amt": "diferença entre cinco e dez por cento; teto de noventa e cinco por cento",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:39",
+              "path": "p4"
+            }
+          ],
+          "quote": "não podendo a diferença entre uma e outra ser superior a dez por cento ou inferior a cinco por cento, nem exceder a noventa e cinco por cento do subsídio mensal dos Ministros dos Tribunais Superiores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Magistrados e seus dependentes",
+          "what": "A aposentadoria dos magistrados e a pensão de seus dependentes observam o disposto no art. 40.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            }
+          ],
+          "quote": "a aposentadoria dos magistrados e a pensão de seus dependentes observarão o disposto no art. 40;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Juiz titular",
+          "what": "O juiz titular deve residir na respectiva comarca, salvo autorização do tribunal.",
+          "cond": [],
+          "exc": [
+            "salvo autorização do tribunal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o juiz titular residirá na respectiva comarca, salvo autorização do tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal ou Conselho Nacional de Justiça; magistrado",
+          "what": "A remoção ou a disponibilidade do magistrado por interesse público depende de decisão por voto da maioria absoluta do respectivo tribunal ou do Conselho Nacional de Justiça, assegurada ampla defesa.",
+          "cond": [
+            "por interesse público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta",
+          "scope": "",
+          "refs": [],
+          "quote": "o ato de remoção ou de disponibilidade do magistrado, por interesse público, fundar-se-á em decisão por voto da maioria absoluta do respectivo tribunal ou do Conselho Nacional de Justiça, assegurada ampla defesa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII-A",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Magistrados de comarca de igual entrância",
+          "what": "A remoção a pedido de magistrados de comarca de igual entrância observa, no que couber, as alíneas a, b, c e e do inciso II do caput e o art. 94.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:93",
+              "path": "II"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/a"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/b"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/c"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/e"
+            },
+            {
+              "art": "CF:94",
+              "path": ""
+            }
+          ],
+          "quote": "a remoção a pedido de magistrados de comarca de igual entrância atenderá, no que couber, ao disposto nas alíneas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII-B",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Magistrados de comarca de igual entrância e juízes de segundo grau, do mesmo segmento de justiça (estadual, federal ou do trabalho)",
+          "what": "A permuta de magistrados de comarca de igual entrância, quando for o caso, e dentro do mesmo segmento de justiça, inclusive entre juízes de segundo grau vinculados a diferentes tribunais, na esfera da justiça estadual, federal ou do trabalho, observa, no que couber, as alíneas a, b, c e e do inciso II do caput e o art. 94.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:93",
+              "path": "II"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/a"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/b"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/c"
+            },
+            {
+              "art": "CF:93",
+              "path": "II/e"
+            },
+            {
+              "art": "CF:94",
+              "path": ""
+            }
+          ],
+          "quote": "a permuta de magistrados de comarca de igual entrância, quando for o caso, e dentro do mesmo segmento de justiça"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Órgãos do Poder Judiciário",
+          "what": "Os julgamentos dos órgãos do Poder Judiciário devem ser públicos e todas as decisões devem ser fundamentadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões"
+        },
+        {
+          "kind": "invalidity",
+          "who": "Decisões judiciais",
+          "what": "A decisão não fundamentada é nula.",
+          "cond": [
+            "decisão sem fundamentação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fundamentadas todas as decisões, sob pena de nulidade"
+        },
+        {
+          "kind": "permission",
+          "who": "Lei",
+          "what": "A lei pode limitar a presença, em determinados atos, às partes e a seus advogados, ou somente a estes.",
+          "cond": [
+            "preservação da intimidade do interessado no sigilo não prejudica o interesse público à informação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunais",
+          "what": "As decisões administrativas dos tribunais devem ser motivadas e tomadas em sessão pública.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as decisões administrativas dos tribunais serão motivadas e em sessão pública"
+        },
+        {
+          "kind": "procedure",
+          "who": "Tribunais (decisões disciplinares)",
+          "what": "As decisões disciplinares dos tribunais exigem o voto da maioria absoluta de seus membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta de seus membros",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo as disciplinares tomadas pelo voto da maioria absoluta de seus membros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Tribunais com número superior a vinte e cinco julgadores",
+          "what": "Esses tribunais podem constituir órgão especial.",
+          "cond": [
+            "número superior a vinte e cinco julgadores"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos tribunais com número superior a vinte e cinco julgadores, poderá ser constituído órgão especial"
+        },
+        {
+          "kind": "organization",
+          "who": "Órgão especial do tribunal",
+          "what": "O órgão especial tem de onze a vinte e cinco membros, provendo-se metade das vagas por antiguidade e a outra metade por eleição pelo tribunal pleno.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mínimo de onze e máximo de vinte e cinco membros",
+          "scope": "",
+          "refs": [],
+          "quote": "com o mínimo de onze e o máximo de vinte e cinco membros"
+        },
+        {
+          "kind": "power",
+          "who": "Órgão especial do tribunal",
+          "what": "O órgão especial exerce as atribuições administrativas e jurisdicionais delegadas da competência do tribunal pleno.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para o exercício das atribuições administrativas e jurisdicionais delegadas da competência do tribunal pleno"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunais e juízos",
+          "what": "A atividade jurisdicional é ininterrupta.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a atividade jurisdicional será ininterrupta"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Juízos e tribunais de segundo grau",
+          "what": "É vedado férias coletivas nos juízos e tribunais de segundo grau.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo vedado férias coletivas nos juízos e tribunais de segundo grau"
+        },
+        {
+          "kind": "duty",
+          "who": "Juízes",
+          "what": "Nos dias em que não houver expediente forense normal, funcionam juízes em plantão permanente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "funcionando, nos dias em que não houver expediente forense normal, juízes em plantão permanente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Unidade jurisdicional",
+          "what": "O número de juízes em cada unidade jurisdicional é proporcional à efetiva demanda judicial e à respectiva população.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o número de juízes na unidade jurisdicional será proporcional à efetiva demanda judicial e à respectiva população;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Servidores do Poder Judiciário",
+          "what": "Os servidores recebem delegação para a prática de atos de administração e de mero expediente sem caráter decisório.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os servidores receberão delegação para a prática de atos de administração e atos de mero expediente sem caráter decisório;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Órgãos do Poder Judiciário",
+          "what": "A distribuição de processos é imediata, em todos os graus de jurisdição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a distribuição de processos será imediata, em todos os graus de jurisdição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

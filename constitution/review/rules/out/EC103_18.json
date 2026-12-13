@@ -1,0 +1,114 @@
+{
+  "art": "EC103:18",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado de que trata o inciso I do § 7º do art. 201 da CF, filiado ao RGPS até a entrada em vigor desta Emenda",
+          "what": "Pode aposentar-se quando preenchidos, cumulativamente, os requisitos dos incisos I e II (idade de 60 anos, mulher, e 65 anos, homem, e 15 anos de contribuição).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p7/I"
+            }
+          ],
+          "quote": "poderá aposentar-se quando preencher, cumulativamente, os seguintes requisitos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado de que trata o caput",
+          "what": "Requisito de idade: 60 anos (mulher) e 65 anos (homem).",
+          "cond": [
+            "cumulativamente com o inciso II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60 anos (mulher); 65 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "60 (sessenta) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado de que trata o caput",
+          "what": "Requisito de contribuição: 15 anos, para ambos os sexos.",
+          "cond": [
+            "cumulativamente com o inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "15 anos de contribuição (ambos os sexos)",
+          "scope": "",
+          "refs": [],
+          "quote": "15 (quinze) anos de contribuição, para ambos os sexos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurada de que trata o inciso I do caput",
+          "what": "A partir de 1º de janeiro de 2020, a idade de 60 anos da mulher do inciso I cresce 6 meses por ano, até 62 anos.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2020",
+          "amt": "6 meses por ano; até 62 anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:18",
+              "path": "I"
+            }
+          ],
+          "quote": "A partir de 1º de janeiro de 2020, a idade de 60 (sessenta) anos da mulher, prevista no inciso I do caput, será acrescida em 6 (seis) meses a cada ano, até atingir 62 (sessenta e dois) anos de idade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "segurado de que trata o caput",
+          "what": "O valor da aposentadoria é apurado na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O valor da aposentadoria de que trata este artigo será apurado na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

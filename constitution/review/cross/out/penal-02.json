@@ -1,0 +1,117 @@
+{
+ "batch": "penal-02",
+ "read": [
+  "CP:83",
+  "CP:84",
+  "CP:85",
+  "CP:86",
+  "CP:87",
+  "CP:88",
+  "CP:89",
+  "CP:90",
+  "CP:91",
+  "CP:91-A",
+  "CP:92",
+  "CP:93",
+  "CP:94",
+  "CP:95",
+  "CP:96",
+  "CP:97",
+  "CP:98",
+  "CP:99",
+  "CP:100",
+  "CP:101",
+  "CP:102",
+  "CP:103",
+  "CP:104",
+  "CP:105",
+  "CP:106",
+  "CP:107",
+  "CP:108",
+  "CP:109",
+  "CP:110",
+  "CP:111",
+  "CP:112",
+  "CP:113",
+  "CP:114",
+  "CP:115",
+  "CP:116",
+  "CP:117",
+  "CP:118",
+  "CP:119",
+  "CP:120",
+  "CP:121",
+  "CP:121-A",
+  "CP:121-B",
+  "CP:122",
+  "CP:123",
+  "CP:124",
+  "CP:125",
+  "CP:126",
+  "CP:127",
+  "CP:128"
+ ],
+ "faults": [
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CP:92",
+    "path": "p2/III"
+   },
+   "quote": "automáticos os efeitos dos incisos I e II do caput",
+   "target": [
+    {
+     "art": "CF:55",
+     "path": "p2",
+     "quote": "a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal"
+    },
+    {
+     "art": "CF:55",
+     "path": "VI",
+     "quote": "que sofrer condenação criminal em sentença transitada em julgado"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "Penal Code art. 92, § 2º, III makes the loss of an elective mandate (caput, I) automatic for a convict of a crime against a woman, child or adolescent. Constitution art. 55, VI and § 2º say a Deputy or Senator convicted by final judgment loses the seat only when the House decides it, by absolute majority and after ample defence, so for a congressman the two cannot both be followed. The Constitution prevails: the general rule of art. 92, caput, I (Penal Code of 1940, older than 1988) is not received as to parliamentarians, and the § 2º addition (newer) is unconstitutional as to them. Medium because the Court has, as I recall, left the removal to the House."
+  }
+ ],
+ "holdings": [
+  {
+   "art": "CP:97",
+   "path": "p1",
+   "case": "STJ and STF case law on a 30-year cap (case not recalled)",
+   "note": "As I recall, the courts cap medida de segurança at 30 years by analogy with CP 75, against the ban on perpetual penalties in CF 5, XLVII, b. Not reported: the Constitution says 'penas' and the Code calls this a 'medida'. Verify the case and date."
+  },
+  {
+   "art": "CP:100",
+   "path": "p4",
+   "case": "ADI 4277 and ADPF 132 (2011)",
+   "note": "Lead, not a fault: the list says 'cônjuge' and not companheiro, while the STF equated the stable union with marriage for effects (CF 226, § 3). I do not recall a holding on the penal succession of the queixa; a reader may take 'cônjuge' to include the companheiro."
+  },
+  {
+   "art": "CP:92",
+   "path": "p2/III",
+   "case": "AP 470 (mensalão), 2013, as I recall",
+   "note": "Lead for the finding above: as I recall, the Court left the removal of convicted parliamentarians' seats to the House under CF 55, § 2. Exact holding not recalled; verify."
+  },
+  {
+   "art": "CP:109",
+   "path": "",
+   "case": "HC 82.424 (Ellwanger), 2003",
+   "note": "Rule and exception, not a fault: CF 5, XLII makes racism imprescritível against the general prescription rule of this article, and the Court applied the constitutional exception."
+  },
+  {
+   "art": "CP:124",
+   "path": "",
+   "case": "ADPF 442 (filed 2017)",
+   "note": "Pending as far as I recall; it challenges arts. 124 to 126 for pregnancy up to twelve weeks. Weight, not words, so no finding here."
+  },
+  {
+   "art": "CP:128",
+   "path": "",
+   "case": "ADPF 54 (2012)",
+   "note": "As I recall, the Court held that interrupting the pregnancy of an anencephalic fetus is not a crime of arts. 124 to 126, a case outside the two cases of this article. It rests on dignity, health and liberty (weight), so it is not reported as a words-gap."
+  }
+ ]
+}

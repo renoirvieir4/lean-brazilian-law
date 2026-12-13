@@ -1,0 +1,33 @@
+{
+  "art": "ADCT:56",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "receita da seguridade social (contribuição do Decreto-Lei nº 1.940)",
+          "what": "Até que a lei disponha sobre o art. 195, I, no mínimo cinco dos seis décimos percentuais da contribuição do Decreto-Lei nº 1.940 passam a integrar a receita da seguridade social, ressalvados, só em 1988, os compromissos com programas e projetos em andamento.",
+          "cond": [
+            "ainda não editada a lei do art. 195, I"
+          ],
+          "exc": [
+            "compromissos assumidos com programas e projetos em andamento, exclusivamente no exercício de 1988"
+          ],
+          "when": "até que a lei disponha sobre o art. 195, I",
+          "amt": "no mínimo, cinco dos seis décimos percentuais da alíquota da contribuição do Decreto-Lei nº 1.940",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I"
+            }
+          ],
+          "quote": "passa a integrar a receita da seguridade social, ressalvados, exclusivamente no exercício de 1988, os compromissos assumidos com programas e projetos em andamento."
+        }
+      ],
+      "faults": [],
+      "note": "Spent transition: the condition (\"até que a lei disponha sobre o art. 195, I\") has been overtaken; the only time-bound exception is 1988. Not flagged."
+    }
+  ]
+}

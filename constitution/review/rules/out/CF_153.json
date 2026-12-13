@@ -1,0 +1,702 @@
+{
+  "art": "CF:153",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Compete à União instituir impostos sobre:' introduz os incisos I a VIII, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre a importação de produtos estrangeiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "importação de produtos estrangeiros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre a exportação, para o exterior, de produtos nacionais ou nacionalizados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exportação, para o exterior, de produtos nacionais ou nacionalizados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre renda e proventos de qualquer natureza.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "renda e proventos de qualquer natureza;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre produtos industrializados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "produtos industrializados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre a propriedade territorial rural.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "propriedade territorial rural;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre grandes fortunas, nos termos de lei complementar.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "grandes fortunas, nos termos de lei complementar."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "grandes fortunas, nos termos de lei complementar.",
+          "why": "O inciso VII, último da lista em 1988, conserva o ponto final, mas a EC 132/2023 acrescentou o inciso VIII depois dele; deveria terminar em ponto e vírgula. Sentido claro.",
+          "other": [
+            {
+              "art": "CF:153",
+              "path": "VIII"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União instituir imposto sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo pode alterar as alíquotas dos impostos dos incisos I, II, IV e V, atendidas as condições e os limites fixados em lei.",
+          "cond": [
+            "atendidas as condições e os limites estabelecidos em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "I"
+            },
+            {
+              "art": "CF:153",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "IV"
+            },
+            {
+              "art": "CF:153",
+              "path": "V"
+            }
+          ],
+          "quote": "É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O imposto previsto no inciso III:' introduz o inciso I, que carrega a regra (o inciso II foi revogado pela EC 20/1998)."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "União (imposto sobre renda e proventos)",
+          "what": "O imposto sobre renda e proventos de qualquer natureza será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "III"
+            }
+          ],
+          "quote": "será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O imposto previsto no inciso IV:' introduz os incisos I a IV, que carregam as regras."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "União (imposto sobre produtos industrializados)",
+          "what": "O imposto sobre produtos industrializados será seletivo, em função da essencialidade do produto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será seletivo, em função da essencialidade do produto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "União (imposto sobre produtos industrializados)",
+          "what": "O imposto sobre produtos industrializados será não cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "produtos industrializados destinados ao exterior",
+          "what": "O imposto sobre produtos industrializados não incide sobre produtos industrializados destinados ao exterior.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não incidirá sobre produtos industrializados destinados ao exterior."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "não incidirá sobre produtos industrializados destinados ao exterior.",
+          "why": "O inciso III, último da lista em 1988, conserva o ponto final, mas a EC 42/2003 acrescentou o inciso IV depois dele; deveria terminar em ponto e vírgula. Sentido claro.",
+          "other": [
+            {
+              "art": "CF:153",
+              "path": "p3/IV"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "contribuinte do imposto sobre produtos industrializados",
+          "what": "O imposto sobre produtos industrializados terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O imposto previsto no inciso VI do capu t:' introduz os incisos I a III, que carregam as regras. A grafia 'capu t' é falha de impressão da página em torno do itálico, não do texto."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "União (imposto territorial rural)",
+          "what": "O imposto territorial rural será progressivo e terá alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "proprietário de pequena gleba rural",
+          "what": "O imposto territorial rural não incide sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel.",
+          "cond": [
+            "pequenas glebas rurais definidas em lei",
+            "exploradas pelo proprietário que não possua outro imóvel"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios que optarem",
+          "what": "Os Municípios que assim optarem podem fiscalizar e cobrar o imposto territorial rural, na forma da lei, desde que não haja redução do imposto nem outra forma de renúncia fiscal.",
+          "cond": [
+            "na forma da lei",
+            "desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal."
+        }
+      ],
+      "faults": [],
+      "note": "A opção tem efeito na partilha do art. 158, II, que, nesse caso, atribui a totalidade do produto da arrecadação do ITR (e não cinquenta por cento) ao Município; é consequência prevista, não conflito."
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "operações com ouro como ativo financeiro ou instrumento cambial",
+          "what": "O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, fica sujeito exclusivamente ao imposto do inciso V, devido na operação de origem.",
+          "cond": [
+            "quando definido em lei como ativo financeiro ou instrumento cambial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "V"
+            }
+          ],
+          "quote": "sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do \"caput\" deste artigo, devido na operação de origem;"
+        },
+        {
+          "kind": "duty",
+          "who": "União (imposto sobre ouro)",
+          "what": "A alíquota mínima do imposto sobre o ouro é de um por cento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um por cento (alíquota mínima)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "V"
+            }
+          ],
+          "quote": "a alíquota mínima será de um por cento"
+        },
+        {
+          "kind": "allocation",
+          "who": "União (repasse da arrecadação do imposto sobre ouro)",
+          "what": "Assegura-se a transferência do montante da arrecadação do imposto sobre o ouro nos termos dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "p5/I"
+            },
+            {
+              "art": "CF:153",
+              "path": "p5/II"
+            }
+          ],
+          "quote": "assegurada a transferência do montante da arrecadação nos seguintes termos:"
+        }
+      ],
+      "faults": [],
+      "note": "Partilha conferida: 30% (inciso I) mais 70% (inciso II) = 100% do montante arrecadado. A alíquota mínima de 1% (IOF sobre ouro) não se confunde com a alíquota máxima de 1% do § 6º, VII (imposto seletivo sobre extração); são impostos diferentes."
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estado, Distrito Federal ou Território de origem",
+          "what": "Trinta por cento do montante arrecadado cabe ao Estado, ao Distrito Federal ou ao Território, conforme a origem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "trinta por cento",
+          "scope": "",
+          "refs": [],
+          "quote": "trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Município de origem",
+          "what": "Setenta por cento do montante arrecadado cabe ao Município de origem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "setenta por cento",
+          "scope": "",
+          "refs": [],
+          "quote": "setenta por cento para o Município de origem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O imposto previsto no inciso VIII do caput deste artigo:' introduz os incisos I a VII, que carregam as regras (imposto seletivo)."
+    },
+    {
+      "path": "p6/I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "imposto do inciso VIII (imposto seletivo)",
+          "what": "O imposto do inciso VIII não incide sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuinte do imposto do inciso VIII",
+          "what": "O imposto do inciso VIII incide uma única vez sobre o bem ou serviço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "incidirá uma única vez sobre o bem ou serviço;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/III",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "imposto do inciso VIII",
+          "what": "O imposto do inciso VIII não integra sua própria base de cálculo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não integrará sua própria base de cálculo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tributos dos arts. 155, II, 156, III, 156-A e 195, V",
+          "what": "O imposto do inciso VIII integra a base de cálculo dos tributos dos arts. 155, II, 156, III, 156-A e 195, V.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "II"
+            },
+            {
+              "art": "CF:156",
+              "path": "III"
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/V",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "imposto do inciso VIII",
+          "what": "O imposto do inciso VIII pode ter o mesmo fato gerador e base de cálculo de outros tributos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ter o mesmo fato gerador e base de cálculo de outros tributos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/VI",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (imposto do inciso VIII)",
+          "what": "As alíquotas do imposto do inciso VIII são fixadas em lei ordinária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá suas alíquotas fixadas em lei ordinária"
+        },
+        {
+          "kind": "permission",
+          "who": "União (imposto do inciso VIII)",
+          "what": "As alíquotas do imposto do inciso VIII podem ser específicas, por unidade de medida adotada, ou ad valorem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo ser específicas, por unidade de medida adotada, ou ad valorem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuinte (extração)",
+          "what": "Na extração, o imposto do inciso VIII é cobrado independentemente da destinação do produto.",
+          "cond": [
+            "na extração"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na extração, o imposto será cobrado independentemente da destinação"
+        },
+        {
+          "kind": "prohibition",
+          "who": "lei do imposto do inciso VIII (extração)",
+          "what": "Na extração, a alíquota máxima do imposto do inciso VIII é de um por cento do valor de mercado do produto.",
+          "cond": [
+            "na extração, independentemente da destinação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1% (um por cento) do valor de mercado do produto (alíquota máxima)",
+          "scope": "",
+          "refs": [],
+          "quote": "a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto."
+        }
+      ],
+      "faults": [],
+      "note": "Aparente tensão com o inciso I (não incidência sobre exportações): a regra especial da extração, 'independentemente da destinação', prevalece sobre a geral. Não é contradição."
+    }
+  ]
+}

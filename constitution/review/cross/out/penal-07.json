@@ -1,0 +1,158 @@
+{
+ "batch": "penal-07",
+ "read": [
+  "CP:329",
+  "CP:330",
+  "CP:331",
+  "CP:332",
+  "CP:333",
+  "CP:334",
+  "CP:334-A",
+  "CP:335",
+  "CP:336",
+  "CP:337",
+  "CP:337-A",
+  "CP:337-B",
+  "CP:337-C",
+  "CP:337-D",
+  "CP:337-E",
+  "CP:337-F",
+  "CP:337-G",
+  "CP:337-H",
+  "CP:337-I",
+  "CP:337-J",
+  "CP:337-K",
+  "CP:337-L",
+  "CP:337-M",
+  "CP:337-N",
+  "CP:337-O",
+  "CP:337-P",
+  "CP:338",
+  "CP:338-A",
+  "CP:339",
+  "CP:340",
+  "CP:341",
+  "CP:342",
+  "CP:343",
+  "CP:344",
+  "CP:345",
+  "CP:346",
+  "CP:347",
+  "CP:348",
+  "CP:349",
+  "CP:349-A",
+  "CP:351",
+  "CP:352",
+  "CP:353",
+  "CP:354",
+  "CP:355",
+  "CP:356",
+  "CP:357",
+  "CP:358",
+  "CP:359",
+  "CP:359-A",
+  "CP:359-B",
+  "CP:359-C",
+  "CP:359-D",
+  "CP:359-E",
+  "CP:359-F",
+  "CP:359-G",
+  "CP:359-H",
+  "CP:359-I",
+  "CP:359-J",
+  "CP:359-K",
+  "CP:359-L",
+  "CP:359-M",
+  "CP:359-M-A",
+  "CP:359-M-B",
+  "CP:359-N",
+  "CP:359-P",
+  "CP:359-R",
+  "CP:359-T",
+  "CP:360",
+  "CP:361",
+  "L7492:1",
+  "L7492:2",
+  "L7492:3",
+  "L7492:4",
+  "L7492:5",
+  "L7492:6",
+  "L7492:7",
+  "L7492:8",
+  "L7492:9",
+  "L7492:10",
+  "L7492:11",
+  "L7492:12",
+  "L7492:13"
+ ],
+ "faults": [
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CP:359-L",
+    "path": ""
+   },
+   "quote": "Tentar, com emprego de violência ou grave ameaça, abolir o Estado Democrático de Direito",
+   "target": [
+    {
+     "art": "CF:5",
+     "path": "XLIV",
+     "quote": "imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP 359-L punishes an attempt, by violence or grave threat, to abolish the Democratic State with 4 to 8 years' reclusão, and like any crime it prescribes (CP 107 IV; CP 109 III, twelve years). CF 5 XLIV makes imprescritível the action of armed groups, civil or military, against the constitutional order and the Democratic State, so where such a group makes the attempt prescription cannot run. The Constitution prevails: CP 109, a 1940 provision, is not received for those cases, and the conflict arises only when the actors are armed groups, which the article does not mention."
+  },
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CP:359-M",
+    "path": ""
+   },
+   "quote": "Tentar depor, por meio de violência ou grave ameaça, o governo legitimamente constituído",
+   "target": [
+    {
+     "art": "CF:5",
+     "path": "XLIV",
+     "quote": "imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP 359-M punishes an attempt, by violence or grave threat, to depose the lawfully constituted government with 4 to 12 years' reclusão, which prescribes after sixteen years (CP 109 II). CF 5 XLIV makes imprescritível the action of armed groups, civil or military, against the constitutional order, so a violent coup attempt by an armed group cannot be extinguished by prescription. The Constitution prevails: CP 109 is not received for those cases, and the conflict arises only where the actors are armed groups."
+  },
+  {
+   "kind": "gap",
+   "site": {
+    "art": "CP:348",
+    "path": "p2"
+   },
+   "quote": "ascendente, descendente, cônjuge ou irmão do criminoso, fica isento de pena",
+   "target": [
+    {
+     "art": "CF:226",
+     "path": "p3",
+     "quote": "é reconhecida a união estável entre o homem e a mulher como entidade familiar"
+    }
+   ],
+   "shape": "case covered by no branch",
+   "severity": "medium",
+   "explanation": "CP 348 § 2º exempts a helper who is an ascendant, descendant, spouse or brother of the offender, a family-ties exemption. CF 226 § 3º recognises stable union as an entidade familiar, and the Constitution itself pairs 'cônjuge ou companheiro' elsewhere (CF 201, V), so a companheiro who helps a partner escape falls within no branch of the exemption although the family ground plainly reaches them. The words of the code leave a constitutional case uncovered; courts may fill it by analogy in the accused's favour."
+  }
+ ],
+ "holdings": [
+  {
+   "art": "CP:359-P",
+   "path": "",
+   "case": "HC 82.424",
+   "note": "Recalled holding (Ellwanger, 2003): racism under CF 5 XLII is imprescritível and reaches anti-Semitic discrimination. A lead for the race and colour grounds of this article, not a fault."
+  },
+  {
+   "art": "CP:348",
+   "path": "p2",
+   "case": "ADI 4277 / ADPF 132",
+   "note": "Recalled holding (2011): the Court recognised same-sex stable unions as family entities with the legal consequences of stable union under CF 226 § 3º. A lead for the companheiro point in § 2º, not a fault."
+  }
+ ]
+}

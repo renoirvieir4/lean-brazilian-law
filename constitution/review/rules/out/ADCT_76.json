@@ -1,0 +1,130 @@
+{
+  "art": "ADCT:76",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Até 31 de dezembro de 2032, ficam desvinculados de órgão, fundo ou despesa 30% (trinta por cento) da arrecadação da União relativa às contribuições sociais (sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social), às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou criadas até essa data.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social (quanto às contribuições sociais)"
+          ],
+          "when": "até 31 de dezembro de 2032",
+          "amt": "30% (trinta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) da arrecadação da União relativa às contribuições sociais, sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social, às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou que vierem a ser criadas até a referida data."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "salário-educação",
+          "what": "A contribuição do salário-educação (art. 212, § 5º) fica fora da desvinculação do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:76",
+              "path": ""
+            },
+            {
+              "art": "CF:212",
+              "path": "p5"
+            }
+          ],
+          "quote": "Excetua-se da desvinculação de que trata o caput a arrecadação da contribuição social do salário-educação a que se refere o § 5º do art. 212 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "seguridade social",
+          "what": "A desvinculação do caput não se aplica às receitas das contribuições sociais destinadas ao custeio da seguridade social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:76",
+              "path": ""
+            }
+          ],
+          "quote": "A desvinculação de que trata o caput não se aplica às receitas das contribuições sociais destinadas ao custeio da seguridade social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "A desvinculação do caput não atinge recursos que, por norma constitucional ou legal, devam ser transferidos a Estados, ao DF e a Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:76",
+              "path": ""
+            }
+          ],
+          "quote": "não opera efeitos sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios."
+        }
+      ],
+      "faults": [],
+      "note": "Glued 'ocaputdeste' is a source artifact, not flagged."
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "fundos e recursos listados",
+          "what": "A desvinculação do caput não se aplica às receitas do fundo do art. 47 da Lei nº 12.351, aos recursos do art. 2º da Lei nº 12.858 e às receitas dos fundos do § 11 do art. 144 da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:76",
+              "path": ""
+            },
+            {
+              "art": "CF:144",
+              "path": "p11"
+            }
+          ],
+          "quote": "A desvinculação de que trata o caput deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013, e às receitas destinadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

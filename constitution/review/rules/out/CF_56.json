@@ -1,0 +1,129 @@
+{
+  "art": "CF:56",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Não perderá o mandato o Deputado ou Senador:'); os incisos I e II trazem os casos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Deputado ou Senador",
+          "what": "Não perde o mandato o Deputado ou Senador investido no cargo de Ministro de Estado, Governador de Território, Secretário de Estado, do Distrito Federal, de Território, de Prefeitura de Capital ou chefe de missão diplomática temporária.",
+          "cond": [
+            "investidura nos cargos listados no inciso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "investido no cargo de Ministro de Estado, Governador de Território, Secretário de Estado, do Distrito Federal, de Território, de Prefeitura de Capital ou chefe de missão diplomática temporária;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Deputado ou Senador",
+          "what": "Não perde o mandato o Deputado ou Senador licenciado pela respectiva Casa por motivo de doença, ou para tratar, sem remuneração, de interesse particular, desde que, neste último caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa.",
+          "cond": [
+            "licença concedida pela respectiva Casa por motivo de doença, ou para tratar, sem remuneração, de interesse particular",
+            "na licença para interesse particular, afastamento não superior a cento e vinte dias por sessão legislativa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "cento e vinte dias por sessão legislativa",
+          "scope": "",
+          "refs": [],
+          "quote": "licenciado pela respectiva Casa por motivo de doença, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Suplente",
+          "what": "O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a cento e vinte dias.",
+          "cond": [
+            "vaga",
+            "investidura em funções previstas neste artigo",
+            "licença superior a cento e vinte dias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "cento e vinte dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:56",
+              "path": "I"
+            }
+          ],
+          "quote": "O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a cento e vinte dias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Casa respectiva e eleitorado",
+          "what": "Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato.",
+          "cond": [
+            "vaga e não havendo suplente"
+          ],
+          "exc": [],
+          "when": "faltarem mais de quinze meses para o término do mandato",
+          "amt": "quinze meses",
+          "scope": "",
+          "refs": [],
+          "quote": "Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Deputado ou Senador",
+          "what": "Na hipótese do inciso I deste artigo, o Deputado ou Senador pode optar pela remuneração do mandato.",
+          "cond": [
+            "hipótese do inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:56",
+              "path": "I"
+            }
+          ],
+          "quote": "Na hipótese do inciso I, o Deputado ou Senador poderá optar pela remuneração do mandato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

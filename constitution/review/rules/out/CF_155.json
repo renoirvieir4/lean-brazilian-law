@@ -1,0 +1,1635 @@
+{
+ "art": "CF:155",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Compete aos Estados e ao Distrito Federal instituir impostos sobre:\" introduz os incisos I a III, que carregam as regras."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "Compete aos Estados e ao Distrito Federal instituir imposto (ITCMD) sobre a transmissão causa mortis e a doação de quaisquer bens ou direitos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "transmissão causa mortis e doação, de quaisquer bens ou direitos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "Compete aos Estados e ao Distrito Federal instituir imposto (ICMS) sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "Compete aos Estados e ao Distrito Federal instituir imposto (IPVA) sobre a propriedade de veículos automotores.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "propriedade de veículos automotores."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"O imposto previsto no inciso I:\" introduz os incisos I a VII do § 1º, que carregam as regras. A citação \"inciso I\" (do caput, ITCMD: CF:155 I) foi resolvida pelo programa para p1/I, que está errado."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estado da situação do bem ou Distrito Federal",
+     "what": "Quanto a bens imóveis e respectivos direitos, o ITCMD compete ao Estado da situação do bem, ou ao Distrito Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estado do domicílio do de cujus ou do doador, ou Distrito Federal",
+     "what": "Quanto a bens móveis, títulos e créditos, o ITCMD compete ao Estado onde era domiciliado o de cujus, ou onde tiver domicílio o doador, ou ao Distrito Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "relativamente a bens móveis, títulos e créditos, compete ao Estado onde era domiciliado o de cujus, ou tiver domicílio o doador, ou ao Distrito Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"terá competência para sua instituição regulada por lei complementar:\" introduz as alíneas a e b, que carregam as regras (a competência do ITCMD nesses casos é regulada por lei complementar)."
+  },
+  {
+   "path": "p1/III/a",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal, por lei complementar",
+     "what": "Quando o doador tiver domicílio ou residência no exterior, a competência para instituir o ITCMD é regulada por lei complementar.",
+     "cond": [
+      "o doador tiver domicílio ou residência no exterior"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "se o doador tiver domicilio ou residência no exterior;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "quote": "se o doador tiver domicilio ou residência no exterior;",
+     "why": "'domicilio' lacks the accent of 'domicílio' (as written in p1/II); the 1988 DOU text reads 'domicílio', so the slip comes from the compiled text. Meaning clear.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p1/III/b",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal, por lei complementar",
+     "what": "Quando o de cujus possuía bens, era residente ou domiciliado, ou teve o seu inventário processado no exterior, a competência para instituir o ITCMD é regulada por lei complementar.",
+     "cond": [
+      "o de cujus possuía bens, era residente ou domiciliado ou teve o seu inventário processado no exterior"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "se o de cujus possuía bens, era residente ou domiciliado ou teve o seu inventário processado no exterior;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal",
+     "what": "O ITCMD terá suas alíquotas máximas fixadas pelo Senado Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "terá suas alíquotas máximas fixadas pelo Senado Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "doadores (doações a projetos socioambientais, a mitigar mudanças climáticas e a instituições federais de ensino)",
+     "what": "O ITCMD não incide sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou a mitigar os efeitos das mudanças climáticas, nem sobre as doações às instituições federais de ensino.",
+     "cond": [
+      "doação destinada, no âmbito do Poder Executivo da União, a projeto socioambiental ou a mitigar os efeitos das mudanças climáticas",
+      "doação destinada às instituições federais de ensino"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "às instituições federais de ensino.",
+     "why": "Inciso V (EC 126/2022), last of the list when added, ends with a full stop although EC 132/2023, which left it unchanged, added incisos VI and VII after it; meaning clear.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p1/VI",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Estados e Distrito Federal (legislação do ITCMD)",
+     "what": "O ITCMD deve ser progressivo em razão do valor do quinhão, do legado ou da doação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "será progressivo em razão do valor do quinhão, do legado ou da doação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VII",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "instituições sem fins lucrativos de relevância pública e social e entidades beneficiadas",
+     "what": "O ITCMD não incide sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e os institutos científicos e tecnológicos, nem sobre as transmissões e doações por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar.",
+     "cond": [
+      "transmissões e doações para instituições sem fins lucrativos com finalidade de relevância pública e social",
+      "transmissões e doações realizadas por essas instituições na consecução dos seus objetivos sociais"
+     ],
+     "exc": [
+      "observadas as condições estabelecidas em lei complementar"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "I"
+      }
+     ],
+     "quote": "não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"O imposto previsto no inciso II atenderá ao seguinte:\" introduz os incisos I a XII do § 2º, que carregam as regras. A citação \"inciso II\" (do caput, ICMS: CF:155 II) foi resolvida pelo programa para p2/II, que está errado."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Estados e Distrito Federal (ICMS)",
+     "what": "O ICMS será não cumulativo: compensa-se o devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"a isenção ou não-incidência, salvo determinação em contrário da legislação:\" introduz as alíneas a e b, que carregam as regras."
+  },
+  {
+   "path": "p2/II/a",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "contribuintes do ICMS",
+     "what": "A isenção ou não-incidência do ICMS, salvo determinação em contrário da legislação, não implica crédito para compensação com o montante devido nas operações ou prestações seguintes.",
+     "cond": [],
+     "exc": [
+      "salvo determinação em contrário da legislação"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "não implicará crédito para compensação com o montante devido nas operações ou prestações seguintes;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II/b",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "contribuintes do ICMS",
+     "what": "A isenção ou não-incidência do ICMS, salvo determinação em contrário da legislação, acarreta a anulação do crédito relativo às operações anteriores.",
+     "cond": [],
+     "exc": [
+      "salvo determinação em contrário da legislação"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "acarretará a anulação do crédito relativo às operações anteriores;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Estados e Distrito Federal",
+     "what": "O ICMS poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal",
+     "what": "Resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas do ICMS aplicáveis às operações e prestações interestaduais e de exportação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "iniciativa do Presidente da República ou de um terço dos Senadores; aprovação pela maioria absoluta de seus membros",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas aplicáveis às operações e prestações, interestaduais e de exportação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/V",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"é facultado ao Senado Federal:\" introduz as alíneas a e b, que carregam as regras."
+  },
+  {
+   "path": "p2/V/a",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Senado Federal",
+     "what": "Ao Senado Federal é facultado estabelecer alíquotas mínimas do ICMS nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "iniciativa de um terço; aprovação pela maioria absoluta de seus membros",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "estabelecer alíquotas mínimas nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/V/b",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Senado Federal",
+     "what": "Ao Senado Federal é facultado fixar alíquotas máximas do ICMS nas operações internas, para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros.",
+     "cond": [
+      "conflito específico que envolva interesse de Estados"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "iniciativa da maioria absoluta; aprovação por dois terços de seus membros",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VI",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Estados e Distrito Federal",
+     "what": "O ICMS não pode ter alíquotas internas, nas operações e prestações, inferiores às previstas para as operações interestaduais, salvo deliberação em contrário dos Estados e do Distrito Federal nos termos do § 2º, XII, g.",
+     "cond": [],
+     "exc": [
+      "deliberação em contrário dos Estados e do Distrito Federal, nos termos do § 2º, XII, g"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      }
+     ],
+     "quote": "salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, \"g\", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VII",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estado de localização do destinatário",
+     "what": "Nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não, localizado em outro Estado, aplica-se a alíquota interestadual e cabe ao Estado de localização do destinatário o ICMS correspondente à diferença entre a alíquota interna desse Estado e a alíquota interestadual.",
+     "cond": [
+      "operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VIII",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída:\" introduz as alíneas a e b, que carregam as regras. A citação \"inciso VII\" foi resolvida corretamente para p2/VII."
+  },
+  {
+   "path": "p2/VIII/a",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "destinatário contribuinte do ICMS",
+     "what": "Nas operações do § 2º, VII, a responsabilidade pelo recolhimento do ICMS correspondente à diferença de alíquotas cabe ao destinatário, quando este for contribuinte do imposto.",
+     "cond": [
+      "o destinatário for contribuinte do imposto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/VII"
+      },
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "ao destinatário, quando este for contribuinte do imposto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VIII/b",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "remetente (quando o destinatário não for contribuinte)",
+     "what": "Nas operações do § 2º, VII, a responsabilidade pelo recolhimento do ICMS correspondente à diferença de alíquotas cabe ao remetente, quando o destinatário não for contribuinte do imposto.",
+     "cond": [
+      "o destinatário não for contribuinte do imposto"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/VII"
+      },
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "ao remetente, quando o destinatário não for contribuinte do imposto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IX",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"incidirá também:\" introduz as alíneas a e b, que carregam as regras."
+  },
+  {
+   "path": "p2/IX/a",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "O ICMS incide também sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, e sobre o serviço prestado no exterior.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior"
+    },
+    {
+     "kind": "allocation",
+     "who": "Estado do domicílio ou estabelecimento do destinatário",
+     "what": "O ICMS sobre essa importação e sobre o serviço do exterior cabe ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IX/b",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "O ICMS incide também sobre o valor total da operação quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios.",
+     "cond": [
+      "mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/X",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"não incidirá:\" introduz as alíneas a a d, que carregam as regras."
+  },
+  {
+   "path": "p2/X/a",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "operações e prestações de exportação",
+     "what": "O ICMS não incide sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior"
+    },
+    {
+     "kind": "right",
+     "who": "exportadores (contribuintes do ICMS)",
+     "what": "Nas operações e prestações de exportação imunes ao ICMS, é assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/X/b",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "operações interestaduais de petróleo e energia",
+     "what": "O ICMS não incide sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/X/c",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "ouro",
+     "what": "O ICMS não incide sobre o ouro, nas hipóteses definidas no art. 153, § 5º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:153",
+       "path": "p5"
+      }
+     ],
+     "quote": "sobre o ouro, nas hipóteses definidas no art. 153, § 5º;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/X/d",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "prestadores de serviço de radiodifusão",
+     "what": "O ICMS não incide sobre as prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XI",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "contribuintes do ICMS",
+     "what": "O ICMS não compreende, em sua base de cálculo, o montante do IPI quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos.",
+     "cond": [
+      "operação realizada entre contribuintes",
+      "produto destinado à industrialização ou à comercialização",
+      "configure fato gerador dos dois impostos"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:153",
+       "path": "IV"
+      }
+     ],
+     "quote": "não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"cabe à lei complementar:\" introduz as alíneas a a i, que carregam as regras."
+  },
+  {
+   "path": "p2/XII/a",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar definir os contribuintes do ICMS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "definir seus contribuintes;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/b",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar dispor sobre a substituição tributária do ICMS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "dispor sobre substituição tributária;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/c",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar disciplinar o regime de compensação do ICMS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "disciplinar o regime de compensação do imposto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/d",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar fixar, para efeito de cobrança do ICMS e de definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "fixar, para efeito de sua cobrança e definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/e",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar excluir da incidência do ICMS, nas exportações para o exterior, serviços e outros produtos além dos mencionados no § 2º, X, a.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/X/a"
+      }
+     ],
+     "quote": "excluir da incidência do imposto, nas exportações para o exterior, serviços e outros produtos além dos mencionados no inciso X, \"a\""
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "além dos mencionados no inciso X, \"a\"",
+     "why": "Alínea e ends with no punctuation although alíneas f to i follow in the same list (a to d and f end with ';'); the 1988 DOU text reads 'inciso X, a ;', so the semicolon was lost in the compiled text. Meaning clear.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/f",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar prever casos de manutenção de crédito, relativamente à remessa para outro Estado e à exportação para o exterior, de serviços e de mercadorias.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "prever casos de manutenção de crédito, relativamente à remessa para outro Estado e exportação para o exterior, de serviços e de mercadorias;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/g",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais do ICMS serão concedidos e revogados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "serão concedidos e revogados.",
+     "why": "Alínea g, last of the list in 1988, keeps its full stop although EC 33/2001 added alíneas h and i after it (a to f end with ';'); meaning clear.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/h",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar definir os combustíveis e lubrificantes sobre os quais o ICMS incide uma única vez, qualquer que seja a sua finalidade; nesse caso não se aplica o disposto no § 2º, X, b.",
+     "cond": [],
+     "exc": [
+      "hipótese em que não se aplicará o disposto no § 2º, X, b"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/X/b"
+      }
+     ],
+     "quote": "definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, b;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/XII/i",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei complementar (Congresso Nacional)",
+     "what": "Cabe à lei complementar fixar a base de cálculo do ICMS de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Além do ICMS, dos impostos de importação e de exportação (art. 153, I e II) e do IBS (art. 156-A), nenhum outro imposto pode incidir sobre operações relativas a energia elétrica e serviços de telecomunicações.",
+     "cond": [],
+     "exc": [
+      "o ICMS (inciso II do caput)",
+      "os impostos de importação e de exportação (art. 153, I e II)",
+      "o imposto do art. 156-A"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:153",
+       "path": "I"
+      },
+      {
+       "art": "CF:153",
+       "path": "II"
+      },
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações"
+    },
+    {
+     "kind": "prohibition",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Além das exceções do primeiro período e do imposto do art. 153, VIII, nenhum outro imposto pode incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País.",
+     "cond": [],
+     "exc": [
+      "as exceções do primeiro período (ICMS, art. 153, I e II, e art. 156-A)",
+      "o imposto do art. 153, VIII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:153",
+       "path": "I"
+      },
+      {
+       "art": "CF:153",
+       "path": "II"
+      },
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:153",
+       "path": "VIII"
+      }
+     ],
+     "quote": "e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Na hipótese do inciso XII, h, observar-se-á o seguinte:\" introduz os incisos I a IV do § 4º, que carregam as regras. A citação \"inciso XII\" foi resolvida para p2/XII, mas o texto refere a alínea h (p2/XII/h)."
+  },
+  {
+   "path": "p4/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estado onde ocorrer o consumo",
+     "what": "Na hipótese do § 2º, XII, h, nas operações com lubrificantes e combustíveis derivados de petróleo, o ICMS caberá ao Estado onde ocorrer o consumo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      }
+     ],
+     "quote": "nas operações com os lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados de origem e de destino",
+     "what": "Na hipótese do § 2º, XII, h, nas operações interestaduais entre contribuintes com gás natural e seus derivados, e com lubrificantes e combustíveis não incluídos no § 4º, I, o ICMS será repartido entre os Estados de origem e de destino, mantida a proporcionalidade das demais mercadorias.",
+     "cond": [
+      "operações interestaduais entre contribuintes"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      },
+      {
+       "art": "CF:155",
+       "path": "p4/I"
+      }
+     ],
+     "quote": "nas operações interestaduais, entre contribuintes, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/III",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estado de origem",
+     "what": "Na hipótese do § 2º, XII, h, nas operações interestaduais com gás natural e seus derivados, e com lubrificantes e combustíveis não incluídos no § 4º, I, destinadas a não contribuinte, o ICMS caberá ao Estado de origem.",
+     "cond": [
+      "operações interestaduais destinadas a não contribuinte"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      },
+      {
+       "art": "CF:155",
+       "path": "p4/I"
+      }
+     ],
+     "quote": "nas operações interestaduais com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, destinadas a não contribuinte, o imposto caberá ao Estado de origem;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/IV",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Estados e Distrito Federal",
+     "what": "Na hipótese do § 2º, XII, h (ICMS de incidência única sobre combustíveis e lubrificantes), as alíquotas do imposto serão definidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g, observadas as alíneas a a c.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      }
+     ],
+     "quote": "as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, XII, g"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (alíquotas definidas por deliberação dos Estados e do DF); as alíneas a a c carregam as condições."
+  },
+  {
+   "path": "p4/IV/a",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Estados e Distrito Federal (ICMS de incidência única)",
+     "what": "Na hipótese do § 4º, as alíquotas do ICMS, definidas por deliberação dos Estados e do Distrito Federal, devem ser uniformes em todo o território nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      }
+     ],
+     "quote": "serão uniformes em todo o território nacional, podendo ser diferenciadas por produto;"
+    },
+    {
+     "kind": "permission",
+     "who": "Estados e Distrito Federal (ICMS de incidência única)",
+     "what": "Na hipótese do § 4º, as alíquotas do ICMS podem ser diferenciadas por produto.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      }
+     ],
+     "quote": "podendo ser diferenciadas por produto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/IV/b",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Estados e Distrito Federal (ICMS de incidência única)",
+     "what": "Na hipótese do § 4º, as alíquotas do ICMS podem ser específicas, por unidade de medida adotada, ou ad valorem, incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em venda em condições de livre concorrência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      }
+     ],
+     "quote": "poderão ser específicas, por unidade de medida adotada, ou ad valorem, incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/IV/c",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Estados e Distrito Federal (ICMS de incidência única)",
+     "what": "Na hipótese do § 4º, as alíquotas do ICMS podem ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b.",
+     "cond": [],
+     "exc": [
+      "não se lhes aplicando o disposto no art. 150, III, b (anterioridade anual)"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:150",
+       "path": "III/b"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/h"
+      }
+     ],
+     "quote": "poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Estados e Distrito Federal",
+     "what": "As regras necessárias à aplicação do § 4º do ICMS, inclusive as de apuração e de destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "p4"
+      },
+      {
+       "art": "CF:155",
+       "path": "p2/XII/g"
+      }
+     ],
+     "quote": "As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"O imposto previsto no inciso III:\" introduz os incisos I a III do § 6º, que carregam as regras. A citação \"inciso III\" (do caput, IPVA: CF:155 III) foi resolvida pelo programa para p6/III, que está errado."
+  },
+  {
+   "path": "p6/I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal",
+     "what": "O IPVA terá alíquotas mínimas fixadas pelo Senado Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "terá alíquotas mínimas fixadas pelo Senado Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/II",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Estados e Distrito Federal",
+     "what": "O IPVA poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados e Distrito Federal",
+     "what": "O IPVA incide sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados os casos das alíneas a a e.",
+     "cond": [],
+     "exc": [
+      "os casos das alíneas a a e deste parágrafo"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III/a",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "proprietários de aeronaves agrícolas e de operador certificado",
+     "what": "O IPVA não incide sobre aeronaves agrícolas e sobre aeronaves de operador certificado para prestar serviços aéreos a terceiros.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III/b",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "embarcações de pessoas jurídicas com outorga para transporte aquaviário e de pessoas que pratiquem pesca",
+     "what": "O IPVA não incide sobre embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário e sobre embarcações de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III/c",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "plataformas e embarcações de exploração econômica em águas territoriais e zona econômica exclusiva",
+     "what": "O IPVA não incide sobre plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva, e sobre embarcações que tenham essa mesma finalidade principal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III/d",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "tratores e máquinas agrícolas",
+     "what": "O IPVA não incide sobre tratores e máquinas agrícolas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "tratores e máquinas agrícolas."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "tratores e máquinas agrícolas.",
+     "why": "Alínea d (EC 132/2023), last of the list when added, ends with a full stop although EC 137/2025, which left it unchanged, added alínea e after it; meaning clear.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p6/III/e",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "proprietários de veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação",
+     "what": "O IPVA não incide sobre veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques.",
+     "cond": [
+      "veículos terrestres de passageiros, caminhonetes ou mistos"
+     ],
+     "exc": [
+      "excetuados os micro-ônibus, ônibus, reboques e semirreboques"
+     ],
+     "when": "",
+     "amt": "20 (vinte) anos ou mais de fabricação",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "III"
+      }
+     ],
+     "quote": "veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

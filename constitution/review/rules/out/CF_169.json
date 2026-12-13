@@ -1,0 +1,292 @@
+{
+  "art": "CF:169",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos Municípios não pode exceder os limites fixados em lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "limites fixados em lei complementar",
+          "scope": "",
+          "refs": [],
+          "quote": "A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos Municípios não pode exceder os limites estabelecidos em lei complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades da administração direta e indireta",
+          "what": "Qualquer vantagem ou aumento de remuneração, criação de cargos, empregos e funções, alteração de estrutura de carreiras e admissão ou contratação de pessoal, a qualquer título, só podem ser feitos nas hipóteses dos incisos deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "só poderão ser feitas:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "órgãos e entidades da administração direta e indireta",
+          "what": "A concessão de vantagens, a criação de cargos, a alteração de carreiras e a admissão de pessoal só podem ser feitas se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes.",
+          "cond": [
+            "prévia dotação orçamentária suficiente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "órgãos e entidades da administração direta e indireta",
+          "what": "As despesas de pessoal do § 1º só podem ser feitas se houver autorização específica na lei de diretrizes orçamentárias.",
+          "cond": [],
+          "exc": [
+            "ressalvadas as empresas públicas e as sociedades de economia mista"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União e Estados (repassadores)",
+          "what": "Vencido o prazo da lei complementar para adaptação aos parâmetros, são imediatamente suspensos os repasses federais ou estaduais aos entes que não observarem os limites.",
+          "cond": [],
+          "exc": [],
+          "when": "após o prazo fixado na lei complementar para adaptação aos parâmetros",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação aos parâmetros ali previstos, serão imediatamente suspensos todos os repasses de verbas federais ou estaduais aos Estados, ao Distrito Federal e aos Municípios que não observarem os referidos limites."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Para cumprir os limites deste artigo, durante o prazo da lei complementar, os entes devem adotar as providências dos incisos deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "durante o prazo fixado na lei complementar referida no caput",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": ""
+            }
+          ],
+          "quote": "adotarão as seguintes providências:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Para cumprir os limites deste artigo, os entes devem reduzir em pelo menos vinte por cento as despesas com cargos em comissão e funções de confiança.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "vinte por cento (20%), no mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "redução em pelo menos vinte por cento das despesas com cargos em comissão e funções de confiança;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Para cumprir os limites deste artigo, os entes devem exonerar os servidores não estáveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exoneração dos servidores não estáveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor estável",
+          "what": "Se as medidas do parágrafo anterior não bastarem para cumprir a lei complementar, o servidor estável pode perder o cargo.",
+          "cond": [
+            "medidas do § 3º não suficientes para assegurar o cumprimento da lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": "p3"
+            }
+          ],
+          "quote": "o servidor estável poderá perder o cargo"
+        },
+        {
+          "kind": "procedure",
+          "who": "Poderes (ato normativo de cada um)",
+          "what": "A perda de cargo de servidor estável exige ato normativo motivado de cada Poder que especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "desde que ato normativo motivado de cada um dos Poderes especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor que perde o cargo",
+          "what": "O servidor que perder o cargo nos termos do parágrafo anterior tem direito a indenização correspondente a um mês de remuneração por ano de serviço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um mês de remuneração por ano de serviço",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": "p4"
+            }
+          ],
+          "quote": "O servidor que perder o cargo na forma do parágrafo anterior fará jus a indenização correspondente a um mês de remuneração por ano de serviço."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "administração pública",
+          "what": "O cargo objeto da redução prevista nos §§ 3º a 5º considera-se extinto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": "p3"
+            },
+            {
+              "art": "CF:169",
+              "path": "p4"
+            }
+          ],
+          "quote": "O cargo objeto da redução prevista nos parágrafos anteriores será considerado extinto"
+        },
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada, pelo prazo de quatro anos, a criação de cargo, emprego ou função com atribuições iguais ou assemelhadas ao cargo extinto.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo prazo de quatro anos",
+          "amt": "quatro anos",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a criação de cargo, emprego ou função com atribuições iguais ou assemelhadas pelo prazo de quatro anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei federal",
+          "what": "Lei federal dispõe sobre as normas gerais a serem obedecidas na efetivação do disposto no § 4º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": "p4"
+            }
+          ],
+          "quote": "Lei federal disporá sobre as normas gerais a serem obedecidas na efetivação do disposto no § 4º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

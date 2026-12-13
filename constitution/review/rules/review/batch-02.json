@@ -1,0 +1,486 @@
+{
+ "batch": "02",
+ "units": [
+  {
+   "art": "CF:12",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "I/a",
+   "verdict": "fixed",
+   "fields": [
+    "cond",
+    "scope"
+   ],
+   "note": "cond listed 'pais estrangeiros' as a requirement (a child of Brazilian parents would fail it); the words only bar foreign parents in their country's service. Scope 'para os fins deste artigo' was invented and wrongly narrows a Constitution-wide definition."
+  },
+  {
+   "art": "CF:12",
+   "path": "I/b",
+   "verdict": "fixed",
+   "fields": [
+    "scope"
+   ],
+   "note": "scope 'para os fins deste artigo' invented; the definition of brasileiro nato applies throughout the Constitution."
+  },
+  {
+   "art": "CF:12",
+   "path": "I/c",
+   "verdict": "fixed",
+   "fields": [
+    "cond",
+    "scope"
+   ],
+   "note": "cond made residence alone sufficient, omitting the opção pela nacionalidade brasileira that the residence branch requires; scope invented."
+  },
+  {
+   "art": "CF:12",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "II/a",
+   "verdict": "fixed",
+   "fields": [
+    "rules",
+    "what",
+    "cond",
+    "amt",
+    "scope"
+   ],
+   "note": "cond made 'originário de país de língua portuguesa' a requirement of all naturalization; split into the general rule (na forma da lei) and the reduced requirements for originários de países de língua portuguesa; scope invented."
+  },
+  {
+   "art": "CF:12",
+   "path": "II/b",
+   "verdict": "fixed",
+   "fields": [
+    "scope"
+   ],
+   "note": "scope 'para os fins deste artigo' invented; the definition applies throughout the Constitution."
+  },
+  {
+   "art": "CF:12",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/V",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/VI",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p3/VII",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p4",
+   "verdict": "fixed",
+   "fields": [
+    "rules",
+    "note"
+   ],
+   "note": "the lead-in states no rule of its own; its rule duplicated the incisos I and II (which already carry the lead-in). Now rules: [] with a note."
+  },
+  {
+   "art": "CF:12",
+   "path": "p4/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p4/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:12",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:13",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:13",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:13",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p1/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p1/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p1/II/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p1/II/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p1/II/c",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p2",
+   "verdict": "fixed",
+   "fields": [
+    "rules",
+    "cond",
+    "when"
+   ],
+   "note": "one rule gave the conscript's condition and period to the whole unit, so foreigners appeared barred only during military service; split into two prohibitions."
+  },
+  {
+   "art": "CF:14",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/III",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/V",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/VI",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/VI/a",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/VI/b",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/VI/c",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p3/VI/d",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p4",
+   "verdict": "fixed",
+   "fields": [
+    "cond"
+   ],
+   "note": "cond listed 'ser inalistável' and 'ser analfabeto' as joint conditions; they are alternatives (either makes one inelegível)."
+  },
+  {
+   "art": "CF:14",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p6",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p7",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p8",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p8/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p8/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p9",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p10",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p11",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p12",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:14",
+   "path": "p13",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "III-A",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:15",
+   "path": "V",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:16",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "IV",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p3/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p3/II",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p4",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p6",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p7",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p8",
+   "verdict": "ok"
+  },
+  {
+   "art": "CF:17",
+   "path": "p9",
+   "verdict": "ok"
+  }
+ ],
+ "citations": [],
+ "faults": [
+  {
+   "art": "CF:12",
+   "path": "p3/VI",
+   "kind": "punctuation",
+   "verdict": "confirmed",
+   "why": "Inciso VI keeps the full stop it had as the last item in 1988; EC 23/1999 appended inciso VII without changing it to a semicolon. Meaning clear."
+  },
+  {
+   "art": "CF:14",
+   "path": "p8",
+   "kind": "gap",
+   "verdict": "confirmed",
+   "why": "The caput makes every alistável soldier's eligibility depend on the incisos, but I covers 'menos de dez anos' and II 'mais de dez anos'; a soldier with exactly ten years of service is reached by neither."
+  }
+ ],
+ "summary": {
+  "units": 83,
+  "ok": 75,
+  "fixed": 8,
+  "faultsConfirmed": 2,
+  "faultsRejected": 0,
+  "faultsAdded": 0
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "art": "EC125:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "partes em recursos especiais",
+          "what": "A exigência de relevância do § 2º do art. 105 da CF aplica-se apenas aos recursos especiais interpostos após a entrada em vigor da Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "recursos especiais interpostos após a entrada em vigor desta Emenda Constitucional",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "A relevância de que trata o § 2º do art. 105 da Constituição Federal será exigida nos recursos especiais interpostos após a entrada em vigor desta Emenda Constitucional"
+        },
+        {
+          "kind": "permission",
+          "who": "parte recorrente",
+          "what": "Nesses recursos especiais, a parte pode atualizar o valor da causa para os fins do inciso III do § 3º do art. 105 da CF.",
+          "cond": [
+            "recurso especial interposto após a entrada em vigor da Emenda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p3/III"
+            }
+          ],
+          "quote": "ocasião em que a parte poderá atualizar o valor da causa para os fins de que trata o inciso III do § 3º do referido artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

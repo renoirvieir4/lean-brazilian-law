@@ -1,0 +1,64 @@
+{
+  "art": "EC114:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados e Municípios (receitas de ações judiciais sobre o Fundef)",
+          "what": "As receitas que Estados e Municípios recebem da União por ações judiciais sobre a complementação do Fundef devem ser aplicadas no ensino fundamental público e na valorização do magistério, conforme a destinação originária do Fundo.",
+          "cond": [
+            "receitas recebidas da União por força de ações judiciais sobre a complementação do Fundef"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deverão ser aplicadas na manutenção e desenvolvimento do ensino fundamental público e na valorização de seu magistério, conforme destinação originária do Fundo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados e Municípios (profissionais do magistério)",
+          "what": "Da aplicação do caput, no mínimo 60% das receitas deve ser repassado aos profissionais do magistério, inclusive aposentados e pensionistas, na forma de abono.",
+          "cond": [
+            "aplicação de que trata o caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "no mínimo 60% (sessenta por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC114:5",
+              "path": ""
+            }
+          ],
+          "quote": "no mínimo 60% (sessenta por cento) deverão ser repassados aos profissionais do magistério, inclusive aposentados e pensionistas, na forma de abono"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados e Municípios (abono do magistério)",
+          "what": "O abono do magistério não pode ser incorporado à remuneração, à aposentadoria ou à pensão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a incorporação na remuneração, na aposentadoria ou na pensão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

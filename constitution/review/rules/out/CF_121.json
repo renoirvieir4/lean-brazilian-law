@@ -1,0 +1,194 @@
+{
+  "art": "CF:121",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei complementar)",
+          "what": "Lei complementar deve dispor sobre a organização e a competência dos tribunais, dos juízes de direito e das juntas eleitorais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar disporá sobre a organização e competência dos tribunais, dos juízes de direito e das juntas eleitorais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "membros dos tribunais; juízes de direito; integrantes das juntas eleitorais",
+          "what": "Os membros dos tribunais, os juízes de direito e os integrantes das juntas eleitorais têm plenas garantias e são inamovíveis no exercício de suas funções, no que lhes for aplicável.",
+          "cond": [
+            "no exercício de suas funções",
+            "no que lhes for aplicável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os membros dos tribunais, os juízes de direito e os integrantes das juntas eleitorais, no exercício de suas funções, e no que lhes for aplicável, gozarão de plenas garantias e serão inamovíveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juízes dos tribunais eleitorais",
+          "what": "Os juízes dos tribunais eleitorais servem por dois anos, no mínimo, e nunca por mais de dois biênios consecutivos, salvo motivo justificado; os substitutos são escolhidos na mesma ocasião e pelo mesmo processo, em número igual para cada categoria.",
+          "cond": [],
+          "exc": [
+            "salvo motivo justificado"
+          ],
+          "when": "dois anos, no mínimo; nunca por mais de dois biênios consecutivos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os juízes dos tribunais eleitorais, salvo motivo justificado, servirão por dois anos, no mínimo, e nunca por mais de dois biênios consecutivos, sendo os substitutos escolhidos na mesma ocasião e pelo mesmo processo, em número igual para cada categoria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal Superior Eleitoral; partes",
+          "what": "As decisões do Tribunal Superior Eleitoral são irrecorríveis, salvo as que contrariem esta Constituição e as denegatórias de habeas corpus ou mandado de segurança.",
+          "cond": [],
+          "exc": [
+            "salvo as que contrariarem esta Constituição",
+            "e as denegatórias de habeas corpus ou mandado de segurança"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São irrecorríveis as decisões do Tribunal Superior Eleitoral, salvo as que contrariarem esta Constituição e as denegatórias de habeas corpus ou mandado de segurança."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Das decisões dos Tribunais Regionais Eleitorais somente caberá recurso quando:' introduz os incisos I a V, cada um com sua hipótese de recurso."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "parte recorrente",
+          "what": "Das decisões dos Tribunais Regionais Eleitorais cabe recurso quando forem proferidas contra disposição expressa da Constituição ou de lei.",
+          "cond": [
+            "decisão proferida contra disposição expressa da Constituição ou de lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "forem proferidas contra disposição expressa desta Constituição ou de lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "parte recorrente",
+          "what": "Das decisões dos Tribunais Regionais Eleitorais cabe recurso quando ocorrer divergência na interpretação de lei entre dois ou mais tribunais eleitorais.",
+          "cond": [
+            "divergência na interpretação de lei entre dois ou mais tribunais eleitorais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ocorrer divergência na interpretação de lei entre dois ou mais tribunais eleitorais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "parte recorrente",
+          "what": "Das decisões dos Tribunais Regionais Eleitorais cabe recurso quando versarem sobre inelegibilidade ou expedição de diplomas nas eleições federais ou estaduais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "versarem sobre inelegibilidade ou expedição de diplomas nas eleições federais ou estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "parte recorrente",
+          "what": "Das decisões dos Tribunais Regionais Eleitorais cabe recurso quando anularem diplomas ou decretarem a perda de mandatos eletivos federais ou estaduais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "anularem diplomas ou decretarem a perda de mandatos eletivos federais ou estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "parte recorrente",
+          "what": "Das decisões dos Tribunais Regionais Eleitorais cabe recurso quando denegarem habeas corpus, mandado de segurança, habeas data ou mandado de injunção.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "denegarem habeas corpus, mandado de segurança, habeas data ou mandado de injunção."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "art": "ADCT:51",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Congresso Nacional (comissão mista)",
+          "what": "O Congresso Nacional, por comissão mista, deve rever, em três anos da promulgação da Constituição, as doações, vendas e concessões de terras públicas com área superior a três mil hectares feitas de 1º de janeiro de 1962 a 31 de dezembro de 1987.",
+          "cond": [],
+          "exc": [],
+          "when": "três anos a contar da promulgação da Constituição; operações de 1º de janeiro de 1962 a 31 de dezembro de 1987",
+          "amt": "área superior a três mil hectares",
+          "scope": "",
+          "refs": [],
+          "quote": "Serão revistos pelo Congresso Nacional, através de Comissão mista, nos três anos a contar da data da promulgação da Constituição, todas as doações, vendas e concessões de terras públicas com área superior a três mil hectares"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "Serão revistos pelo Congresso Nacional",
+          "why": "The participle 'revistos' (masculine) does not agree with its subject 'todas as doações, vendas e concessões de terras públicas', all feminine; it should be 'Serão revistas'. The slip is in the 1988 text as enacted. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional (comissão mista)",
+          "what": "Quanto às vendas, a revisão se faz somente pelo critério de legalidade da operação.",
+          "cond": [
+            "vendas de terras públicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No tocante às vendas, a revisão será feita com base exclusivamente no critério de legalidade da operação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional (comissão mista)",
+          "what": "Quanto a concessões e doações, a revisão obedece aos critérios de legalidade e de conveniência do interesse público.",
+          "cond": [
+            "concessões e doações de terras públicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de concessões e doações, a revisão obedecerá aos critérios de legalidade e de conveniência do interesse público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Nas hipóteses dos parágrafos anteriores, comprovada a ilegalidade ou havendo interesse público, as terras revertem ao patrimônio da União, dos Estados, do Distrito Federal ou dos Municípios.",
+          "cond": [
+            "comprovada a ilegalidade",
+            "havendo interesse público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:51",
+              "path": "p1"
+            },
+            {
+              "art": "ADCT:51",
+              "path": "p2"
+            }
+          ],
+          "quote": "Nas hipóteses previstas nos parágrafos anteriores, comprovada a ilegalidade, ou havendo interesse público, as terras reverterão ao patrimônio da União, dos Estados, do Distrito Federal ou dos Municípios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

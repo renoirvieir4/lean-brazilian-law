@@ -1,0 +1,88 @@
+{
+  "art": "ADCT:54",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "seringueiros recrutados pelo Decreto-Lei nº 5.813 e amparados pelo Decreto-Lei nº 9.882",
+          "what": "Os seringueiros recrutados e amparados nesses decretos-leis, quando carentes, recebem pensão mensal vitalícia de dois salários mínimos.",
+          "cond": [
+            "carência"
+          ],
+          "exc": [],
+          "when": "pensão mensal vitalícia",
+          "amt": "dois salários mínimos",
+          "scope": "",
+          "refs": [],
+          "quote": "Os seringueiros recrutados nos termos do Decreto-Lei nº 5.813, de 14 de setembro de 1943, e amparados pelo Decreto-Lei nº 9.882, de 16 de setembro de 1946, receberão, quando carentes, pensão mensal vitalícia no valor de dois salários mínimos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "seringueiros que produziram borracha na Região Amazônica na Segunda Guerra Mundial",
+          "what": "O benefício estende-se aos seringueiros que, atendendo a apelo do Governo brasileiro, produziram borracha na Região Amazônica durante a Segunda Guerra Mundial.",
+          "cond": [
+            "atendimento a apelo do Governo brasileiro",
+            "trabalho na produção de borracha na Região Amazônica durante a Segunda Guerra Mundial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O benefício é estendido aos seringueiros que, atendendo a apelo do Governo brasileiro, contribuíram para o esforço de guerra, trabalhando na produção de borracha, na Região Amazônica, durante a Segunda Guerra Mundial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "dependentes reconhecidamente carentes",
+          "what": "Os benefícios deste artigo são transferíveis aos dependentes reconhecidamente carentes.",
+          "cond": [
+            "dependentes reconhecidamente carentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os benefícios estabelecidos neste artigo são transferíveis aos dependentes reconhecidamente carentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo deve propor, em cento e cinquenta dias da promulgação da Constituição, a lei que disciplina a concessão do benefício.",
+          "cond": [],
+          "exc": [],
+          "when": "cento e cinquenta dias da promulgação da Constituição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A concessão do benefício far-se-á conforme lei a ser proposta pelo Poder Executivo dentro de cento e cinqüenta dias da promulgação da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

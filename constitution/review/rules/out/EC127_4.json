@@ -1,0 +1,72 @@
+{
+  "art": "EC127:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União (pagadora da assistência financeira complementar do art. 198, § 15, da CF)",
+          "what": "Os recursos vinculados ao Fundo Social (FS) do art. 49 da Lei 12.351/2010 podem servir de fonte para pagar a assistência financeira complementar do art. 198, § 15, da CF, sem prejuízo da parcela destinada à educação.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo à parcela que estiver destinada à área de educação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p15"
+            }
+          ],
+          "quote": "Poderão ser utilizados como fonte para pagamento da assistência financeira complementar de que trata o § 15 do art. 198 da Constituição Federal os recursos vinculados ao Fundo Social (FS)"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (ações e serviços públicos de saúde)",
+          "what": "Os recursos do caput são acrescidos ao montante aplicado em ações e serviços públicos de saúde, nos termos da LC 141/2012.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC127:4",
+              "path": ""
+            }
+          ],
+          "quote": "serão acrescidos ao montante aplicado nas ações e serviços públicos de saúde"
+        },
+        {
+          "kind": "allocation",
+          "who": "União (aplicação mínima em saúde)",
+          "what": "Os recursos do caput não são computados nos recursos mínimos de saúde do art. 198, § 2º, da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2"
+            }
+          ],
+          "quote": "não serão computados para fins dos recursos mínimos de que trata o § 2º do art. 198 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

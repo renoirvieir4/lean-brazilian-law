@@ -1,0 +1,139 @@
+{
+ "art": "CF:223",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Poder Executivo",
+     "what": "Compete ao Poder Executivo outorgar e renovar concessão, permissão e autorização para o serviço de radiodifusão sonora e de sons e imagens.",
+     "cond": [],
+     "exc": [
+      "observado o princípio da complementaridade dos sistemas privado, público e estatal"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Compete ao Poder Executivo outorgar e renovar concessão, permissão e autorização para o serviço de radiodifusão sonora e de sons e imagens,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional aprecia o ato de outorga ou renovação no prazo do art. 64, §§ 2º e 4º, contado do recebimento da mensagem.",
+     "cond": [],
+     "exc": [],
+     "when": "prazo do art. 64, §§ 2º e 4º, contado do recebimento da mensagem",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:64",
+       "path": "p2"
+      },
+      {
+       "art": "CF:64",
+       "path": "p4"
+      }
+     ],
+     "quote": "O Congresso Nacional apreciará o ato no prazo do art. 64, § 2º e § 4º, a contar do recebimento da mensagem."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Congresso Nacional",
+     "what": "A não renovação da concessão ou permissão depende de aprovação de, no mínimo, dois quintos do Congresso Nacional, em votação nominal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "dois quintos do Congresso Nacional, no mínimo, em votação nominal",
+     "scope": "",
+     "refs": [],
+     "quote": "A não renovação da concessão ou permissão dependerá de aprovação de, no mínimo, dois quintos do Congresso Nacional, em votação nominal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "ato de outorga ou renovação",
+     "what": "O ato de outorga ou renovação só produz efeitos legais após deliberação do Congresso Nacional, na forma dos parágrafos anteriores.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:223",
+       "path": "p1"
+      },
+      {
+       "art": "CF:223",
+       "path": "p2"
+      }
+     ],
+     "quote": "somente produzirá efeitos legais após deliberação do Congresso Nacional, na forma dos parágrafos anteriores."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "O cancelamento da concessão ou permissão, antes de vencido o prazo, depende de decisão judicial.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O cancelamento da concessão ou permissão, antes de vencido o prazo, depende de decisão judicial."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "O prazo da concessão ou permissão é de dez anos para as emissoras de rádio e de quinze anos para as de televisão.",
+     "cond": [],
+     "exc": [],
+     "when": "dez anos (rádio) e quinze anos (televisão)",
+     "amt": "dez anos (rádio); quinze anos (televisão)",
+     "scope": "",
+     "refs": [],
+     "quote": "O prazo da concessão ou permissão será de dez anos para as emissoras de rádio e de quinze para as de televisão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

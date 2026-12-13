@@ -1,0 +1,332 @@
+{
+  "art": "CF:29-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "A despesa total do Poder Legislativo Municipal, incluídos os subsídios dos Vereadores e os gastos com inativos e pensionistas, não pode ultrapassar os percentuais dos incisos I a VI, calculados sobre a receita tributária e as transferências do art. 153, § 5º, e dos arts. 158 e 159 efetivamente realizadas no exercício anterior.",
+          "cond": [
+            "conforme a população do Município (incisos I a VI)"
+          ],
+          "exc": [],
+          "when": "receita efetivamente realizada no exercício anterior",
+          "amt": "7% a 3,5%, conforme a população (incisos I a VI)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "p5"
+            },
+            {
+              "art": "CF:158",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": ""
+            }
+          ],
+          "quote": "não poderá ultrapassar os seguintes percentuais, relativos ao somatório da receita tributária e das transferências previstas no § 5º do art. 153 e nos arts. 158 e 159 desta Constituição, efetivamente realizado no exercício anterior:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "Nos Municípios com população de até 100.000 habitantes, a despesa total do Poder Legislativo Municipal não pode ultrapassar 7% da base de cálculo do caput (receita tributária e transferências do exercício anterior).",
+          "cond": [
+            "população de até 100.000 habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "7% (sete por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "7% (sete por cento) para Municípios com população de até 100.000 (cem mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "Nos Municípios com população entre 100.000 e 300.000 habitantes, a despesa total do Poder Legislativo Municipal não pode ultrapassar 6% da base de cálculo do caput.",
+          "cond": [
+            "população entre 100.000 e 300.000 habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "6% (seis por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "6% (seis por cento) para Municípios com população entre 100.000 (cem mil) e 300.000 (trezentos mil) habitantes;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "conflictingFigures",
+          "quote": "entre 100.000 (cem mil) e 300.000 (trezentos mil) habitantes",
+          "why": "Inciso I gives 7% to Municípios 'de até 100.000' habitantes and inciso II gives 6% to those 'entre 100.000 e 300.000'; read inclusively, as III to V must be read (III starts at 300.001, so 300.000 belongs to II), a Município of exactly 100.000 habitantes has two ceilings, 7% and 6%, with nothing saying which applies (and § 2º, I makes exceeding the limit a crime de responsabilidade). Read exclusively, exactly 300.000 would fall in no inciso instead. II's lower bound should be 100.001.",
+          "other": [
+            {
+              "art": "CF:29-A",
+              "path": "I"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "Nos Municípios com população entre 300.001 e 500.000 habitantes, a despesa total do Poder Legislativo Municipal não pode ultrapassar 5% da base de cálculo do caput.",
+          "cond": [
+            "população entre 300.001 e 500.000 habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "5% (cinco por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "5% (cinco por cento) para Municípios com população entre 300.001 (trezentos mil e um) e 500.000 (quinhentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "Nos Municípios com população entre 500.001 e 3.000.000 de habitantes, a despesa total do Poder Legislativo Municipal não pode ultrapassar 4,5% da base de cálculo do caput.",
+          "cond": [
+            "população entre 500.001 e 3.000.000 de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "4,5% (quatro inteiros e cinco décimos por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "4,5% (quatro inteiros e cinco décimos por cento) para Municípios com população entre 500.001 (quinhentos mil e um) e 3.000.000 (três milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "Nos Municípios com população entre 3.000.001 e 8.000.000 de habitantes, a despesa total do Poder Legislativo Municipal não pode ultrapassar 4% da base de cálculo do caput.",
+          "cond": [
+            "população entre 3.000.001 e 8.000.000 de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "4% (quatro por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "4% (quatro por cento) para Municípios com população entre 3.000.001 (três milhões e um) e 8.000.000 (oito milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo Municipal (Câmara Municipal)",
+          "what": "Nos Municípios com população acima de 8.000.001 habitantes, a despesa total do Poder Legislativo Municipal não pode ultrapassar 3,5% da base de cálculo do caput.",
+          "cond": [
+            "população acima de 8.000.001 habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "3,5% (três inteiros e cinco décimos por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "3,5% (três inteiros e cinco décimos por cento) para Municípios com população acima de 8.000.001 (oito milhões e um) habitantes."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "gap",
+          "quote": "acima de 8.000.001 (oito milhões e um) habitantes",
+          "why": "Inciso V ends at 8.000.000 and VI covers only populations 'acima de 8.000.001', i.e. more than 8.000.001; a Município of exactly 8.000.001 habitantes is reached by no inciso, so the caput's ceiling has no percentage for it. The bound written as 'oito milhões e um' shows VI was meant to start there ('a partir de 8.000.001' or 'acima de 8.000.000').",
+          "other": [
+            {
+              "art": "CF:29-A",
+              "path": "V"
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Câmara Municipal",
+          "what": "A Câmara Municipal não pode gastar mais de setenta por cento de sua receita com folha de pagamento, incluído o subsídio dos Vereadores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "70% (setenta por cento) da receita da Câmara com folha de pagamento",
+          "scope": "",
+          "refs": [],
+          "quote": "A Câmara Municipal não gastará mais de setenta por cento de sua receita com folha de pagamento, incluído o gasto com o subsídio de seus Vereadores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Constitui crime de responsabilidade do Prefeito Municipal:\" introduz os incisos I a III, que trazem as condutas e as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Prefeito Municipal",
+          "what": "O Prefeito Municipal não pode efetuar repasse à Câmara que supere os limites deste artigo, sob pena de crime de responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": ""
+            }
+          ],
+          "quote": "efetuar repasse que supere os limites definidos neste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Prefeito Municipal",
+          "what": "O Prefeito Municipal não pode deixar de enviar o repasse à Câmara até o dia vinte de cada mês, sob pena de crime de responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "até o dia vinte de cada mês",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não enviar o repasse até o dia vinte de cada mês; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Prefeito Municipal",
+          "what": "O Prefeito Municipal não pode enviar à Câmara repasse a menor do que a proporção fixada na Lei Orçamentária, sob pena de crime de responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "enviá-lo a menor em relação à proporção fixada na Lei Orçamentária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da Câmara Municipal",
+          "what": "O Presidente da Câmara Municipal não pode desrespeitar o limite de folha de pagamento do § 1º deste artigo, sob pena de crime de responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:29-A",
+              "path": "p1"
+            }
+          ],
+          "quote": "Constitui crime de responsabilidade do Presidente da Câmara Municipal o desrespeito ao § 1 o deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

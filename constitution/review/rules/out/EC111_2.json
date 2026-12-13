@@ -1,0 +1,50 @@
+{
+ "art": "EC111:2",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "partidos políticos (fundo partidário e FEFC)",
+     "what": "Para a distribuição do fundo partidário e do FEFC, os votos dados a candidatas mulheres ou a candidatos negros para a Câmara dos Deputados nas eleições de 2022 a 2030 contam em dobro.",
+     "cond": [
+      "votos para a Câmara dos Deputados dados a candidatas mulheres ou a candidatos negros"
+     ],
+     "exc": [],
+     "when": "eleições realizadas de 2022 a 2030",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os votos dados a candidatas mulheres ou a candidatos negros para a Câmara dos Deputados nas eleições realizadas de 2022 a 2030 serão contados em dobro"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partidos políticos",
+     "what": "A contagem em dobro do caput se aplica uma única vez a cada voto.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC111:2",
+       "path": ""
+      }
+     ],
+     "quote": "A contagem em dobro de votos a que se refere o caput somente se aplica uma única vez"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

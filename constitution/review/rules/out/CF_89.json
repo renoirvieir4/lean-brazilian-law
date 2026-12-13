@@ -1,0 +1,181 @@
+{
+  "art": "CF:89",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho da República; Presidente da República",
+          "what": "O Conselho da República é órgão superior de consulta do Presidente da República, do qual participam os membros enumerados nos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho da República é órgão superior de consulta do Presidente da República, e dele participam:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Vice-Presidente da República",
+          "what": "O Vice-Presidente da República integra o Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Vice-Presidente da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente da Câmara dos Deputados",
+          "what": "O Presidente da Câmara dos Deputados integra o Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente da Câmara dos Deputados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente do Senado Federal",
+          "what": "O Presidente do Senado Federal integra o Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente do Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Líderes da maioria e da minoria na Câmara dos Deputados",
+          "what": "Os líderes da maioria e da minoria na Câmara dos Deputados integram o Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os líderes da maioria e da minoria na Câmara dos Deputados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Líderes da maioria e da minoria no Senado Federal",
+          "what": "Os líderes da maioria e da minoria no Senado Federal integram o Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os líderes da maioria e da minoria no Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro da Justiça",
+          "what": "O Ministro da Justiça integra o Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministro da Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Seis cidadãos brasileiros natos nomeados ou eleitos para o Conselho",
+          "what": "O Conselho da República integra seis cidadãos: dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de três anos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de três anos",
+          "amt": "seis cidadãos",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de três anos"
+        },
+        {
+          "kind": "definition",
+          "who": "Cidadãos brasileiros natos",
+          "what": "Os membros de que trata o inciso VII devem ser brasileiros natos com mais de trinta e cinco anos de idade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais de trinta e cinco anos de idade",
+          "scope": "",
+          "refs": [],
+          "quote": "seis cidadãos brasileiros natos, com mais de trinta e cinco anos de idade"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Membros de que trata o inciso VII",
+          "what": "É vedada a recondução dos membros de que trata o inciso VII.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a recondução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

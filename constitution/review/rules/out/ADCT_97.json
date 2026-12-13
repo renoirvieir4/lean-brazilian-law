@@ -1,0 +1,1290 @@
+{
+  "art": "ADCT:97",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios em mora com precatórios vencidos",
+          "what": "Até a edição da lei complementar do § 15 do art. 100 da CF, os entes em mora com precatórios vencidos pagam conforme as normas deste artigo.",
+          "cond": [
+            "até a edição da lei complementar do § 15 do art. 100 da CF",
+            "em mora na quitação de precatórios vencidos na data da EC 62/2009"
+          ],
+          "exc": [
+            "sem prejuízo dos acordos de juízos conciliatórios já formalizados na data de promulgação da EC 62/2009"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p15"
+            },
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "farão esses pagamentos de acordo com as normas a seguir estabelecidas"
+        },
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios sujeitos ao regime",
+          "what": "Para esse regime, o art. 100 da CF não se aplica, salvo os seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14.",
+          "cond": [],
+          "exc": [
+            "§§ 2º, 3º, 9º, 10, 11, 12, 13 e 14 do art. 100 da CF"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            },
+            {
+              "art": "CF:100",
+              "path": "p2"
+            },
+            {
+              "art": "CF:100",
+              "path": "p3"
+            },
+            {
+              "art": "CF:100",
+              "path": "p9"
+            },
+            {
+              "art": "CF:100",
+              "path": "p10"
+            },
+            {
+              "art": "CF:100",
+              "path": "p11"
+            },
+            {
+              "art": "CF:100",
+              "path": "p12"
+            },
+            {
+              "art": "CF:100",
+              "path": "p13"
+            },
+            {
+              "art": "CF:100",
+              "path": "p14"
+            }
+          ],
+          "quote": "sendo inaplicável o disposto no art. 100 desta Constituição Federal, exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios sujeitos ao regime especial",
+          "what": "Os entes sujeitos ao regime especial devem optar, por ato do Poder Executivo, por uma das alternativas dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "optarão, por meio de ato do Poder Executivo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios sujeitos ao regime especial",
+          "what": "Uma das alternativas de opção é o depósito, em conta especial, do valor referido no § 2º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            }
+          ],
+          "quote": "pelo depósito em conta especial do valor referido pelo § 2º deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios sujeitos ao regime especial",
+          "what": "A outra alternativa de opção é adotar o regime especial por até quinze anos.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo prazo de até 15 (quinze) anos",
+          "amt": "até 15 (quinze) anos",
+          "scope": "",
+          "refs": [],
+          "quote": "pela adoção do regime especial pelo prazo de até 15 (quinze) anos"
+        },
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios que optem pelo inciso II",
+          "what": "Nessa alternativa, o depósito anual corresponde ao saldo total dos precatórios devidos, acrescido do índice da caderneta de poupança e de juros simples, sem juros compensatórios, diminuído das amortizações e dividido pelos anos restantes do regime.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            }
+          ],
+          "quote": "corresponderá, anualmente, ao saldo total dos precatórios devidos"
+        }
+      ],
+      "faults": [],
+      "note": "Não é falha: a fórmula deste inciso calcula o depósito anual do regime de até 15 anos (EC 62/2009); o § 16 (EC 136/2025) rege a atualização dos requisitórios a partir de 1º/8/2025. São coisas e períodos diferentes."
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios devedores em regime especial",
+          "what": "Para saldar os precatórios, vencidos e a vencer, os entes devedores depositam mensalmente, em conta especial, 1/12 do percentual de suas receitas correntes líquidas, apuradas no segundo mês anterior ao de pagamento; o percentual, fixado na opção e mantido até o fim do prazo do § 14, segue os incisos I e II.",
+          "cond": [
+            "receitas correntes líquidas apuradas no segundo mês anterior ao mês de pagamento",
+            "percentual calculado no momento da opção e mantido fixo até o fim do prazo do § 14"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1/12 (um doze avos) do percentual da receita corrente líquida",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p14"
+            }
+          ],
+          "quote": "depositarão mensalmente, em conta especial criada para tal fim, 1/12 (um doze avos) do valor calculado percentualmente sobre as respectivas receitas correntes líquidas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: para os Estados e o Distrito Federal, os percentuais estão nas alíneas."
+    },
+    {
+      "path": "p2/I/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados das regiões Norte, Nordeste e Centro-Oeste e Distrito Federal, ou Estados com estoque de precatórios até 35% da RCL",
+          "what": "Para Estados e DF, o depósito mensal é de no mínimo 1,5% da RCL quando o ente é das regiões Norte, Nordeste ou Centro-Oeste, ou do DF, ou quando o estoque de precatórios é de até 35% da RCL.",
+          "cond": [
+            "Estado das regiões Norte, Nordeste ou Centro-Oeste, ou Distrito Federal",
+            "ou estoque de precatórios pendentes de até 35% da receita corrente líquida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1,5% (um inteiro e cinco décimos por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para os Estados das regiões Norte, Nordeste e Centro-Oeste, além do Distrito Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados das regiões Sul e Sudeste com estoque de precatórios acima de 35% da RCL",
+          "what": "Para Estados das regiões Sul e Sudeste cujo estoque de precatórios pendentes supera 35% da receita corrente líquida, o depósito mensal é de no mínimo 2%.",
+          "cond": [
+            "Estado das regiões Sul ou Sudeste",
+            "estoque de precatórios superior a 35% da receita corrente líquida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2% (dois por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "de, no mínimo, 2% (dois por cento), para os Estados das regiões Sul e Sudeste"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: para os Municípios, os percentuais estão nas alíneas."
+    },
+    {
+      "path": "p2/II/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios das regiões Norte, Nordeste e Centro-Oeste, ou com estoque de precatórios até 35% da RCL",
+          "what": "Para Municípios, o depósito mensal é de no mínimo 1% da RCL quando o ente é das regiões Norte, Nordeste ou Centro-Oeste, ou quando o estoque de precatórios é de até 35% da RCL.",
+          "cond": [
+            "Município das regiões Norte, Nordeste ou Centro-Oeste",
+            "ou estoque de precatórios pendentes de até 35% da receita corrente líquida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1% (um por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "de, no mínimo, 1% (um por cento), para Municípios das regiões Norte, Nordeste e Centro-Oeste"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios das regiões Sul e Sudeste com estoque de precatórios acima de 35% da RCL",
+          "what": "Para Municípios das regiões Sul e Sudeste cujo estoque de precatórios supera 35% da receita corrente líquida, o depósito mensal é de no mínimo 1,5%.",
+          "cond": [
+            "Município das regiões Sul ou Sudeste",
+            "estoque de precatórios superior a 35% da receita corrente líquida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1,5% (um inteiro e cinco décimos por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para Municípios das regiões Sul e Sudeste"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados, Distrito Federal e Municípios (receita corrente líquida)",
+          "what": "Para este artigo, receita corrente líquida é o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, transferências correntes e outras receitas correntes, incluídas as oriundas do § 1º do art. 20 da CF, apurado no mês de referência e nos 11 meses anteriores, excluídas as duplicidades e deduzidos os itens dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "mês de referência e os 11 (onze) meses anteriores",
+          "amt": "",
+          "scope": "para os fins de que trata este artigo",
+          "refs": [
+            {
+              "art": "CF:20",
+              "path": "p1"
+            }
+          ],
+          "quote": "Entende-se como receita corrente líquida, para os fins de que trata este artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados (receita corrente líquida)",
+          "what": "Para a receita corrente líquida do § 3º, nos Estados deduzem-se as parcelas entregues aos Municípios por determinação constitucional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a receita corrente líquida do § 3º",
+          "refs": [],
+          "quote": "nos Estados, as parcelas entregues aos Municípios por determinação constitucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados, Distrito Federal e Municípios (receita corrente líquida)",
+          "what": "Para a receita corrente líquida do § 3º, deduzem-se nos Estados, no DF e nos Municípios a contribuição dos servidores para custeio de seu sistema previdenciário e as receitas da compensação financeira do § 9º do art. 201 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a receita corrente líquida do § 3º",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p9"
+            }
+          ],
+          "quote": "a contribuição dos servidores para custeio do seu sistema de previdência e assistência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunal de Justiça local",
+          "what": "As contas especiais dos §§ 1º e 2º são administradas pelo Tribunal de Justiça local, para pagamento de precatórios expedidos pelos tribunais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            }
+          ],
+          "quote": "serão administradas pelo Tribunal de Justiça local"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Os recursos depositados nas contas especiais dos §§ 1º e 2º não podem retornar aos entes devedores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            }
+          ],
+          "quote": "não poderão retornar para Estados, Distrito Federal e Municípios devedores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Tribunais e entes devedores (recursos dos §§ 1º e 2º)",
+          "what": "Pelo menos 50% dos recursos dos §§ 1º e 2º são usados para pagar precatórios em ordem cronológica de apresentação, respeitadas as preferências do art. 100 da CF (§ 1º para os requisitórios do mesmo ano; § 2º para os de todos os anos).",
+          "cond": [
+            "preferências do art. 100 da CF: § 1º para os requisitórios do mesmo ano e § 2º para os de todos os anos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "50% (cinquenta por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            },
+            {
+              "art": "CF:100",
+              "path": "p1"
+            },
+            {
+              "art": "CF:100",
+              "path": "p2"
+            }
+          ],
+          "quote": "Pelo menos 50% (cinquenta por cento) dos recursos de que tratam os §§ 1º e 2º deste artigo serão utilizados para pagamento de precatórios em ordem cronológica de apresentação"
+        }
+      ],
+      "faults": [],
+      "note": "Não sinalizado à parte: o caput exclui da aplicação o § 1º do art. 100 da CF (lista de §§ 2º, 3º, 9º a 14), que este § 6º invoca; a menção expressa à preferência a torna específica."
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Entes devedores e Poder Judiciário",
+          "what": "Quando não se puder estabelecer a precedência cronológica entre dois precatórios, paga-se primeiro o de menor valor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nos casos em que não se possa estabelecer a precedência cronológica entre 2 (dois) precatórios, pagar-se-á primeiramente o precatório de menor valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "A aplicação dos recursos restantes depende de opção do ente, por ato do Poder Executivo, e pode ser feita isolada ou simultaneamente nas formas dos incisos I a III.",
+          "cond": [
+            "opção por ato do Poder Executivo",
+            "aplicação isolada ou simultânea das formas dos incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aplicação dos recursos restantes dependerá de opção a ser exercida por Estados, Distrito Federal e Municípios devedores, por ato do Poder Executivo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Os recursos restantes podem ser destinados ao pagamento de precatórios por meio de leilão.",
+          "cond": [
+            "opção do ente por ato do Poder Executivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "destinados ao pagamento dos precatórios por meio do leilão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Os recursos restantes podem ser destinados ao pagamento à vista de precatórios não quitados na forma do § 6º e do inciso I, em ordem única e crescente de valor por precatório.",
+          "cond": [
+            "opção do ente por ato do Poder Executivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p6"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p8/I"
+            }
+          ],
+          "quote": "destinados a pagamento a vista de precatórios não quitados na forma do § 6° e do inciso I"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Os recursos restantes podem ser destinados a acordos diretos com os credores, na forma de lei própria da entidade devedora, que pode prever câmara de conciliação.",
+          "cond": [
+            "opção do ente por ato do Poder Executivo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "destinados a pagamento por acordo direto com os credores, na forma estabelecida por lei própria da entidade devedora"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: os leilões do § 8º, inciso I, são regidos pelos incisos I a IX deste parágrafo."
+    },
+    {
+      "path": "p9/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "Os leilões são realizados por sistema eletrônico administrado por entidade autorizada pela Comissão de Valores Mobiliários ou pelo Banco Central do Brasil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão realizados por meio de sistema eletrônico administrado por entidade autorizada pela Comissão de Valores Mobiliários ou pelo Banco Central do Brasil"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "Os leilões admitem a habilitação de precatórios, ou parcela indicada pelo credor, sem recurso ou impugnação pendente no Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p9"
+            }
+          ],
+          "quote": "admitirão a habilitação de precatórios, ou parcela de cada precatório indicada pelo seu detentor, em relação aos quais não esteja pendente, no âmbito do Poder Judiciário, recurso ou impugnação de qualquer natureza"
+        },
+        {
+          "kind": "permission",
+          "who": "Poder Executivo (ente devedor)",
+          "what": "Por iniciativa do Poder Executivo, pode haver compensação com débitos líquidos e certos que o credor tenha perante a Fazenda devedora, ressalvadas as exceções do § 9º do art. 100 da CF.",
+          "cond": [
+            "iniciativa do Poder Executivo"
+          ],
+          "exc": [
+            "ressalvados os débitos com exigibilidade suspensa e os já abatidos nos termos do § 9º do art. 100 da CF"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p9"
+            }
+          ],
+          "quote": "permitida por iniciativa do Poder Executivo a compensação com débitos líquidos e certos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "Os leilões ocorrem por oferta pública a todos os credores habilitados pelo ente devedor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ocorrerão por meio de oferta pública a todos os credores habilitados pelo respectivo ente federativo devedor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "O credor que satisfaça o inciso II é automaticamente considerado habilitado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p9/II"
+            }
+          ],
+          "quote": "considerarão automaticamente habilitado o credor que satisfaça o que consta no inciso II"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "Os leilões são realizados quantas vezes for necessário, em função do valor disponível.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão realizados tantas vezes quanto necessário em função do valor disponível"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/VI",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "credores habilitados",
+          "what": "A competição por parcela do valor total ocorre a critério do credor, com deságio sobre o valor desta.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a competição por parcela do valor total ocorrerá a critério do credor, com deságio sobre o valor desta"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/VII",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "Os leilões ocorrem na modalidade de deságio, associado ao maior volume ofertado ou ao maior percentual de deságio, podendo ser fixado valor máximo por credor ou outro critério do edital.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ocorrerão na modalidade deságio, associado ao maior volume ofertado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/VIII",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (leilões de precatórios)",
+          "what": "O mecanismo de formação de preço consta dos editais publicados para cada leilão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o mecanismo de formação de preço constará nos editais publicados para cada leilão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/IX",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal que expediu o precatório",
+          "what": "A quitação parcial dos precatórios é homologada pelo Tribunal que os expediu.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a quitação parcial dos precatórios será homologada pelo respectivo Tribunal que o expediu"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a não liberação tempestiva dos recursos dos §§ 1º, II, 2º e 6º ativa as consequências dos incisos I a V deste parágrafo."
+    },
+    {
+      "path": "p10/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Na não liberação tempestiva dos recursos, há sequestro de quantia nas contas dos entes devedores, por ordem do Presidente do Tribunal, até o limite do valor não liberado.",
+          "cond": [
+            "não liberação tempestiva dos recursos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o limite do valor não liberado",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p4"
+            }
+          ],
+          "quote": "haverá o sequestro de quantia nas contas de Estados, Distrito Federal e Municípios devedores, por ordem do Presidente do Tribunal referido no § 4º, até o limite do valor não liberado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credores de precatórios",
+          "what": "Alternativamente, por ordem do Presidente do Tribunal requerido, os credores têm direito líquido e certo, autoaplicável, à compensação automática com débitos líquidos que o ente devedor lance contra eles.",
+          "cond": [
+            "não liberação tempestiva dos recursos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "direito líquido e certo, autoaplicável e independentemente de regulamentação, à compensação automática com débitos líquidos lançados por esta contra aqueles"
+        },
+        {
+          "kind": "effect",
+          "who": "credores de precatórios",
+          "what": "Havendo saldo em favor do credor, ele tem poder liberatório automático do pagamento de tributos dos entes devedores, até onde se compensarem.",
+          "cond": [
+            "havendo saldo em favor do credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o valor terá automaticamente poder liberatório do pagamento de tributos de Estados, Distrito Federal e Municípios devedores, até onde se compensarem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "chefe do Poder Executivo do ente devedor",
+          "what": "O chefe do Poder Executivo do ente devedor responde, na forma da legislação de responsabilidade fiscal e de improbidade administrativa.",
+          "cond": [
+            "não liberação tempestiva dos recursos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o chefe do Poder Executivo responderá na forma da legislação de responsabilidade fiscal e de improbidade administrativa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: enquanto perdurar a omissão, as vedações das alíneas a e b se aplicam à entidade devedora."
+    },
+    {
+      "path": "p10/IV/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "entidade devedora",
+          "what": "Enquanto perdurar a omissão, a entidade devedora não pode contrair empréstimo externo ou interno.",
+          "cond": [
+            "enquanto perdurar a omissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderá contrair empréstimo externo ou interno"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/IV/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "entidade devedora",
+          "what": "Enquanto perdurar a omissão, a entidade devedora fica impedida de receber transferências voluntárias.",
+          "cond": [
+            "enquanto perdurar a omissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficará impedida de receber transferências voluntárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10/V",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A União retém os repasses dos Fundos de Participação dos Estados e dos Municípios ao ente omisso e os deposita nas contas especiais do § 1º, cuja utilização segue o § 5º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p5"
+            }
+          ],
+          "quote": "a União reterá os repasses relativos ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, e os depositará nas contas especiais referidas no § 1º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Tribunal de origem do precatório e credores em litisconsórcio",
+          "what": "Em precatórios de vários credores em litisconsórcio, admite-se o desmembramento do valor por credor, feito pelo tribunal de origem, e a habilitação, por cada credor, do valor total a que tem direito, sem a regra do § 3º do art. 100 da CF.",
+          "cond": [],
+          "exc": [
+            "não se aplicando a regra do § 3º do art. 100 da CF"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "admite-se o desmembramento do valor, realizado pelo Tribunal de origem do precatório, por credor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios omissos na regulamentação",
+          "what": "Se a lei do § 4º do art. 100 da CF não for publicada em 180 dias da EC 62/2009, considera-se, para os entes omissos, o valor de pequeno valor dos incisos I e II.",
+          "cond": [
+            "lei do § 4º do art. 100 da CF não publicada no prazo"
+          ],
+          "exc": [],
+          "when": "em até 180 (cento e oitenta) dias contados da publicação da EC 62/2009",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p4"
+            }
+          ],
+          "quote": "Se a lei a que se refere o § 4º do art. 100 não estiver publicada em até 180 (cento e oitenta) dias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados e Distrito Federal omissos",
+          "what": "Para os entes omissos, o valor de pequeno valor é de 40 salários mínimos para Estados e DF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "40 (quarenta) salários mínimos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p4"
+            }
+          ],
+          "quote": "40 (quarenta) salários mínimos para Estados e para o Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Municípios omissos",
+          "what": "Para os Municípios omissos, o valor de pequeno valor é de 30 salários mínimos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "30 (trinta) salários mínimos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p4"
+            }
+          ],
+          "quote": "30 (trinta) salários mínimos para Municípios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Estados, Distrito Federal e Municípios devedores em regime especial",
+          "what": "Enquanto pagarem precatórios pelo regime especial, os entes devedores não podem sofrer sequestro de valores, salvo a não liberação tempestiva dos recursos do inciso II do § 1º e do § 2º.",
+          "cond": [
+            "pagamento de precatórios pelo regime especial em curso"
+          ],
+          "exc": [
+            "não liberação tempestiva dos recursos do inciso II do § 1º e do § 2º"
+          ],
+          "when": "enquanto pagarem precatórios pelo regime especial",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1/II"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            }
+          ],
+          "quote": "não poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e o § 2º deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": "Não sinalizado: o § 10 inclui também o § 6º entre as hipóteses de não liberação, enquanto esta ressalva cita só o § 2º. O § 6º regula o uso dos mesmos recursos, por isso não é tratado como contradição."
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "O regime especial do inciso I do § 1º vigora enquanto os precatórios devidos superarem os recursos vinculados, ou por prazo fixo de até quinze anos no caso da opção do inciso II do § 1º.",
+          "cond": [
+            "precatórios devidos superiores aos recursos vinculados"
+          ],
+          "exc": [],
+          "when": "enquanto o valor dos precatórios devidos for superior ao dos recursos vinculados, ou pelo prazo fixo de até 15 (quinze) anos",
+          "amt": "até 15 (quinze) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1/I"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p2"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "O regime especial de pagamento de precatório previsto no inciso I do § 1º vigorará enquanto o valor dos precatórios devidos for superior ao valor dos recursos vinculados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Os precatórios parcelados nos termos dos arts. 33 ou 78 do ADCT e ainda pendentes entram no regime especial pelo valor atualizado das parcelas não pagas, e o saldo dos acordos.",
+          "cond": [
+            "precatórios parcelados nos arts. 33 ou 78 do ADCT e ainda pendentes de pagamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:33",
+              "path": ""
+            },
+            {
+              "art": "ADCT:78",
+              "path": ""
+            }
+          ],
+          "quote": "ingressarão no regime especial com o valor atualizado das parcelas não pagas relativas a cada precatório"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios (requisitórios contra os entes)",
+          "what": "A partir de 1º de agosto de 2025, a atualização dos requisitórios expedidos contra os Estados, o Distrito Federal e os Municípios, da expedição até o efetivo pagamento, é feita pela variação do IPCA.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de agosto de 2025",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA)"
+        },
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios (requisitórios contra os entes)",
+          "what": "Para fins de compensação da mora, desde a expedição, incidem juros simples de 2% ao ano, sem juros compensatórios.",
+          "cond": [],
+          "exc": [
+            "exclusão dos juros compensatórios"
+          ],
+          "when": "",
+          "amt": "juros simples de 2% a.a. (dois por cento ao ano)",
+          "scope": "",
+          "refs": [],
+          "quote": "incidirão juros simples de 2% a.a. (dois por cento ao ano), ficando excluída a incidência de juros compensatórios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16-A",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios (requisitórios contra os entes)",
+          "what": "Se o índice e os juros do § 16 superarem a taxa Selic, aplica-se a Selic em substituição.",
+          "cond": [
+            "índice e juros do § 16 superiores à taxa Selic"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p16"
+            }
+          ],
+          "quote": "esta deve ser aplicada em substituição àquele"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p17",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "O valor que exceder o limite do § 2º do art. 100 da CF é pago, durante o regime especial, na forma dos §§ 6º e 7º ou dos incisos I a III do § 8º.",
+          "cond": [
+            "valor acima do limite do § 2º do art. 100 da CF"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p2"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p6"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p7"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p8/I"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p8/II"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p8/III"
+            }
+          ],
+          "quote": "será pago, durante a vigência do regime especial, na forma prevista nos §§ 6º e 7º ou nos incisos I, II e III do § 8° deste artigo"
+        },
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios devedores",
+          "what": "Os valores gastos no atendimento do § 2º do art. 100 da CF são computados para o cálculo do § 6º deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p2"
+            },
+            {
+              "art": "ADCT:97",
+              "path": "p6"
+            }
+          ],
+          "quote": "devendo os valores dispendidos para o atendimento do disposto no § 2º do art. 100 da Constituição Federal serem computados para efeito do § 6º deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "titulares originais de precatórios com 60 anos ou mais",
+          "what": "Durante o regime especial, os titulares originais de precatórios que tenham completado 60 anos até a promulgação da EC 62/2009 têm a preferência do § 6º.",
+          "cond": [
+            "durante a vigência do regime especial",
+            "completado 60 anos de idade até a promulgação da EC 62/2009"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60 (sessenta) anos de idade",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p6"
+            }
+          ],
+          "quote": "gozarão também da preferência a que se refere o § 6º os titulares originais de precatórios que tenham completado 60 (sessenta) anos de idade até a data da promulgação desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

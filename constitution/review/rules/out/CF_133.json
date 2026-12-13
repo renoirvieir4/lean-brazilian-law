@@ -1,0 +1,39 @@
+{
+  "art": "CF:133",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "advogado",
+          "what": "O advogado é indispensável à administração da justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O advogado é indispensável à administração da justiça"
+        },
+        {
+          "kind": "immunity",
+          "who": "advogado",
+          "what": "O advogado é inviolável por seus atos e manifestações no exercício da profissão.",
+          "cond": [
+            "no exercício da profissão",
+            "nos limites da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

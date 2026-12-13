@@ -1,0 +1,39 @@
+{
+  "art": "ADCT:70",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "tribunais estaduais",
+          "what": "A atual competência dos tribunais estaduais é mantida até que a Constituição do Estado a defina, nos termos do art. 125, § 1º, da Constituição.",
+          "cond": [
+            "até que a Constituição do Estado defina a competência"
+          ],
+          "exc": [],
+          "when": "até que a competência seja definida na Constituição do Estado",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:125",
+              "path": "p1"
+            }
+          ],
+          "quote": "Fica mantida atual competência dos tribunais estaduais até que a mesma seja definida na Constituição do Estado"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "Fica mantida atual competência",
+          "why": "'atual' lacks its article: the 1988 text reads 'Fica mantida a atual competência dos tribunais estaduais', so the 'a' was lost in the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

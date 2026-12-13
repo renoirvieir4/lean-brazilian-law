@@ -1,0 +1,39 @@
+{
+  "art": "CF:147",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União, em Território Federal, instituir os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais.",
+          "cond": [
+            "em Território Federal",
+            "se o Território não for dividido em Municípios (para os impostos municipais)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais;"
+        },
+        {
+          "kind": "power",
+          "who": "Distrito Federal",
+          "what": "Ao Distrito Federal cabem os impostos municipais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao Distrito Federal cabem os impostos municipais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+ "art": "EC107:1",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "eleitores e partidos (eleições municipais de 2020)",
+     "what": "As eleições municipais de outubro de 2020 se realizam em 15 de novembro (1º turno) e 29 de novembro de 2020 (2º turno, onde houver), observado o § 4º.",
+     "cond": [
+      "observado o disposto no § 4º (condições sanitárias)"
+     ],
+     "exc": [],
+     "when": "15 de novembro de 2020 (1º turno); 29 de novembro de 2020 (2º turno)",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC107:1",
+       "path": "p4"
+      }
+     ],
+     "quote": "realizar-se-ão no dia 15 de novembro, em primeiro turno, e no dia 29 de novembro de 2020, em segundo turno, onde houver"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Ficam estabelecidas, para as eleições de que trata o caput deste artigo, as seguintes datas:\". Incisos I to VII carry the dates."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "emissoras de rádio e de televisão",
+     "what": "A partir de 11 de agosto, as emissoras não podem transmitir programa apresentado ou comentado por pré-candidato, nos termos do § 1º do art. 45 da Lei nº 9.504/1997.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 11 de agosto",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a partir de 11 de agosto, para a vedação às emissoras para transmitir programa apresentado ou comentado por pré-candidato"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "da Lei nº 9.504, de 30 de setembro de 1997",
+     "why": "O inciso I termina sem pontuação, embora os incisos II a VII o sigam na mesma lista (os demais terminam em ponto e vírgula); o texto publicado no DOU lê '... de 1997;'. A omissão está no texto compilado da Presidência. Sentido claro.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partidos políticos e coligações",
+     "what": "Entre 31 de agosto e 16 de setembro ocorrem as convenções partidárias para escolha de candidatos e a deliberação sobre coligações.",
+     "cond": [],
+     "exc": [],
+     "when": "entre 31 de agosto e 16 de setembro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "entre 31 de agosto e 16 de setembro, para a realização das convenções para escolha dos candidatos pelos partidos e a deliberação sobre coligações"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "quote": "da Lei nº 9.504, de 30 de setembro de 199",
+     "why": "O ano da Lei nº 9.504 vem truncado: 'de 30 de setembro de 199'. A mesma lei é datada de 1997 nos demais incisos do § 1º, e o texto publicado no DOU lê '1997'; deslize de redação do texto compilado (Presidência). Sentido claro.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "partidos e coligações; candidatos",
+     "what": "Até 26 de setembro os partidos e coligações pedem à Justiça Eleitoral o registro de seus candidatos.",
+     "cond": [],
+     "exc": [],
+     "when": "até 26 de setembro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "até 26 de setembro, para que os partidos e coligações solicitem à Justiça Eleitoral o registro de seus candidatos"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "da Lei nº 4.737, de 15 de julho de 1965",
+     "why": "O inciso III termina sem pontuação, embora os incisos IV a VII o sigam na mesma lista; o texto publicado no DOU lê '... de 1965;'. A omissão está no texto compilado da Presidência. Sentido claro.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "candidatos e partidos (propaganda eleitoral)",
+     "what": "Após 26 de setembro inicia-se a propaganda eleitoral, inclusive na internet.",
+     "cond": [],
+     "exc": [],
+     "when": "após 26 de setembro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "após 26 de setembro, para o início da propaganda eleitoral, inclusive na internet"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Justiça Eleitoral; partidos; emissoras de rádio e de televisão",
+     "what": "A partir de 26 de setembro, a Justiça Eleitoral convoca partidos e emissoras para elaborarem o plano de mídia.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 26 de setembro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a partir de 26 de setembro, para que a Justiça Eleitoral convoque os partidos e a representação das emissoras de rádio e de televisão para elaborarem plano de mídia"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VI",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "partidos políticos, coligações e candidatos",
+     "what": "Em 27 de outubro, os partidos políticos, as coligações e os candidatos divulgam obrigatoriamente o relatório que discrimina as transferências do Fundo Partidário e do FEFC, os recursos em dinheiro e estimáveis em dinheiro recebidos e os gastos realizados.",
+     "cond": [],
+     "exc": [],
+     "when": "27 de outubro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "27 de outubro, para que os partidos políticos, as coligações e os candidatos, obrigatoriamente, divulguem o relatório"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "candidatos e partidos políticos",
+     "what": "Até 15 de dezembro, candidatos e partidos encaminham à Justiça Eleitoral as prestações de contas de campanha do 1º turno e, se houver, do 2º turno.",
+     "cond": [],
+     "exc": [],
+     "when": "até 15 de dezembro",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "até 15 de dezembro, para o encaminhamento à Justiça Eleitoral do conjunto das prestações de contas de campanha dos candidatos e dos partidos políticos"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Justiça Eleitoral e partidos (prazos eleitorais)",
+     "what": "Os demais prazos das Leis nº 9.504/1997 e nº 4.737/1965 que não transcorreram na publicação da EC e se referem à data do pleito contam-se a partir da nova data das eleições de 2020.",
+     "cond": [
+      "prazo não transcorrido na data de publicação da EC",
+      "prazo referido à data do pleito"
+     ],
+     "exc": [],
+     "when": "nova data das eleições de 2020",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão computados considerando-se a nova data das eleições de 2020"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Nas eleições de que trata este artigo serão observadas as seguintes disposições:\". Incisos I to VIII carry the rules."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "Justiça Eleitoral (contas dos candidatos eleitos)",
+     "what": "Não se aplica o prazo do § 1º do art. 30 da Lei nº 9.504/1997 ao julgamento das contas dos candidatos eleitos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o prazo previsto no § 1º do art. 30 da Lei nº 9.504, de 30 de setembro de 1997, não será aplicado"
+    },
+    {
+     "kind": "duty",
+     "who": "Justiça Eleitoral",
+     "what": "A decisão que julgar as contas dos candidatos eleitos deve ser publicada até 12 de fevereiro de 2021.",
+     "cond": [],
+     "exc": [],
+     "when": "até 12 de fevereiro de 2021",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a decisão que julgar as contas dos candidatos eleitos deverá ser publicada até o dia 12 de fevereiro de 2021"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "legitimados à representação do art. 30-A da Lei nº 9.504/1997",
+     "what": "O prazo para a representação do art. 30-A da Lei nº 9.504/1997 vai até 1º de março de 2021.",
+     "cond": [],
+     "exc": [],
+     "when": "até 1º de março de 2021",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o prazo para a propositura da representação de que trata o art. 30-A da Lei nº 9.504, de 30 de setembro de 1997, será até o dia 1º de março de 2021"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "partidos políticos",
+     "what": "Os partidos ficam autorizados a fazer convenções e reuniões por meio virtual, sem exigência estatutária, para escolher candidatos, formalizar coligações e definir critérios do FEFC (art. 16-C da Lei nº 9.504/1997).",
+     "cond": [
+      "eleições municipais de 2020"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os partidos políticos ficarão autorizados a realizar, por meio virtual, independentemente de qualquer disposição estatutária, convenções ou reuniões"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"os prazos para desincompatibilização que, na data da publicação desta Emenda Constitucional, estiverem:\". Alíneas a and b carry the rules."
+  },
+  {
+   "path": "p3/IV/a",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "candidatos (desincompatibilização)",
+     "what": "Os prazos de desincompatibilização ainda não vencidos na publicação da EC são computados a partir da nova data das eleições de 2020.",
+     "cond": [],
+     "exc": [],
+     "when": "nova data de realização das eleições de 2020",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a vencer: serão computados considerando-se a nova data de realização das eleições de 2020"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV/b",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "candidatos (desincompatibilização)",
+     "what": "Os prazos de desincompatibilização já vencidos na publicação da EC não podem ser reabertos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vedada a sua reabertura"
+    },
+    {
+     "kind": "effect",
+     "who": "candidatos (desincompatibilização)",
+     "what": "Os prazos de desincompatibilização já vencidos na publicação da EC ficam preclusos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "vencidos: serão considerados preclusos"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Justiça Eleitoral",
+     "what": "A diplomação dos candidatos eleitos ocorre em todo o País até 18 de dezembro, salvo a situação do § 4º.",
+     "cond": [],
+     "exc": [
+      "salvo a situação prevista no § 4º deste artigo"
+     ],
+     "when": "até 18 de dezembro (de 2020)",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC107:1",
+       "path": "p4"
+      }
+     ],
+     "quote": "a diplomação dos candidatos eleitos ocorrerá em todo o País até o dia 18 de dezembro"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VI",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "legislação municipal e Justiça Eleitoral",
+     "what": "Os atos de propaganda eleitoral não podem ser limitados pela legislação municipal nem pela Justiça Eleitoral.",
+     "cond": [],
+     "exc": [
+      "salvo se a decisão estiver fundamentada em prévio parecer técnico emitido por autoridade sanitária estadual ou nacional"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os atos de propaganda eleitoral não poderão ser limitados pela legislação municipal ou pela Justiça Eleitoral"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VII",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Administração Pública (publicidade institucional)",
+     "what": "Em relação à conduta vedada do inciso VII do caput do art. 73 da Lei nº 9.504/1997, a publicidade institucional liquidada até 15 de agosto de 2020 não pode exceder a média dos 2 primeiros quadrimestres dos 3 últimos anos.",
+     "cond": [
+      "publicidade institucional realizada até 15 de agosto de 2020"
+     ],
+     "exc": [
+      "grave e urgente necessidade pública, assim reconhecida pela Justiça Eleitoral"
+     ],
+     "when": "publicidade realizada até 15 de agosto de 2020",
+     "amt": "média dos gastos dos 2 (dois) primeiros quadrimestres dos 3 (três) últimos anos",
+     "scope": "",
+     "refs": [],
+     "quote": "os gastos liquidados com publicidade institucional realizada até 15 de agosto de 2020 não poderão exceder a média dos gastos dos 2 (dois) primeiros quadrimestres dos 3 (três) últimos anos que antecedem ao pleito"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VIII",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "órgãos públicos municipais e suas entidades da administração indireta",
+     "what": "No segundo semestre de 2020, pode haver publicidade institucional municipal voltada ao enfrentamento da pandemia e à orientação da população.",
+     "cond": [
+      "destinada ao enfrentamento da pandemia da Covid-19 e à orientação da população"
+     ],
+     "exc": [
+      "resguardada a possibilidade de apuração de eventual conduta abusiva"
+     ],
+     "when": "segundo semestre de 2020",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "no segundo semestre de 2020, poderá ser realizada a publicidade institucional de atos e campanhas dos órgãos públicos municipais"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "da Lei Complementar nº 64, de 18 de maio de 1990",
+     "why": "O inciso VIII, último do § 3º, termina sem pontuação; o texto publicado no DOU lê '... de 1990.'. A omissão está no texto compilado da Presidência. Sentido claro.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Congresso Nacional",
+     "what": "Se as condições sanitárias de um Estado ou Município impedirem as eleições nas datas do caput, o Congresso Nacional pode editar decreto legislativo com novas datas, até 27 de dezembro de 2020.",
+     "cond": [
+      "condições sanitárias que impeçam a realização das eleições nas datas do caput",
+      "provocação do TSE instruída com manifestação da autoridade sanitária nacional",
+      "parecer da Comissão Mista do Decreto Legislativo nº 6/2020"
+     ],
+     "exc": [],
+     "when": "data-limite 27 de dezembro de 2020",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC107:1",
+       "path": ""
+      }
+     ],
+     "quote": "poderá editar decreto legislativo a fim de designar novas datas para a realização do pleito, observada como data-limite o dia 27 de dezembro de 2020"
+    },
+    {
+     "kind": "power",
+     "who": "Tribunal Superior Eleitoral",
+     "what": "Cabe ao TSE dispor sobre as medidas necessárias à conclusão do processo eleitoral, se houver novas datas.",
+     "cond": [
+      "hipótese do § 4º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "caberá ao Tribunal Superior Eleitoral dispor sobre as medidas necessárias à conclusão do processo eleitoral"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"O Tribunal Superior Eleitoral fica autorizado a promover ajustes nas normas referentes a:\". Incisos I and II carry the powers."
+  },
+  {
+   "path": "p5/I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Tribunal Superior Eleitoral",
+     "what": "O TSE pode ajustar os prazos de fiscalização e acompanhamento dos programas das urnas eletrônicas e de todas as fases da votação e da totalização, ao novo calendário eleitoral.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "prazos para fiscalização e acompanhamento dos programas de computador utilizados nas urnas eletrônicas para os processos de votação, apuração e totalização"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Tribunal Superior Eleitoral",
+     "what": "O TSE pode ajustar as normas sobre recepção de votos, justificativas, auditoria e fiscalização no dia da eleição, com foco na segurança sanitária.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "recepção de votos, justificativas, auditoria e fiscalização no dia da eleição, inclusive no tocante ao horário de funcionamento das seções eleitorais"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+  "art": "EC126:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Congresso Nacional (comissões permanentes e suas Casas)",
+          "what": "Em 2023, a ampliação de dotações sujeita ao limite do inciso I do caput do art. 107 do ADCT pode atender a solicitações das comissões permanentes do Congresso Nacional ou de suas Casas.",
+          "cond": [
+            "ampliação de dotações prevista nesta Emenda"
+          ],
+          "exc": [],
+          "when": "para o exercício financeiro de 2023",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107",
+              "path": ""
+            }
+          ],
+          "quote": "poderá ser destinada ao atendimento de solicitações das comissões permanentes do Congresso Nacional ou de suas Casas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "relator-geral do Projeto de Lei Orçamentária de 2023",
+          "what": "O relator-geral do PLOA de 2023 é autorizado a apresentar emendas para ampliar as dotações do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:5",
+              "path": ""
+            }
+          ],
+          "quote": "Fica o relator-geral do Projeto de Lei Orçamentária de 2023 autorizado a apresentar emendas para a ampliação de dotações orçamentárias referida no caput deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('As emendas referidas no § 1º deste artigo:'); os incisos I e II carregam as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "emendas do relator-geral referidas no § 1º",
+          "what": "As emendas do § 1º não se sujeitam aos limites aplicáveis às emendas ao projeto de lei orçamentária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:5",
+              "path": "p1"
+            }
+          ],
+          "quote": "não se sujeitam aos limites aplicáveis às emendas ao projeto de lei orçamentária;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "emendas do relator-geral referidas no § 1º",
+          "what": "As emendas do § 1º devem ser classificadas conforme as alíneas a ou b do inciso II do § 4º do art. 7º da Lei 14.436/2022.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:5",
+              "path": "p1"
+            }
+          ],
+          "quote": "devem ser classificadas de acordo com as alíneas a ou b do inciso II do § 4º do art. 7º da Lei nº 14.436, de 9 de agosto de 2022"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "-",
+          "what": "A destinação da ampliação de dotações a solicitações das comissões permanentes, prevista no caput, não impede os cancelamentos necessários à abertura de créditos adicionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:5",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto no caput deste artigo não impede os cancelamentos necessários à abertura de créditos adicionais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "responsável pelas diretrizes sobre a margem aberta",
+          "what": "As ações diretamente destinadas a políticas públicas para mulheres devem constar entre as diretrizes sobre o emprego da margem aberta.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As ações diretamente destinadas a políticas públicas para mulheres deverão constar entre as diretrizes sobre como a margem aberta será empregada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

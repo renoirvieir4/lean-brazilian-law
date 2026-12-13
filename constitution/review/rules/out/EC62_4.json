@@ -1,0 +1,81 @@
+{
+  "art": "EC62:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entidade federativa devedora",
+          "what": "A entidade federativa devedora volta a observar somente o art. 100 da Constituição, nas hipóteses dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "A entidade federativa voltará a observar somente o disposto no art. 100 da Constituição Federal:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entidade federativa devedora que optou pelo depósito em conta especial (ADCT art. 97, § 1º, I)",
+          "what": "Volta a observar o art. 100 quando o valor dos precatórios devidos for inferior ao dos recursos destinados ao seu pagamento.",
+          "cond": [
+            "opção pelo sistema do art. 97, § 1º, I, do ADCT"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1/I"
+            }
+          ],
+          "quote": "quando o valor dos precatórios devidos for inferior ao dos recursos destinados ao seu pagamento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entidade federativa devedora que optou pelo regime especial por prazo (ADCT art. 97, § 1º, II)",
+          "what": "Volta a observar o art. 100 ao final do prazo do regime especial.",
+          "cond": [
+            "opção pelo sistema do art. 97, § 1º, II, do ADCT"
+          ],
+          "exc": [],
+          "when": "ao final do prazo",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:97",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "ao final do prazo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

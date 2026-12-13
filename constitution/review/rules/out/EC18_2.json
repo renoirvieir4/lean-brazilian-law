@@ -1,0 +1,132 @@
+{
+  "art": "EC18:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Denominação de seções da Constituição (não é regra de conduta nem de organização de órgão): a Seção II do Capítulo VII do Título III passa a chamar-se \"DOS SERVIDORES PÚBLICOS\" e a Seção III, \"DOS MILITARES DOS ESTADOS, DO DISTRITO FEDERAL E DOS TERRITÓRIOS\".",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A seção II do Capítulo VII do Título III da Constituição passa a denominar-se \"DOS SERVIDORES PÚBLICOS\""
+        },
+        {
+          "kind": "definition",
+          "who": "membros das Polícias Militares e Corpos de Bombeiros Militares",
+          "what": "Os membros das Polícias Militares e dos Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os membros das Policias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios."
+        },
+        {
+          "kind": "other",
+          "who": "militares dos Estados, do Distrito Federal e dos Territórios",
+          "what": "Aplicam-se aos militares estaduais e distritais, além do que vier a ser fixado em lei, as disposições do art. 14, § 8º, do art. 40, § 3º, e do art. 142, §§ 2º e 3º (remissão a regras de outros artigos).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:14",
+              "path": "p8"
+            },
+            {
+              "art": "CF:40",
+              "path": "p3"
+            },
+            {
+              "art": "CF:142",
+              "path": "p2"
+            },
+            {
+              "art": "CF:142",
+              "path": "p3"
+            }
+          ],
+          "quote": "Aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios, além do que vier a ser fixado em lei, as disposições do art. 14, §. 8º; do art. 40, §. 3º; e do art. 142, §§ 2º. e 3º."
+        },
+        {
+          "kind": "power",
+          "who": "lei estadual; Governadores",
+          "what": "Cabe à lei estadual específica dispor sobre as matérias do art. 142, § 3º, X; as patentes dos oficiais são conferidas pelos respectivos Governadores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:142",
+              "path": "p3/X"
+            }
+          ],
+          "quote": "cabendo a lei estadual específica dispor sobre as matérias do art. 142, 3º, inciso X, sendo as patentes dos oficiais conferidas pelos respectivos Governadores."
+        },
+        {
+          "kind": "right",
+          "who": "militares dos Estados, do Distrito Federal e dos Territórios e seus pensionistas",
+          "what": "Aos militares estaduais e distritais e a seus pensionistas aplica-se o art. 40, §§ 4º e 5º; aos militares do Distrito Federal e dos Territórios, também o § 6º do art. 40.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4"
+            },
+            {
+              "art": "CF:40",
+              "path": "p5"
+            },
+            {
+              "art": "CF:40",
+              "path": "p6"
+            }
+          ],
+          "quote": "Aos militares dos Estados, do Distrito Federal e dos Territórios e a seus pensionistas, aplica-se o disposto no art. 40, §§ 4º. e 5º"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "do art. 142, 3º, inciso X",
+          "why": "Falta o sinal \"§\": o texto cita \"art. 142, 3º, inciso X\", que só pode ser o art. 142, § 3º, X (citado logo antes como \"art. 142, §§ 2º. e 3º.\"); o mesmo lapso está no texto da Presidência. Sentido claro.",
+          "other": [
+            {
+              "art": "CF:142",
+              "path": "p3/X"
+            }
+          ],
+          "secondReading": "added"
+        },
+        {
+          "kind": "wrongWord",
+          "quote": "Os membros das Policias Militares",
+          "why": "\"Policias\" sem o acento de \"Polícias\" (grafia acentuada também em 1998, e assim escrita no art. 42 vigente); o mesmo lapso está no texto da Presidência. Sentido claro.",
+          "other": [
+            {
+              "art": "CF:42",
+              "path": ""
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": "Os §§ 1º e 2º do art. 42 aqui escritos foram reescritos pela EC 20/1998 e pela EC 41/2003; o texto vigente é lido em CF:42, e as remissões ao art. 40, §§ 3º a 6º, referem-se à numeração de 1998 (os parágrafos atuais com esses números tratam de outra matéria)."
+    }
+  ]
+}

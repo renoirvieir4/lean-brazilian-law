@@ -1,0 +1,88 @@
+{
+  "art": "ADCT:88",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Municípios e Distrito Federal (ISS)",
+          "what": "Enquanto lei complementar não disciplinar os incisos I e III do § 3º do art. 156 da Constituição, o ISS (inciso III do caput do art. 156) observa os incisos I e II deste artigo.",
+          "cond": [
+            "enquanto não houver lei complementar sobre os incisos I e III do § 3º do art. 156 da CF"
+          ],
+          "exc": [],
+          "when": "enquanto não houver lei complementar",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156",
+              "path": "p3/I"
+            },
+            {
+              "art": "CF:156",
+              "path": "p3/III"
+            },
+            {
+              "art": "CF:156",
+              "path": "III"
+            }
+          ],
+          "quote": "Enquanto lei complementar não disciplinar o disposto nos incisos I e III do § 3º do art. 156 da Constituição Federal, o imposto a que se refere o inciso III do caput do mesmo artigo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Municípios e Distrito Federal (ISS)",
+          "what": "Enquanto não houver lei complementar, o ISS terá alíquota mínima de dois por cento, exceto para os serviços dos itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-Lei nº 406/1968.",
+          "cond": [
+            "enquanto não houver lei complementar"
+          ],
+          "exc": [
+            "serviços dos itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-Lei nº 406/1968"
+          ],
+          "when": "",
+          "amt": "alíquota mínima de 2% (dois por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "terá alíquota mínima de dois por cento, exceto para os serviços a que se referem os itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-Lei nº 406, de 31 de dezembro de 1968;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Municípios e Distrito Federal (ISS)",
+          "what": "Enquanto não houver lei complementar, não podem ser concedidas isenções, incentivos ou benefícios fiscais que reduzam, direta ou indiretamente, a alíquota mínima do inciso I.",
+          "cond": [
+            "enquanto não houver lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:88",
+              "path": "I"
+            }
+          ],
+          "quote": "não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na redução da alíquota mínima estabelecida no inciso I."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

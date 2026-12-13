@@ -1,0 +1,14 @@
+[
+ {"kind": "conflictingFigures",
+  "site": {"art": "ADCT:116", "path": "p3/II"},
+  "quote": "quitarem, no mínimo, 20% (vinte por cento) da dívida de que trata este artigo",
+  "other": [
+   {"art": "ADCT:116", "path": "p3/III", "quote": "quitarem, no mínimo, 10% (dez por cento) da dívida consolidada de que trata este artigo"},
+   {"art": "ADCT:116", "path": "p3/IV", "quote": "quitarem, no mínimo, 5% (cinco por cento) da dívida de que trata este artigo"},
+   {"art": "ADCT:116", "path": "p3/V", "quote": "para os Municípios que não se enquadrarem nos incisos II, III ou IV deste parágrafo"}
+  ],
+  "shape": "three figures for one case",
+  "severity": "medium",
+  "explanation": "Inciso II gives 0% real interest to municipalities that pay at least 20% of the debt within 18 months, inciso III gives 1% to those that pay at least 10% of the consolidated debt, and inciso IV gives 2% to those that pay at least 5%. A municipality that pays 20% meets all three conditions, so the words give it 0%, 1% and 2% at once. Inciso V (4%) reaches only municipalities outside II, III and IV, so it does not choose among them, and nothing in the paragraph says that the most favourable tier governs; the reader cannot tell which rate applies.",
+  "candidate": "ADCT:116 p3/II (transitional)"}
+]

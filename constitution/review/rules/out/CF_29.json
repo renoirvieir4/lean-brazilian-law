@@ -1,0 +1,1007 @@
+{
+  "art": "CF:29",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Município",
+          "what": "O Município reger-se-á por lei orgânica, atendidos os princípios da Constituição Federal, da Constituição do respectivo Estado e os preceitos que se seguem.",
+          "cond": [
+            "atendidos os princípios da Constituição Federal e da Constituição do respectivo Estado",
+            "atendidos os preceitos dos incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Município reger-se-á por lei orgânica"
+        },
+        {
+          "kind": "procedure",
+          "who": "Câmara Municipal",
+          "what": "A lei orgânica é votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulga.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois turnos; interstício mínimo de dez dias; dois terços dos membros da Câmara Municipal",
+          "scope": "",
+          "refs": [],
+          "quote": "votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "eleitorado do Município",
+          "what": "A eleição do Prefeito, do Vice-Prefeito e dos Vereadores é direta e simultânea, realizada em todo o País, para mandato de quatro anos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de quatro anos",
+          "amt": "quatro anos",
+          "scope": "",
+          "refs": [],
+          "quote": "eleição do Prefeito, do Vice-Prefeito e dos Vereadores, para mandato de quatro anos, mediante pleito direto e simultâneo realizado em todo o País"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "eleitorado do Município",
+          "what": "A eleição do Prefeito e do Vice-Prefeito realiza-se no primeiro domingo de outubro do ano anterior ao término do mandato dos que devam suceder; no Município com mais de duzentos mil eleitores aplicam-se as regras do art. 77.",
+          "cond": [
+            "no Município com mais de duzentos mil eleitores, para a aplicação das regras do art. 77"
+          ],
+          "exc": [],
+          "when": "primeiro domingo de outubro do ano anterior ao término do mandato dos que devam suceder",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:77",
+              "path": ""
+            }
+          ],
+          "quote": "eleição do Prefeito e do Vice-Prefeito realizada no primeiro domingo de outubro do ano anterior ao término do mandato dos que devam suceder, aplicadas as regras do art. 77, no caso de Municípios com mais de duzentos mil eleitores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Prefeito e Vice-Prefeito",
+          "what": "A posse do Prefeito e do Vice-Prefeito ocorre no dia 1º de janeiro do ano subsequente ao da eleição.",
+          "cond": [],
+          "exc": [],
+          "when": "1º de janeiro do ano subsequente ao da eleição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "posse do Prefeito e do Vice-Prefeito no dia 1º de janeiro do ano subseqüente ao da eleição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: the alíneas a) to x) set the maximum number of Vereadores of each Município by population bracket; each alínea carries the rule."
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 9 (nove) Vereadores nos Municípios de até 15.000 (quinze mil) habitantes.",
+          "cond": [
+            "até 15.000 (quinze mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "9 (nove) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "9 (nove) Vereadores, nos Municípios de até 15.000 (quinze mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 11 (onze) Vereadores nos Municípios de mais de 15.000 (quinze mil) e até 30.000 (trinta mil) habitantes.",
+          "cond": [
+            "mais de 15.000 (quinze mil) e até 30.000 (trinta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "11 (onze) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "11 (onze) Vereadores, nos Municípios de mais de 15.000 (quinze mil) habitantes e de até 30.000 (trinta mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/c",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 13 (treze) Vereadores nos Municípios de mais de 30.000 (trinta mil) e até 50.000 (cinquenta mil) habitantes.",
+          "cond": [
+            "mais de 30.000 (trinta mil) e até 50.000 (cinquenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "13 (treze) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "13 (treze) Vereadores, nos Municípios com mais de 30.000 (trinta mil) habitantes e de até 50.000 (cinquenta mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/d",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 15 (quinze) Vereadores nos Municípios de mais de 50.000 (cinquenta mil) e até 80.000 (oitenta mil) habitantes.",
+          "cond": [
+            "mais de 50.000 (cinquenta mil) e até 80.000 (oitenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "15 (quinze) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "15 (quinze) Vereadores, nos Municípios de mais de 50.000 (cinquenta mil) habitantes e de até 80.000 (oitenta mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/e",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 17 (dezessete) Vereadores nos Municípios de mais de 80.000 (oitenta mil) e até 120.000 (cento e vinte mil) habitantes.",
+          "cond": [
+            "mais de 80.000 (oitenta mil) e até 120.000 (cento e vinte mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "17 (dezessete) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "17 (dezessete) Vereadores, nos Municípios de mais de 80.000 (oitenta mil) habitantes e de até 120.000 (cento e vinte mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/f",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 19 (dezenove) Vereadores nos Municípios de mais de 120.000 (cento e vinte mil) e até 160.000 (cento e sessenta mil) habitantes.",
+          "cond": [
+            "mais de 120.000 (cento e vinte mil) e até 160.000 (cento e sessenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "19 (dezenove) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "19 (dezenove) Vereadores, nos Municípios de mais de 120.000 (cento e vinte mil) habitantes e de até 160.000 (cento sessenta mil) habitantes;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "(cento sessenta mil)",
+          "why": "'cento sessenta mil' lacks the 'e' of 160.000 (cento e sessenta mil), as alínea g) writes it; the figure is clear. The slip is in EC 58/2009 as enacted.",
+          "other": [
+            {
+              "art": "CF:29",
+              "path": "IV/g"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "IV/g",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 21 (vinte e um) Vereadores nos Municípios de mais de 160.000 (cento e sessenta mil) e até 300.000 (trezentos mil) habitantes.",
+          "cond": [
+            "mais de 160.000 (cento e sessenta mil) e até 300.000 (trezentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "21 (vinte e um) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "21 (vinte e um) Vereadores, nos Municípios de mais de 160.000 (cento e sessenta mil) habitantes e de até 300.000 (trezentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/h",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 23 (vinte e três) Vereadores nos Municípios de mais de 300.000 (trezentos mil) e até 450.000 (quatrocentos e cinquenta mil) habitantes.",
+          "cond": [
+            "mais de 300.000 (trezentos mil) e até 450.000 (quatrocentos e cinquenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "23 (vinte e três) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "23 (vinte e três) Vereadores, nos Municípios de mais de 300.000 (trezentos mil) habitantes e de até 450.000 (quatrocentos e cinquenta mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/i",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 25 (vinte e cinco) Vereadores nos Municípios de mais de 450.000 (quatrocentos e cinquenta mil) e até 600.000 (seiscentos mil) habitantes.",
+          "cond": [
+            "mais de 450.000 (quatrocentos e cinquenta mil) e até 600.000 (seiscentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "25 (vinte e cinco) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "25 (vinte e cinco) Vereadores, nos Municípios de mais de 450.000 (quatrocentos e cinquenta mil) habitantes e de até 600.000 (seiscentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/j",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 27 (vinte e sete) Vereadores nos Municípios de mais de 600.000 (seiscentos mil) e até 750.000 (setecentos e cinquenta mil) habitantes.",
+          "cond": [
+            "mais de 600.000 (seiscentos mil) e até 750.000 (setecentos e cinquenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "27 (vinte e sete) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "27 (vinte e sete) Vereadores, nos Municípios de mais de 600.000 (seiscentos mil) habitantes e de até 750.000 (setecentos cinquenta mil) habitantes;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "(setecentos cinquenta mil)",
+          "why": "'setecentos cinquenta mil' lacks the 'e' of 750.000 (setecentos e cinquenta mil), as alínea k) writes it; the figure is clear. The slip is in EC 58/2009 as enacted.",
+          "other": [
+            {
+              "art": "CF:29",
+              "path": "IV/k"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "IV/k",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 29 (vinte e nove) Vereadores nos Municípios de mais de 750.000 (setecentos e cinquenta mil) e até 900.000 (novecentos mil) habitantes.",
+          "cond": [
+            "mais de 750.000 (setecentos e cinquenta mil) e até 900.000 (novecentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "29 (vinte e nove) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "29 (vinte e nove) Vereadores, nos Municípios de mais de 750.000 (setecentos e cinquenta mil) habitantes e de até 900.000 (novecentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/l",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 31 (trinta e um) Vereadores nos Municípios de mais de 900.000 (novecentos mil) e até 1.050.000 (um milhão e cinquenta mil) habitantes.",
+          "cond": [
+            "mais de 900.000 (novecentos mil) e até 1.050.000 (um milhão e cinquenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "31 (trinta e um) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "31 (trinta e um) Vereadores, nos Municípios de mais de 900.000 (novecentos mil) habitantes e de até 1.050.000 (um milhão e cinquenta mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/m",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 33 (trinta e três) Vereadores nos Municípios de mais de 1.050.000 (um milhão e cinquenta mil) e até 1.200.000 (um milhão e duzentos mil) habitantes.",
+          "cond": [
+            "mais de 1.050.000 (um milhão e cinquenta mil) e até 1.200.000 (um milhão e duzentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "33 (trinta e três) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "33 (trinta e três) Vereadores, nos Municípios de mais de 1.050.000 (um milhão e cinquenta mil) habitantes e de até 1.200.000 (um milhão e duzentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/n",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 35 (trinta e cinco) Vereadores nos Municípios de mais de 1.200.000 (um milhão e duzentos mil) e até 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes.",
+          "cond": [
+            "mais de 1.200.000 (um milhão e duzentos mil) e até 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "35 (trinta e cinco) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "35 (trinta e cinco) Vereadores, nos Municípios de mais de 1.200.000 (um milhão e duzentos mil) habitantes e de até 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/o",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 37 (trinta e sete) Vereadores nos Municípios de 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes e de até 1.500.000 (um milhão e quinhentos mil) habitantes.",
+          "cond": [
+            "1.350.000 (um milhão e trezentos e cinquenta mil) habitantes e de até 1.500.000 (um milhão e quinhentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "37 (trinta e sete) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "37 (trinta e sete) Vereadores, nos Municípios de 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes e de até 1.500.000 (um milhão e quinhentos mil) habitantes;"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "nos Municípios de 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes",
+          "why": "'mais de' is missing: every other bracket reads 'mais de X ... e de até Y'. As written, a Município of exactly 1.350.000 inhabitants falls both under alínea n) (até 1.350.000: 35 Vereadores) and under this one (37); the pattern makes the meaning clear. The slip is in EC 58/2009 as enacted.",
+          "other": [
+            {
+              "art": "CF:29",
+              "path": "IV/n"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "IV/p",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 39 (trinta e nove) Vereadores nos Municípios de mais de 1.500.000 (um milhão e quinhentos mil) e até 1.800.000 (um milhão e oitocentos mil) habitantes.",
+          "cond": [
+            "mais de 1.500.000 (um milhão e quinhentos mil) e até 1.800.000 (um milhão e oitocentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "39 (trinta e nove) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "39 (trinta e nove) Vereadores, nos Municípios de mais de 1.500.000 (um milhão e quinhentos mil) habitantes e de até 1.800.000 (um milhão e oitocentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/q",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 41 (quarenta e um) Vereadores nos Municípios de mais de 1.800.000 (um milhão e oitocentos mil) e até 2.400.000 (dois milhões e quatrocentos mil) habitantes.",
+          "cond": [
+            "mais de 1.800.000 (um milhão e oitocentos mil) e até 2.400.000 (dois milhões e quatrocentos mil) habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "41 (quarenta e um) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "41 (quarenta e um) Vereadores, nos Municípios de mais de 1.800.000 (um milhão e oitocentos mil) habitantes e de até 2.400.000 (dois milhões e quatrocentos mil) habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/r",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 43 (quarenta e três) Vereadores nos Municípios de mais de 2.400.000 (dois milhões e quatrocentos mil) e até 3.000.000 (três milhões) de habitantes.",
+          "cond": [
+            "mais de 2.400.000 (dois milhões e quatrocentos mil) e até 3.000.000 (três milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "43 (quarenta e três) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "43 (quarenta e três) Vereadores, nos Municípios de mais de 2.400.000 (dois milhões e quatrocentos mil) habitantes e de até 3.000.000 (três milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/s",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 45 (quarenta e cinco) Vereadores nos Municípios de mais de 3.000.000 (três milhões) e até 4.000.000 (quatro milhões) de habitantes.",
+          "cond": [
+            "mais de 3.000.000 (três milhões) e até 4.000.000 (quatro milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "45 (quarenta e cinco) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "45 (quarenta e cinco) Vereadores, nos Municípios de mais de 3.000.000 (três milhões) de habitantes e de até 4.000.000 (quatro milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/t",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 47 (quarenta e sete) Vereadores nos Municípios de mais de 4.000.000 (quatro milhões) e até 5.000.000 (cinco milhões) de habitantes.",
+          "cond": [
+            "mais de 4.000.000 (quatro milhões) e até 5.000.000 (cinco milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "47 (quarenta e sete) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "47 (quarenta e sete) Vereadores, nos Municípios de mais de 4.000.000 (quatro milhões) de habitantes e de até 5.000.000 (cinco milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/u",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 49 (quarenta e nove) Vereadores nos Municípios de mais de 5.000.000 (cinco milhões) e até 6.000.000 (seis milhões) de habitantes.",
+          "cond": [
+            "mais de 5.000.000 (cinco milhões) e até 6.000.000 (seis milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "49 (quarenta e nove) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "49 (quarenta e nove) Vereadores, nos Municípios de mais de 5.000.000 (cinco milhões) de habitantes e de até 6.000.000 (seis milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/v",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 51 (cinquenta e um) Vereadores nos Municípios de mais de 6.000.000 (seis milhões) e até 7.000.000 (sete milhões) de habitantes.",
+          "cond": [
+            "mais de 6.000.000 (seis milhões) e até 7.000.000 (sete milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "51 (cinquenta e um) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "51 (cinquenta e um) Vereadores, nos Municípios de mais de 6.000.000 (seis milhões) de habitantes e de até 7.000.000 (sete milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/w",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 53 (cinquenta e três) Vereadores nos Municípios de mais de 7.000.000 (sete milhões) e até 8.000.000 (oito milhões) de habitantes.",
+          "cond": [
+            "mais de 7.000.000 (sete milhões) e até 8.000.000 (oito milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "53 (cinquenta e três) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "53 (cinquenta e três) Vereadores, nos Municípios de mais de 7.000.000 (sete milhões) de habitantes e de até 8.000.000 (oito milhões) de habitantes; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/x",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Para a composição das Câmaras Municipais, o limite máximo é de 55 (cinquenta e cinco) Vereadores nos Municípios de mais de 8.000.000 (oito milhões) de habitantes.",
+          "cond": [
+            "mais de 8.000.000 (oito milhões) de habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "55 (cinquenta e cinco) Vereadores (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "55 (cinquenta e cinco) Vereadores, nos Municípios de mais de 8.000.000 (oito milhões) de habitantes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara Municipal; Prefeito, Vice-Prefeito e Secretários Municipais",
+          "what": "Os subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais são fixados por lei de iniciativa da Câmara Municipal, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I.",
+          "cond": [],
+          "exc": [
+            "observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:39",
+              "path": "p4"
+            },
+            {
+              "art": "CF:150",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais fixados por lei de iniciativa da Câmara Municipal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara Municipal",
+          "what": "O subsídio dos Vereadores é fixado pelas respectivas Câmaras Municipais em cada legislatura para a legislatura subsequente, observados os limites máximos das alíneas a) a f).",
+          "cond": [],
+          "exc": [
+            "observado o que dispõe esta Constituição",
+            "observados os critérios estabelecidos na respectiva Lei Orgânica"
+          ],
+          "when": "em cada legislatura, para a subsequente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o subsídio dos Vereadores será fixado pelas respectivas Câmaras Municipais em cada legislatura para a subseqüente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Vereadores (subsídio máximo)",
+          "what": "Em Município de até dez mil habitantes, o subsídio máximo dos Vereadores corresponde a vinte por cento (20%) do subsídio dos Deputados Estaduais.",
+          "cond": [
+            "Município de até dez mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vinte por cento (20%) do subsídio dos Deputados Estaduais (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "em Municípios de até dez mil habitantes, o subsídio máximo dos Vereadores corresponderá a vinte por cento do subsídio dos Deputados Estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Vereadores (subsídio máximo)",
+          "what": "Em Município de dez mil e um a cinquenta mil habitantes, o subsídio máximo dos Vereadores corresponde a trinta por cento (30%) do subsídio dos Deputados Estaduais.",
+          "cond": [
+            "Município de dez mil e um a cinquenta mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "trinta por cento (30%) do subsídio dos Deputados Estaduais (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "em Municípios de dez mil e um a cinqüenta mil habitantes, o subsídio máximo dos Vereadores corresponderá a trinta por cento do subsídio dos Deputados Estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/c",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Vereadores (subsídio máximo)",
+          "what": "Em Município de cinquenta mil e um a cem mil habitantes, o subsídio máximo dos Vereadores corresponde a quarenta por cento (40%) do subsídio dos Deputados Estaduais.",
+          "cond": [
+            "Município de cinquenta mil e um a cem mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "quarenta por cento (40%) do subsídio dos Deputados Estaduais (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "em Municípios de cinqüenta mil e um a cem mil habitantes, o subsídio máximo dos Vereadores corresponderá a quarenta por cento do subsídio dos Deputados Estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/d",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Vereadores (subsídio máximo)",
+          "what": "Em Município de cem mil e um a trezentos mil habitantes, o subsídio máximo dos Vereadores corresponde a cinquenta por cento (50%) do subsídio dos Deputados Estaduais.",
+          "cond": [
+            "Município de cem mil e um a trezentos mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "cinquenta por cento (50%) do subsídio dos Deputados Estaduais (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "em Municípios de cem mil e um a trezentos mil habitantes, o subsídio máximo dos Vereadores corresponderá a cinqüenta por cento do subsídio dos Deputados Estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/e",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Vereadores (subsídio máximo)",
+          "what": "Em Município de trezentos mil e um a quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponde a sessenta por cento (60%) do subsídio dos Deputados Estaduais.",
+          "cond": [
+            "Município de trezentos mil e um a quinhentos mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "sessenta por cento (60%) do subsídio dos Deputados Estaduais (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "em Municípios de trezentos mil e um a quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponderá a sessenta por cento do subsídio dos Deputados Estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/f",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Vereadores (subsídio máximo)",
+          "what": "Em Município de mais de quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponde a setenta e cinco por cento (75%) do subsídio dos Deputados Estaduais.",
+          "cond": [
+            "Município de mais de quinhentos mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "setenta e cinco por cento (75%) do subsídio dos Deputados Estaduais (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "em Municípios de mais de quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponderá a setenta e cinco por cento do subsídio dos Deputados Estaduais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Município",
+          "what": "O total da despesa com a remuneração dos Vereadores não pode ultrapassar cinco por cento (5%) da receita do Município.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "cinco por cento (5%) da receita do Município (máximo)",
+          "scope": "",
+          "refs": [],
+          "quote": "o total da despesa com a remuneração dos Vereadores não poderá ultrapassar o montante de cinco por cento da receita do Município;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Vereadores",
+          "what": "Os Vereadores são invioláveis por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Município.",
+          "cond": [
+            "no exercício do mandato",
+            "na circunscrição do Município"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "inviolabilidade dos Vereadores por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Município;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Vereadores",
+          "what": "Os Vereadores sujeitam-se a proibições e incompatibilidades, no exercício da vereança, similares às previstas na Constituição Federal para os membros do Congresso Nacional e na Constituição do respectivo Estado para os deputados da Assembleia Legislativa.",
+          "cond": [
+            "no exercício da vereança",
+            "no que couber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibições e incompatibilidades, no exercício da vereança, similares, no que couber, ao disposto nesta Constituição para os membros do Congresso Nacional e na Constituição do respectivo Estado para os membros da Assembléia Legislativa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Justiça",
+          "what": "Compete ao Tribunal de Justiça o julgamento do Prefeito.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "julgamento do Prefeito perante o Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Municipal",
+          "what": "Entre as matérias da lei orgânica está a organização das funções legislativas e fiscalizadoras da Câmara Municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "organização das funções legislativas e fiscalizadoras da Câmara Municipal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "-",
+          "what": "Entre as matérias da lei orgânica está a cooperação das associações representativas no planejamento municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cooperação das associações representativas no planejamento municipal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "eleitores do Município",
+          "what": "Os eleitores podem apresentar iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros, mediante manifestação de, pelo menos, cinco por cento (5%) do eleitorado.",
+          "cond": [
+            "projetos de lei de interesse específico do Município, da cidade ou de bairros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "cinco por cento (5%) do eleitorado, no mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros, através de manifestação de, pelo menos, cinco por cento do eleitorado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Prefeito",
+          "what": "Perde o mandato o Prefeito nos termos do art. 28, parágrafo único (hoje § 1º).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:28",
+              "path": "p1"
+            }
+          ],
+          "quote": "perda do mandato do Prefeito, nos termos do art. 28, parágrafo único."
+        }
+      ],
+      "faults": [],
+      "note": "Cites 'art. 28, parágrafo único', which EC 19/1998 renumbered as § 1º; the reference is taken as CF:28 p1 (the program finds no parágrafo único)."
+    }
+  ]
+}

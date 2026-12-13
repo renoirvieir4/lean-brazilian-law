@@ -1,0 +1,1499 @@
+{
+  "art": "CF:100",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazendas Públicas Federal, Estaduais, Distrital e Municipais",
+          "what": "Os pagamentos devidos pelas Fazendas Públicas em virtude de sentença judiciária far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos.",
+          "cond": [
+            "pagamentos devidos em virtude de sentença judiciária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Poder Público (dotações orçamentárias e créditos adicionais)",
+          "what": "É proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para o pagamento de precatórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "credores de débitos alimentícios",
+          "what": "Débitos de natureza alimentícia são os decorrentes da relação laboral ou previdenciária, independentemente da natureza tributária, inclusive a repetição de indébito sobre remuneração ou proventos de aposentadoria e as indenizações por morte ou invalidez fundadas em responsabilidade civil, em virtude de sentença transitada em julgado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os débitos de natureza alimentícia compreendem aqueles decorrentes da relação laboral ou previdenciária, independentemente da sua natureza tributária"
+        },
+        {
+          "kind": "procedure",
+          "who": "Fazendas Públicas devedoras",
+          "what": "Os débitos de natureza alimentícia são pagos com preferência sobre todos os demais débitos, exceto sobre os referidos no § 2º.",
+          "cond": [],
+          "exc": [
+            "exceto sobre aqueles referidos no § 2º deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p2"
+            }
+          ],
+          "quote": "e serão pagos com preferência sobre todos os demais débitos, exceto sobre aqueles referidos no § 2º deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "titulares de débitos alimentícios (originários ou por sucessão hereditária)",
+          "what": "Os débitos de natureza alimentícia cujos titulares tenham 60 anos de idade, sejam portadores de doença grave ou pessoas com deficiência, na forma da lei, são pagos com preferência sobre todos os demais débitos, até o valor equivalente ao triplo fixado em lei para o § 3º, admitido o fracionamento para essa finalidade; o restante segue a ordem cronológica do precatório.",
+          "cond": [
+            "titulares com 60 anos de idade, doença grave ou deficiência, na forma da lei",
+            "titularidade originária ou por sucessão hereditária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60 (sessenta) anos de idade; até o triplo do valor fixado em lei para o § 3º",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "até o valor equivalente ao triplo fixado em lei para os fins do disposto no § 3º deste artigo, admitido o fracionamento para essa finalidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazendas Públicas (União, Estados, DF e Municípios)",
+          "what": "Os pagamentos de obrigações que a lei define como de pequeno valor, devidos pelas Fazendas em virtude de sentença transitada em julgado, não seguem o regime de expedição de precatórios.",
+          "cond": [
+            "obrigações definidas em lei como de pequeno valor",
+            "sentença judicial transitada em julgado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto no caput deste artigo relativamente à expedição de precatórios não se aplica aos pagamentos de obrigações definidas em leis como de pequeno valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "entidades de direito público (União, Estados, DF e Municípios)",
+          "what": "Para os fins do § 3º, leis próprias podem fixar valores distintos às entidades de direito público, segundo as diferentes capacidades econômicas, sendo o mínimo igual ao valor do maior benefício do regime geral de previdência social.",
+          "cond": [
+            "segundo as diferentes capacidades econômicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mínimo igual ao valor do maior benefício do regime geral de previdência social",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "poderão ser fixados, por leis próprias, valores distintos às entidades de direito público, segundo as diferentes capacidades econômicas, sendo o mínimo igual ao valor do maior benefício do regime geral de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "entidades de direito público (orçamento)",
+          "what": "As entidades de direito público devem incluir no orçamento a verba necessária ao pagamento de débitos de sentenças transitadas em julgado constantes de precatórios apresentados até 1º de fevereiro, pagando-os até o final do exercício seguinte, com valores atualizados monetariamente.",
+          "cond": [
+            "precatórios apresentados até 1º de fevereiro"
+          ],
+          "exc": [],
+          "when": "pagamento até o final do exercício seguinte",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É obrigatória a inclusão no orçamento das entidades de direito público de verba necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado constantes de precatórios judiciários apresentados até 1º de fevereiro, fazendo-se o pagamento até o final do exercício seguinte"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Judiciário",
+          "what": "As dotações orçamentárias e os créditos abertos para precatórios são consignados diretamente ao Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As dotações orçamentárias e os créditos abertos serão consignados diretamente ao Poder Judiciário"
+        },
+        {
+          "kind": "power",
+          "who": "Presidente do Tribunal que proferir a decisão exequenda",
+          "what": "O Presidente do Tribunal que proferir a decisão exequenda determina o pagamento integral e, a requerimento do credor, autoriza o sequestro da quantia respectiva, apenas nos casos de preterimento do direito de precedência ou de não alocação orçamentária do valor necessário ao débito.",
+          "cond": [
+            "a requerimento do credor",
+            "exclusivamente nos casos de preterimento de seu direito de precedência ou de não alocação orçamentária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o pagamento integral e autorizar, a requerimento do credor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente do Tribunal competente",
+          "what": "O Presidente do Tribunal competente que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios incorrerá em crime de responsabilidade e responderá também perante o Conselho Nacional de Justiça.",
+          "cond": [
+            "ato comissivo ou omissivo que retarde ou tente frustrar a liquidação regular de precatórios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente do Tribunal competente que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios incorrerá em crime de responsabilidade e responderá, também, perante o Conselho Nacional de Justiça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Tribunais (expedição de precatórios)",
+          "what": "É vedada a expedição de precatórios complementares ou suplementares de valor já pago, bem como o fracionamento, repartição ou quebra do valor da execução para enquadrar parcela do total no regime do § 3º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "É vedada a expedição de precatórios complementares ou suplementares de valor pago, bem como o fracionamento, repartição ou quebra do valor da execução para fins de enquadramento de parcela do total ao que dispõe o § 3º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazenda Pública devedora e juízo da ação de cobrança",
+          "what": "Sem interrupção do pagamento do precatório e mediante comunicação da Fazenda Pública ao Tribunal, o valor de débitos inscritos em dívida ativa contra o credor do requisitório e seus substituídos deve ser depositado à conta do juízo da ação de cobrança, que decide seu destino definitivo.",
+          "cond": [
+            "sem interrupção do pagamento do precatório",
+            "mediante comunicação da Fazenda Pública ao Tribunal",
+            "débitos inscritos em dívida ativa contra o credor do requisitório"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o valor correspondente aos eventuais débitos inscritos em dívida ativa contra o credor do requisitório e seus substituídos deverá ser depositado à conta do juízo responsável pela ação de cobrança, que decidirá pelo seu destino definitivo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal e Fazenda Pública devedora",
+          "what": "Antes da expedição dos precatórios, o Tribunal solicita à Fazenda Pública devedora informação sobre os débitos que preencham as condições do § 9º, a ser respondida em até 30 dias, sob pena de perda do direito de abatimento.",
+          "cond": [
+            "antes da expedição dos precatórios"
+          ],
+          "exc": [],
+          "when": "resposta em até 30 (trinta) dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p9"
+            }
+          ],
+          "quote": "o Tribunal solicitará à Fazenda Pública devedora, para resposta em até 30 (trinta) dias, sob pena de perda do direito de abatimento, informação sobre os débitos que preencham as condições estabelecidas no § 9º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode oferecer, conforme a lei do ente federativo devedor, créditos líquidos e certos próprios ou adquiridos de terceiros, reconhecidos pelo ente ou por decisão judicial transitada em julgado, para as finalidades dos incisos I a V.",
+          "cond": [
+            "conforme estabelecido em lei do ente federativo devedor",
+            "créditos líquidos e certos reconhecidos pelo ente ou por decisão judicial transitada em julgado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultada ao credor, conforme estabelecido em lei do ente federativo devedor, a oferta de créditos líquidos e certos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode oferecer créditos para quitação de débitos parcelados ou inscritos em dívida ativa do ente devedor, inclusive em transação resolutiva de litígio, e, subsidiariamente, débitos com a administração autárquica e fundacional do mesmo ente.",
+          "cond": [
+            "conforme lei do ente federativo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quitação de débitos parcelados ou débitos inscritos em dívida ativa do ente federativo devedor, inclusive em transação resolutiva de litígio, e, subsidiariamente, débitos com a administração autárquica e fundacional do mesmo ente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode oferecer créditos para compra de imóveis públicos de propriedade do mesmo ente disponibilizados para venda.",
+          "cond": [
+            "conforme lei do ente federativo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "compra de imóveis públicos de propriedade do mesmo ente disponibilizados para venda;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode oferecer créditos para pagamento de outorga de delegações de serviços públicos e demais espécies de concessão negocial promovidas pelo mesmo ente.",
+          "cond": [
+            "conforme lei do ente federativo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pagamento de outorga de delegações de serviços públicos e demais espécies de concessão negocial promovidas pelo mesmo ente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode oferecer créditos para aquisição, inclusive minoritária, de participação societária disponibilizada para venda, do respectivo ente federativo.",
+          "cond": [
+            "conforme lei do ente federativo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aquisição, inclusive minoritária, de participação societária, disponibilizada para venda, do respectivo ente federativo; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/V",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode oferecer créditos para compra de direitos disponibilizados para cessão, do respectivo ente federativo, inclusive, no caso da União, para antecipação de valores a serem recebidos a título do excedente em óleo em contratos de partilha de petróleo.",
+          "cond": [
+            "conforme lei do ente federativo devedor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "compra de direitos, disponibilizados para cessão, do respectivo ente federativo, inclusive, no caso da União, da antecipação de valores a serem recebidos a título do excedente em óleo em contratos de partilha de petróleo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazendas devedoras (requisitórios expedidos)",
+          "what": "A partir da promulgação desta Emenda Constitucional (EC nº 62/2009), a atualização de valores de requisitórios, após sua expedição e até o efetivo pagamento, independentemente de sua natureza, é feita pelo índice oficial de remuneração básica da caderneta de poupança.",
+          "cond": [
+            "após a expedição do requisitório, até o efetivo pagamento"
+          ],
+          "exc": [],
+          "when": "a partir da promulgação da Emenda Constitucional nº 62, de 2009; da expedição do requisitório até o efetivo pagamento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a atualização de valores de requisitórios, após sua expedição, até o efetivo pagamento, independentemente de sua natureza, será feita pelo índice oficial de remuneração básica da caderneta de poupança"
+        },
+        {
+          "kind": "procedure",
+          "who": "credores de precatório (compensação da mora)",
+          "what": "Para fins de compensação da mora, incidem juros simples no mesmo percentual dos juros da caderneta de poupança, ficando excluída a incidência de juros compensatórios.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir da promulgação da Emenda Constitucional nº 62, de 2009",
+          "amt": "juros simples no mesmo percentual dos juros incidentes sobre a caderneta de poupança",
+          "scope": "",
+          "refs": [],
+          "quote": "para fins de compensação da mora, incidirão juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança, ficando excluída a incidência de juros compensatórios"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "A partir da promulgação desta Emenda Constitucional",
+          "why": "In the permanent text of the Constitution, 'desta Emenda Constitucional' names no amendment: EC 62/2009 (as published in the DOU) wrote the clause with its own self-reference into § 12 of art. 100. It should read 'da Emenda Constitucional nº 62, de 2009'; the date meant (the promulgation of EC 62/2009) is clear from the amendment that inserted the paragraph.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório",
+          "what": "O credor pode ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor; ao cessionário não se aplica o disposto nos §§ 2º e 3º.",
+          "cond": [
+            "cessão total ou parcial",
+            "independentemente da concordância do devedor"
+          ],
+          "exc": [
+            "não se aplicando ao cessionário o disposto nos §§ 2º e 3º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p2"
+            },
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "cessionário de precatório",
+          "what": "A cessão de precatórios só produz efeitos após comunicação, por petição protocolizada, ao Tribunal de origem e ao ente federativo devedor.",
+          "cond": [
+            "comunicação por petição protocolizada ao Tribunal de origem e ao ente federativo devedor"
+          ],
+          "exc": [
+            "observado o disposto no § 9º deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p9"
+            }
+          ],
+          "quote": "A cessão de precatórios, observado o disposto no § 9º deste artigo, somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de origem e ao ente federativo devedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Lei complementar a esta Constituição pode estabelecer regime especial para pagamento de precatórios de Estados, Distrito Federal e Municípios, dispondo sobre vinculações à receita corrente líquida e sobre forma e prazo de liquidação.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo do disposto neste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "lei complementar a esta Constituição Federal poderá estabelecer regime especial para pagamento de crédito de precatórios de Estados, Distrito Federal e Municípios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "A União pode, a seu critério exclusivo e na forma de lei, assumir débitos oriundos de precatórios de Estados, Distrito Federal e Municípios, refinanciando-os diretamente.",
+          "cond": [
+            "a critério exclusivo da União",
+            "na forma de lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A seu critério exclusivo e na forma de lei, a União poderá assumir débitos, oriundos de precatórios, de Estados, Distrito Federal e Municípios, refinanciando-os diretamente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p17",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, DF e Municípios",
+          "what": "A União, os Estados, o DF e os Municípios devem aferir mensalmente, em base anual, o comprometimento de suas receitas correntes líquidas com o pagamento de precatórios e obrigações de pequeno valor.",
+          "cond": [],
+          "exc": [],
+          "when": "mensalmente, em base anual",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União, os Estados, o Distrito Federal e os Municípios aferirão mensalmente, em base anual, o comprometimento de suas respectivas receitas correntes líquidas com o pagamento de precatórios e obrigações de pequeno valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União, Estados, DF e Municípios",
+          "what": "Para o § 17, receita corrente líquida é o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, de transferências correntes e outras receitas correntes, incluídas as do § 1º do art. 20 da Constituição, apurado no período do segundo mês anterior ao de referência e nos 11 meses precedentes, excluídas as duplicidades e deduzidas as parcelas dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "período compreendido pelo segundo mês imediatamente anterior ao de referência e os 11 (onze) meses precedentes",
+          "amt": "",
+          "scope": "para os fins do § 17",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p17"
+            },
+            {
+              "art": "CF:20",
+              "path": "p1"
+            }
+          ],
+          "quote": "Entende-se como receita corrente líquida, para os fins de que trata o § 17, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "Na União, são deduzidas da receita corrente líquida as parcelas entregues aos Estados, ao Distrito Federal e aos Municípios por determinação constitucional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na União, as parcelas entregues aos Estados, ao Distrito Federal e aos Municípios por determinação constitucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Estados",
+          "what": "Nos Estados, são deduzidas da receita corrente líquida as parcelas entregues aos Municípios por determinação constitucional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos Estados, as parcelas entregues aos Municípios por determinação constitucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18/III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União, Estados, DF e Municípios",
+          "what": "Na União, nos Estados, no DF e nos Municípios são deduzidas da receita corrente líquida a contribuição dos servidores para custeio de seu sistema de previdência e assistência social e as receitas da compensação financeira referida no § 9º do art. 201 da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p9"
+            }
+          ],
+          "quote": "na União, nos Estados, no Distrito Federal e nos Municípios, a contribuição dos servidores para custeio de seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira referida no § 9º do art. 201 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p19",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União, Estados, DF e Municípios (entes devedores)",
+          "what": "Se o total de débitos de condenações em precatórios e obrigações de pequeno valor, em 12 meses, ultrapassar a média do comprometimento percentual da receita corrente líquida dos 5 anos anteriores, a parcela excedente pode ser financiada.",
+          "cond": [
+            "total de débitos em 12 meses ultrapassa a média do comprometimento dos 5 anos anteriores"
+          ],
+          "exc": [],
+          "when": "período de 12 (doze) meses; média dos 5 (cinco) anos imediatamente anteriores",
+          "amt": "média do comprometimento percentual da receita corrente líquida nos 5 (cinco) anos imediatamente anteriores",
+          "scope": "",
+          "refs": [],
+          "quote": "a parcela que exceder esse percentual poderá ser financiada"
+        },
+        {
+          "kind": "immunity",
+          "who": "financiamento da parcela excedente",
+          "what": "O financiamento fica excetuado dos limites de endividamento dos incisos VI e VII do art. 52 e de quaisquer outros limites de endividamento previstos, e a ele não se aplica a vedação de vinculação de receita do inciso IV do art. 167.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:52",
+              "path": "VI"
+            },
+            {
+              "art": "CF:52",
+              "path": "VII"
+            },
+            {
+              "art": "CF:167",
+              "path": "IV"
+            }
+          ],
+          "quote": "excetuada dos limites de endividamento de que tratam os incisos VI e VII do art. 52 da Constituição Federal e de quaisquer outros limites de endividamento previstos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p19-A",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "A União fica autorizada a instituir linha de crédito especial, por intermédio de instituições financeiras estatais federais, destinada exclusivamente à quitação dos precatórios referidos no § 19, nos termos de lei complementar.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p19"
+            }
+          ],
+          "quote": "A União fica autorizada a instituir linha de crédito especial, por intermédio de instituições financeiras estatais federais, destinada exclusivamente à quitação dos precatórios referidos no § 19 deste artigo, nos termos de lei complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p20",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (precatório acima de 15%)",
+          "what": "Havendo precatório com valor superior a 15% do montante dos precatórios apresentados nos termos do § 5º, 15% do seu valor são pagos até o final do exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes, com juros de mora e correção monetária.",
+          "cond": [
+            "precatório com valor superior a 15% do montante dos precatórios apresentados nos termos do § 5º"
+          ],
+          "exc": [],
+          "when": "15% até o final do exercício seguinte; restante em cinco exercícios subsequentes",
+          "amt": "precatório superior a 15% (quinze por cento) do montante apresentado; 15% (quinze por cento) do seu valor até o final do exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p5"
+            }
+          ],
+          "quote": "15% (quinze por cento) do valor deste precatório serão pagos até o final do exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes, acrescidas de juros de mora e correção monetária"
+        },
+        {
+          "kind": "permission",
+          "who": "credor de precatório (acordo direto)",
+          "what": "Em alternativa, o precatório pode ser pago mediante acordos diretos perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima do valor do crédito atualizado.",
+          "cond": [
+            "não penda recurso ou defesa judicial sobre o crédito",
+            "observados os requisitos da regulamentação editada pelo ente federado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução máxima de 40% (quarenta por cento) do valor do crédito atualizado",
+          "scope": "",
+          "refs": [],
+          "quote": "ou mediante acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima de 40% (quarenta por cento) do valor do crédito atualizado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p21",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e demais entes federativos",
+          "what": "A União e os demais entes federativos, nos montantes que lhes são próprios e desde que aceito por ambas as partes, podem utilizar valores de sentenças transitadas em julgado devidos a pessoa jurídica de direito público para amortizar dívidas, vencidas ou vincendas, nas hipóteses dos incisos I a IV.",
+          "cond": [
+            "desde que aceito por ambas as partes",
+            "nos montantes que lhes são próprios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ficam a União e os demais entes federativos, nos montantes que lhes são próprios, desde que aceito por ambas as partes, autorizados a utilizar valores objeto de sentenças transitadas em julgado devidos a pessoa jurídica de direito público para amortizar dívidas, vencidas ou vincendas:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p21/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e demais entes federativos",
+          "what": "A União e os demais entes podem utilizar valores de sentenças transitadas em julgado para amortizar dívidas nos contratos de refinanciamento cujos créditos sejam detidos pelo ente que figure como devedor na sentença do caput deste artigo.",
+          "cond": [
+            "desde que aceito por ambas as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "nos contratos de refinanciamento cujos créditos sejam detidos pelo ente federativo que figure como devedor na sentença de que trata o caput deste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p21/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e demais entes federativos",
+          "what": "A União e os demais entes podem utilizar valores de sentenças transitadas em julgado para amortizar dívidas nos contratos em que houve prestação de garantia a outro ente federativo.",
+          "cond": [
+            "desde que aceito por ambas as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos contratos em que houve prestação de garantia a outro ente federativo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p21/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e demais entes federativos",
+          "what": "A União e os demais entes podem utilizar valores de sentenças transitadas em julgado para amortizar dívidas nos parcelamentos de tributos ou de contribuições sociais.",
+          "cond": [
+            "desde que aceito por ambas as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos parcelamentos de tributos ou de contribuições sociais; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p21/IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e demais entes federativos",
+          "what": "A União e os demais entes podem utilizar valores de sentenças transitadas em julgado para amortizar dívidas nas obrigações decorrentes do descumprimento de prestação de contas ou de desvio de recursos.",
+          "cond": [
+            "desde que aceito por ambas as partes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nas obrigações decorrentes do descumprimento de prestação de contas ou de desvio de recursos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"A amortização de que trata o § 21 deste artigo:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p22/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (amortização)",
+          "what": "Na amortização de que trata o § 21, nas obrigações vencidas, o valor amortizado é imputado primeiramente às parcelas mais antigas.",
+          "cond": [
+            "obrigações vencidas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p21"
+            }
+          ],
+          "quote": "nas obrigações vencidas, será imputada primeiramente às parcelas mais antigas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes devedores (amortização)",
+          "what": "Na amortização de que trata o § 21, nas obrigações vincendas, o valor de cada parcela devida é reduzido uniformemente, mantida a duração original do respectivo contrato ou parcelamento.",
+          "cond": [
+            "obrigações vincendas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p21"
+            }
+          ],
+          "quote": "nas obrigações vincendas, reduzirá uniformemente o valor de cada parcela devida, mantida a duração original do respectivo contrato ou parcelamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios (administrações diretas e indiretas)",
+          "what": "Os pagamentos de precatórios pelos Estados, pelo DF e pelos Municípios, relativos às suas administrações diretas e indiretas, são limitados a percentual da receita corrente líquida do exercício anterior, de 1% a 5% conforme a faixa do estoque de precatórios em mora (incisos I a IX), observados os §§ 24, 25, 26 e 28.",
+          "cond": [
+            "estoque de precatórios em mora, atualizado monetariamente e acrescido de juros moratórios, apurado em 1º de janeiro"
+          ],
+          "exc": [
+            "observado o disposto nos §§ 24, 25, 26 e 28 deste artigo"
+          ],
+          "when": "",
+          "amt": "de 1% (um por cento) a 5% (cinco por cento) da receita corrente líquida do exercício anterior, conforme a faixa do estoque",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p24"
+            },
+            {
+              "art": "CF:100",
+              "path": "p25"
+            },
+            {
+              "art": "CF:100",
+              "path": "p26"
+            },
+            {
+              "art": "CF:100",
+              "path": "p28"
+            }
+          ],
+          "quote": "Os pagamentos de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios, relativos às suas administrações diretas e indiretas, estão limitados, observado o disposto nos §§ 24, 25, 26 e 28 deste artigo, a:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 1% da receita corrente líquida do exercício anterior para os entes sem estoque e para os entes cujo estoque em mora, em 1º de janeiro, não supera 15% dessa receita.",
+          "cond": [
+            "entes sem estoque de precatórios em mora",
+            "ou com estoque em mora não superior a 15% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "1% (um por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 1,5% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 15% e inferior ou igual a 25% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 15% e inferior ou igual a 25% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "1,5% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "1,5% (um inteiro e cinco décimos por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 2% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 25% e inferior ou igual a 35% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 25% e inferior ou igual a 35% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "2% (dois por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 2,5% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 35% e inferior ou igual a 45% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 35% e inferior ou igual a 45% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "2,5% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "2,5% (dois inteiros e cinco décimos por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/V",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 3% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 45% e inferior ou igual a 55% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 45% e inferior ou igual a 55% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "3% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "3% (três por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/VI",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 3,5% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 55% e inferior ou igual a 65% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 55% e inferior ou igual a 65% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "3,5% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "3,5% (três inteiros e cinco décimos por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/VII",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 4% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 65% e inferior ou igual a 75% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 65% e inferior ou igual a 75% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "4% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "4% (quatro por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/VIII",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 4,5% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 75% e inferior ou igual a 85% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 75% e inferior ou igual a 85% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "4,5% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "4,5% (quatro inteiros e cinco décimos por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p23/IX",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "O limite é de 5% da receita corrente líquida do exercício anterior quando o estoque em mora, em 1º de janeiro, for superior a 85% dessa receita.",
+          "cond": [
+            "estoque em mora superior a 85% da receita corrente líquida, em 1º de janeiro"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "5% da receita corrente líquida do exercício anterior",
+          "scope": "",
+          "refs": [],
+          "quote": "5% (cinco por cento) da receita corrente líquida apurada no exercício financeiro anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p24",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, DF e Municípios",
+          "what": "Os limites percentuais dos incisos I a IX do § 23 devem ser majorados em 0,5 ponto percentual sobre a receita corrente líquida do exercício imediatamente anterior, de forma fixa para o decênio seguinte, caso haja estoque de precatórios em mora.",
+          "cond": [
+            "existência de estoque de precatórios em mora"
+          ],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2036, e a cada período subsequente de 10 (dez) anos",
+          "amt": "0,5 (cinco décimos) ponto percentual",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p23/I"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/II"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/III"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/IV"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/V"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/VI"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/VII"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/VIII"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23/IX"
+            }
+          ],
+          "quote": "deverão ser majorados, de forma fixa para o decênio seguinte, em 0,5 (cinco décimos) ponto percentual"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p25",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, DF e Municípios",
+          "what": "Toda medida efetiva de redução do estoque de precatórios deve ser contabilizada para apurar o cumprimento do plano anual de pagamento de precatórios do respectivo ente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Toda medida efetiva de redução de estoque de precatórios promovida pelos Estados, pelo Distrito Federal e pelos Municípios deverá ser contabilizada para fins de apuração do cumprimento do respectivo plano anual de pagamento de precatórios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p26",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Estados, DF e Municípios",
+          "what": "Os pagamentos de precatórios feitos nos termos dos §§ 11 e 21 não são computados para os limites do § 23.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p11"
+            },
+            {
+              "art": "CF:100",
+              "path": "p21"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23"
+            }
+          ],
+          "quote": "Os pagamentos de precatórios realizados nos termos dos §§ 11 e 21 deste artigo não são considerados para aplicação dos limites de que trata o § 23 deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p27",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a hipótese de recursos não liberados tempestivamente, no todo ou em parte, introduz os incisos I a IV, que carregam as consequências."
+    },
+    {
+      "path": "p27/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "limites do § 23 (Estados, DF e Municípios)",
+          "what": "Se os recursos para precatórios dos Estados, do DF e dos Municípios, observados os limites do § 23, não forem tempestivamente liberados, no todo ou em parte, esses limites ficam suspensos.",
+          "cond": [
+            "recursos não tempestivamente liberados, no todo ou em parte"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p23"
+            }
+          ],
+          "quote": "os limites de que trata o § 23 deste artigo serão suspensos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p27/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente do Tribunal de Justiça local",
+          "what": "Se os recursos não forem tempestivamente liberados, o Presidente do Tribunal de Justiça local determina o sequestro, até o limite do valor devido, das contas do ente federativo inadimplente, para fins de pagamento de precatórios.",
+          "cond": [
+            "recursos não tempestivamente liberados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "até o limite do valor devido",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente do Tribunal de Justiça local determinará o sequestro, até o limite do valor devido, das contas municipais, estaduais ou distrital do ente federativo inadimplente para fins de pagamento de precatórios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p27/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Governador ou Prefeito inadimplente",
+          "what": "O Governador do Estado ou do DF, ou o Prefeito do Município inadimplente, responde na forma da legislação de responsabilidade fiscal e de improbidade administrativa.",
+          "cond": [
+            "ente inadimplente com os recursos de precatórios"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Governador do Estado ou do Distrito Federal ou o Prefeito do Município inadimplente responderá na forma da legislação de responsabilidade fiscal e de improbidade administrativa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p27/IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Estado, DF ou Município inadimplente",
+          "what": "O ente inadimplente fica impedido de receber transferências voluntárias enquanto perdurar a omissão.",
+          "cond": [
+            "ente inadimplente com os recursos de precatórios"
+          ],
+          "exc": [],
+          "when": "enquanto perdurar a omissão",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Estado, o Distrito Federal ou o Município ficará impedido de receber transferências voluntárias, enquanto perdurar a omissão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p28",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados, DF e Municípios",
+          "what": "Os Estados, o DF e os Municípios podem pagar precatórios que superem os limites do § 23, desde que mediante dotação orçamentária específica.",
+          "cond": [
+            "mediante dotação orçamentária específica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p23"
+            }
+          ],
+          "quote": "Os Estados, o Distrito Federal e os Municípios, mediante dotação orçamentária específica, poderão efetuar pagamentos de precatórios que superem os limites previstos no § 23 deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p29",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório estadual, distrital ou municipal",
+          "what": "O credor cujo precatório não foi pago em razão dos §§ 20 ou 23 pode, sem prejuízo dos §§ 9º e 21, optar por acordo direto perante Juízos Auxiliares de Conciliação de Pagamento de Condenações Judiciais, recebendo em parcela única, com renúncia de parcela do valor do crédito.",
+          "cond": [
+            "precatório não pago em razão dos §§ 20 ou 23"
+          ],
+          "exc": [
+            "sem prejuízo dos procedimentos previstos nos §§ 9º e 21 deste artigo"
+          ],
+          "when": "parcela única, até o final do exercício seguinte",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p20"
+            },
+            {
+              "art": "CF:100",
+              "path": "p23"
+            },
+            {
+              "art": "CF:100",
+              "path": "p9"
+            },
+            {
+              "art": "CF:100",
+              "path": "p21"
+            }
+          ],
+          "quote": "É facultado ao credor de precatório dos Estados, do Distrito Federal e dos Municípios que não tenha sido pago em razão do disposto nos §§ 20 ou 23 deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p30",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "entes federativos (contas especiais do Poder Judiciário)",
+          "what": "Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder Judiciário para pagamento de precatórios devem ser excluídos imediatamente do estoque da dívida, para apuração do saldo devedor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder Judiciário destinadas ao pagamento de precatórios deverão ser imediatamente excluídos do estoque da dívida para fins de apuração do saldo devedor"
+        },
+        {
+          "kind": "prohibition",
+          "who": "entes federativos (valores aportados)",
+          "what": "Após a transferência, não incidem juros, correção monetária ou quaisquer acréscimos legais sobre esses valores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a incidência de juros, de correção monetária ou de quaisquer acréscimos legais sobre esses valores após sua transferência"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

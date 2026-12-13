@@ -1,0 +1,158 @@
+{
+ "art": "EC103:28",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurado empregado (inclusive doméstico) e trabalhador avulso",
+     "what": "Até que lei altere as alíquotas da contribuição da Lei nº 8.212/1991 devidas por esses segurados, as alíquotas são as dos incisos I a IV.",
+     "cond": [
+      "até que lei altere as alíquotas da Lei nº 8.212/1991"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Até que lei altere as alíquotas da contribuição de que trata a Lei nº 8.212, de 24 de julho de 1991"
+    }
+   ],
+   "faults": [],
+   "note": "Lead-in: the rates are in incisos I to IV, which carry the duties."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "segurado empregado (inclusive doméstico) e trabalhador avulso",
+     "what": "Até que lei altere as alíquotas, a contribuição da Lei nº 8.212/1991 devida pelo segurado empregado, inclusive o doméstico, e pelo trabalhador avulso é de 7,5% na faixa do salário de contribuição até 1 salário-mínimo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "7,5% (sete inteiros e cinco décimos por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "até 1 (um) salário-mínimo, 7,5% (sete inteiros e cinco décimos por cento);"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "segurado empregado (inclusive doméstico) e trabalhador avulso",
+     "what": "Até que lei altere as alíquotas, a contribuição da Lei nº 8.212/1991 devida pelo segurado empregado, inclusive o doméstico, e pelo trabalhador avulso é de 9% na faixa acima de 1 salário-mínimo até R$ 2.000,00.",
+     "cond": [
+      "salário de contribuição acima de 1 salário-mínimo até R$ 2.000,00"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "9% (nove por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "acima de 1 (um) salário-mínimo até R$ 2.000,00 (dois mil reais), 9% (nove por cento);"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "segurado empregado (inclusive doméstico) e trabalhador avulso",
+     "what": "Até que lei altere as alíquotas, a contribuição da Lei nº 8.212/1991 devida pelo segurado empregado, inclusive o doméstico, e pelo trabalhador avulso é de 12% na faixa de R$ 2.000,01 até R$ 3.000,00.",
+     "cond": [
+      "salário de contribuição de R$ 2.000,01 até R$ 3.000,00"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "12% (doze por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "de R$ 2.000,01 (dois mil reais e um centavo) até R$ 3.000,00 (três mil reais), 12% (doze por cento); e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "segurado empregado (inclusive doméstico) e trabalhador avulso",
+     "what": "Até que lei altere as alíquotas, a contribuição da Lei nº 8.212/1991 devida pelo segurado empregado, inclusive o doméstico, e pelo trabalhador avulso é de 14% na faixa de R$ 3.000,01 até o limite do salário de contribuição.",
+     "cond": [
+      "salário de contribuição acima de R$ 3.000,00"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "14% (quatorze por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "de R$ 3.000,01 (três mil reais e um centavo) até o limite do salário de contribuição, 14% (quatorze por cento)."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "segurado empregado e trabalhador avulso",
+     "what": "As alíquotas do caput são aplicadas de forma progressiva: cada alíquota incide sobre a faixa de valores de seus limites.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:28",
+       "path": ""
+      }
+     ],
+     "quote": "serão aplicadas de forma progressiva sobre o salário de contribuição do segurado"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "segurado empregado e trabalhador avulso",
+     "what": "Os valores do caput são reajustados a partir da entrada em vigor da EC, na mesma data e pelo mesmo índice dos benefícios do RGPS, ressalvados os vinculados ao salário-mínimo.",
+     "cond": [],
+     "exc": [
+      "ressalvados aqueles vinculados ao salário-mínimo, aos quais se aplica a legislação específica"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:28",
+       "path": ""
+      }
+     ],
+     "quote": "serão reajustados, a partir da data de entrada em vigor desta Emenda Constitucional, na mesma data e com o mesmo índice"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

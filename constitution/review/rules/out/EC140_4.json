@@ -1,0 +1,180 @@
+{
+  "art": "EC140:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"poderão aposentar-se voluntariamente quando preencherem, cumulativamente, os seguintes requisitos:\" introduces items I to IV, which carry the requirements."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "agentes comunitários de saúde e de combate às endemias vinculados a RPPS, admitidos até a Emenda",
+          "what": "Para a aposentadoria voluntária, cumulativamente com os demais requisitos, exige-se idade de 60 (sessenta) anos, se mulher, e 63 (sessenta e três) anos, se homem.",
+          "cond": [
+            "cumulatividade com os demais requisitos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60 (sessenta) anos (mulher) e 63 (sessenta e três) anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "60 (sessenta) anos de idade, se mulher, e 63 (sessenta e três) anos de idade, se homem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "agentes comunitários de saúde e de combate às endemias vinculados a RPPS, admitidos até a Emenda",
+          "what": "Para a aposentadoria voluntária, cumulativamente com os demais requisitos, exige-se 15 (quinze) anos de tempo de contribuição.",
+          "cond": [
+            "cumulatividade com os demais requisitos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "15 (quinze) anos de tempo de contribuição",
+          "scope": "",
+          "refs": [],
+          "quote": "15 (quinze) anos de tempo de contribuição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "agentes comunitários de saúde e de combate às endemias vinculados a RPPS, admitidos até a Emenda",
+          "what": "Para a aposentadoria voluntária, cumulativamente com os demais requisitos, exige-se 10 (dez) anos de efetivo exercício na respectiva atividade profissional.",
+          "cond": [
+            "cumulatividade com os demais requisitos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "10 (dez) anos de efetivo exercício",
+          "scope": "",
+          "refs": [],
+          "quote": "10 (dez) anos de efetivo exercício na respectiva atividade profissional; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "agentes comunitários de saúde e de combate às endemias vinculados a RPPS, admitidos até a Emenda",
+          "what": "Para a aposentadoria voluntária, cumulativamente com os demais requisitos, exige-se somatório de idade e tempo de contribuição, com frações, de 83 (oitenta e três) pontos, se mulher, e 86 (oitenta e seis) pontos, se homem.",
+          "cond": [
+            "cumulatividade com os demais requisitos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "83 (oitenta e três) pontos (mulher) e 86 (oitenta e seis) pontos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:4",
+              "path": "p1"
+            }
+          ],
+          "quote": "somatório da idade e do tempo de contribuição, incluídas as frações, equivalente a 83 (oitenta e três) pontos, se mulher, e a 86 (oitenta e seis) pontos, se homem, observado o disposto no § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "agentes comunitários de saúde e de combate às endemias (RPPS)",
+          "what": "A idade e o tempo de contribuição serão apurados em dias para o cálculo do somatório de pontos do inciso IV.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:4",
+              "path": "IV"
+            }
+          ],
+          "quote": "A idade e o tempo de contribuição serão apurados em dias para o cálculo do somatório de pontos a que se refere o inciso IV do caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "agentes comunitários de saúde e de combate às endemias",
+          "what": "Para o cômputo do efetivo exercício do inciso III, considera-se o período de afastamento para mandato classista da categoria e o tempo laborado como readaptado, desde que a readaptação tenha decorrido de acidente de trabalho, de doença profissional ou de doença do trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins de cômputo do efetivo exercício do inciso III do caput",
+          "refs": [
+            {
+              "art": "EC140:4",
+              "path": "III"
+            }
+          ],
+          "quote": "Para fins de cômputo do efetivo exercício da atividade de que trata o inciso III do caput deste artigo,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentados nesse regime (RPPS)",
+          "what": "Os proventos observarão a integralidade e a paridade, na forma dos §§ 3º, 4º e 5º do art. 3º desta Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:3",
+              "path": "p3"
+            },
+            {
+              "art": "EC140:3",
+              "path": "p4"
+            },
+            {
+              "art": "EC140:3",
+              "path": "p5"
+            }
+          ],
+          "quote": "Os proventos das aposentadorias concedidas nos termos deste artigo observarão a integralidade e a paridade, na forma dos §§ 3º, 4º e 5º do art. 3º desta Emenda Constitucional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

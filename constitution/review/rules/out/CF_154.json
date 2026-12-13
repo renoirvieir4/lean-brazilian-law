@@ -1,0 +1,75 @@
+{
+  "art": "CF:154",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A União poderá instituir:' introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Mediante lei complementar, a União pode instituir impostos não previstos no art. 153, desde que sejam não cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados na Constituição.",
+          "cond": [
+            "mediante lei complementar",
+            "impostos não previstos no art. 153",
+            "não cumulativos",
+            "sem fato gerador ou base de cálculo próprios dos discriminados na Constituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": ""
+            }
+          ],
+          "quote": "mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Na iminência ou no caso de guerra externa, a União pode instituir impostos extraordinários, compreendidos ou não em sua competência tributária.",
+          "cond": [
+            "na iminência ou no caso de guerra externa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária"
+        },
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Os impostos extraordinários devem ser suprimidos gradativamente, cessadas as causas de sua criação.",
+          "cond": [
+            "cessadas as causas de sua criação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os quais serão suprimidos, gradativamente, cessadas as causas de sua criação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

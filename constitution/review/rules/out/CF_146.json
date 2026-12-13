@@ -1,0 +1,401 @@
+{
+  "art": "CF:146",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Cabe à lei complementar:' introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar regular as limitações constitucionais ao poder de tributar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "regular as limitações constitucionais ao poder de tributar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:' introduz as alíneas a a d, que carregam as regras."
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar estabelecer normas gerais sobre a definição de tributos e de suas espécies e, quanto aos impostos discriminados na Constituição, sobre seus fatos geradores, bases de cálculo e contribuintes.",
+          "cond": [
+            "quanto a fatos geradores, bases de cálculo e contribuintes, apenas em relação aos impostos discriminados na Constituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar estabelecer normas gerais sobre obrigação, lançamento, crédito, prescrição e decadência tributários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "obrigação, lançamento, crédito, prescrição e decadência tributários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar estabelecer normas gerais em matéria de legislação tributária sobre o adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos dos arts. 156-A e 195, V.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar estabelecer normas gerais em matéria de legislação tributária sobre a definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos dos arts. 155, II, e 156-A, das contribuições sociais do art. 195, I e V, e § 12, e da contribuição do art. 239.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "II"
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "I"
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            },
+            {
+              "art": "CF:195",
+              "path": "p12"
+            },
+            {
+              "art": "CF:239",
+              "path": ""
+            }
+          ],
+          "quote": "definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar de que trata o art. 146, III, d",
+          "what": "A lei complementar de que trata o art. 146, III, d, também pode instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observadas as condições dos incisos I a IV deste parágrafo.",
+          "cond": [
+            "lei complementar de que trata o art. 146, III, d"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:146",
+              "path": "III/d"
+            }
+          ],
+          "quote": "A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que:"
+        }
+      ],
+      "faults": [],
+      "note": "Citação 'inciso III, d': o texto se refere à alínea d do inciso III do caput (art. 146, III, d). A leitura automática a apontou para p1/III, que não pode ser o dispositivo visado; a referência foi corrigida para III/d."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contribuinte",
+          "what": "O regime único é opcional para o contribuinte.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será opcional para o contribuinte;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "A lei complementar pode estabelecer condições de enquadramento diferenciadas por Estado para o regime único.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão ser estabelecidas condições de enquadramento diferenciadas por Estado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "entes federados (arrecadação)",
+          "what": "O recolhimento do regime único será unificado e centralizado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o recolhimento será unificado e centralizado"
+        },
+        {
+          "kind": "duty",
+          "who": "entes federados",
+          "what": "A parcela de recursos pertencente a cada ente federado será distribuída de imediato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata"
+        },
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios (distribuição)",
+          "what": "É vedada qualquer retenção ou condicionamento na distribuição da parcela de recursos devida aos entes federados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada qualquer retenção ou condicionamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "entes federados",
+          "what": "A arrecadação, a fiscalização e a cobrança podem ser compartilhadas pelos entes federados, desde que adotado cadastro nacional único de contribuintes.",
+          "cond": [
+            "adotado cadastro nacional único de contribuintes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "optante pelo regime único",
+          "what": "O optante pelo regime único pode apurar e recolher os tributos dos arts. 156-A e 195, V nos termos desses artigos; nesse caso, as parcelas relativas a eles não são cobradas pelo regime único.",
+          "cond": [
+            "optante pelo regime único de que trata o § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            },
+            {
+              "art": "CF:146",
+              "path": "p1"
+            }
+          ],
+          "quote": "É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção:' introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "contribuinte optante pelo regime único",
+          "what": "Enquanto perdurar a opção, não se apropria crédito dos tributos dos arts. 156-A e 195, V pelo contribuinte optante pelo regime único.",
+          "cond": [
+            "recolhimento dos tributos por meio do regime único",
+            "enquanto perdurar a opção"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "adquirente não optante pelo regime único",
+          "what": "Enquanto perdurar a opção, o adquirente não optante pode apropriar créditos dos tributos dos arts. 156-A e 195, V sobre bens materiais ou imateriais, inclusive direitos, e serviços do optante.",
+          "cond": [
+            "enquanto perdurar a opção",
+            "aquisição de bens ou serviços do optante"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "montante equivalente ao cobrado por meio do regime único",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            },
+            {
+              "art": "CF:146",
+              "path": "p1"
+            }
+          ],
+          "quote": "será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

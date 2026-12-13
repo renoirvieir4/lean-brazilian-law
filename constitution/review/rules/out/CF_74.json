@@ -1,0 +1,156 @@
+{
+  "art": "CF:74",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poderes Legislativo, Executivo e Judiciário",
+          "what": "Os Poderes Legislativo, Executivo e Judiciário devem manter, de forma integrada, sistema de controle interno, com as finalidades dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Sistema de controle interno dos Poderes",
+          "what": "O controle interno tem a finalidade de avaliar o cumprimento das metas do plano plurianual, a execução dos programas de governo e dos orçamentos da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Sistema de controle interno dos Poderes",
+          "what": "O controle interno tem a finalidade de comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão nos órgãos e entidades da administração federal, e a aplicação de recursos públicos por entidades de direito privado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração federal, bem como da aplicação de recursos públicos por entidades de direito privado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Sistema de controle interno dos Poderes",
+          "what": "O controle interno tem a finalidade de exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Sistema de controle interno dos Poderes",
+          "what": "O controle interno tem a finalidade de apoiar o controle externo no exercício de sua missão institucional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "apoiar o controle externo no exercício de sua missão institucional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Responsáveis pelo controle interno",
+          "what": "Os responsáveis pelo controle interno devem dar ciência ao TCU de qualquer irregularidade ou ilegalidade de que tomem conhecimento.",
+          "cond": [
+            "conhecimento de irregularidade ou ilegalidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária."
+        },
+        {
+          "kind": "effect",
+          "who": "Responsáveis pelo controle interno",
+          "what": "A omissão em dar ciência ao TCU sujeita o responsável à responsabilidade solidária.",
+          "cond": [
+            "omissão em dar ciência ao TCU"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de responsabilidade solidária"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Qualquer cidadão, partido político, associação ou sindicato",
+          "what": "Qualquer cidadão, partido político, associação ou sindicato tem legitimidade para denunciar irregularidades ou ilegalidades ao TCU.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

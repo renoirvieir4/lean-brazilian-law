@@ -1,0 +1,248 @@
+{
+  "art": "ADCT:77",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Até o exercício de 2004, os recursos mínimos aplicados em ações e serviços públicos de saúde equivalem aos valores dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "até o exercício financeiro de 2004",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até o exercício financeiro de 2004, os recursos mínimos aplicados nas ações e serviços públicos de saúde serão equivalentes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('no caso da União:'); the alíneas a and b carry the rules."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "No ano 2000, a União aplica em saúde o montante empenhado em 1999 acrescido de, no mínimo, cinco por cento.",
+          "cond": [],
+          "exc": [],
+          "when": "ano 2000",
+          "amt": "montante de 1999 acrescido de, no mínimo, cinco por cento",
+          "scope": "",
+          "refs": [],
+          "quote": "no ano 2000, o montante empenhado em ações e serviços públicos de saúde no exercício financeiro de 1999 acrescido de, no mínimo, cinco por cento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Do ano 2001 ao ano 2004, a União aplica em saúde o valor do ano anterior corrigido pela variação nominal do PIB.",
+          "cond": [],
+          "exc": [],
+          "when": "do ano 2001 ao ano 2004",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do ano 2001 ao ano 2004, o valor apurado no ano anterior, corrigido pela variação nominal do Produto Interno Bruto - PIB;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados e Distrito Federal",
+          "what": "Estados e DF aplicam em saúde doze por cento da arrecadação dos impostos do art. 155 e dos recursos dos arts. 157 e 159, I, a, e II, deduzidas as parcelas transferidas aos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "doze por cento",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": ""
+            },
+            {
+              "art": "CF:157",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            }
+          ],
+          "quote": "no caso dos Estados e do Distrito Federal, doze por cento do produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas que forem transferidas aos respectivos Municípios; e"
+        }
+      ],
+      "faults": [],
+      "note": "Machine read resolved the 'inciso II' of the list 'arts. 157 e 159, inciso I, alínea a, e inciso II' to ADCT:77 II (same article). In context it is art. 159, II; refs given accordingly."
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios e Distrito Federal",
+          "what": "Municípios e DF aplicam em saúde quinze por cento da arrecadação dos impostos do art. 156 e dos recursos dos arts. 158 e 159, I, b, e § 3º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quinze por cento",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156",
+              "path": ""
+            },
+            {
+              "art": "CF:158",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:159",
+              "path": "p3"
+            }
+          ],
+          "quote": "no caso dos Municípios e do Distrito Federal, quinze por cento do produto da arrecadação dos impostos a que se refere o art. 156 e dos recursos de que tratam os arts. 158 e 159, inciso I, alínea b e § 3º."
+        }
+      ],
+      "faults": [],
+      "note": "The '§ 3º' of the list 'arts. 158 e 159, inciso I, alínea b e § 3º' is art. 159 § 3º (machine read as ADCT 77 § 3º); refs given accordingly."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios que apliquem menos que o fixado",
+          "what": "Os entes que aplicam percentuais inferiores aos dos incisos II e III devem elevá-los gradualmente até 2004, reduzindo a diferença em pelo menos um quinto por ano; a partir de 2000, a aplicação é de pelo menos sete por cento.",
+          "cond": [],
+          "exc": [],
+          "when": "até o exercício financeiro de 2004",
+          "amt": "pelo menos sete por cento a partir de 2000; diferença reduzida em pelo menos um quinto por ano",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:77",
+              "path": "II"
+            },
+            {
+              "art": "ADCT:77",
+              "path": "III"
+            }
+          ],
+          "quote": "deverão elevá-los gradualmente, até o exercício financeiro de 2004, reduzida a diferença à razão de, pelo menos, um quinto por ano, sendo que, a partir de 2000, a aplicação será de pelo menos sete por cento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Quinze por cento, no mínimo, dos recursos da União apurados neste artigo são aplicados nos Municípios, pelo critério populacional, em ações básicas de saúde.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quinze por cento, no mínimo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:77",
+              "path": ""
+            }
+          ],
+          "quote": "quinze por cento, no mínimo, serão aplicados nos Municípios, segundo o critério populacional, em ações e serviços básicos de saúde, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Os recursos de saúde dos Estados, do DF e dos Municípios, e os transferidos pela União para a mesma finalidade, são aplicados por Fundo de Saúde acompanhado e fiscalizado por Conselho de Saúde.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo do disposto no art. 74 da Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:74",
+              "path": ""
+            }
+          ],
+          "quote": "serão aplicados por meio de Fundo de Saúde que será acompanhado e fiscalizado por Conselho de Saúde, sem prejuízo do disposto no art. 74 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Na ausência da lei complementar do art. 198, § 3º, a partir de 2005 aplica-se a todos os entes o disposto neste artigo.",
+          "cond": [
+            "ausência da lei complementar do art. 198, § 3º"
+          ],
+          "exc": [],
+          "when": "a partir do exercício financeiro de 2005",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p3"
+            },
+            {
+              "art": "ADCT:77",
+              "path": ""
+            }
+          ],
+          "quote": "Na ausência da lei complementar a que se refere o art. 198, § 3º, a partir do exercício financeiro de 2005, aplicar-se-á à União, aos Estados, ao Distrito Federal e aos Municípios o disposto neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": "Spent transition: the condition (\"na ausência da lei complementar do art. 198, § 3º\") has been overtaken by the complementary law of art. 198, § 3º (LC 141/2012); not flagged."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "art": "CF:63",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Não será admitido aumento da despesa prevista:'); os incisos I e II indicam os projetos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "parlamentares (projetos de lei)",
+          "what": "Não será admitido aumento da despesa prevista nos projetos de iniciativa exclusiva do Presidente da República, ressalvado o disposto no art. 166, § 3º e § 4º.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no art. 166, § 3º e § 4º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166",
+              "path": "p3"
+            },
+            {
+              "art": "CF:166",
+              "path": "p4"
+            }
+          ],
+          "quote": "nos projetos de iniciativa exclusiva do Presidente da República, ressalvado o disposto no art. 166, § 3º e § 4º;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "parlamentares (projetos de lei)",
+          "what": "Não será admitido aumento da despesa prevista nos projetos sobre organização dos serviços administrativos da Câmara dos Deputados, do Senado Federal, dos Tribunais Federais e do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos projetos sobre organização dos serviços administrativos da Câmara dos Deputados, do Senado Federal, dos Tribunais Federais e do Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

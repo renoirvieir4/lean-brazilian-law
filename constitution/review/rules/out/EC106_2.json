@@ -1,0 +1,74 @@
+{
+ "art": "EC106:2",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Poder Executivo federal",
+     "what": "Para enfrentar a calamidade e seus efeitos, no seu período de duração, o Poder Executivo federal pode adotar processos simplificados de contratação de pessoal, temporária e emergencial, e de obras, serviços e compras, que assegurem, quando possível, competição e igualdade de condições a todos os concorrentes.",
+     "cond": [
+      "propósito exclusivo de enfrentar a calamidade e seus efeitos",
+      "período de duração da calamidade",
+      "processos que assegurem, quando possível, competição e igualdade de condições a todos os concorrentes"
+     ],
+     "exc": [
+      "sem prejuízo da tutela dos órgãos de controle"
+     ],
+     "when": "durante o período de duração da calamidade",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "poderá adotar processos simplificados de contratação de pessoal, em caráter temporário e emergencial"
+    },
+    {
+     "kind": "immunity",
+     "who": "Poder Executivo federal",
+     "what": "Na contratação de pessoal do inciso IX do caput do art. 37 CF, fica dispensada a observância do § 1º do art. 169 CF, limitada essa dispensa às situações do inciso IX.",
+     "cond": [
+      "contratação de que trata o inciso IX do caput do art. 37 CF"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:169",
+       "path": "p1"
+      },
+      {
+       "art": "CF:37",
+       "path": "IX"
+      }
+     ],
+     "quote": "dispensada a observância do § 1º do art. 169 da Constituição Federal na contratação de que trata o inciso IX do caput do art. 37 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "União",
+     "what": "Na distribuição de equipamentos e insumos de saúde indispensáveis à calamidade, a União adota critérios objetivos, devidamente publicados, para a destinação a Estados e Municípios.",
+     "cond": [
+      "distribuição de equipamentos e insumos de saúde imprescindíveis ao enfrentamento da calamidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a União adotará critérios objetivos, devidamente publicados, para a respectiva destinação a Estados e a Municípios"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

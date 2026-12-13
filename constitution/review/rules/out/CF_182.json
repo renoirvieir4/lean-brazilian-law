@@ -1,0 +1,198 @@
+{
+  "art": "CF:182",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público municipal",
+          "what": "A política de desenvolvimento urbano, executada pelo Poder Público municipal segundo diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar dos habitantes.",
+          "cond": [
+            "diretrizes gerais fixadas em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Município",
+          "what": "O plano diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é o instrumento básico da política de desenvolvimento e de expansão urbana."
+        },
+        {
+          "kind": "duty",
+          "who": "Município com mais de vinte mil habitantes",
+          "what": "Cidades com mais de vinte mil habitantes devem ter plano diretor aprovado pela Câmara Municipal.",
+          "cond": [
+            "cidade com mais de vinte mil habitantes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vinte mil habitantes",
+          "scope": "",
+          "refs": [],
+          "quote": "O plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "proprietário de imóvel urbano",
+          "what": "A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor.",
+          "cond": [
+            "atende às exigências fundamentais de ordenação da cidade expressas no plano diretor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário de imóvel urbano desapropriado",
+          "what": "A desapropriação de imóvel urbano é feita com prévia e justa indenização em dinheiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro."
+        }
+      ],
+      "faults": [],
+      "note": "A desapropriação-sanção do § 4º, III (paga em títulos da dívida pública) é regra especial e prevalece; não há conflito."
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Público municipal",
+          "what": "O Poder Público municipal pode, mediante lei específica para área do plano diretor, exigir, nos termos da lei federal, que o proprietário de solo urbano não edificado, subutilizado ou não utilizado promova seu adequado aproveitamento, sob pena das sanções dos incisos I a III, sucessivamente.",
+          "cond": [
+            "lei específica",
+            "área incluída no plano diretor",
+            "solo urbano não edificado, subutilizado ou não utilizado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Público municipal",
+          "what": "Sob pena de sanção sucessiva do § 4º, o Município pode impor parcelamento ou edificação compulsórios do imóvel.",
+          "cond": [
+            "descumprimento da exigência do § 4º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "parcelamento ou edificação compulsórios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Município",
+          "what": "Sob pena de sanção sucessiva do § 4º, o Município pode impor imposto sobre a propriedade predial e territorial urbana progressivo no tempo.",
+          "cond": [
+            "descumprimento da exigência do § 4º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "imposto sobre a propriedade predial e territorial urbana progressivo no tempo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Município (desapropriante)",
+          "what": "Sob pena de sanção sucessiva do § 4º, o Município pode desapropriar imóvel pagando com títulos da dívida pública de emissão previamente aprovada pelo Senado Federal.",
+          "cond": [
+            "títulos da dívida pública de emissão previamente aprovada pelo Senado Federal",
+            "descumprimento da exigência do § 4º"
+          ],
+          "exc": [],
+          "when": "resgate em até dez anos, em parcelas anuais, iguais e sucessivas",
+          "amt": "dez anos (prazo máximo de resgate)",
+          "scope": "",
+          "refs": [],
+          "quote": "desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas"
+        },
+        {
+          "kind": "right",
+          "who": "proprietário desapropriado com títulos",
+          "what": "Na desapropriação com títulos, são assegurados ao proprietário o valor real da indenização e os juros legais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurados o valor real da indenização e os juros legais."
+        }
+      ],
+      "faults": [],
+      "note": "Dez anos de resgate (dívida pública, art. 182, § 4º, III) e vinte anos de resgate do art. 184 (dívida agrária) são títulos diferentes; não há conflito."
+    }
+  ]
+}

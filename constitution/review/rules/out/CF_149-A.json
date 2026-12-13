@@ -1,0 +1,62 @@
+{
+  "art": "CF:149-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios e Distrito Federal",
+          "what": "Os Municípios e o Distrito Federal podem instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos.",
+          "cond": [
+            "na forma das respectivas leis",
+            "para custeio, expansão e melhoria de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos"
+          ],
+          "exc": [
+            "observado o disposto no art. 150, I e III"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "I"
+            },
+            {
+              "art": "CF:150",
+              "path": "III"
+            }
+          ],
+          "quote": "Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Municípios e Distrito Federal",
+          "what": "A contribuição do caput pode ser cobrada na fatura de consumo de energia elétrica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149-A",
+              "path": ""
+            }
+          ],
+          "quote": "É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

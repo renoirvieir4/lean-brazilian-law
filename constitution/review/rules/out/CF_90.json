@@ -1,0 +1,89 @@
+{
+  "art": "CF:90",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Compete ao Conselho da República pronunciar-se sobre:'; the incisos carry the competences."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho da República",
+          "what": "Compete ao Conselho da República pronunciar-se sobre intervenção federal, estado de defesa e estado de sítio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "intervenção federal, estado de defesa e estado de sítio;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho da República",
+          "what": "Compete ao Conselho da República pronunciar-se sobre as questões relevantes para a estabilidade das instituições democráticas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as questões relevantes para a estabilidade das instituições democráticas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Presidente da República; Ministro de Estado",
+          "what": "O Presidente pode convocar Ministro de Estado para participar da reunião do Conselho quando constar da pauta questão relacionada com o respectivo Ministério.",
+          "cond": [
+            "questão relacionada ao respectivo Ministério constar da pauta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente da República poderá convocar Ministro de Estado para participar da reunião do Conselho, quando constar da pauta questão relacionada com o respectivo Ministério."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Legislador federal",
+          "what": "A lei deve regular a organização e o funcionamento do Conselho da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei regulará a organização e o funcionamento do Conselho da República."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+ "art": "CF:138",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Presidente da República (decreto de estado de sítio)",
+     "what": "O decreto do estado de sítio deve indicar sua duração, as normas necessárias à sua execução e as garantias constitucionais que ficam suspensas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O decreto do estado de sítio indicará sua duração, as normas necessárias a sua execução e as garantias constitucionais que ficarão suspensas,"
+    },
+    {
+     "kind": "power",
+     "who": "Presidente da República",
+     "what": "Depois de publicado o decreto do estado de sítio, o Presidente da República designa o executor das medidas específicas e as áreas abrangidas.",
+     "cond": [
+      "decreto publicado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e, depois de publicado, o Presidente da República designará o executor das medidas específicas e as áreas abrangidas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Presidente da República (decreto de estado de sítio)",
+     "what": "O estado de sítio decretado com fundamento no art. 137, I, não pode ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior a trinta dias.",
+     "cond": [
+      "estado de sítio decretado com fundamento no art. 137, I"
+     ],
+     "exc": [],
+     "when": "não superior a trinta dias; cada prorrogação não superior a esse prazo",
+     "amt": "trinta dias",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:137",
+       "path": "I"
+      }
+     ],
+     "quote": "não poderá ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior;"
+    },
+    {
+     "kind": "permission",
+     "who": "Presidente da República (decreto de estado de sítio)",
+     "what": "O estado de sítio decretado com fundamento no art. 137, II, pode durar por todo o tempo que perdurar a guerra ou a agressão armada estrangeira.",
+     "cond": [
+      "estado de sítio decretado com fundamento no art. 137, II"
+     ],
+     "exc": [],
+     "when": "por todo o tempo que perdurar a guerra ou a agressão armada estrangeira",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:137",
+       "path": "II"
+      }
+     ],
+     "quote": "no do inciso II, poderá ser decretado por todo o tempo que perdurar a guerra ou a agressão armada estrangeira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente do Senado Federal",
+     "what": "Solicitada autorização para decretar estado de sítio durante o recesso parlamentar, o Presidente do Senado Federal deve convocar de imediato o Congresso Nacional extraordinariamente, para se reunir dentro de cinco dias e apreciar o ato.",
+     "cond": [
+      "autorização para estado de sítio solicitada durante o recesso parlamentar"
+     ],
+     "exc": [],
+     "when": "de imediato; reunião dentro de cinco dias",
+     "amt": "cinco dias",
+     "scope": "",
+     "refs": [],
+     "quote": "Solicitada autorização para decretar o estado de sítio durante o recesso parlamentar, o Presidente do Senado Federal, de imediato, convocará extraordinariamente o Congresso Nacional para se reunir dentro de cinco dias, a fim de apreciar o ato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional deve permanecer em funcionamento até o término das medidas coercitivas.",
+     "cond": [
+      "vigência das medidas coercitivas do estado de sítio"
+     ],
+     "exc": [],
+     "when": "até o término das medidas coercitivas",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Congresso Nacional permanecerá em funcionamento até o término das medidas coercitivas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

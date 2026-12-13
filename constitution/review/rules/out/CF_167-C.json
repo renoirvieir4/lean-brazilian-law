@@ -1,0 +1,48 @@
+{
+  "art": "CF:167-C",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Executivo federal",
+          "what": "Com o propósito exclusivo de enfrentar a calamidade pública e seus efeitos, no seu período de duração, o Poder Executivo federal pode adotar processos simplificados de contratação de pessoal, em caráter temporário e emergencial, e de obras, serviços e compras que assegurem, quando possível, competição e igualdade de condições.",
+          "cond": [
+            "propósito exclusivo de enfrentamento da calamidade pública",
+            "no período de duração da calamidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Poder Executivo federal pode adotar processos simplificados de contratação de pessoal, em caráter temporário e emergencial, e de obras, serviços e compras que assegurem, quando possível, competição e igualdade de condições a todos os concorrentes"
+        },
+        {
+          "kind": "immunity",
+          "who": "Poder Executivo federal (contratação temporária)",
+          "what": "Na contratação temporária do inciso IX do caput do art. 37, fica dispensada a observância do § 1º do art. 169, limitada às situações desse inciso, sem prejuízo do controle dos órgãos competentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": "p1"
+            },
+            {
+              "art": "CF:37",
+              "path": "IX"
+            }
+          ],
+          "quote": "dispensada a observância do § 1º do art. 169 na contratação de que trata o inciso IX do caput do art. 37 desta Constituição, limitada a dispensa às situações de que trata o referido inciso"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

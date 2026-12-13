@@ -1,0 +1,611 @@
+{
+  "art": "EC103:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal ingressado em cargo efetivo até a entrada em vigor desta Emenda",
+          "what": "O servidor federal ingressado até a EC pode aposentar-se voluntariamente quando preencher, cumulativamente, os requisitos dos incisos I a V (idade, contribuição, tempo de serviço, tempo no cargo e pontos).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O servidor público federal que tenha ingressado no serviço público em cargo efetivo até a data de entrada em vigor desta Emenda Constitucional poderá aposentarse voluntariamente quando preencher, cumulativamente, os seguintes requisitos:"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "poderá aposentarse voluntariamente",
+          "why": "'aposentarse' lacks the hyphen of the enclitic 'aposentar-se', as written in arts. 5º, 10, 18, 20 and 21 of the same amendment; EC 103/2019 as published in the DOU reads 'aposentar-se', so the slip is in the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal ingressado em cargo efetivo até a entrada em vigor desta Emenda",
+          "what": "Requisito de idade para a aposentadoria voluntária do caput: 56 anos (mulher) e 61 anos (homem), observado o § 1º.",
+          "cond": [
+            "cumulativamente com os demais requisitos do caput"
+          ],
+          "exc": [
+            "observado o disposto no § 1º"
+          ],
+          "when": "",
+          "amt": "56 anos (mulher); 61 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "p1"
+            }
+          ],
+          "quote": "56 (cinquenta e seis) anos de idade, se mulher, e 61 (sessenta e um) anos de idade, se homem, observado o disposto no § 1º;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal ingressado em cargo efetivo até a entrada em vigor desta Emenda",
+          "what": "Requisito de contribuição para a aposentadoria voluntária do caput: 30 anos (mulher) e 35 anos (homem).",
+          "cond": [
+            "cumulativamente com os demais requisitos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "30 anos de contribuição (mulher); 35 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal ingressado em cargo efetivo até a entrada em vigor desta Emenda",
+          "what": "Requisito de tempo de efetivo exercício no serviço público para a aposentadoria voluntária do caput: 20 anos.",
+          "cond": [
+            "cumulativamente com os demais requisitos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "20 anos",
+          "scope": "",
+          "refs": [],
+          "quote": "20 (vinte) anos de efetivo exercício no serviço público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal ingressado em cargo efetivo até a entrada em vigor desta Emenda",
+          "what": "Requisito de tempo no cargo efetivo em que se der a aposentadoria, para o caput: 5 anos.",
+          "cond": [
+            "cumulativamente com os demais requisitos do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "5 anos",
+          "scope": "",
+          "refs": [],
+          "quote": "5 (cinco) anos no cargo efetivo em que se der a aposentadoria; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal ingressado em cargo efetivo até a entrada em vigor desta Emenda",
+          "what": "Somatório de idade e tempo de contribuição, com frações, de 86 pontos (mulher) e 96 pontos (homem), observados os §§ 2º e 3º (pontuação progressiva).",
+          "cond": [
+            "cumulativamente com os demais requisitos do caput"
+          ],
+          "exc": [
+            "observado o disposto nos §§ 2º e 3º"
+          ],
+          "when": "",
+          "amt": "86 pontos (mulher); 96 pontos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "p2"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p3"
+            }
+          ],
+          "quote": "somatório da idade e do tempo de contribuição, incluídas as frações, equivalente a 86 (oitenta e seis) pontos, se mulher, e 96 (noventa e seis) pontos, se homem, observado o disposto nos §§ 2º e 3º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal de que trata o caput",
+          "what": "A partir de 1º de janeiro de 2022, a idade mínima do inciso I passa a ser de 57 anos (mulher) e 62 anos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2022",
+          "amt": "57 anos (mulher); 62 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "I"
+            }
+          ],
+          "quote": "A partir de 1º de janeiro de 2022, a idade mínima a que se refere o inciso I do caput será de 57 (cinquenta e sete) anos de idade, se mulher, e 62 (sessenta e dois) anos de idade, se homem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal de que trata o caput",
+          "what": "A partir de 1º de janeiro de 2020, a pontuação do inciso V cresce 1 ponto a cada ano, até o limite de 100 pontos (mulher) e 105 pontos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2020",
+          "amt": "1 ponto por ano; limite de 100 pontos (mulher) e 105 pontos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "V"
+            }
+          ],
+          "quote": "A partir de 1º de janeiro de 2020, a pontuação a que se refere o inciso V do caput será acrescida a cada ano de 1 (um) ponto, até atingir o limite de 100 (cem) pontos, se mulher, e de 105 (cento e cinco) pontos, se homem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "servidor público federal de que trata o caput",
+          "what": "A idade e o tempo de contribuição são apurados em dias para o cálculo do somatório de pontos do inciso V e do § 2º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "V"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p2"
+            }
+          ],
+          "quote": "A idade e o tempo de contribuição serão apurados em dias para o cálculo do somatório de pontos a que se referem o inciso V do caput e o § 2º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o § 4º apenas introduz os requisitos do professor, que são os incisos I a III do § 4º (p4/I a p4/III), em substituição aos incisos I e II do caput."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "professor de magistério exclusivo na educação infantil, no ensino fundamental e no médio ingressado até a EC",
+          "what": "Para o professor, o requisito de idade do inciso I do caput é de 51 anos (mulher) e 56 anos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "51 anos (mulher); 56 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "I"
+            }
+          ],
+          "quote": "51 (cinquenta e um) anos de idade, se mulher, e 56 (cinquenta e seis) anos de idade, se homem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "professor de magistério exclusivo na educação infantil, no ensino fundamental e no médio ingressado até a EC",
+          "what": "Para o professor, o requisito de contribuição do inciso II do caput é de 25 anos (mulher) e 30 anos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "25 anos de contribuição (mulher); 30 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "II"
+            }
+          ],
+          "quote": "25 (vinte e cinco) anos de contribuição, se mulher, e 30 (trinta) anos de contribuição, se homem; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "professor de magistério exclusivo na educação infantil, no ensino fundamental e no médio ingressado até a EC",
+          "what": "A partir de 1º de janeiro de 2022, a idade do professor passa a ser de 52 anos (mulher) e 57 anos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2022",
+          "amt": "52 anos (mulher); 57 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "I"
+            }
+          ],
+          "quote": "52 (cinquenta e dois) anos de idade, se mulher, e 57 (cinquenta e sete) anos de idade, se homem, a partir de 1º de janeiro de 2022."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "professor de que trata o § 4º",
+          "what": "O somatório de idade e contribuição do professor é de 81 pontos (mulher) e 91 pontos (homem), acrescido de 1 ponto por ano a partir de 1º de janeiro de 2020, até 92 (mulher) e 100 (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2020",
+          "amt": "81 pontos (mulher) e 91 pontos (homem), com acréscimo de 1 ponto por ano até 92 e 100 pontos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "V"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p4"
+            }
+          ],
+          "quote": "será de 81 (oitenta e um) pontos, se mulher, e 91 (noventa e um) pontos, se homem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: os proventos das aposentadorias corresponderão aos incisos I e II do § 6º."
+    },
+    {
+      "path": "p6/I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor público que ingressou em cargo efetivo até 31 de dezembro de 2003 e não fez a opção do § 16 do art. 40 da CF",
+          "what": "Os proventos correspondem à totalidade da remuneração no cargo efetivo em que se der a aposentadoria, se o servidor tiver 62 anos (mulher) e 65 anos (homem), ou, para o professor do § 4º, 57 e 60 anos.",
+          "cond": [
+            "ingresso em cargo efetivo até 31 de dezembro de 2003",
+            "não ter feito a opção do § 16 do art. 40 da CF",
+            "idade mínima de 62 (mulher) e 65 (homem), ou 57 e 60 para professor do § 4º"
+          ],
+          "exc": [
+            "observado o disposto no § 8º"
+          ],
+          "when": "",
+          "amt": "62 anos (mulher) e 65 anos (homem); 57 e 60 anos para professor",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p16"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p8"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p4"
+            }
+          ],
+          "quote": "à totalidade da remuneração do servidor público no cargo efetivo em que se der a aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "servidor público não contemplado no inciso I do § 6º",
+          "what": "Para esse servidor, os proventos correspondem ao valor apurado na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "p6/I"
+            }
+          ],
+          "quote": "ao valor apurado na forma da lei, para o servidor público não contemplado no inciso I."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores aposentados nos termos deste artigo",
+          "what": "Os proventos não podem ser inferiores ao valor a que se refere o § 2º do art. 201 da CF (piso do RGPS).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p2"
+            }
+          ],
+          "quote": "não serão inferiores ao valor a que se refere o § 2º do art. 201 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7/I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentados com proventos do inciso I do § 6º",
+          "what": "Os proventos são reajustados de acordo com o art. 7º da EC 41/2003, se cumpridos os requisitos do inciso I do § 6º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:7",
+              "path": ""
+            },
+            {
+              "art": "EC103:4",
+              "path": "p6/I"
+            }
+          ],
+          "quote": "de acordo com o disposto no art. 7º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, se cumpridos os requisitos previstos no inciso I do § 6º"
+        },
+        {
+          "kind": "right",
+          "who": "aposentados na hipótese do inciso II do § 6º",
+          "what": "Os proventos são reajustados nos termos do RGPS, na hipótese do inciso II do § 6º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "nos termos estabelecidos para o Regime Geral de Previdência Social, na hipótese prevista no inciso II do § 6º"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "other",
+          "quote": "se cumpridos os requisitos previstos no inciso I do § 6º; ou II - nos termos estabelecidos para o Regime Geral de Previdência Social",
+          "why": "Inciso II of § 7º is run into inciso I in the compiled text, so it has no unit of its own; EC 103/2019 as published in the DOU sets 'II - nos termos estabelecidos para o Regime Geral de Previdência Social, na hipótese prevista no inciso II do § 6º.' as a separate inciso (as art. 20, § 3º, I and II does). Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor público no cálculo dos proventos de aposentadoria",
+          "what": "Considera-se remuneração no cargo efetivo o subsídio, o vencimento e as vantagens pecuniárias permanentes do cargo, acrescidos dos adicionais individuais e das vantagens pessoais permanentes, segundo os critérios dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins de cálculo dos proventos com fundamento no inciso I do § 6º ou no inciso I do § 2º do art. 20",
+          "refs": [
+            {
+              "art": "EC103:4",
+              "path": "p6/I"
+            },
+            {
+              "art": "EC103:20",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "Considera-se remuneração do servidor público no cargo efetivo, para fins de cálculo dos proventos de aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "servidor público cujo cargo tem variação de carga horária",
+          "what": "As rubricas que refletem a variação da carga horária integram a remuneração pela média aritmética simples dessa carga horária, proporcional aos anos completos de recebimento e contribuição.",
+          "cond": [
+            "cargo sujeito a variações na carga horária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "considerando-se a média aritmética simples dessa carga horária proporcional ao número de anos completos de recebimento e contribuição, contínuos ou intercalados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "servidor público com vantagens permanentes variáveis",
+          "what": "As vantagens variáveis, vinculadas a indicadores de desempenho ou produtividade, integram a remuneração pela média aritmética simples do indicador, proporcional ao tempo de recebimento e contribuição.",
+          "cond": [
+            "vantagens permanentes vinculadas a indicadores de desempenho, produtividade ou situação similar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante a aplicação, sobre o valor atual de referência das vantagens pecuniárias permanentes variáveis, da média aritmética simples do indicador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios, quanto aos seus regimes próprios",
+          "what": "Aplicam-se às aposentadorias desses servidores as normas constitucionais e infraconstitucionais anteriores à EC, enquanto não alterada a legislação interna do respectivo regime próprio.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não promovidas alterações na legislação interna relacionada ao respectivo regime próprio de previdência social",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplicam-se às aposentadorias dos servidores dos Estados, do Distrito Federal e dos Municípios as normas constitucionais e infraconstitucionais anteriores à data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entes federativos e seus servidores",
+          "what": "Estende-se o disposto no § 9º às normas de aposentadoria incompatíveis com os §§ 4º, 4º-A, 4º-B e 4º-C do art. 40 da CF, na redação desta Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4-A"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4-B"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4-C"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p9"
+            }
+          ],
+          "quote": "Estende-se o disposto no § 9º às normas sobre aposentadoria de servidores públicos incompatíveis com a redação atribuída por esta Emenda Constitucional aos §§ 4º, 4º-A, 4º-B e 4º-C do art. 40 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

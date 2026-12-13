@@ -1,0 +1,109 @@
+{
+  "art": "ADCT:52",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "instituições financeiras domiciliadas ou residentes no exterior",
+          "what": "Enquanto não fixadas as condições do art. 192, são vedados os atos indicados nos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "até que sejam fixadas as condições do art. 192",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:192",
+              "path": ""
+            }
+          ],
+          "quote": "Até que sejam fixadas as condições do art. 192, são vedados:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "instituições financeiras domiciliadas no exterior",
+          "what": "Enquanto não fixadas as condições do art. 192, é vedada a instalação, no País, de novas agências de instituições financeiras domiciliadas no exterior.",
+          "cond": [
+            "até que sejam fixadas as condições do art. 192"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:192",
+              "path": ""
+            }
+          ],
+          "quote": "a instalação, no País, de novas agências de instituições financeiras domiciliadas no exterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoas físicas ou jurídicas residentes ou domiciliadas no exterior",
+          "what": "Enquanto não fixadas as condições do art. 192, é vedado aumentar a participação, no capital de instituições financeiras com sede no País, de pessoas residentes ou domiciliadas no exterior.",
+          "cond": [
+            "até que sejam fixadas as condições do art. 192"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:192",
+              "path": ""
+            }
+          ],
+          "quote": "o aumento do percentual de participação, no capital de instituições financeiras com sede no País, de pessoas físicas ou jurídicas residentes ou domiciliadas no exterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "autoridades que concedem as autorizações",
+          "what": "A vedação do art. 52 não se aplica às autorizações resultantes de acordos internacionais, de reciprocidade ou de interesse do Governo brasileiro.",
+          "cond": [],
+          "exc": [
+            "acordos internacionais",
+            "reciprocidade",
+            "interesse do Governo brasileiro"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:52",
+              "path": ""
+            }
+          ],
+          "quote": "A vedação a que se refere este artigo não se aplica às autorizações resultantes de acordos internacionais, de reciprocidade, ou de interesse do Governo brasileiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

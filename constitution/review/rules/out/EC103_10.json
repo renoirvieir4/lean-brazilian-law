@@ -1,0 +1,403 @@
+{
+  "art": "EC103:10",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal e seus dependentes",
+          "what": "Até que entre em vigor lei federal sobre os benefícios do regime próprio dos servidores da União, aplica-se o regime de aposentadoria deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "até que entre em vigor lei federal que discipline os benefícios do regime próprio dos servidores da União",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até que entre em vigor lei federal que discipline os benefícios do regime próprio de previdência social dos servidores da União, aplica-se o disposto neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: os servidores públicos federais serão aposentados nas formas dos incisos I a III (voluntária, por incapacidade ou compulsória)."
+    },
+    {
+      "path": "p1/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in das alíneas a e b: aposentadoria voluntária com requisitos cumulativos."
+    },
+    {
+      "path": "p1/I/a",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal que se aposenta voluntariamente",
+          "what": "Idade mínima de 62 anos (mulher) e 65 anos (homem), cumulativamente com o requisito de contribuição da alínea b.",
+          "cond": [
+            "cumulativamente com a alínea b"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "62 anos (mulher); 65 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "62 (sessenta e dois) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I/b",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal que se aposenta voluntariamente",
+          "what": "Tempo de contribuição de 25 anos, com 10 anos de efetivo exercício no serviço público e 5 anos no cargo efetivo da aposentadoria.",
+          "cond": [
+            "cumulativamente com a alínea a"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "25 anos de contribuição; 10 anos de serviço público; 5 anos no cargo",
+          "scope": "",
+          "refs": [],
+          "quote": "25 (vinte e cinco) anos de contribuição, desde que cumprido o tempo mínimo de 10 (dez) anos de efetivo exercício no serviço público e de 5 (cinco) anos no cargo efetivo em que for concedida a aposentadoria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal com incapacidade permanente para o trabalho",
+          "what": "Aposentadoria por incapacidade permanente no cargo em que estiver investido, quando insuscetível de readaptação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por incapacidade permanente para o trabalho, no cargo em que estiverem investidos, quando insuscetíveis de readaptação"
+        },
+        {
+          "kind": "duty",
+          "who": "União (regime próprio dos servidores federais)",
+          "what": "Na aposentadoria do servidor federal por incapacidade permanente, é obrigatória a realização de avaliações periódicas para verificar a continuidade das condições que ensejaram a concessão da aposentadoria.",
+          "cond": [
+            "aposentadoria por incapacidade permanente para o trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal",
+          "what": "Aposentadoria compulsória, na forma do inciso II do § 1º do art. 40 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "compulsoriamente, na forma do disposto no inciso II do § 1º do art. 40 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidores públicos federais com idade mínima ou tempo de contribuição distintos da regra geral",
+          "what": "Esses servidores podem aposentar-se com os requisitos próprios dos incisos I a III, em razão das regras dos §§ 4º-B, 4º-C e 5º do art. 40 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4-B"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4-C"
+            },
+            {
+              "art": "CF:40",
+              "path": "p5"
+            }
+          ],
+          "quote": "Os servidores públicos federais com direito a idade mínima ou tempo de contribuição distintos da regra geral para concessão de aposentadoria na forma dos §§ 4º-B, 4º-C e 5º do art. 40 da Constituição Federal poderão aposentar-se, observados os seguintes requisitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "policial civil do Distrito Federal, policial dos órgãos dos incisos I a III do art. 144, da Câmara dos Deputados ou do Senado Federal, e ocupante de cargo de agente federal penitenciário ou socioeducativo",
+          "what": "Aposentadoria aos 55 anos de idade, com 30 anos de contribuição e 25 anos de efetivo exercício nessas carreiras, para ambos os sexos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "55 anos de idade (ambos os sexos); 30 anos de contribuição; 25 anos de efetivo exercício",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:21",
+              "path": "XIV"
+            },
+            {
+              "art": "CF:51",
+              "path": "IV"
+            },
+            {
+              "art": "CF:52",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:144",
+              "path": "I"
+            },
+            {
+              "art": "CF:144",
+              "path": "II"
+            },
+            {
+              "art": "CF:144",
+              "path": "III"
+            }
+          ],
+          "quote": "aos 55 (cinquenta e cinco) anos de idade, com 30 (trinta) anos de contribuição e 25 (vinte e cinco) anos de efetivo exercício em cargo dessas carreiras, para ambos os sexos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde",
+          "what": "Aposentadoria aos 60 anos de idade, com 25 anos de efetiva exposição e contribuição, 10 anos de serviço público e 5 anos no cargo.",
+          "cond": [
+            "efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes",
+            "vedada a caracterização por categoria profissional ou ocupação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60 anos de idade; 25 anos de exposição e contribuição; 10 anos de serviço público; 5 anos no cargo",
+          "scope": "",
+          "refs": [],
+          "quote": "aos 60 (sessenta) anos de idade, com 25 (vinte e cinco) anos de efetiva exposição e contribuição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "titular do cargo federal de professor de educação infantil, ensino fundamental e médio",
+          "what": "Aposentadoria aos 60 anos (homem) e 57 anos (mulher), com 25 anos de contribuição exclusivamente em magistério, 10 anos de serviço público e 5 anos no cargo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "60 anos (homem); 57 anos (mulher); 25 anos de contribuição; 10 anos de serviço público; 5 anos no cargo",
+          "scope": "",
+          "refs": [],
+          "quote": "aos 60 (sessenta) anos de idade, se homem, aos 57 (cinquenta e sete) anos, se mulher, com 25 (vinte e cinco) anos de contribuição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal com aposentadoria pelo § 4º-C do art. 40 da CF",
+          "what": "Essa aposentadoria observa adicionalmente as condições do RGPS, no que não conflitarem com as regras do regime próprio da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4-C"
+            }
+          ],
+          "quote": "observará adicionalmente as condições e os requisitos estabelecidos para o Regime Geral de Previdência Social, naquilo em que não conflitarem com as regras específicas aplicáveis ao regime próprio de previdência social da União"
+        },
+        {
+          "kind": "prohibition",
+          "who": "servidor público federal com aposentadoria pelo § 4º-C do art. 40 da CF",
+          "what": "Não se converte tempo especial em tempo comum nessa aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a conversão de tempo especial em comum"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "servidor público federal",
+          "what": "Os proventos dessas aposentadorias são apurados na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os proventos das aposentadorias concedidas nos termos do disposto neste artigo serão apurados na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor público federal que cumpriu as exigências da aposentadoria voluntária deste artigo e optou por permanecer em atividade",
+          "what": "Até que entre em vigor a lei federal do § 19 do art. 40 da CF, faz jus a abono de permanência equivalente à sua contribuição previdenciária, até a idade da aposentadoria compulsória.",
+          "cond": [
+            "cumprimento das exigências da aposentadoria voluntária deste artigo",
+            "optar por permanecer em atividade"
+          ],
+          "exc": [],
+          "when": "até que entre em vigor a lei federal do § 19 do art. 40 da CF e até completar a idade para aposentadoria compulsória",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p19"
+            },
+            {
+              "art": "EC103:10",
+              "path": "p1/I"
+            }
+          ],
+          "quote": "fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuge ou companheiro de policial ou agente falecido",
+          "what": "A pensão por morte decorrente de agressão sofrida no exercício ou em razão da função é vitalícia e equivalente à remuneração do cargo.",
+          "cond": [
+            "morte decorrente de agressão sofrida no exercício ou em razão da função"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vitalícia; equivalente à remuneração do cargo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:21",
+              "path": "XIV"
+            },
+            {
+              "art": "CF:51",
+              "path": "IV"
+            },
+            {
+              "art": "CF:52",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:144",
+              "path": "I"
+            },
+            {
+              "art": "CF:144",
+              "path": "II"
+            },
+            {
+              "art": "CF:144",
+              "path": "III"
+            }
+          ],
+          "quote": "será vitalícia para o cônjuge ou companheiro e equivalente à remuneração do cargo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios, quanto aos seus regimes próprios",
+          "what": "Aplicam-se às aposentadorias desses servidores as normas anteriores à EC, enquanto não alterada a legislação interna do regime próprio.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não promovidas alterações na legislação interna relacionada ao respectivo regime próprio de previdência social",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplicam-se às aposentadorias dos servidores dos Estados, do Distrito Federal e dos Municípios as normas constitucionais e infraconstitucionais anteriores à data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

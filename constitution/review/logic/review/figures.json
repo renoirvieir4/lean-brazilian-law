@@ -1,0 +1,30 @@
+{
+ "file": "figures",
+ "verdicts": [
+  {
+   "verdict": "rejected",
+   "reason": "EC 41/2003, art. 5 re-fixes the RGPS ceiling from its own publication date (31.12.2003), just as EC 20/1998, art. 14 fixed it from its own (16.12.1998). Each figure is the ceiling at its own date, and neither text gives its figure for the other's date. This is a later amendment updating an earlier figure from its own date, which the SPEC excludes. 'Em caráter permanente' governs how the value is kept (yearly adjustment by the RGPS indices); it does not print R$ 1.200,00 as the 2004 ceiling beside R$ 2.400,00."
+  }
+ ],
+ "added": [
+  {
+   "kind": "vacuousCondition",
+   "site": {
+    "art": "ADCT:99",
+    "path": "I"
+   },
+   "quote": "para o ano de 2015",
+   "other": [
+    {
+     "art": "EC87:3",
+     "path": "",
+     "quote": "produzindo efeitos no ano subsequente e após 90 (noventa) dias desta"
+    }
+   ],
+   "shape": "never applies",
+   "severity": "low",
+   "explanation": "ADCT art. 99, inserted by EC 87/2015 (published 17.4.2015), splits the ICMS rate difference on sales to non-taxpayer consumers in another State year by year, starting with inciso I: 'para o ano de 2015', 20% to the destination State and 80% to the origin. EC 87, art. 3, makes the whole amendment take effect only 'no ano subsequente e após 90 (noventa) dias desta', that is from 1.1.2016, and the split serves the new art. 155, § 2º, VII, which also takes effect only then. So no 2015 operation can ever fall under inciso I: the row was dead on the day it was enacted. The schedule in fact starts at inciso II (40%/60% for 2016), so the meaning is clear and the slip is harmless.",
+   "candidate": "own (beside pair (similarity 1.00): ADCT:99 I / ADCT:99 IV)"
+  }
+ ]
+}

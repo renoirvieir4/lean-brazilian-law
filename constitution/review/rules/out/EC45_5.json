@@ -1,0 +1,79 @@
+{
+  "art": "EC45:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Conselho Nacional de Justiça e Conselho Nacional do Ministério Público",
+          "what": "Os dois conselhos são instalados em cento e oitenta dias da promulgação, e a escolha de seus membros se faz até trinta dias antes do termo final.",
+          "cond": [],
+          "exc": [],
+          "when": "cento e oitenta dias a contar da promulgação; escolha até trinta dias antes do termo final",
+          "amt": "cento e oitenta dias; trinta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho Nacional de Justiça e o Conselho Nacional do Ministério Público serão instalados no prazo de cento e oitenta dias a contar da promulgação desta Emenda, devendo a indicação ou escolha de seus membros ser efetuada até trinta dias antes do termo final."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal e Ministério Público da União",
+          "what": "Não feitas as indicações e escolhas no prazo, cabe ao STF e ao MPU realizá-las, respectivamente.",
+          "cond": [
+            "não efetuadas as indicações e escolhas no prazo do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC45:5",
+              "path": ""
+            }
+          ],
+          "quote": "caberá, respectivamente, ao Supremo Tribunal Federal e ao Ministério Público da União realizálas."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "realizálas",
+          "why": "Falta o hífen da ênclise: \"realizálas\" por \"realizá-las\"; o mesmo lapso está no texto da Presidência. Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Conselho Nacional de Justiça",
+          "what": "Até a entrada em vigor do Estatuto da Magistratura, o CNJ, por resolução, disciplina seu funcionamento e define as atribuições do Ministro-Corregedor.",
+          "cond": [
+            "até a entrada em vigor do Estatuto da Magistratura"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Até que entre em vigor o Estatuto da Magistratura, o Conselho Nacional de Justiça, mediante resolução, disciplinará seu funcionamento e definirá as atribuições do Ministro-Corregedor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

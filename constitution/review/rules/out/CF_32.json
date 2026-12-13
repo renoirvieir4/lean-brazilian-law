@@ -1,0 +1,132 @@
+{
+  "art": "CF:32",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Distrito Federal (Câmara Legislativa)",
+          "what": "O Distrito Federal é regido por lei orgânica votada em dois turnos, com interstício mínimo de dez dias, aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "interstício mínimo de dez dias entre os dois turnos",
+          "amt": "dois turnos; dois terços da Câmara Legislativa; dez dias de interstício",
+          "scope": "",
+          "refs": [],
+          "quote": "O Distrito Federal, vedada sua divisão em Municípios, reger- se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição."
+        },
+        {
+          "kind": "prohibition",
+          "who": "Distrito Federal",
+          "what": "O Distrito Federal não pode ser dividido em Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada sua divisão em Municípios"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "reger- se-á",
+          "why": "Espaço espúrio depois do primeiro hífen em \"reger- se-á\" (grafia: \"reger-se-á\"), no texto compilado; o sentido é claro.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Distrito Federal",
+          "what": "Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e aos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Distrito Federal; Governador; Vice-Governador; Deputados Distritais",
+          "what": "A eleição do Governador e do Vice-Governador do Distrito Federal, observadas as regras do art. 77, e a dos Deputados Distritais coincidem com a dos Governadores e Deputados Estaduais, para mandato de igual duração.",
+          "cond": [
+            "observadas as regras do art. 77 (só na eleição do Governador e do Vice-Governador)"
+          ],
+          "exc": [],
+          "when": "mandato de igual duração ao dos Governadores e Deputados Estaduais",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:77",
+              "path": ""
+            }
+          ],
+          "quote": "A eleição do Governador e do Vice-Governador, observadas as regras do art. 77, e dos Deputados Distritais coincidirá com a dos Governadores e Deputados Estaduais, para mandato de igual duração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara Legislativa; Deputados Distritais",
+          "what": "Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27 (regime da Assembleia Legislativa estadual, por remissão).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:27",
+              "path": ""
+            }
+          ],
+          "quote": "Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União (lei federal)",
+          "what": "Lei federal dispõe sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

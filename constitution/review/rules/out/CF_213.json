@@ -1,0 +1,121 @@
+{
+ "art": "CF:213",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Poder Público",
+     "what": "Os recursos públicos são destinados às escolas públicas, podendo dirigir-se também a escolas comunitárias, confessionais ou filantrópicas, definidas em lei.",
+     "cond": [
+      "para escolas comunitárias, confessionais ou filantrópicas definidas em lei, que cumpram os incisos I e II"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "escolas comunitárias, confessionais ou filantrópicas",
+     "what": "Para receber recursos públicos, essas escolas devem comprovar finalidade não lucrativa e aplicar seus excedentes financeiros em educação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "comprovem finalidade não-lucrativa e apliquem seus excedentes financeiros em educação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "escolas comunitárias, confessionais ou filantrópicas",
+     "what": "Para receber recursos públicos, essas escolas devem assegurar a destinação de seu patrimônio a outra escola comunitária, filantrópica ou confessional, ou ao Poder Público.",
+     "cond": [
+      "no caso de encerramento de suas atividades"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "assegurem a destinação de seu patrimônio a outra escola comunitária, filantrópica ou confessional, ou ao Poder Público, no caso de encerramento de suas atividades."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Poder Público",
+     "what": "Os recursos do art. 213 podem ser destinados a bolsas de estudo para o ensino fundamental e médio, na forma da lei, para quem demonstre insuficiência de recursos.",
+     "cond": [
+      "insuficiência de recursos do educando",
+      "falta de vagas e cursos regulares da rede pública na localidade da residência do educando"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "poderão ser destinados a bolsas de estudo para o ensino fundamental e médio, na forma da lei"
+    },
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Nesse caso, o Poder Público deve investir prioritariamente na expansão de sua rede na localidade.",
+     "cond": [
+      "quando houver destinação de recursos a bolsas de estudo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ficando o Poder Público obrigado a investir prioritariamente na expansão de sua rede na localidade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Poder Público (apoio às universidades e às instituições de educação profissional e tecnológica)",
+     "what": "As atividades de pesquisa, de extensão e de estímulo e fomento à inovação das universidades e das instituições de educação profissional e tecnológica podem receber apoio financeiro do Poder Público.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "As atividades de pesquisa, de extensão e de estímulo e fomento à inovação realizadas por universidades e/ou por instituições de educação profissional e tecnológica poderão receber apoio financeiro do Poder Público."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

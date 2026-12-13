@@ -1,0 +1,148 @@
+{
+  "art": "ADCT:74",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União poderá instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "contribuição provisória (alíquota)",
+          "what": "A alíquota da contribuição não pode exceder vinte e cinco centésimos por cento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "vinte e cinco centésimos por cento (0,25%)",
+          "scope": "",
+          "refs": [],
+          "quote": "A alíquota da contribuição de que trata este artigo não excederá a vinte e cinco centésimos por cento"
+        },
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo pode reduzir ou restabelecer a alíquota, total ou parcialmente, nas condições e limites fixados em lei.",
+          "cond": [
+            "nas condições e limites fixados em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultado ao Poder Executivo reduzi-la ou restabelecê-la, total ou parcialmente, nas condições e limites fixados em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "contribuição provisória",
+          "what": "Não se aplica à contribuição o disposto nos arts. 153, § 5º, e 154, I, da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "p5"
+            },
+            {
+              "art": "CF:154",
+              "path": "I"
+            }
+          ],
+          "quote": "A contribuição de que trata este artigo não se aplica o disposto nos arts. 153, § 5º, e 154, I, da Constituição."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "A contribuição de que trata este artigo não se aplica",
+          "why": "The subject of 'não se aplica' is 'o disposto'; the contribution is its indirect object and needs the crase: 'À contribuição' (as in arts. 71, § 1º, and 80, § 1º: 'Ao Fundo ... não se aplica'). EC 12/1996 as enacted reads 'À contribuição', so the slip comes from the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Fundo Nacional de Saúde",
+          "what": "O produto da contribuição é destinado integralmente ao Fundo Nacional de Saúde, para financiar ações e serviços de saúde.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "integralmente",
+          "scope": "",
+          "refs": [],
+          "quote": "O produto da arrecadação da contribuição de que trata este artigo será destinado integralmente ao Fundo Nacional de Saúde, para financiamento das ações e serviços de saúde."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União",
+          "what": "A exigibilidade da contribuição fica subordinada ao disposto no art. 195, § 6º, da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "p6"
+            }
+          ],
+          "quote": "terá sua exigibilidade subordinada ao disposto no art. 195, § 6º, da Constituição"
+        },
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "A contribuição não pode ser cobrada por prazo superior a dois anos.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo máximo de dois anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderá ser cobrada por prazo superior a dois anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

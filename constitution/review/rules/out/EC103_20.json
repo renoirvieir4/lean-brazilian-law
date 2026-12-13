@@ -1,0 +1,294 @@
+{
+  "art": "EC103:20",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado do RGPS ou servidor público federal filiado ou ingressado até a entrada em vigor desta Emenda",
+          "what": "Pode aposentar-se voluntariamente quando preenchidos, cumulativamente, os requisitos dos incisos I a IV (idade, contribuição, tempo de serviço, tempo no cargo e pedágio).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá aposentar-se voluntariamente quando preencher, cumulativamente, os seguintes requisitos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado do RGPS ou servidor público federal de que trata o caput",
+          "what": "Requisito de idade: 57 anos (mulher) e 60 anos (homem).",
+          "cond": [
+            "cumulativamente com os demais incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "57 anos (mulher); 60 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado do RGPS ou servidor público federal de que trata o caput",
+          "what": "Requisito de contribuição: 30 anos (mulher) e 35 anos (homem).",
+          "cond": [
+            "cumulativamente com os demais incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "30 anos (mulher); 35 anos (homem) de contribuição",
+          "scope": "",
+          "refs": [],
+          "quote": "30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público de que trata o caput",
+          "what": "Requisito de tempo de serviço: 20 anos de efetivo exercício no serviço público e 5 anos no cargo efetivo da aposentadoria.",
+          "cond": [
+            "cumulativamente com os demais incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "20 anos de serviço público; 5 anos no cargo",
+          "scope": "",
+          "refs": [],
+          "quote": "para os servidores públicos, 20 (vinte) anos de efetivo exercício no serviço público e 5 (cinco) anos no cargo efetivo em que se der a aposentadoria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado ou servidor de que trata o caput",
+          "what": "Pedágio: período adicional de contribuição correspondente ao tempo que faltaria, na data da EC, para o tempo mínimo do inciso II.",
+          "cond": [
+            "cumulativamente com os demais incisos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "tempo que faltaria na data da EC (100%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:20",
+              "path": "II"
+            }
+          ],
+          "quote": "período adicional de contribuição correspondente ao tempo que, na data de entrada em vigor desta Emenda Constitucional, faltaria para atingir o tempo mínimo de contribuição referido no inciso II."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "professor que comprove exclusivamente tempo de magistério na educação infantil, no ensino fundamental e médio",
+          "what": "Para o professor, os requisitos de idade e de tempo de contribuição dos incisos I e II são reduzidos em 5 anos, para ambos os sexos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 5 anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:20",
+              "path": "I"
+            },
+            {
+              "art": "EC103:20",
+              "path": "II"
+            }
+          ],
+          "quote": "serão reduzidos, para ambos os sexos, os requisitos de idade e de tempo de contribuição em 5 (cinco) anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o valor das aposentadorias concedidas nos termos deste artigo corresponderá aos incisos I e II do § 2º."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor público ingressado em cargo efetivo até 31 de dezembro de 2003 que não optou pelo § 16 do art. 40 da CF",
+          "what": "O valor da aposentadoria corresponde à totalidade da remuneração no cargo efetivo em que se der a aposentadoria, observado o § 8º do art. 4º.",
+          "cond": [
+            "ingresso em cargo efetivo até 31 de dezembro de 2003",
+            "não ter feito a opção do § 16 do art. 40 da CF"
+          ],
+          "exc": [
+            "observado o disposto no § 8º do art. 4º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p16"
+            },
+            {
+              "art": "EC103:4",
+              "path": "p8"
+            }
+          ],
+          "quote": "à totalidade da remuneração no cargo efetivo em que se der a aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "demais servidores públicos e segurados do RGPS",
+          "what": "O valor da aposentadoria desses segurados e servidores é apurado na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao valor apurado na forma da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "beneficiário da aposentadoria deste artigo",
+          "what": "O valor da aposentadoria não será inferior ao piso do § 2º do art. 201 da CF e será reajustado conforme os incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p2"
+            }
+          ],
+          "quote": "não será inferior ao valor a que se refere o § 2º do art. 201 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "beneficiário da aposentadoria deste artigo, se cumpridos os requisitos do inciso I do § 2º",
+          "what": "Os reajustes seguem o art. 7º da EC 41/2003, se cumpridos os requisitos previstos no inciso I do § 2º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:7",
+              "path": ""
+            },
+            {
+              "art": "EC103:20",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "de acordo com o disposto no art. 7º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, se cumpridos os requisitos previstos no inciso I do § 2º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "beneficiário da aposentadoria deste artigo, na hipótese do inciso II do § 2º",
+          "what": "Os reajustes seguem as regras do RGPS, na hipótese do inciso II do § 2º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:20",
+              "path": "p2/II"
+            }
+          ],
+          "quote": "nos termos estabelecidos para o Regime Geral de Previdência Social, na hipótese prevista no inciso II do § 2º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios, quanto aos seus regimes próprios",
+          "what": "Aplicam-se às aposentadorias desses servidores as normas anteriores à EC, enquanto não alterada a legislação interna do regime próprio.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não promovidas alterações na legislação interna relacionada ao respectivo regime próprio de previdência social",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplicam-se às aposentadorias dos servidores dos Estados, do Distrito Federal e dos Municípios as normas constitucionais e infraconstitucionais anteriores à data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

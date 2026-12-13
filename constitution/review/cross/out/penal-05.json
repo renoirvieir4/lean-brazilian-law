@@ -1,0 +1,26 @@
+{
+ "batch": "penal-05",
+ "read": ["CP:203", "CP:204", "CP:205", "CP:206", "CP:207", "CP:208", "CP:209", "CP:210", "CP:211", "CP:212", "CP:213", "CP:215", "CP:215-A", "CP:216-A", "CP:216-B", "CP:217-A", "CP:218", "CP:218-A", "CP:218-B", "CP:218-C", "CP:225", "CP:226", "CP:227", "CP:228", "CP:229", "CP:230", "CP:232-A", "CP:233", "CP:234", "CP:234-A", "CP:234-B", "CP:235", "CP:236", "CP:237", "CP:238", "CP:239", "CP:241", "CP:242", "CP:243", "CP:244", "CP:245", "CP:246", "CP:247", "CP:248", "CP:249", "CP:250", "CP:251", "CP:252", "CP:253", "CP:254", "CP:255", "CP:256", "CP:257", "CP:258", "CP:259", "CP:260", "CP:261", "CP:262", "CP:263", "CP:264", "CP:265", "CP:266", "CP:267", "CP:268", "CP:269"],
+ "faults": [
+  {"kind": "contradiction",
+   "site": {"art": "CP:244", "path": "pena"},
+   "quote": "multa, de uma a dez vezes o maior salário mínimo vigente no País",
+   "target": [{"art": "CF:7", "path": "IV", "quote": "sendo vedada sua vinculação para qualquer fim"}],
+   "shape": "two rules",
+   "severity": "high",
+   "explanation": "The code fixes the fine for abandono material at one to ten times the highest minimum wage in force. Article 7, IV, forbids tying the minimum wage to any purpose ('sendo vedada sua vinculação para qualquer fim'). A fine whose amount is computed from the minimum wage is such a tie, and nothing in either text lets the code's rule stand alongside the ban, so both cannot be followed. The Constitution prevails: a provision older than 1988 is not received, and if it was re-enacted after 1988 it is unconstitutional."},
+  {"kind": "contradiction",
+   "site": {"art": "CP:248", "path": ""},
+   "quote": "confiar a outrem sem ordem do pai, do tutor ou do curador",
+   "target": [
+    {"art": "CF:5", "path": "I", "quote": "homens e mulheres são iguais em direitos e obrigações"},
+    {"art": "CF:226", "path": "p5", "quote": "exercidos igualmente pelo homem e pela mulher"}
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "The code makes it a crime to entrust a minor to another person without the order of the 'pai', so an order given by the mother does not count. The Constitution makes men and women equal in rights and duties (art. 5, I) and says the rights and duties of the marriage are exercised equally by husband and wife (art. 226, § 5), which carries into parental authority. Where the mother's order is valid under the Constitution and the code still treats the act as a crime, following the Constitution breaks the code. The wording predates the 1988 equality rule, so the Constitution prevails. Rated medium because the defect lies in the single word 'pai', and reading it as the parents would avoid the conflict, though the words do not say so."}
+ ],
+ "holdings": [
+  {"art": "CP:217-A", "path": "p4-A", "case": "STJ Súmula 593", "note": "Recalled, not checked against the text: the STJ holds the offence complete with a victim under 14 whatever her consent, prior sexual experience or relationship with the agent. A lead for the absolute presumption in p4-A; I did not report it as a fault."}
+ ]
+}

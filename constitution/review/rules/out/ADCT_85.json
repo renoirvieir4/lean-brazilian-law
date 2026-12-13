@@ -1,0 +1,246 @@
+{
+  "art": "ADCT:85",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "contribuintes da contribuição do art. 84 do ADCT (CPMF)",
+          "what": "A contribuição do art. 84 do ADCT não incide, a partir do trigésimo dia da publicação da Emenda Constitucional nº 37/2002, sobre os lançamentos enumerados nos incisos I a III.",
+          "cond": [
+            "lançamentos enumerados nos incisos I a III"
+          ],
+          "exc": [],
+          "when": "a partir do trigésimo dia da publicação da Emenda Constitucional nº 37/2002",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:84",
+              "path": ""
+            }
+          ],
+          "quote": "não incidirá, a partir do trigésimo dia da data de publicação desta Emenda Constitucional, nos lançamentos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: as alíneas (ou incisos) que seguem carregam as regras."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "câmaras e prestadoras de serviços de compensação e de liquidação",
+          "what": "Não incide a contribuição do art. 84 do ADCT sobre lançamentos em contas correntes de depósito especialmente abertas e exclusivamente utilizadas para operações de câmaras e prestadoras de serviços de compensação e de liquidação (parágrafo único do art. 2º da Lei nº 10.214/2001).",
+          "cond": [
+            "contas correntes de depósito especialmente abertas e exclusivamente utilizadas para essas operações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "câmaras e prestadoras de serviços de compensação e de liquidação de que trata o parágrafo único do art. 2º da Lei nº 10.214, de 27 de março de 2001;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "companhias securitizadoras",
+          "what": "Não incide a contribuição do art. 84 do ADCT sobre lançamentos em contas correntes de depósito especialmente abertas e exclusivamente utilizadas para operações de companhias securitizadoras (Lei nº 9.514/1997).",
+          "cond": [
+            "contas correntes de depósito especialmente abertas e exclusivamente utilizadas para essas operações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "companhias securitizadoras de que trata a Lei nº 9.514, de 20 de novembro de 1997;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "sociedades anônimas de objeto exclusivo de aquisição de créditos",
+          "what": "Não incide a contribuição do art. 84 do ADCT sobre lançamentos em contas correntes de depósito especialmente abertas e exclusivamente utilizadas por sociedades anônimas cujo objeto exclusivo seja a aquisição de créditos oriundos de operações do mercado financeiro.",
+          "cond": [
+            "contas correntes de depósito especialmente abertas e exclusivamente utilizadas para essas operações"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sociedades anônimas que tenham por objeto exclusivo a aquisição de créditos oriundos de operações praticadas no mercado financeiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: as alíneas (ou incisos) que seguem carregam as regras."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "contribuintes em operações de compra e venda de ações",
+          "what": "Não incide a contribuição do art. 84 do ADCT sobre lançamentos em contas correntes de depósito relativos a operações de compra e venda de ações em bolsas de valores e no mercado de balcão organizado.",
+          "cond": [
+            "lançamentos em contas correntes de depósito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "operações de compra e venda de ações, realizadas em recintos ou sistemas de negociação de bolsas de valores e no mercado de balcão organizado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "contribuintes em operações com derivativos de ações",
+          "what": "Não incide a contribuição do art. 84 do ADCT sobre lançamentos em contas correntes de depósito relativos a contratos referenciados em ações ou índices de ações, negociados em bolsas de valores, de mercadorias e de futuros.",
+          "cond": [
+            "lançamentos em contas correntes de depósito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contratos referenciados em ações ou índices de ações, em suas diversas modalidades, negociados em bolsas de valores, de mercadorias e de futuros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "investidores estrangeiros",
+          "what": "Não incide a contribuição do art. 84 do ADCT sobre lançamentos em contas de investidores estrangeiros relativos a entradas no País e a remessas ao exterior de recursos empregados exclusivamente nas operações e contratos do inciso II.",
+          "cond": [
+            "recursos empregados exclusivamente nas operações e contratos do inciso II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:85",
+              "path": "II"
+            }
+          ],
+          "quote": "em contas de investidores estrangeiros, relativos a entradas no País e a remessas para o exterior de recursos financeiros empregados, exclusivamente, em operações e contratos referidos no inciso II deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo deve disciplinar a não incidência do art. 85 do ADCT no prazo de trinta dias da publicação da Emenda Constitucional nº 37/2002.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo de trinta dias da publicação da Emenda Constitucional nº 37/2002",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Poder Executivo disciplinará o disposto neste artigo no prazo de trinta dias da data de publicação desta Emenda Constitucional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entidades do inciso I (câmaras, securitizadoras e sociedades de créditos)",
+          "what": "A não incidência do inciso I aplica-se somente às operações relacionadas em ato do Poder Executivo que constituam o objeto social dessas entidades.",
+          "cond": [
+            "operações relacionadas em ato do Poder Executivo",
+            "operações que constituam o objeto social da entidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:85",
+              "path": "I"
+            }
+          ],
+          "quote": "O disposto no inciso I deste artigo aplica-se somente às operações relacionadas em ato do Poder Executivo, dentre aquelas que constituam o objeto social das referidas entidades."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "instituições financeiras e sociedades corretoras e distribuidoras de títulos e de mercadorias",
+          "what": "A não incidência do inciso II aplica-se somente a operações e contratos efetuados por intermédio de instituições financeiras, sociedades corretoras e distribuidoras de títulos e valores mobiliários e sociedades corretoras de mercadorias.",
+          "cond": [
+            "operações e contratos efetuados por intermédio dessas instituições"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:85",
+              "path": "II"
+            }
+          ],
+          "quote": "O disposto no inciso II deste artigo aplica-se somente a operações e contratos efetuados por intermédio de instituições financeiras, sociedades corretoras de títulos e valores mobiliários, sociedades distribuidoras de títulos e valores mobiliários e sociedades corretoras de mercadorias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

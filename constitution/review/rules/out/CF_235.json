@@ -1,0 +1,310 @@
+{
+  "art": "CF:235",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: nos dez primeiros anos da criação de Estado observam-se as normas básicas dos incisos I a XI, que trazem as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Assembléia Legislativa do novo Estado",
+          "what": "Nos dez primeiros anos da criação de Estado, a Assembléia Legislativa é composta de dezessete Deputados se a população do Estado for inferior a seiscentos mil habitantes, e de vinte e quatro se igual ou superior a esse número, até um milhão e quinhentos mil habitantes.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "dezessete Deputados (população inferior a seiscentos mil habitantes); vinte e quatro Deputados (população igual ou superior a seiscentos mil, até um milhão e quinhentos mil)",
+          "scope": "",
+          "refs": [],
+          "quote": "a Assembléia Legislativa será composta de dezessete Deputados se a população do Estado for inferior a seiscentos mil habitantes, e de vinte e quatro, se igual ou superior a esse número, até um milhão e quinhentos mil;"
+        }
+      ],
+      "faults": [],
+      "note": "O texto não diz o que vale para população acima de um milhão e quinhentos mil; não marcado como lacuna, por ser ambíguo se o limite é teto da janela ou lacuna."
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Governo do novo Estado",
+          "what": "Nos dez primeiros anos da criação de Estado, o Governo terá no máximo dez Secretarias.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "no máximo dez Secretarias",
+          "scope": "",
+          "refs": [],
+          "quote": "o Governo terá no máximo dez Secretarias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Governador eleito",
+          "what": "Nos dez primeiros anos da criação de Estado, o Tribunal de Contas terá três membros, nomeados pelo Governador eleito dentre brasileiros de comprovada idoneidade e notório saber.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "três membros",
+          "scope": "",
+          "refs": [],
+          "quote": "o Tribunal de Contas terá três membros, nomeados, pelo Governador eleito, dentre brasileiros de comprovada idoneidade e notório saber;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Tribunal de Justiça do novo Estado",
+          "what": "Nos dez primeiros anos da criação de Estado, o Tribunal de Justiça terá sete Desembargadores.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "sete Desembargadores",
+          "scope": "",
+          "refs": [],
+          "quote": "o Tribunal de Justiça terá sete Desembargadores;"
+        }
+      ],
+      "faults": [],
+      "note": "Os incisos V/a (cinco) e V/b (dois) somam sete, conforme o inciso IV."
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Governador eleito",
+          "what": "Nos dez primeiros anos da criação de Estado, os primeiros Desembargadores são nomeados pelo Governador eleito, escolhidos na forma das alíneas a e b.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os primeiros Desembargadores serão nomeados pelo Governador eleito, escolhidos da seguinte forma:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V/a",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "magistrados selecionados",
+          "what": "Nos dez primeiros anos da criação de Estado, cinco dos primeiros Desembargadores são escolhidos entre magistrados com mais de trinta e cinco anos de idade, em exercício na área do novo Estado ou do Estado originário.",
+          "cond": [
+            "magistrados em exercício na área do novo Estado ou do Estado originário"
+          ],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "cinco Desembargadores; idade superior a trinta e cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "cinco dentre os magistrados com mais de trinta e cinco anos de idade, em exercício na área do novo Estado ou do Estado originário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V/b",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "promotores e advogados selecionados",
+          "what": "Nos dez primeiros anos da criação de Estado, dois dos primeiros Desembargadores são escolhidos entre promotores nas mesmas condições do item a e advogados de comprovada idoneidade e saber jurídico, com dez anos, no mínimo, de exercício profissional.",
+          "cond": [
+            "promotores nas mesmas condições do item a"
+          ],
+          "exc": [
+            "obedecido o procedimento fixado na Constituição"
+          ],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "dois Desembargadores; dez anos, no mínimo, de exercício profissional",
+          "scope": "",
+          "refs": [],
+          "quote": "dois dentre promotores, nas mesmas condições, e advogados de comprovada idoneidade e saber jurídico, com dez anos, no mínimo, de exercício profissional, obedecido o procedimento fixado na Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Governador eleito",
+          "what": "Nos dez primeiros anos da criação de Estado, quando o Estado for proveniente de Território Federal, os cinco primeiros Desembargadores podem ser escolhidos entre juízes de direito de qualquer parte do País.",
+          "cond": [
+            "Estado proveniente de Território Federal"
+          ],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no caso de Estado proveniente de Território Federal, os cinco primeiros Desembargadores poderão ser escolhidos dentre juízes de direito de qualquer parte do País;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Governador eleito",
+          "what": "Nos dez primeiros anos da criação de Estado, em cada Comarca, o primeiro Juiz de Direito, o primeiro Promotor de Justiça e o primeiro Defensor Público são nomeados pelo Governador eleito, após concurso público de provas e títulos.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em cada Comarca, o primeiro Juiz de Direito, o primeiro Promotor de Justiça e o primeiro Defensor Público serão nomeados pelo Governador eleito após concurso público de provas e títulos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "advogados de notório saber nomeados pelo Governador eleito",
+          "what": "Até a promulgação da Constituição Estadual, advogados de notório saber, com trinta e cinco anos de idade, no mínimo, nomeados pelo Governador eleito e demissíveis ad nutum, respondem pela Procuradoria-Geral, pela Advocacia-Geral e pela Defensoria-Geral do Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "até a promulgação da Constituição Estadual",
+          "amt": "trinta e cinco anos de idade, no mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "até a promulgação da Constituição Estadual, responderão pela Procuradoria-Geral, pela Advocacia-Geral e pela Defensoria-Geral do Estado advogados de notório saber, com trinta e cinco anos de idade, no mínimo, nomeados pelo Governador eleito e demissíveis \"ad nutum\";"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União e o novo Estado",
+          "what": "Se o novo Estado resultar da transformação de Território Federal, a transferência de encargos financeiros da União para pagamento dos servidores optantes da Administração Federal ocorre na forma das alíneas a e b.",
+          "cond": [
+            "novo Estado resultante da transformação de Território Federal"
+          ],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se o novo Estado for resultado de transformação de Território Federal, a transferência de encargos financeiros da União para pagamento dos servidores optantes que pertenciam à Administração Federal ocorrerá da seguinte forma:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX/a",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estado (e União)",
+          "what": "Se o novo Estado resultar da transformação de Território Federal, no sexto ano de instalação o Estado assume vinte por cento dos encargos financeiros para pagamento dos servidores públicos, ficando o restante sob responsabilidade da União.",
+          "cond": [
+            "novo Estado resultante da transformação de Território Federal"
+          ],
+          "exc": [],
+          "when": "no sexto ano de instalação",
+          "amt": "vinte por cento dos encargos financeiros (restante com a União)",
+          "scope": "",
+          "refs": [],
+          "quote": "no sexto ano de instalação, o Estado assumirá vinte por cento dos encargos financeiros para fazer face ao pagamento dos servidores públicos, ficando ainda o restante sob a responsabilidade da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX/b",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estado (e União)",
+          "what": "Se o novo Estado resultar da transformação de Território Federal, no sétimo ano os encargos do Estado são acrescidos de trinta por cento e, no oitavo ano, o Estado assume os restantes cinquenta por cento.",
+          "cond": [
+            "novo Estado resultante da transformação de Território Federal"
+          ],
+          "exc": [],
+          "when": "no sétimo ano (acréscimo) e no oitavo ano (restante)",
+          "amt": "acréscimo de trinta por cento; restantes cinquenta por cento",
+          "scope": "",
+          "refs": [],
+          "quote": "no sétimo ano, os encargos do Estado serão acrescidos de trinta por cento e, no oitavo, dos restantes cinqüenta por cento;"
+        }
+      ],
+      "faults": [],
+      "note": "Os percentuais somam 100 (20 + 30 + 50), coerentes com o inciso IX/a."
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Constituição Estadual",
+          "what": "Nos dez primeiros anos da criação de Estado, as nomeações que se seguirem às primeiras, para os cargos mencionados neste artigo, são disciplinadas pela Constituição Estadual.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as nomeações que se seguirem às primeiras, para os cargos mencionados neste artigo, serão disciplinadas na Constituição Estadual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estado",
+          "what": "Nos dez primeiros anos da criação de Estado, as despesas orçamentárias com pessoal não podem ultrapassar cinquenta por cento da receita do Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da criação de Estado",
+          "amt": "cinquenta por cento da receita do Estado",
+          "scope": "",
+          "refs": [],
+          "quote": "as despesas orçamentárias com pessoal não poderão ultrapassar cinqüenta por cento da receita do Estado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

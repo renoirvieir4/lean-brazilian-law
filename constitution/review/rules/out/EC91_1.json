@@ -1,0 +1,38 @@
+{
+  "art": "EC91:1",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "detentor de mandato eletivo",
+          "what": "O detentor de mandato eletivo pode desligar-se do partido pelo qual foi eleito, sem prejuízo do mandato, nos trinta dias seguintes à promulgação da Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "nos trinta dias seguintes à promulgação desta Emenda Constitucional",
+          "amt": "trinta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultado ao detentor de mandato eletivo desligar-se do partido pelo qual foi eleito nos trinta dias seguintes à promulgação desta Emenda Constitucional, sem prejuízo do mandato"
+        },
+        {
+          "kind": "allocation",
+          "who": "partidos políticos (Fundo Partidário e tempo de rádio e TV)",
+          "what": "A desfiliação feita nesse prazo não é considerada para a distribuição dos recursos do Fundo Partidário nem para o acesso gratuito ao tempo de rádio e televisão.",
+          "cond": [
+            "desfiliação nos trinta dias seguintes à promulgação desta Emenda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não sendo essa desfiliação considerada para fins de distribuição dos recursos do Fundo Partidário e de acesso gratuito ao tempo de rádio e televisão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

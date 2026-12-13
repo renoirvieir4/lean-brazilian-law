@@ -1,0 +1,210 @@
+{
+  "art": "CF:30",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Compete aos Municípios:\" introduz os incisos I a IX, que trazem as competências."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios legislam sobre assuntos de interesse local.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "legislar sobre assuntos de interesse local;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios suplementam a legislação federal e a estadual, no que couber.",
+          "cond": [
+            "no que couber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "suplementar a legislação federal e a estadual no que couber;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios (poder tributário)",
+          "what": "Os Municípios instituem e arrecadam os tributos de sua competência e aplicam suas rendas.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas"
+        },
+        {
+          "kind": "duty",
+          "who": "Municípios",
+          "what": "Os Municípios devem prestar contas e publicar balancetes nos prazos fixados em lei.",
+          "cond": [],
+          "exc": [],
+          "when": "nos prazos fixados em lei",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios criam, organizam e suprimem distritos, observada a legislação estadual.",
+          "cond": [
+            "observada a legislação estadual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criar, organizar e suprimir distritos, observada a legislação estadual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios organizam e prestam, diretamente ou sob concessão ou permissão, os serviços públicos de interesse local, incluído o transporte coletivo, que tem caráter essencial.",
+          "cond": [
+            "prestação direta ou sob regime de concessão ou permissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios mantêm, com a cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental.",
+          "cond": [
+            "com a cooperação técnica e financeira da União e do Estado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manter, com a cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios prestam, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população.",
+          "cond": [
+            "com a cooperação técnica e financeira da União e do Estado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios promovem, no que couber, o ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano.",
+          "cond": [
+            "no que couber"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Municípios",
+          "what": "Os Municípios promovem a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.",
+          "cond": [
+            "observada a legislação e a ação fiscalizadora federal e estadual"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

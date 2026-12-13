@@ -1,0 +1,43 @@
+{
+ "batch": "penal-10",
+ "read": [
+  "L1521:5", "L1521:6", "L1521:7", "L1521:8", "L1521:10", "L1521:11", "L1521:12", "L1521:13", "L1521:14", "L1521:15",
+  "L1521:16", "L1521:17", "L1521:18", "L1521:19", "L1521:20", "L1521:21", "L1521:22", "L1521:23", "L1521:24", "L1521:25",
+  "L1521:26", "L1521:27", "L1521:28", "L1521:29", "L1521:30", "L1521:31", "L1521:32", "L1521:33", "L1521:34",
+  "L4729:1", "L4729:3", "L4729:4", "L4729:5", "L4729:6", "L4729:7", "L4729:8", "L4729:10", "L4729:11", "L4729:12",
+  "L12846:1", "L12846:2", "L12846:3", "L12846:4", "L12846:5", "L12846:6", "L12846:7", "L12846:8", "L12846:9", "L12846:10",
+  "L12846:11", "L12846:12", "L12846:13", "L12846:14", "L12846:15", "L12846:16", "L12846:17", "L12846:18", "L12846:19", "L12846:20",
+  "L12846:21", "L12846:22", "L12846:23", "L12846:24", "L12846:25", "L12846:26", "L12846:27", "L12846:28", "L12846:29", "L12846:30",
+  "L12846:31", "L9099:61", "L9099:89", "CPP:28-A", "CPP:313"
+ ],
+ "faults": [
+  {
+   "kind": "contradiction",
+   "site": {"art": "L1521:30", "path": ""},
+   "quote": "cabe apelação, sem efeito suspensivo, em qualquer caso",
+   "target": [
+    {"art": "CF:5", "path": "LVII", "quote": "ninguém será considerado culpado até o trânsito em julgado"}
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "Lei 1.521, art. 30, makes an appeal from a jury decision lack suspensive effect in every case, so the jury's conviction takes effect while the appeal is pending. CF art. 5º, LVII, says no one is considered guilty until the trânsito em julgado of the criminal judgment, and a conviction that takes effect before that point cannot be squared with it. The Constitution prevails; Lei 1.521 is older than 5 October 1988, so the clause is not received insofar as it makes a jury conviction effective before trânsito em julgado."
+  },
+  {
+   "kind": "contradiction",
+   "site": {"art": "L12846:4", "path": "p1"},
+   "quote": "a responsabilidade da sucessora será restrita à obrigação de pagamento de multa",
+   "target": [
+    {"art": "CF:5", "path": "XLV", "quote": "nenhuma pena passará da pessoa do condenado"},
+    {"art": "CF:5", "path": "XLVI/c", "quote": "multa"}
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "Lei 12.846, art. 4º, § 1º, makes the successor in a merger or incorporation answer for the multa as well as for the reparation. CF art. 5º, XLV, says no penalty passes beyond the convicted person and lets successors answer only for the reparation of the damage and the forfeiture of goods; the multa is a penalty under art. 5º, XLVI, c, and is not on that list. The Constitution prevails and Lei 12.846 is newer law, so the transfer of the multa to the successor is unconstitutional. The open point is whether an administrative multa counts as a 'pena' in the sense of XLV, which the second reading has to decide."
+  }
+ ],
+ "holdings": [
+  {"art": "L1521:30", "path": "", "case": "ADC 43, ADC 44 and ADC 54 (STF, 2019)", "note": "Lead for the first fault: the Court read CF art. 5º, LVII, to bar executing a penalty before trânsito em julgado. Bears on the 'sem efeito suspensivo' rule; a lead, not a fault."},
+  {"art": "L12846:25", "path": "caput", "case": "RE 852.475 (Tema 897, STF)", "note": "Lead on CF art. 37, § 5º: actions to recover damage to the erário from dolosa improbidade are imprescritíveis. The code's five-year rule covers the infrações, not the reparação, so no fault as written."},
+  {"art": "L12846:25", "path": "caput", "case": "RE 669.069 (Tema 666, STF)", "note": "Lead on CF art. 37, § 5º: reparation claims for civil wrongs against the Fazenda are prescritíveis. Same point as the previous holding."}
+ ]
+}

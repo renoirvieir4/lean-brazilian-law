@@ -1,0 +1,151 @@
+{
+ "batch": "penal-03",
+ "read": [
+  "CP:129",
+  "CP:130",
+  "CP:131",
+  "CP:132",
+  "CP:133",
+  "CP:134",
+  "CP:135",
+  "CP:135-A",
+  "CP:136",
+  "CP:137",
+  "CP:138",
+  "CP:139",
+  "CP:140",
+  "CP:141",
+  "CP:142",
+  "CP:143",
+  "CP:144",
+  "CP:145",
+  "CP:146",
+  "CP:146-A",
+  "CP:147",
+  "CP:147-A",
+  "CP:147-B",
+  "CP:147-C",
+  "CP:148",
+  "CP:149",
+  "CP:149-A",
+  "CP:150",
+  "CP:151",
+  "CP:152",
+  "CP:153",
+  "CP:154",
+  "CP:154-A",
+  "CP:154-B"
+ ],
+ "faults": [
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CP:138",
+    "path": ""
+   },
+   "quote": "Caluniar alguém, imputando-lhe falsamente fato definido como crime",
+   "target": [
+    {
+     "art": "CF:53",
+     "path": "",
+     "quote": "Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos"
+    },
+    {
+     "art": "CF:29",
+     "path": "VIII",
+     "quote": "inviolabilidade dos Vereadores por suas opiniões, palavras e votos"
+    },
+    {
+     "art": "CF:27",
+     "path": "p1",
+     "quote": "inviolabilidade, imunidades"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP 138 makes falsely imputing a crime to anyone a crime, with no carve-out for a parliamentarian's speech in the exercise of the mandate. CF 53 makes federal deputies and senators inviolable 'civil e penalmente' for their opinions, words and votos (CF 27 § 1 and CF 29 VIII extend the same inviolability to state deputies and councillors), so the crime cannot be applied to such words in that capacity without breaking the Constitution. The Constitution prevails, and the 1940 provision is not received as to such words; the case law already reads the immunity as covering words tied to the mandate, so the conflict is settled in practice, hence medium."
+  },
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CP:139",
+    "path": ""
+   },
+   "quote": "Difamar alguém, imputando-lhe fato ofensivo à sua reputação",
+   "target": [
+    {
+     "art": "CF:53",
+     "path": "",
+     "quote": "Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos"
+    },
+    {
+     "art": "CF:29",
+     "path": "VIII",
+     "quote": "inviolabilidade dos Vereadores por suas opiniões, palavras e votos"
+    },
+    {
+     "art": "CF:27",
+     "path": "p1",
+     "quote": "inviolabilidade, imunidades"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP 139 makes defaming anyone a crime, with no carve-out for a parliamentarian's speech in the exercise of the mandate. CF 53 makes federal deputies and senators inviolable 'civil e penalmente' for their opinions, words and votos (CF 27 § 1 and CF 29 VIII extend the same inviolability to state deputies and councillors), so the crime cannot be applied to such words in that capacity without breaking the Constitution. The Constitution prevails, and the 1940 provision is not received as to such words; the case law already reads the immunity as covering words tied to the mandate, so the conflict is settled in practice, hence medium."
+  },
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CP:140",
+    "path": ""
+   },
+   "quote": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro",
+   "target": [
+    {
+     "art": "CF:53",
+     "path": "",
+     "quote": "Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos"
+    },
+    {
+     "art": "CF:29",
+     "path": "VIII",
+     "quote": "inviolabilidade dos Vereadores por suas opiniões, palavras e votos"
+    },
+    {
+     "art": "CF:27",
+     "path": "p1",
+     "quote": "inviolabilidade, imunidades"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP 140 makes insulting anyone's dignity or decorum a crime, with no carve-out for a parliamentarian's speech in the exercise of the mandate. CF 53 makes federal deputies and senators inviolable 'civil e penalmente' for their opinions, words and votos (CF 27 § 1 and CF 29 VIII extend the same inviolability to state deputies and councillors), so the crime cannot be applied to such words in that capacity without breaking the Constitution. The Constitution prevails, and the 1940 provision is not received as to such words; the case law already reads the immunity as covering words tied to the mandate, so the conflict is settled in practice, hence medium."
+  }
+ ],
+ "holdings": [
+  {
+   "art": "CP:139",
+   "path": "",
+   "case": "AP 1.044",
+   "note": "As I recall, the STF (2022, Daniel Silveira) held that the CF 53 immunity did not cover the speeches at issue because they were not tied to the mandate. A lead on the scope of the immunity behind the three findings above, not a fault; check before relying on it."
+  },
+  {
+   "art": "CP:140",
+   "path": "p3",
+   "case": "HC 154.248",
+   "note": "As I recall, the STF Second Panel (2021) held that injúria racial is racism (CF 5 XLII, inafiançável and imprescritível). This paragraph no longer names race, which I recall now sits in Lei 7.716 art. 2-A. A lead only."
+  },
+  {
+   "art": "CP:150",
+   "path": "p3/I",
+   "case": "RE 603.616",
+   "note": "As I recall, the STF (2016, Tema 280) held that police entry into a home without consent or judicial order needs fundadas razões under CF 5 XI. A lead for how 'formalidades legais' is read, not a fault."
+  },
+  {
+   "art": "CP:129",
+   "path": "p13",
+   "case": "ADC 19 and ADI 4.424",
+   "note": "As I recall, the STF (2012) upheld the Lei Maria da Penha as consistent with CF 226 § 8, including its sex-based protection of women. A lead against treating the sex-based wording as a fault."
+  }
+ ]
+}

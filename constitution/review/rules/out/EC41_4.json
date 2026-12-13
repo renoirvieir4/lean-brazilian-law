@@ -1,0 +1,115 @@
+{
+  "art": "EC41:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "servidores inativos e pensionistas da União, Estados, DF e Municípios",
+          "what": "Contribuem para o custeio do regime do art. 40 com percentual igual ao dos servidores titulares de cargos efetivos.",
+          "cond": [
+            "em gozo de benefícios na data de publicação desta Emenda, ou alcançados pelo art. 3º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            },
+            {
+              "art": "EC41:3",
+              "path": ""
+            }
+          ],
+          "quote": "contribuirão para o custeio do regime de que trata o art. 40 da Constituição Federal com percentual igual ao estabelecido para os servidores titulares de cargos efetivos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "servidores inativos e pensionistas",
+          "what": "A contribuição dos inativos e pensionistas do caput incide apenas sobre a parcela dos proventos e pensões que supere os limites dos incisos I e II; a parcela até esses limites não sofre incidência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:4",
+              "path": ""
+            }
+          ],
+          "quote": "A contribuição previdenciária a que se refere o caput incidirá apenas sobre a parcela dos proventos e das pensões que supere:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "servidores inativos e pensionistas dos Estados, DF e Municípios",
+          "what": "A contribuição dos servidores inativos e pensionistas dos Estados, do Distrito Federal e dos Municípios incide apenas sobre a parcela dos proventos e pensões que supere cinquenta por cento (50%) do limite máximo dos benefícios do regime geral de previdência social (art. 201).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "cinquenta por cento (50%) do teto do RGPS",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": ""
+            },
+            {
+              "art": "EC41:4",
+              "path": "pu"
+            }
+          ],
+          "quote": "cinqüenta por cento do limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal, para os servidores inativos e os pensionistas dos Estados, do Distrito Federal e dos Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "servidores inativos e pensionistas da União",
+          "what": "A contribuição dos servidores inativos e pensionistas da União incide apenas sobre a parcela dos proventos e pensões que supere sessenta por cento (60%) do limite máximo dos benefícios do regime geral de previdência social (art. 201).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "sessenta por cento (60%) do teto do RGPS",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": ""
+            },
+            {
+              "art": "EC41:4",
+              "path": "pu"
+            }
+          ],
+          "quote": "sessenta por cento do limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal, para os servidores inativos e os pensionistas da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

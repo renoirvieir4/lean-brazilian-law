@@ -1,0 +1,340 @@
+{
+ "art": "ADCT:134",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "contribuintes com saldos credores de ICMS",
+     "what": "Os saldos credores do ICMS (art. 155, II) existentes ao final de 2032 são aproveitados pelos contribuintes na forma deste artigo e de lei complementar.",
+     "cond": [],
+     "exc": [],
+     "when": "ao final de 2032",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "Os saldos credores relativos ao imposto previsto no art. 155, II, da Constituição Federal, existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "contribuintes",
+     "what": "O artigo alcança os saldos credores cujo aproveitamento ou ressarcimento a legislação admitia em 31 de dezembro de 2032 e que tenham sido homologados pelos entes, observadas as diretrizes dos incisos I e II.",
+     "cond": [
+      "aproveitamento ou ressarcimento admitido em 31 de dezembro de 2032",
+      "saldos homologados pelo ente federativo"
+     ],
+     "exc": [],
+     "when": "em 31 de dezembro de 2032",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:134",
+       "path": ""
+      }
+     ],
+     "quote": "O disposto neste artigo alcança os saldos credores cujos aproveitamento ou ressarcimento sejam admitidos pela legislação em vigor em 31 de dezembro de 2032 e que tenham sido homologados pelos respectivos entes federativos, observadas as seguintes diretrizes:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "ente federativo",
+     "what": "Apresentado o pedido de homologação, o ente deve se pronunciar no prazo fixado na lei complementar do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:134",
+       "path": ""
+      }
+     ],
+     "quote": "apresentado o pedido de homologação, o ente federativo deverá se pronunciar no prazo estabelecido na lei complementar a que se refere o caput;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "Sem resposta ao pedido de homologação no prazo do inciso I, os saldos credores são considerados homologados.",
+     "cond": [
+      "ausência de resposta no prazo do inciso I"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:134",
+       "path": "p1/I"
+      }
+     ],
+     "quote": "na ausência de resposta ao pedido de homologação no prazo a que se refere o inciso I deste parágrafo, os respectivos saldos credores serão considerados homologados."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "contribuintes",
+     "what": "O disposto neste artigo aplica-se também aos créditos reconhecidos após o prazo previsto no caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:134",
+       "path": ""
+      }
+     ],
+     "quote": "Aplica-se o disposto neste artigo também aos créditos reconhecidos após o prazo previsto no caput."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Estados e Distrito Federal",
+     "what": "O saldo dos créditos homologados é informado ao Comitê Gestor do IBS para ser compensado com o IBS (art. 156-A), nos termos dos incisos I e II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "O saldo dos créditos homologados será informado pelos Estados e pelo Distrito Federal ao Comitê Gestor do Imposto sobre Bens e Serviços para que seja compensado com o imposto de que trata o art. 156-A da Constituição Federal:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "contribuintes com créditos de ativo permanente",
+     "what": "Compensação pelo prazo remanescente, apurado nos termos do art. 20, § 5º, da Lei Complementar nº 87/1996, para créditos de entrada de mercadorias destinadas ao ativo permanente.",
+     "cond": [
+      "créditos relativos à entrada de mercadorias destinadas ao ativo permanente"
+     ],
+     "exc": [],
+     "when": "pelo prazo remanescente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pelo prazo remanescente, apurado nos termos do art. 20, § 5º, da Lei Complementar nº 87, de 13 de setembro de 1996, para os créditos relativos à entrada de mercadorias destinadas ao ativo permanente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "contribuintes",
+     "what": "Nos demais casos, a compensação é feita em 240 parcelas mensais, iguais e sucessivas.",
+     "cond": [
+      "demais casos, fora do inciso I"
+     ],
+     "exc": [],
+     "when": "em 240 parcelas mensais",
+     "amt": "240 (duzentos e quarenta) parcelas mensais",
+     "scope": "",
+     "refs": [],
+     "quote": "em 240 (duzentos e quarenta) parcelas mensais, iguais e sucessivas, nos demais casos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Comitê Gestor do Imposto sobre Bens e Serviços",
+     "what": "O Comitê Gestor deduz do IBS devido ao ente o valor compensado na forma do § 3º, que não compõe a base de cálculo dos arts. 158, IV, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:158",
+       "path": "IV"
+      },
+      {
+       "art": "CF:198",
+       "path": "p2"
+      },
+      {
+       "art": "CF:204",
+       "path": "pu"
+      },
+      {
+       "art": "CF:212",
+       "path": ""
+      },
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      },
+      {
+       "art": "CF:216",
+       "path": "p6"
+      },
+      {
+       "art": "ADCT:134",
+       "path": "p3"
+      }
+     ],
+     "quote": "O Comitê Gestor do Imposto sobre Bens e Serviços deduzirá do produto da arrecadação do imposto previsto no art. 156-A devido ao respectivo ente federativo o valor compensado na forma do § 3º"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "-",
+     "what": "A partir de 2033, os saldos credores são atualizados pelo IPCA ou por outro índice que o venha a substituir.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 2033",
+     "amt": "IPCA ou índice substituto",
+     "scope": "",
+     "refs": [],
+     "quote": "A partir de 2033, os saldos credores serão atualizados pelo IPCA ou por outro índice que venha a substituí-lo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [],
+   "faults": [],
+   "note": "Caput do § 6º apenas introduz os incisos I a III, que indicam as matérias da lei complementar."
+  },
+  {
+   "path": "p6/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "A lei complementar dispõe sobre as regras gerais de implementação do parcelamento do § 3º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:134",
+       "path": "p3"
+      }
+     ],
+     "quote": "as regras gerais de implementação do parcelamento previsto no § 3º;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "A lei complementar dispõe sobre a forma pela qual os titulares dos créditos poderão transferi-los a terceiros.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a forma pela qual os titulares dos créditos de que trata este artigo poderão transferi-los a terceiros;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "A lei complementar dispõe sobre a forma de ressarcimento ao contribuinte pelo Comitê Gestor do IBS, caso não seja possível compensar a parcela nos termos do § 3º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:134",
+       "path": "p3"
+      }
+     ],
+     "quote": "a forma pela qual o crédito de que trata este artigo poderá ser ressarcido ao contribuinte pelo Comitê Gestor do Imposto sobre Bens e Serviços, caso não seja possível compensar o valor da parcela nos termos do § 3º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

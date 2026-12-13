@@ -1,0 +1,267 @@
+{
+  "art": "CF:73",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunal de Contas da União",
+          "what": "O TCU é integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "nove Ministros",
+          "scope": "",
+          "refs": [],
+          "quote": "O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96."
+        },
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "O TCU exerce, no que couber, as atribuições previstas no art. 96.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:96",
+              "path": ""
+            }
+          ],
+          "quote": "exercendo, no que couber, as atribuições previstas no art. 96."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Brasileiros candidatos a Ministro do TCU",
+          "what": "Os Ministros do TCU são nomeados entre brasileiros que satisfaçam os requisitos dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Brasileiros candidatos a Ministro do TCU",
+          "what": "Para ser Ministro do TCU, é preciso ter mais de trinta e cinco e menos de setenta anos de idade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais de trinta e cinco e menos de setenta anos de idade",
+          "scope": "",
+          "refs": [],
+          "quote": "mais de trinta e cinco e menos de setenta anos de idade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Brasileiros candidatos a Ministro do TCU",
+          "what": "Para ser Ministro do TCU, é preciso ter idoneidade moral e reputação ilibada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "idoneidade moral e reputação ilibada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Brasileiros candidatos a Ministro do TCU",
+          "what": "Para ser Ministro do TCU, é preciso ter notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Brasileiros candidatos a Ministro do TCU",
+          "what": "Para ser Ministro do TCU, é preciso ter mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos do inciso III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais de dez anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:73",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Os Ministros do TCU serão escolhidos:'; the incisos I and II carry the selection rules."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente da República; Senado Federal; Tribunal de Contas da União; auditores e membros do Ministério Público junto ao Tribunal",
+          "what": "Um terço dos Ministros do TCU é escolhido pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antiguidade e merecimento.",
+          "cond": [
+            "aprovação do Senado Federal",
+            "dois dos escolhidos, alternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal segundo os critérios de antiguidade e merecimento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "um terço (dois deles dentre auditores e membros do Ministério Público junto ao Tribunal)",
+          "scope": "",
+          "refs": [],
+          "quote": "um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Congresso Nacional",
+          "what": "Dois terços dos Ministros do TCU são escolhidos pelo Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços",
+          "scope": "",
+          "refs": [],
+          "quote": "dois terços pelo Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Ministros do TCU",
+          "what": "Os Ministros do TCU têm as mesmas garantias, prerrogativas, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Ministros do TCU",
+          "what": "Os Ministros do TCU ficam sujeitos aos mesmos impedimentos dos Ministros do Superior Tribunal de Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça"
+        },
+        {
+          "kind": "right",
+          "who": "Ministros do TCU",
+          "what": "Quanto à aposentadoria e à pensão, aplicam-se aos Ministros do TCU as normas do art. 40.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            }
+          ],
+          "quote": "aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 40."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Auditor do TCU",
+          "what": "O auditor, quando substitui Ministro, tem as garantias do titular; nas demais atribuições da judicatura, tem as garantias de juiz de Tribunal Regional Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de juiz de Tribunal Regional Federal."
+        },
+        {
+          "kind": "prohibition",
+          "who": "Auditor do TCU",
+          "what": "O auditor fica sujeito aos mesmos impedimentos do titular quando em substituição a Ministro e, quando no exercício das demais atribuições da judicatura, aos de juiz de Tribunal Regional Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O auditor, quando em substituição a Ministro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de juiz de Tribunal Regional Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+{
+  "art": "CF:37",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "administração pública direta e indireta de qualquer dos Poderes",
+          "what": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedece aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência, e ao disposto nos incisos seguintes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "brasileiros e estrangeiros",
+          "what": "Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei.",
+          "cond": [
+            "preenchimento dos requisitos estabelecidos em lei (brasileiros)",
+            "forma da lei (estrangeiros)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "candidato a cargo ou emprego público",
+          "what": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo, na forma prevista em lei.",
+          "cond": [
+            "de acordo com a natureza e a complexidade do cargo ou emprego",
+            "na forma prevista em lei"
+          ],
+          "exc": [
+            "nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "concurso público",
+          "what": "O prazo de validade do concurso público é de até dois anos, prorrogável uma vez, por igual período.",
+          "cond": [],
+          "exc": [],
+          "when": "até dois anos, prorrogável uma vez, por igual período",
+          "amt": "dois anos; uma prorrogação por igual período",
+          "scope": "",
+          "refs": [],
+          "quote": "o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "candidato aprovado em concurso público",
+          "what": "Durante o prazo improrrogável previsto no edital de convocação, o candidato aprovado é convocado com prioridade sobre novos concursados para assumir cargo ou emprego na carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "durante o prazo improrrogável previsto no edital de convocação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "funções de confiança e cargos em comissão",
+          "what": "As funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento;"
+        },
+        {
+          "kind": "duty",
+          "who": "Administração pública",
+          "what": "Os cargos em comissão são preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "percentuais mínimos previstos em lei",
+          "scope": "",
+          "refs": [],
+          "quote": "a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor público civil",
+          "what": "O servidor público civil tem garantido o direito à livre associação sindical.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é garantido ao servidor público civil o direito à livre associação sindical;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor público",
+          "what": "O direito de greve do servidor público é exercido nos termos e nos limites definidos em lei específica.",
+          "cond": [
+            "nos termos e limites definidos em lei específica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o direito de greve será exercido nos termos e nos limites definidos em lei específica;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei (reserva de cargos e empregos)",
+          "what": "A lei reserva percentual dos cargos e empregos públicos para pessoas com deficiência e define os critérios de sua admissão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "percentual a ser fixado em lei",
+          "scope": "",
+          "refs": [],
+          "quote": "a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei estabelece os casos de contratação por tempo determinado para atender necessidade temporária de excepcional interesse público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Legislativo e Chefe do Poder Executivo (iniciativa)",
+          "what": "A remuneração dos servidores e o subsídio do § 4º do art. 39 só podem ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso.",
+          "cond": [
+            "observada a iniciativa privativa em cada caso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:39",
+              "path": "p4"
+            }
+          ],
+          "quote": "somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso"
+        },
+        {
+          "kind": "right",
+          "who": "servidores públicos",
+          "what": "Os servidores têm assegurada revisão geral anual, sempre na mesma data e sem distinção de índices.",
+          "cond": [],
+          "exc": [],
+          "when": "anual, sempre na mesma data",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurada revisão geral anual, sempre na mesma data e sem distinção de índices"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ocupantes de cargos, funções e empregos públicos, membros de Poder, detentores de mandato eletivo, demais agentes políticos, membros do Ministério Público, Procuradores e Defensores Públicos",
+          "what": "A remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes, dos detentores de mandato eletivo e dos demais agentes políticos, e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não podem exceder o subsídio mensal dos Ministros do STF; o limite é, nos Municípios, o subsídio do Prefeito e, nos Estados e no DF, o do Governador no Poder Executivo, o dos Deputados Estaduais e Distritais no Poder Legislativo e o dos Desembargadores do Tribunal de Justiça, limitado a 90,25% do subsídio dos Ministros do STF, no Poder Judiciário, limite este aplicável também aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "subsídio mensal dos Ministros do STF; no Judiciário, 90,25% (noventa inteiros e vinte e cinco centésimos por cento) desse subsídio",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Legislativo e Poder Judiciário",
+          "what": "Os vencimentos dos cargos do Legislativo e do Judiciário não podem ser superiores aos pagos pelo Poder Executivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Administração pública (pessoal do serviço público)",
+          "what": "Não se pode vincular nem equiparar quaisquer espécies remuneratórias para efeito de remuneração de pessoal do serviço público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "servidor público",
+          "what": "Os acréscimos pecuniários percebidos por servidor não são computados nem acumulados para fins de concessão de acréscimos posteriores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ocupantes de cargos e empregos públicos",
+          "what": "O subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto nos incisos XI e XIV deste artigo e nos arts. 39, § 4º, 150, II, 153, III, e 153, § 2º, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:37",
+              "path": "XIV"
+            },
+            {
+              "art": "CF:39",
+              "path": "p4"
+            },
+            {
+              "art": "CF:150",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVI",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "servidor público (acumulação remunerada de cargos)",
+          "what": "É vedada a acumulação remunerada de cargos públicos, salvo quando houver compatibilidade de horários e nas hipóteses das alíneas a, b e c, observado em qualquer caso o inciso XI.",
+          "cond": [],
+          "exc": [
+            "quando houver compatibilidade de horários, nas hipóteses das alíneas a, b e c (as duas exigências juntas)"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVI/a",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "servidor público",
+          "what": "Admite-se a acumulação de dois cargos de professor, havendo compatibilidade de horários e observado o inciso XI.",
+          "cond": [
+            "compatibilidade de horários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "a de dois cargos de professor;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVI/b",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "servidor público",
+          "what": "Admite-se a acumulação de um cargo de professor com outro de qualquer natureza, havendo compatibilidade de horários e observado o inciso XI.",
+          "cond": [
+            "compatibilidade de horários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "a de um cargo de professor com outro de qualquer natureza;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVI/c",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "servidor público (profissionais de saúde)",
+          "what": "Admite-se a acumulação de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas, havendo compatibilidade de horários e observado o inciso XI.",
+          "cond": [
+            "compatibilidade de horários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "empregos, funções e entidades da administração pública",
+          "what": "A proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias e sociedades controladas, direta ou indiretamente, pelo poder público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "proibição de acumular do inciso XVI",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XVI"
+            }
+          ],
+          "quote": "a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVIII",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "administração fazendária e seus servidores fiscais",
+          "what": "A administração fazendária e seus servidores fiscais têm precedência, dentro de suas áreas de competência e jurisdição, sobre os demais setores administrativos, na forma da lei.",
+          "cond": [
+            "dentro de suas áreas de competência e jurisdição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIX",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "lei específica; entidades da administração indireta",
+          "what": "Somente por lei específica pode ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação"
+        },
+        {
+          "kind": "power",
+          "who": "lei complementar",
+          "what": "Cabe à lei complementar definir as áreas de atuação das fundações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo à lei complementar, neste último caso, definir as áreas de sua atuação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XX",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entidades da administração indireta (subsidiárias e participações)",
+          "what": "A criação de subsidiárias das entidades do inciso XIX, e a participação delas em empresa privada, dependem de autorização legislativa, caso a caso.",
+          "cond": [
+            "caso a caso"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XIX"
+            }
+          ],
+          "quote": "depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXI",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "administração pública (obras, serviços, compras e alienações)",
+          "what": "Obras, serviços, compras e alienações são contratados mediante licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas de obrigações de pagamento e condições efetivas da proposta, nos termos da lei, ressalvados os casos da legislação.",
+          "cond": [],
+          "exc": [
+            "casos especificados na legislação"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes"
+        },
+        {
+          "kind": "prohibition",
+          "who": "lei de licitações",
+          "what": "A licitação só admite exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXII",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "administrações tributárias da União, dos Estados, do DF e dos Municípios",
+          "what": "As administrações tributárias, atividades essenciais exercidas por servidores de carreiras específicas, têm recursos prioritários para a realização de suas atividades.",
+          "cond": [
+            "atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terão recursos prioritários para a realização de suas atividades"
+        },
+        {
+          "kind": "duty",
+          "who": "administrações tributárias da União, dos Estados, do DF e dos Municípios",
+          "what": "As administrações tributárias atuam de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "órgãos públicos",
+          "what": "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deve ter caráter educativo, informativo ou de orientação social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deverá ter caráter educativo, informativo ou de orientação social"
+        },
+        {
+          "kind": "prohibition",
+          "who": "órgãos públicos",
+          "what": "Da publicidade dos órgãos públicos não podem constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "invalidity",
+          "who": "ato praticado com inobservância dos incisos II e III",
+          "what": "A não observância dos incisos II e III (concurso público) torna nulo o ato.",
+          "cond": [
+            "não observância do disposto nos incisos II e III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "II"
+            },
+            {
+              "art": "CF:37",
+              "path": "III"
+            }
+          ],
+          "quote": "implicará a nulidade do ato"
+        },
+        {
+          "kind": "effect",
+          "who": "autoridade responsável",
+          "what": "A não observância dos incisos II e III sujeita a autoridade responsável à punição, nos termos da lei.",
+          "cond": [
+            "não observância do disposto nos incisos II e III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "II"
+            },
+            {
+              "art": "CF:37",
+              "path": "III"
+            }
+          ],
+          "quote": "a punição da autoridade responsável, nos termos da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei (participação do usuário)",
+          "what": "A lei disciplina as formas de participação do usuário na administração pública direta e indireta, regulando especialmente as matérias dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disciplinará as formas de participação do usuário na administração pública direta e indireta"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei (participação do usuário)",
+          "what": "A lei disciplina as reclamações relativas à prestação dos serviços públicos em geral, assegurando a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei (participação do usuário)",
+          "what": "A lei disciplina o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:5",
+              "path": "X"
+            },
+            {
+              "art": "CF:5",
+              "path": "XXXIII"
+            }
+          ],
+          "quote": "o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei (participação do usuário)",
+          "what": "A lei disciplina a representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a disciplina da representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agentes públicos que praticam improbidade administrativa",
+          "what": "Os atos de improbidade administrativa importam suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação previstas em lei.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da ação penal cabível"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei estabelece os prazos de prescrição para ilícitos que causem prejuízo ao erário, por qualquer agente, servidor ou não.",
+          "cond": [],
+          "exc": [
+            "ressalvadas as respectivas ações de ressarcimento"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "pessoas jurídicas de direito público e de direito privado prestadoras de serviço público",
+          "what": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros"
+        },
+        {
+          "kind": "right",
+          "who": "pessoas jurídicas de direito público e de direito privado prestadoras de serviços públicos",
+          "what": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos têm assegurado o direito de regresso contra o agente responsável, nos casos de dolo ou culpa.",
+          "cond": [
+            "dolo ou culpa do agente responsável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei dispõe sobre os requisitos e as restrições ao ocupante de cargo ou emprego que possibilite o acesso a informações privilegiadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "órgãos e entidades da administração direta e indireta; administradores e poder público",
+          "what": "A autonomia gerencial, orçamentária e financeira dos órgãos e entidades pode ser ampliada por contrato entre seus administradores e o poder público, que fixe metas de desempenho.",
+          "cond": [
+            "contrato com metas de desempenho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei dispõe sobre o prazo de duração do contrato de autonomia gerencial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o prazo de duração do contrato;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "Cabe à lei dispor, quanto ao contrato de ampliação da autonomia gerencial, orçamentária e financeira do § 8º, sobre os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "Cabe à lei dispor, quanto aos órgãos e entidades com autonomia ampliada pelo contrato do § 8º, sobre a remuneração do pessoal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a remuneração do pessoal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empresas públicas, sociedades de economia mista e subsidiárias que recebem recursos públicos",
+          "what": "O teto do inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que recebam recursos da União, dos Estados, do DF ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral.",
+          "cond": [
+            "recebimento de recursos públicos para despesas de pessoal ou de custeio em geral"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "O disposto no inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "servidor aposentado ou inativo",
+          "what": "É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública.",
+          "cond": [],
+          "exc": [
+            "cargos acumuláveis na forma desta Constituição",
+            "cargos eletivos",
+            "cargos em comissão declarados em lei de livre nomeação e exoneração"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            },
+            {
+              "art": "CF:42",
+              "path": ""
+            },
+            {
+              "art": "CF:142",
+              "path": ""
+            }
+          ],
+          "quote": "É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "parcelas indenizatórias previstas em lei nacional",
+          "what": "Não se computam no teto do inciso XI as parcelas de caráter indenizatório expressamente previstas em lei ordinária nacional, aprovada pelo Congresso Nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito dos limites remuneratórios do inciso XI",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados e Distrito Federal",
+          "what": "Os Estados e o DF podem fixar, por emenda às Constituições estaduais e à Lei Orgânica, como limite único, o subsídio dos Desembargadores, limitado a 90,25% do subsídio dos Ministros do STF, sem aplicar isso aos subsídios de Deputados Estaduais, Distritais e Vereadores.",
+          "cond": [
+            "para os fins do inciso XI"
+          ],
+          "exc": [
+            "não se aplicando aos subsídios dos Deputados Estaduais e Distritais e dos Vereadores"
+          ],
+          "when": "",
+          "amt": "90,25% (noventa inteiros e vinte e cinco centésimos por cento) do subsídio dos Ministros do STF",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "fica facultado aos Estados e ao Distrito Federal fixar, em seu âmbito, mediante emenda às respectivas Constituições e Lei Orgânica, como limite único"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "servidor público titular de cargo efetivo",
+          "what": "O servidor titular de cargo efetivo pode ser readaptado para cargo compatível com a limitação física ou mental que sofreu, enquanto ela persistir, desde que tenha a habilitação e a escolaridade exigidas, mantida a remuneração do cargo de origem.",
+          "cond": [
+            "enquanto permanecer a limitação",
+            "habilitação e escolaridade exigidas para o cargo de destino"
+          ],
+          "exc": [],
+          "when": "enquanto permanecer nesta condição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor que se aposenta com tempo de contribuição de cargo, emprego ou função",
+          "what": "A aposentadoria com tempo de contribuição de cargo, emprego ou função pública, inclusive do RGPS, rompe o vínculo que gerou esse tempo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aposentadoria concedida com a utilização de tempo de contribuição decorrente de cargo, emprego ou função pública, inclusive do Regime Geral de Previdência Social, acarretará o rompimento do vínculo que gerou o referido tempo de contribuição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "entes federativos (complementação de aposentadoria e pensão)",
+          "what": "É vedada a complementação de aposentadorias de servidores e de pensões por morte que não decorra do disposto nos §§ 14 a 16 do art. 40, ou que não seja prevista em lei que extinga regime próprio de previdência social.",
+          "cond": [],
+          "exc": [
+            "decorrente do disposto nos §§ 14 a 16 do art. 40",
+            "prevista em lei que extinga regime próprio de previdência social"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p14"
+            },
+            {
+              "art": "CF:40",
+              "path": "p15"
+            },
+            {
+              "art": "CF:40",
+              "path": "p16"
+            }
+          ],
+          "quote": "É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "órgãos e entidades da administração pública",
+          "what": "Os órgãos e entidades da administração pública, individual ou conjuntamente, devem avaliar as políticas públicas, com divulgação do objeto avaliado e dos resultados alcançados, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "art": "CF:105",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Compete ao STJ:\" introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"processar e julgar, originariamente:\" introduz as alineas a a j, que carregam as regras."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar, nos crimes comuns, os Governadores dos Estados e do Distrito Federal e, nestes e nos de responsabilidade, os desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal, os membros dos Tribunais de Contas dos Estados e do Distrito Federal, os dos Tribunais Regionais Federais, dos Tribunais Regionais Eleitorais e do Trabalho, os membros dos Conselhos ou Tribunais de Contas dos Municípios e os do Ministério Público da União que oficiem perante tribunais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos crimes comuns, os Governadores dos Estados e do Distrito Federal, e, nestes e nos de responsabilidade, os desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar os habeas corpus quando o coator ou o paciente for qualquer das pessoas mencionadas na alínea a, ou quando o coator for tribunal sujeito à sua jurisdição, Ministro de Estado ou Comandante da Marinha, do Exército ou da Aeronáutica.",
+          "cond": [],
+          "exc": [
+            "ressalvada a competência da Justiça Eleitoral"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "I/a"
+            }
+          ],
+          "quote": "os habeas corpus, quando o coator ou paciente for qualquer das pessoas mencionadas na alínea a"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar os conflitos de competência entre quaisquer tribunais, bem como entre tribunal e juízes a ele não vinculados e entre juízes vinculados a tribunais diversos.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no art. 102, I, \"o\""
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:102",
+              "path": "I/o"
+            }
+          ],
+          "quote": "os conflitos de competência entre quaisquer tribunais, ressalvado o disposto no art. 102, I, \"o\", bem como entre tribunal e juízes a ele não vinculados e entre juízes vinculados a tribunais diversos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/e",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar as revisões criminais e as ações rescisórias de seus julgados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as revisões criminais e as ações rescisórias de seus julgados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/f",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/g",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar os conflitos de atribuições entre autoridades administrativas e judiciárias da União, ou entre autoridades judiciárias de um Estado e administrativas de outro ou do Distrito Federal, ou entre as deste e da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os conflitos de atribuições entre autoridades administrativas e judiciárias da União, ou entre autoridades judiciárias de um Estado e administrativas de outro ou do Distrito Federal, ou entre as deste e da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/h",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar o mandado de injunção quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou autoridade federal, da administração direta ou indireta.",
+          "cond": [],
+          "exc": [
+            "excetuados os casos de competência do STF e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou autoridade federal, da administração direta ou indireta"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/i",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/j",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, originariamente, processar e julgar os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"julgar, em recurso ordinário:\" introduz as alineas a a c, que carregam as regras."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, em recurso ordinário, julgar os habeas corpus decididos em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão for denegatória.",
+          "cond": [
+            "decisão denegatória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os habeas corpus decididos em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão for denegatória;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, em recurso ordinário, julgar os mandados de segurança decididos em única instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando denegatória a decisão.",
+          "cond": [
+            "decisão denegatória"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os mandados de segurança decididos em única instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando denegatória a decisão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, em recurso ordinário, julgar as causas em que forem partes Estado estrangeiro ou organismo internacional, de um lado, e, do outro, Município ou pessoa residente ou domiciliada no País.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as causas em que forem partes Estado estrangeiro ou organismo internacional, de um lado, e, do outro, Município ou pessoa residente ou domiciliada no País;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"julgar, em recurso especial, as causas decididas, em única ou última instância, pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão recorrida:\" introduz as alineas a a c, que carregam as regras."
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, em recurso especial, julgar as causas decididas em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios quando a decisão recorrida contrariar tratado ou lei federal, ou negar-lhes vigência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "contrariar tratado ou lei federal, ou negar-lhes vigência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, em recurso especial, julgar as causas decididas em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios quando a decisão recorrida julgar válido ato de governo local contestado em face de lei federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "julgar válido ato de governo local contestado em face de lei federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STJ",
+          "what": "Compete ao STJ, em recurso especial, julgar as causas decididas em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios quando a decisão recorrida der à lei federal interpretação divergente da que lhe haja atribuído outro tribunal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "der a lei federal interpretação divergente da que lhe haja atribuído outro tribunal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Funcionarão junto ao Superior Tribunal de Justiça:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Escola Nacional de Formação e Aperfeiçoamento de Magistrados",
+          "what": "A Escola Nacional de Formação e Aperfeiçoamento de Magistrados funciona junto ao STJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, cabendo-lhe"
+        },
+        {
+          "kind": "power",
+          "who": "Escola Nacional de Formação e Aperfeiçoamento de Magistrados",
+          "what": "Cabe à Escola Nacional regulamentar, entre outras funções, os cursos oficiais para o ingresso e a promoção na carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "regulamentar os cursos oficiais para o ingresso e promoção na carreira"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho da Justiça Federal",
+          "what": "O Conselho da Justiça Federal funciona junto ao STJ, como órgão central do sistema da Justiça Federal, com poderes correicionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "como órgão central do sistema e com poderes correicionais"
+        },
+        {
+          "kind": "power",
+          "who": "Conselho da Justiça Federal",
+          "what": "Na forma da lei, o Conselho da Justiça Federal exerce a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer, na forma da lei, a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus"
+        },
+        {
+          "kind": "effect",
+          "who": "órgãos da Justiça Federal de primeiro e segundo graus",
+          "what": "As decisões do Conselho da Justiça Federal têm caráter vinculante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cujas decisões terão caráter vinculante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "recorrente do recurso especial",
+          "what": "No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, para que a admissão do recurso seja examinada pelo Tribunal.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "III"
+            }
+          ],
+          "quote": "o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei"
+        },
+        {
+          "kind": "procedure",
+          "who": "STJ (órgão competente para o julgamento)",
+          "what": "O STJ só pode deixar de conhecer do recurso especial por falta de relevância pela manifestação de dois terços dos membros do órgão competente para o julgamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços (2/3) dos membros do órgão competente para o julgamento",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "III"
+            }
+          ],
+          "quote": "somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Haverá a relevância de que trata o § 2º deste artigo nos seguintes casos:\" introduz os incisos I a VI, que enumeram as hipóteses."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "recorrente do recurso especial",
+          "what": "Há relevância, para o § 2º, nas ações penais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito do § 2º deste artigo",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "ações penais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "recorrente do recurso especial",
+          "what": "Há relevância, para o § 2º, nas ações de improbidade administrativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito do § 2º deste artigo",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "ações de improbidade administrativa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "recorrente do recurso especial",
+          "what": "Há relevância, para o § 2º, nas ações cujo valor da causa ultrapasse 500 (quinhentos) salários mínimos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "500 (quinhentos) salários mínimos",
+          "scope": "para efeito do § 2º deste artigo",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "ações cujo valor da causa ultrapasse 500 (quinhentos) salários mínimos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "recorrente do recurso especial",
+          "what": "Há relevância, para o § 2º, nas ações que possam gerar inelegibilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito do § 2º deste artigo",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "ações que possam gerar inelegibilidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/V",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "recorrente do recurso especial",
+          "what": "Há relevância, para o § 2º, nas hipóteses em que o acórdão recorrido contrariar jurisprudência dominante do STJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito do § 2º deste artigo",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "hipóteses em que o acórdão recorrido contrariar jurisprudência dominante do Superior Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/VI",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "recorrente do recurso especial",
+          "what": "Há relevância, para o § 2º, nas outras hipóteses previstas em lei.",
+          "cond": [
+            "outras hipóteses previstas em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito do § 2º deste artigo",
+          "refs": [
+            {
+              "art": "CF:105",
+              "path": "p2"
+            }
+          ],
+          "quote": "outras hipóteses previstas em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

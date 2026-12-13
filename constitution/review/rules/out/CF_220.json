@@ -1,0 +1,245 @@
+{
+ "art": "CF:220",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "-",
+     "what": "A manifestação do pensamento, a criação, a expressão e a informação, sob qualquer forma, processo ou veículo, não sofrem qualquer restrição.",
+     "cond": [],
+     "exc": [
+      "observado o disposto nesta Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A manifestação do pensamento, a criação, a expressão e a informação, sob qualquer forma, processo ou veículo não sofrerão qualquer restrição,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "lei (legislador)",
+     "what": "Nenhuma lei pode conter dispositivo que embarace a plena liberdade de informação jornalística em qualquer veículo de comunicação social.",
+     "cond": [],
+     "exc": [
+      "observado o disposto no art. 5º, IV, V, X, XIII e XIV"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:5",
+       "path": "IV"
+      },
+      {
+       "art": "CF:5",
+       "path": "V"
+      },
+      {
+       "art": "CF:5",
+       "path": "X"
+      },
+      {
+       "art": "CF:5",
+       "path": "XIII"
+      },
+      {
+       "art": "CF:5",
+       "path": "XIV"
+      }
+     ],
+     "quote": "Nenhuma lei conterá dispositivo que possa constituir embaraço à plena liberdade de informação jornalística em qualquer veículo de comunicação social,"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Poder Público",
+     "what": "É vedada toda e qualquer censura de natureza política, ideológica e artística.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É vedada toda e qualquer censura de natureza política, ideológica e artística."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: compete à lei federal regular as matérias dos incisos I e II deste parágrafo, que carregam as regras."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei federal",
+     "what": "Compete à lei federal regular as diversões e espetáculos públicos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "regular as diversões e espetáculos públicos"
+    },
+    {
+     "kind": "duty",
+     "who": "Poder Público",
+     "what": "Cabe ao Poder Público informar sobre a natureza das diversões e espetáculos públicos, as faixas etárias a que não se recomendem e os locais e horários em que sua apresentação se mostre inadequada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cabendo ao Poder Público informar sobre a natureza deles, as faixas etárias a que não se recomendem, locais e horários em que sua apresentação se mostre inadequada;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "lei federal",
+     "what": "Compete à lei federal estabelecer os meios legais que garantam à pessoa e à família a possibilidade de se defenderem de programas de rádio e televisão contrários ao art. 221 e da propaganda de produtos, práticas e serviços nocivos à saúde e ao meio ambiente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:221",
+       "path": ""
+      }
+     ],
+     "quote": "estabelecer os meios legais que garantam à pessoa e à família"
+    },
+    {
+     "kind": "right",
+     "who": "pessoa e família",
+     "what": "A pessoa e a família têm a possibilidade de se defenderem de programas de rádio e televisão contrários ao art. 221 e da propaganda nociva à saúde e ao meio ambiente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:221",
+       "path": ""
+      }
+     ],
+     "quote": "a possibilidade de se defenderem de programas ou programações de rádio e televisão que contrariem o disposto no art. 221, bem como da propaganda de produtos, práticas e serviços que possam ser nocivos à saúde e ao meio ambiente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "propaganda comercial (anunciantes)",
+     "what": "A propaganda comercial de tabaco, bebidas alcoólicas, agrotóxicos, medicamentos e terapias está sujeita a restrições legais, nos termos do inciso II do parágrafo anterior.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:220",
+       "path": "p3/II"
+      },
+      {
+       "art": "CF:220",
+       "path": "p3"
+      }
+     ],
+     "quote": "estará sujeita a restrições legais, nos termos do inciso II do parágrafo anterior,"
+    },
+    {
+     "kind": "duty",
+     "who": "propaganda comercial (anunciantes)",
+     "what": "Essa propaganda deve conter, sempre que necessário, advertência sobre os malefícios decorrentes do uso dos produtos e terapias.",
+     "cond": [
+      "sempre que necessário"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e conterá, sempre que necessário, advertência sobre os malefícios decorrentes de seu uso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "-",
+     "what": "Os meios de comunicação social não podem, direta ou indiretamente, ser objeto de monopólio ou oligopólio.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os meios de comunicação social não podem, direta ou indiretamente, ser objeto de monopólio ou oligopólio."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "veículos impressos de comunicação",
+     "what": "A publicação de veículo impresso de comunicação independe de licença de autoridade.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A publicação de veículo impresso de comunicação independe de licença de autoridade."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

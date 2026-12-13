@@ -1,0 +1,346 @@
+{
+  "art": "EC41:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor que ingressou em cargo efetivo até a publicação da EC 20/1998",
+          "what": "Assegura-se a opção pela aposentadoria voluntária com proventos calculados pelo art. 40, §§ 3º e 17, para quem cumpra cumulativamente os incisos I a III.",
+          "cond": [
+            "ingresso regular em cargo efetivo até a publicação da EC 20/1998",
+            "cumprimento cumulativo dos incisos I a III"
+          ],
+          "exc": [
+            "observado o disposto no art. 4º da EC 20/1998"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC20:4",
+              "path": ""
+            },
+            {
+              "art": "CF:40",
+              "path": "p3"
+            },
+            {
+              "art": "CF:40",
+              "path": "p17"
+            }
+          ],
+          "quote": "é assegurado o direito de opção pela aposentadoria voluntária com proventos calculados de acordo com o art. 40, §§ 3º e 17, da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou em cargo efetivo até a publicação da EC 20/1998",
+          "what": "Para a opção pela aposentadoria voluntária do art. 2º da EC 41/2003 (ingresso em cargo efetivo até a publicação da EC 20/1998), o servidor deve, cumulativamente, ter 53 anos de idade, se homem, e 48 anos, se mulher.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "53 anos (homem) e 48 anos (mulher)",
+          "scope": "",
+          "refs": [],
+          "quote": "tiver cinqüenta e três anos de idade, se homem, e quarenta e oito anos de idade, se mulher;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou em cargo efetivo até a publicação da EC 20/1998",
+          "what": "Para a opção pela aposentadoria voluntária do art. 2º da EC 41/2003 (ingresso em cargo efetivo até a publicação da EC 20/1998), o servidor deve, cumulativamente, ter cinco anos de efetivo exercício no cargo em que se der a aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "tiver cinco anos de efetivo exercício no cargo em que se der a aposentadoria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: o inciso III introduz as alíneas a e b, que trazem as regras de tempo de contribuição."
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou em cargo efetivo até a publicação da EC 20/1998",
+          "what": "Para a opção pela aposentadoria voluntária do art. 2º da EC 41/2003 (ingresso em cargo efetivo até a publicação da EC 20/1998), o servidor deve, cumulativamente, contar tempo de contribuição igual, no mínimo, à soma de trinta e cinco anos, se homem, e trinta anos, se mulher, com o período adicional da alínea b.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "35 anos (homem) e 30 anos (mulher)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:2",
+              "path": "III/b"
+            }
+          ],
+          "quote": "trinta e cinco anos, se homem, e trinta anos, se mulher; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou em cargo efetivo até a publicação da EC 20/1998",
+          "what": "Para a opção pela aposentadoria voluntária do art. 2º da EC 41/2003 (ingresso em cargo efetivo até a publicação da EC 20/1998), o servidor deve, cumulativamente, contar tempo de contribuição igual, no mínimo, ao tempo da alínea a acrescido de um período adicional equivalente a 20% do tempo que, na data de publicação da EC 20/1998, faltaria para atingir aquele tempo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "vinte por cento (20%) do tempo faltante",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:2",
+              "path": "III/a"
+            }
+          ],
+          "quote": "um período adicional de contribuição equivalente a vinte por cento do tempo que, na data de publicação daquela Emenda, faltaria para atingir o limite de tempo constante da alínea a deste inciso."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor que se aposenta antes dos limites de idade",
+          "what": "Os proventos do servidor que se aposenta na forma do caput são reduzidos, para cada ano antecipado em relação aos limites de idade do art. 40, § 1º, III, a, e § 5º, na proporção dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/III"
+            },
+            {
+              "art": "CF:40",
+              "path": "p5"
+            },
+            {
+              "art": "EC41:2",
+              "path": ""
+            }
+          ],
+          "quote": "terá os seus proventos de inatividade reduzidos para cada ano antecipado"
+        }
+      ],
+      "faults": [],
+      "note": "O art. 40, § 1º, III, a, citado no texto não existe mais (EC 103/2019); o alvo é lido em CF:40 p1/III."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor que se aposenta na forma do caput do art. 2º da EC 41/2003",
+          "what": "Os proventos do servidor que se aposenta na forma do caput são reduzidos em três inteiros e cinco décimos por cento (3,5%) para cada ano antecipado em relação aos limites de idade do art. 40, § 1º, III, a, e § 5º, se completar as exigências do caput até 31 de dezembro de 2005.",
+          "cond": [],
+          "exc": [],
+          "when": "até 31 de dezembro de 2005",
+          "amt": "três inteiros e cinco décimos por cento (3,5%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:2",
+              "path": "p1"
+            }
+          ],
+          "quote": "três inteiros e cinco décimos por cento, para aquele que completar as exigências para aposentadoria na forma do caput até 31 de dezembro de 2005;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor que se aposenta na forma do caput do art. 2º da EC 41/2003",
+          "what": "Os proventos do servidor que se aposenta na forma do caput são reduzidos em cinco por cento (5%) para cada ano antecipado em relação aos limites de idade do art. 40, § 1º, III, a, e § 5º, se completar as exigências do caput a partir de 1º de janeiro de 2006.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2006",
+          "amt": "cinco por cento (5%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:2",
+              "path": "p1"
+            }
+          ],
+          "quote": "cinco por cento, para aquele que completar as exigências para aposentadoria na forma do caput a partir de 1º de janeiro de 2006."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "magistrado, membro do Ministério Público e de Tribunal de Contas",
+          "what": "O disposto neste artigo aplica-se também ao magistrado e ao membro do Ministério Público e de Tribunal de Contas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplica-se ao magistrado e ao membro do Ministério Público e de Tribunal de Contas o disposto neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "magistrado ou membro do MP ou de Tribunal de Contas, se homem",
+          "what": "Esse servidor tem o tempo de serviço até a publicação da EC 20/1998 contado com acréscimo de dezessete por cento, observado o § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dezessete por cento (17%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:2",
+              "path": "p2"
+            },
+            {
+              "art": "EC41:2",
+              "path": "p1"
+            }
+          ],
+          "quote": "terá o tempo de serviço exercido até a data de publicação da Emenda Constitucional nº 20, de 15 de dezembro de 1998, contado com acréscimo de dezessete por cento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "professor que ingressou no magistério até a EC 20/1998",
+          "what": "O tempo de magistério até a publicação da EC 20/1998 é contado com acréscimo de 17% (homem) ou 20% (mulher), observado o § 1º.",
+          "cond": [
+            "opção pela aposentadoria na forma do caput",
+            "aposentadoria exclusivamente com tempo de efetivo exercício nas funções de magistério"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "17% (homem) e 20% (mulher)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:2",
+              "path": ""
+            },
+            {
+              "art": "EC41:2",
+              "path": "p1"
+            }
+          ],
+          "quote": "terá o tempo de serviço exercido até a publicação daquela Emenda contado com o acréscimo de dezessete por cento, se homem, e de vinte por cento, se mulher,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor que completou a aposentadoria voluntária e permanece em atividade",
+          "what": "Faz jus a abono de permanência igual à sua contribuição previdenciária até a idade compulsória.",
+          "cond": [
+            "completou as exigências para aposentadoria voluntária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/II"
+            },
+            {
+              "art": "EC41:2",
+              "path": ""
+            }
+          ],
+          "quote": "fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para aposentadoria compulsória contidas no art. 40, § 1º, II, da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentados nos termos deste artigo",
+          "what": "Às aposentadorias concedidas conforme este artigo aplica-se o § 8º do art. 40 (reajustamento para preservar, em caráter permanente, o valor real).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p8"
+            }
+          ],
+          "quote": "Às aposentadorias concedidas de acordo com este artigo aplica-se o disposto no art. 40, § 8º, da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

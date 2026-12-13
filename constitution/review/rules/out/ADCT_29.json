@@ -1,0 +1,127 @@
+{
+ "art": "ADCT:29",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Ministério Público Federal; Procuradoria-Geral da Fazenda Nacional; Consultorias Jurídicas; procuradorias de autarquias; procuradorias de universidades",
+     "what": "Enquanto não aprovadas as leis complementares do Ministério Público e da Advocacia-Geral da União, esses órgãos continuam a exercer suas atividades na área das respectivas atribuições.",
+     "cond": [
+      "leis complementares do Ministério Público e da Advocacia-Geral da União ainda não aprovadas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "continuarão a exercer suas atividades na área das respectivas atribuições."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Presidente da República",
+     "what": "O Presidente da República encaminha ao Congresso Nacional, em cento e vinte dias, projeto de lei complementar sobre a organização e o funcionamento da Advocacia-Geral da União.",
+     "cond": [],
+     "exc": [],
+     "when": "no prazo de cento e vinte dias",
+     "amt": "cento e vinte dias",
+     "scope": "",
+     "refs": [],
+     "quote": "O Presidente da República, no prazo de cento e vinte dias, encaminhará ao Congresso Nacional projeto de lei complementar dispondo sobre a organização e o funcionamento da Advocacia-Geral da União."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Procuradores da República atuais",
+     "what": "Os atuais Procuradores da República podem optar, de forma irretratável, entre as carreiras do Ministério Público Federal e da Advocacia-Geral da União.",
+     "cond": [
+      "nos termos da lei complementar"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "será facultada a opção, de forma irretratável, entre as carreiras do Ministério Público Federal e da Advocacia-Geral da União."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "membro do Ministério Público admitido antes da Constituição",
+     "what": "O membro do Ministério Público admitido antes da promulgação pode optar pelo regime anterior quanto às garantias e vantagens, observada, quanto às vedações, a situação jurídica da data da promulgação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Poderá optar pelo regime anterior, no que respeita às garantias e vantagens, o membro do Ministério Público admitido antes da promulgação da Constituição, observando-se, quanto às vedações, a situação jurídica na data desta."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "integrantes do quadro suplementar dos Ministérios Públicos do Trabalho e Militar",
+     "what": "Os integrantes do quadro suplementar dos Ministérios Públicos do Trabalho e Militar que já tenham estabilidade passam a integrar o quadro da respectiva carreira.",
+     "cond": [
+      "estabilidade adquirida nessas funções"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os atuais integrantes do quadro suplementar dos Ministérios Públicos do Trabalho e Militar que tenham adquirido estabilidade nessas funções passam a integrar o quadro da respectiva carreira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Procuradoria-Geral da Fazenda Nacional; Ministério Público Estadual (por delegação)",
+     "what": "A Procuradoria-Geral da Fazenda Nacional representa judicialmente a União nas causas fiscais, diretamente ou por delegação ao Ministério Público Estadual, até a promulgação das leis complementares.",
+     "cond": [
+      "até a promulgação das leis complementares previstas neste artigo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Cabe à atual Procuradoria-Geral da Fazenda Nacional, diretamente ou por delegação, que pode ser ao Ministério Público Estadual, representar judicialmente a União nas causas de natureza fiscal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

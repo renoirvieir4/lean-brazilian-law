@@ -1,0 +1,50 @@
+{
+  "art": "ADCT:58",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "beneficiários de benefícios de prestação continuada da previdência",
+          "what": "Os benefícios de prestação continuada mantidos na promulgação da Constituição têm os valores revistos para restabelecer o poder aquisitivo, em salários mínimos, da data de concessão, até a implantação do plano de custeio e benefícios do artigo seguinte.",
+          "cond": [
+            "benefícios mantidos pela previdência na promulgação da Constituição"
+          ],
+          "exc": [],
+          "when": "até a implantação do plano de custeio e benefícios",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:59",
+              "path": ""
+            }
+          ],
+          "quote": "terão seus valores revistos, a fim de que seja restabelecido o poder aquisitivo, expresso em número de salários mínimos, que tinham na data de sua concessão, obedecendo-se a esse critério de atualização até a implantação do plano de custeio e benefícios referidos no artigo seguinte."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "beneficiários de benefícios de prestação continuada",
+          "what": "As prestações mensais atualizadas por este artigo são devidas e pagas a partir do sétimo mês após a promulgação da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir do sétimo mês a contar da promulgação da Constituição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As prestações mensais dos benefícios atualizadas de acordo com este artigo serão devidas e pagas a partir do sétimo mês a contar da promulgação da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "art": "CF:112",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei federal)",
+          "what": "A lei deve criar varas da Justiça do Trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei criará varas da Justiça do Trabalho"
+        },
+        {
+          "kind": "permission",
+          "who": "legislador (lei federal); juízes de direito",
+          "what": "A lei pode atribuir aos juízes de direito, nas comarcas não abrangidas pela jurisdição trabalhista, a competência da Justiça do Trabalho, com recurso para o respectivo Tribunal Regional do Trabalho.",
+          "cond": [
+            "nas comarcas não abrangidas pela jurisdição da Justiça do Trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei criará varas da Justiça do Trabalho, podendo, nas comarcas não abrangidas por sua jurisdição, atribuí-la aos juízes de direito, com recurso para o respectivo Tribunal Regional do Trabalho."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

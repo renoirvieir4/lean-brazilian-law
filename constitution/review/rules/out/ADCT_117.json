@@ -1,0 +1,142 @@
+{
+ "art": "ADCT:117",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios e entes com parcelamentos dos arts. 115, 116 e 116-A",
+     "what": "A formalização dos parcelamentos dos arts. 115, 116 e 116-A ADCT deve ocorrer até 31 de agosto de 2026, condicionada à autorização de vinculação do Fundo de Participação dos Municípios para pagamento das prestações.",
+     "cond": [
+      "autorização de vinculação do Fundo de Participação dos Municípios"
+     ],
+     "exc": [],
+     "when": "até 31 de agosto de 2026",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:115",
+       "path": ""
+      },
+      {
+       "art": "ADCT:116",
+       "path": ""
+      },
+      {
+       "art": "ADCT:116-A",
+       "path": ""
+      }
+     ],
+     "quote": "A formalização dos parcelamentos de que tratam os arts. 115, 116 e 116-A deste Ato das Disposições Constitucionais Transitórias deverá ocorrer até 31 de agosto de 2026"
+    },
+    {
+     "kind": "procedure",
+     "who": "Municípios",
+     "what": "As prestações são pagas com o Fundo de Participação dos Municípios vinculado, segundo a ordem de preferência dos incisos I a III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "observada a seguinte ordem de preferência:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "gap",
+     "quote": "A formalização dos parcelamentos de que tratam os arts. 115, 116 e 116-A deste Ato das Disposições Constitucionais Transitórias deverá ocorrer até 31 de agosto de 2026 e ficará condicionada à autorização de vinculação do Fundo de Participação dos Municípios",
+     "why": "Desde a EC 136/2025, o art. 115 autoriza também o parcelamento dos Estados e do Distrito Federal com seus regimes próprios, mas o art. 117 continua a condicionar a formalização de todos os parcelamentos dos arts. 115, 116 e 116-A à vinculação do Fundo de Participação dos Municípios, que Estados e Distrito Federal não recebem (CF, art. 159, I, a e b: o DF participa do FPE). Para eles a condição não pode ser cumprida e nenhuma regra diz que garantia a substitui (o mesmo vale para os consórcios do art. 116-A, que não têm cota própria do FPM).",
+     "other": [
+      {
+       "art": "ADCT:115",
+       "path": ""
+      },
+      {
+       "art": "ADCT:116-A",
+       "path": ""
+      },
+      {
+       "art": "CF:159",
+       "path": "I/b"
+      }
+     ],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Municípios",
+     "what": "Primeira preferência: prestação de garantia ou contragarantia à União, ou pagamento de débitos em favor da União, na forma do § 4º do art. 167 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "p4"
+      }
+     ],
+     "quote": "a prestação de garantia ou de contra garantia à União ou os pagamentos de débitos em favor da União, na forma do § 4º do art. 167 da Constituição Federal;"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "quote": "a prestação de garantia ou de contra garantia à União",
+     "why": "'contra garantia' deve ser 'contragarantia' (palavra única, como no art. 131, § 5º, III, do ADCT e no art. 167, § 4º, da CF). O texto publicado da EC 113/2021 (DOU) lê 'contragarantia': o deslize é da compilação. O sentido é claro.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Municípios",
+     "what": "Segunda preferência: contribuições parceladas devidas ao Regime Geral de Previdência Social.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as contribuições parceladas devidas ao Regime Geral de Previdência Social;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Municípios",
+     "what": "Terceira preferência: contribuições parceladas devidas ao respectivo regime próprio de previdência social.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as contribuições parceladas devidas ao respectivo regime próprio de previdência social."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

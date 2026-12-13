@@ -1,0 +1,132 @@
+{
+  "art": "EC47:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor da União, Estados, DF e Municípios que ingressou no serviço público até 16 de dezembro de 1998",
+          "what": "Pode aposentar-se com proventos integrais, desde que preencha cumulativamente as condições dos incisos I a III.",
+          "cond": [
+            "ingresso no serviço público até 16 de dezembro de 1998",
+            "preenchimento cumulativo dos incisos I a III"
+          ],
+          "exc": [
+            "ressalvado o direito de opção pelas normas do art. 40 ou pelas regras dos arts. 2º e 6º da EC 41/2003"
+          ],
+          "when": "ingresso até 16 de dezembro de 1998",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            },
+            {
+              "art": "EC41:2",
+              "path": ""
+            },
+            {
+              "art": "EC41:6",
+              "path": ""
+            }
+          ],
+          "quote": "poderá aposentar-se com proventos integrais, desde que preencha, cumulativamente, as seguintes condições:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até 16 de dezembro de 1998",
+          "what": "Para aposentar-se com proventos integrais pelo art. 3º da EC 47/2005 (ingresso no serviço público até 16 de dezembro de 1998), o servidor deve preencher, cumulativamente, trinta e cinco anos de contribuição, se homem, e trinta anos, se mulher.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "35 anos (homem) e 30 anos (mulher)",
+          "scope": "",
+          "refs": [],
+          "quote": "trinta e cinco anos de contribuição, se homem, e trinta anos de contribuição, se mulher;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até 16 de dezembro de 1998",
+          "what": "Para aposentar-se com proventos integrais pelo art. 3º da EC 47/2005 (ingresso no serviço público até 16 de dezembro de 1998), o servidor deve preencher, cumulativamente, vinte e cinco anos de efetivo exercício no serviço público, quinze anos de carreira e cinco anos no cargo em que se der a aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "25 anos de efetivo exercício, 15 de carreira e 5 no cargo",
+          "scope": "",
+          "refs": [],
+          "quote": "vinte e cinco anos de efetivo exercício no serviço público, quinze anos de carreira e cinco anos no cargo em que se der a aposentadoria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até 16 de dezembro de 1998",
+          "what": "Para aposentar-se com proventos integrais pelo art. 3º da EC 47/2005 (ingresso no serviço público até 16 de dezembro de 1998), o servidor deve preencher, cumulativamente, a idade mínima resultante da redução dos limites de idade do art. 40, § 1º, III, a, em um ano para cada ano de contribuição que exceder o tempo do inciso I.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um ano de idade para cada ano de contribuição excedente",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/III"
+            },
+            {
+              "art": "EC47:3",
+              "path": "I"
+            }
+          ],
+          "quote": "idade mínima resultante da redução, relativamente aos limites do art. 40, § 1º, inciso III, alínea \"a\", da Constituição Federal, de um ano de idade para cada ano de contribuição que exceder a condição prevista no inciso I do caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": "A alínea a do § 1º, III do art. 40 não existe mais no texto (EC 103/2019); o alvo é lido em CF:40 p1/III."
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores aposentados nos termos deste artigo e pensionistas deles derivados",
+          "what": "Aplica-se ao valor dos proventos das aposentadorias concedidas por este artigo o art. 7º da EC 41/2003 (revisão na mesma proporção e data da remuneração dos ativos), com igual critério de revisão para as pensões derivadas dos proventos desses servidores falecidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC41:7",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se ao valor dos proventos de aposentadorias concedidas com base neste artigo o disposto no art. 7º da Emenda Constitucional nº 41, de 2003"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

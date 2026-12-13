@@ -1,0 +1,130 @@
+{
+ "art": "ADCT:8",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "pessoas atingidas por atos de exceção por motivação exclusivamente política (18/09/1946 a promulgação); abrangidos pelo Decreto Legislativo nº 18/1961 e pelo Decreto-Lei nº 864/1969",
+     "what": "Concede-se anistia a essas pessoas, com promoções na inatividade ao cargo, emprego, posto ou graduação a que teriam direito em serviço ativo, observados os prazos de permanência previstos nas leis e regulamentos e os regimes jurídicos das carreiras civis e militares.",
+     "cond": [
+      "motivação exclusivamente política"
+     ],
+     "exc": [],
+     "when": "período de 18 de setembro de 1946 até a promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É concedida anistia aos que, no período de 18 de setembro de 1946 até a data da promulgação da Constituição, foram atingidos, em decorrência de motivação exclusivamente política, por atos de exceção, institucionais ou complementares"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Poder Público",
+     "what": "Os efeitos financeiros da anistia do art. 8º começam na promulgação da Constituição, sendo vedada remuneração de qualquer espécie com efeito retroativo.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir da promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O disposto neste artigo somente gerará efeitos financeiros a partir da promulgação da Constituição, vedada a remuneração de qualquer espécie em caráter retroativo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "trabalhadores do setor privado; dirigentes e representantes sindicais punidos por motivos políticos",
+     "what": "Os benefícios do art. 8º são assegurados a trabalhadores do setor privado, dirigentes e representantes sindicais punidos, demitidos ou afastados de atividade remunerada por motivos exclusivamente políticos, e a quem foi impedido de exercer atividade profissional por pressões ou expedientes sigilosos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Ficam assegurados os benefícios estabelecidos neste artigo aos trabalhadores do setor privado, dirigentes e representantes sindicais que, por motivos exclusivamente políticos, tenham sido punidos, demitidos ou compelidos ao afastamento das atividades remuneradas que exerciam"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "cidadãos impedidos de exercer atividade profissional por portarias reservadas do Ministério da Aeronáutica",
+     "what": "Será concedida reparação de natureza econômica a esses cidadãos, na forma de lei de iniciativa do Congresso Nacional que entre em vigor em doze meses da promulgação da Constituição.",
+     "cond": [
+      "impedimento de atividade profissional por portarias reservadas de 1964 e S-285"
+     ],
+     "exc": [],
+     "when": "lei a entrar em vigor no prazo de doze meses a contar da promulgação da Constituição",
+     "amt": "doze meses",
+     "scope": "",
+     "refs": [],
+     "quote": "Aos cidadãos que foram impedidos de exercer, na vida civil, atividade profissional específica, em decorrência das Portarias Reservadas do Ministério da Aeronáutica nº S-50-GM5, de 19 de junho de 1964, e nº S-285-GM5 será concedida reparação de natureza econômica, na forma que dispuser lei de iniciativa do Congresso Nacional e a entrar em vigor no prazo de doze meses a contar da promulgação da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": "A segunda portaria (nº S-285-GM5) é citada sem data; o sentido é claro e não se aponta falha."
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "vereadores que exerceram mandato gratuito por atos institucionais",
+     "what": "Para aposentadoria no serviço público e na previdência social, são computados os períodos de mandato de vereador exercido gratuitamente por força de atos institucionais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Aos que, por força de atos institucionais, tenham exercido gratuitamente mandato eletivo de vereador serão computados, para efeito de aposentadoria no serviço público e previdência social, os respectivos períodos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "servidores públicos civis e empregados de todos os níveis de governo, de suas fundações, empresas públicas e mistas sob controle estatal, punidos ou demitidos",
+     "what": "A anistia do art. 8º aplica-se a esses servidores e empregados, exceto nos Ministérios militares, por atividades interrompidas por decisão de seus trabalhadores, pelo Decreto-Lei nº 1.632/1978 ou por motivos exclusivamente políticos, assegurada a readmissão dos atingidos a partir de 1979, observado o § 1º.",
+     "cond": [],
+     "exc": [
+      "exceto nos Ministérios militares"
+     ],
+     "when": "readmissão dos atingidos a partir de 1979",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:8",
+       "path": "p1"
+      }
+     ],
+     "quote": "A anistia concedida nos termos deste artigo aplica-se aos servidores públicos civis e aos empregados em todos os níveis de governo ou em suas fundações, empresas públicas ou empresas mistas sob controle estatal, exceto nos Ministérios militares"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

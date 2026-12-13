@@ -1,0 +1,351 @@
+{
+  "art": "EC132:19",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "projetos habilitados aos benefícios das Leis 9.440/1997 e 9.826/1999",
+          "what": "Os projetos habilitados aos benefícios do art. 11-C da Lei nº 9.440/1997 e dos arts. 1º a 4º da Lei nº 9.826/1999 farão jus, até 31 de dezembro de 2032, a crédito presumido da contribuição do art. 195, V, da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "até 31 de dezembro de 2032",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "farão jus, até 31 de dezembro de 2032, a crédito presumido da contribuição prevista no art. 195, V, da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O crédito presumido de que trata este artigo:\" introduces items I to V, which carry its content."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "produção de veículos elétricos",
+          "what": "O crédito presumido incentivará exclusivamente a produção de veículos com motor elétrico capaz de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna a biocombustíveis, isolada ou simultaneamente com derivados de petróleo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "crédito presumido do caput",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": ""
+            }
+          ],
+          "quote": "incentivará exclusivamente a produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"será concedido exclusivamente:\" introduces alíneas a and b, which carry the rules."
+    },
+    {
+      "path": "p1/II/a",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoas jurídicas habilitadas às Leis 9.440/1997 e 9.826/1999",
+          "what": "O crédito presumido será concedido, exclusivamente, a projetos aprovados até 31 de dezembro de 2024 de pessoas jurídicas habilitadas aos benefícios das Leis 9.440/1997 e 9.826/1999 na data de promulgação desta Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "projetos aprovados até 31 de dezembro de 2024",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a projetos aprovados até 31 de dezembro de 2024 de pessoas jurídicas habilitadas à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997, e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999, na data de promulgação desta Emenda Constitucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II/b",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoas jurídicas com projetos habilitados (alínea a)",
+          "what": "O crédito presumido será concedido, exclusivamente, a novos projetos aprovados até 31 de dezembro de 2025 que ampliem ou reiniciem a produção em planta industrial usada em projetos ativos ou inativos habilitados aos benefícios da alínea a.",
+          "cond": [],
+          "exc": [],
+          "when": "novos projetos aprovados até 31 de dezembro de 2025",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": "p1/II/a"
+            }
+          ],
+          "quote": "a novos projetos, aprovados até 31 de dezembro de 2025, que ampliem ou reiniciem a produção em planta industrial utilizada em projetos ativos ou inativos habilitados à fruição dos benefícios de que trata a alínea \"a\" deste inciso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União (concessão do benefício)",
+          "what": "A manutenção do crédito presumido poderá ser condicionada à realização de investimentos produtivos e em pesquisa e desenvolvimento de inovação tecnológica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ter sua manutenção condicionada à realização de investimentos produtivos e em pesquisa e desenvolvimento de inovação tecnológica;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "O crédito presumido equivalerá ao nível de benefício que o art. 11-C da Lei nº 9.440/1997 e os arts. 1º a 4º da Lei nº 9.826/1999 estabelecem para o ano de 2025.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "nível de benefício fixado para o ano de 2025 pelas Leis nº 9.440/1997 e nº 9.826/1999",
+          "scope": "",
+          "refs": [],
+          "quote": "equivalerá ao nível de benefício estabelecido, para o ano de 2025, pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997, e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "O crédito presumido será reduzido à razão de 20% (vinte por cento) ao ano entre 2029 e 2032.",
+          "cond": [],
+          "exc": [],
+          "when": "entre 2029 e 2032",
+          "amt": "20% (vinte por cento) ao ano",
+          "scope": "",
+          "refs": [],
+          "quote": "será reduzido à razão de 20% (vinte por cento) ao ano entre 2029 e 2032."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "pessoas jurídicas habilitadas",
+          "what": "Os créditos apurados com os benefícios do caput poderão ser compensados com débitos próprios de tributos administrados pela Secretaria Especial da Receita Federal do Brasil, nos termos da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": ""
+            }
+          ],
+          "quote": "Os créditos apurados em decorrência dos benefícios de que trata o caput poderão ser compensados com débitos próprios relativos a tributos administrados pela Secretaria Especial da Receita Federal do Brasil, nos termos da lei,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "pessoas jurídicas habilitadas",
+          "what": "Os créditos não poderão ser transferidos a outro estabelecimento da pessoa jurídica e deverão ser usados somente pelo estabelecimento habilitado e localizado na região incentivada.",
+          "cond": [
+            "estabelecimento habilitado localizado na região incentivada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": ""
+            }
+          ],
+          "quote": "e não poderão ser transferidos a outro estabelecimento da pessoa jurídica, devendo ser utilizados somente pelo estabelecimento habilitado e localizado na região incentivada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoas jurídicas habilitadas de projetos do § 1º, II, a",
+          "what": "O crédito presumido será estendido a projetos de pessoas jurídicas do § 1º, II, a, relacionados à produção de veículos tracionados por motor de combustão interna a biocombustíveis, isolada ou cumulativamente com derivados de petróleo, desde que a pessoa jurídica habilitada cumpra os incisos I e II deste parágrafo.",
+          "cond": [
+            "pessoa jurídica habilitada cumpre os incisos I e II do § 3º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": "p1/II/a"
+            },
+            {
+              "art": "EC132:19",
+              "path": "p1/I"
+            }
+          ],
+          "quote": "será estendido a projetos de pessoas jurídicas de que trata o § 1º, II,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica habilitada montadora de veículos",
+          "what": "É condição para a extensão do crédito presumido a projetos de veículos com motor de combustão interna que utilize biocombustíveis, isolada ou cumulativamente com derivados de petróleo (§ 3º), que a pessoa jurídica habilitada, no caso de montadora de veículos, inicie, até 1º de janeiro de 2028, a produção de veículos que atendam ao § 1º, I (motor elétrico capaz de tracionar o veículo).",
+          "cond": [
+            "pessoa jurídica montadora de veículos"
+          ],
+          "exc": [],
+          "when": "até 1º de janeiro de 2028",
+          "amt": "",
+          "scope": "extensão do benefício prevista no § 3º deste artigo",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": "p1/I"
+            }
+          ],
+          "quote": "no caso de montadoras de veículos, inicie a produção de veículos que atendam ao disposto no § 1º, I, até 1º de janeiro de 2028; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"assuma, nos termos do ato concessório do benefício, compromissos relativos:\" introduces alíneas a to c, which carry the conditions of the extension in § 3º."
+    },
+    {
+      "path": "p3/II/a",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica habilitada",
+          "what": "É condição para a extensão do crédito presumido a projetos de veículos com motor de combustão interna que utilize biocombustíveis, isolada ou cumulativamente com derivados de petróleo (§ 3º), que a pessoa jurídica habilitada assuma, nos termos do ato concessório do benefício, compromisso relativo ao volume mínimo de investimentos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "extensão do benefício prevista no § 3º deste artigo",
+          "refs": [],
+          "quote": "ao volume mínimo de investimentos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II/b",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica habilitada",
+          "what": "É condição para a extensão do crédito presumido a projetos de veículos com motor de combustão interna que utilize biocombustíveis, isolada ou cumulativamente com derivados de petróleo (§ 3º), que a pessoa jurídica habilitada assuma, nos termos do ato concessório do benefício, compromisso relativo ao volume mínimo de produção.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "extensão do benefício prevista no § 3º deste artigo",
+          "refs": [],
+          "quote": "ao volume mínimo de produção; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II/c",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoa jurídica habilitada",
+          "what": "É condição para a extensão do crédito presumido a projetos de veículos com motor de combustão interna que utilize biocombustíveis, isolada ou cumulativamente com derivados de petróleo (§ 3º), que a pessoa jurídica habilitada assuma, nos termos do ato concessório do benefício, compromisso relativo à manutenção da produção por prazo mínimo, inclusive após o encerramento do benefício.",
+          "cond": [],
+          "exc": [],
+          "when": "inclusive após o encerramento do benefício",
+          "amt": "",
+          "scope": "extensão do benefício prevista no § 3º deste artigo",
+          "refs": [],
+          "quote": "à manutenção da produção por prazo mínimo, inclusive após o encerramento do benefício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "Lei complementar estabelecerá as penalidades aplicáveis pelo descumprimento das condições exigidas para fruição do crédito presumido.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:19",
+              "path": ""
+            }
+          ],
+          "quote": "A lei complementar estabelecerá as penalidades aplicáveis em razão do descumprimento das condições exigidas para fruição do crédito presumido de que trata este artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

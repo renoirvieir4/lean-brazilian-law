@@ -1,0 +1,158 @@
+{
+  "art": "EC103:21",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado do RGPS ou servidor público federal filiado ou ingressado até a entrada em vigor desta Emenda, com efetiva exposição a agentes nocivos",
+          "what": "Podem aposentar-se quando a soma de idade e tempo de contribuição, com o tempo de efetiva exposição, atingir os pontos dos incisos I a III (66, 76 ou 86 pontos, com 15, 20 ou 25 anos de exposição).",
+          "cond": [
+            "efetiva exposição a agentes químicos, físicos ou biológicos prejudiciais à saúde, vedada a caracterização por categoria profissional ou ocupação",
+            "para o servidor, 20 anos de efetivo exercício no serviço público e 5 anos no cargo efetivo",
+            "na forma dos arts. 57 e 58 da Lei nº 8.213/1991"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "66, 76 ou 86 pontos, com 15, 20 ou 25 anos de efetiva exposição",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão aposentar-se quando o total da soma resultante da sua idade e do tempo de contribuição e o tempo de efetiva exposição forem, respectivamente, de"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado ou servidor de que trata o caput",
+          "what": "Requisito: 66 pontos e 15 anos de efetiva exposição.",
+          "cond": [
+            "alternativa aos incisos II e III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "66 pontos; 15 anos de efetiva exposição",
+          "scope": "",
+          "refs": [],
+          "quote": "66 (sessenta e seis) pontos e 15 (quinze) anos de efetiva exposição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado ou servidor de que trata o caput",
+          "what": "Requisito: 76 pontos e 20 anos de efetiva exposição.",
+          "cond": [
+            "alternativa aos incisos I e III"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "76 pontos; 20 anos de efetiva exposição",
+          "scope": "",
+          "refs": [],
+          "quote": "76 (setenta e seis) pontos e 20 (vinte) anos de efetiva exposição; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado ou servidor de que trata o caput",
+          "what": "Requisito: 86 pontos e 25 anos de efetiva exposição.",
+          "cond": [
+            "alternativa aos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "86 pontos; 25 anos de efetiva exposição",
+          "scope": "",
+          "refs": [],
+          "quote": "86 (oitenta e seis) pontos e 25 (vinte e cinco) anos de efetiva exposição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "segurado ou servidor de que trata o caput",
+          "what": "A idade e o tempo de contribuição são apurados em dias para o cálculo do somatório de pontos do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:21",
+              "path": ""
+            }
+          ],
+          "quote": "A idade e o tempo de contribuição serão apurados em dias para o cálculo do somatório de pontos a que se refere o caput."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "segurado ou servidor de que trata o caput",
+          "what": "O valor da aposentadoria é apurado na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O valor da aposentadoria de que trata este artigo será apurado na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios, quanto a servidores com efetiva exposição",
+          "what": "Aplicam-se a essas aposentadorias, na forma do § 4º-C do art. 40 da CF, as normas anteriores à EC, enquanto não alterada a legislação interna do regime próprio.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não promovidas alterações na legislação interna relacionada ao respectivo regime próprio",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4-C"
+            }
+          ],
+          "quote": "na forma do § 4º-C do art. 40 da Constituição Federal, as normas constitucionais e infraconstitucionais anteriores à data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

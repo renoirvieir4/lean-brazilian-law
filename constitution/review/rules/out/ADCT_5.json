@@ -1,0 +1,141 @@
+{
+ "art": "ADCT:5",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "eleitorado; candidatos",
+     "what": "Às eleições de 15 de novembro de 1988 não se aplicam o art. 16 nem as regras do art. 77 da Constituição.",
+     "cond": [],
+     "exc": [],
+     "when": "eleições de 15 de novembro de 1988",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:16",
+       "path": ""
+      },
+      {
+       "art": "CF:77",
+       "path": ""
+      }
+     ],
+     "quote": "Não se aplicam às eleições previstas para 15 de novembro de 1988 o disposto no art. 16 e as regras do art. 77 da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "candidatos às eleições de 1988",
+     "what": "Nas eleições de 15 de novembro de 1988 exige-se domicílio eleitoral na circunscrição pelo menos durante os quatro meses anteriores ao pleito; os candidatos que preencham este requisito podem ter o registro efetivado pela Justiça Eleitoral após a promulgação da Constituição.",
+     "cond": [
+      "cumprimento das demais exigências da lei"
+     ],
+     "exc": [],
+     "when": "eleições de 15 de novembro de 1988",
+     "amt": "quatro meses de domicílio eleitoral anteriores ao pleito",
+     "scope": "",
+     "refs": [],
+     "quote": "Para as eleições de 15 de novembro de 1988 será exigido domicílio eleitoral na circunscrição pelo menos durante os quatro meses anteriores ao pleito"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Tribunal Superior Eleitoral",
+     "what": "Na ausência de norma legal específica, o Tribunal Superior Eleitoral edita as normas necessárias às eleições de 1988, respeitada a legislação vigente.",
+     "cond": [
+      "ausência de norma legal específica"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "caberá ao Tribunal Superior Eleitoral editar as normas necessárias à realização das eleições de 1988, respeitada a legislação vigente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "parlamentares federais e estaduais eleitos Vice-Prefeitos",
+     "what": "Os parlamentares federais e estaduais eleitos Vice-Prefeitos, se convocados a exercer a função de Prefeito, não perdem o mandato parlamentar.",
+     "cond": [
+      "convocação para exercer a função de Prefeito"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os atuais parlamentares federais e estaduais eleitos Vice-Prefeitos, se convocados a exercer a função de Prefeito, não perderão o mandato parlamentar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Tribunal Regional Eleitoral",
+     "what": "O número de vereadores por município, para a representação eleita em 1988, é fixado pelo respectivo Tribunal Regional Eleitoral, respeitados os limites do art. 29, IV, da Constituição.",
+     "cond": [],
+     "exc": [],
+     "when": "representação eleita em 1988",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:29",
+       "path": "IV"
+      }
+     ],
+     "quote": "O número de vereadores por município será fixado, para a representação a ser eleita em 1988, pelo respectivo Tribunal Regional Eleitoral, respeitados os limites estipulados no art. 29, IV, da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "cônjuge e parentes até o segundo grau ou por adoção do titular do Executivo que exerceu mais da metade do mandato",
+     "what": "Nas eleições de 15 de novembro de 1988, são inelegíveis para qualquer cargo, no território de jurisdição do titular, o cônjuge e os parentes por consangüinidade ou afinidade, até o segundo grau, ou por adoção, do Presidente da República, do Governador de Estado, do Governador do Distrito Federal e do Prefeito que tenham exercido mais da metade do mandato.",
+     "cond": [],
+     "exc": [
+      "ressalvados os que já exercem mandato eletivo"
+     ],
+     "when": "eleições de 15 de novembro de 1988",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "são inelegíveis para qualquer cargo, no território de jurisdição do titular, o cônjuge e os parentes por consangüinidade ou afinidade, até o segundo grau, ou por adoção, do Presidente da República, do Governador de Estado, do Governador do Distrito Federal e do Prefeito que tenham exercido mais da metade do mandato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

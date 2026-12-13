@@ -1,0 +1,100 @@
+{
+  "art": "CF:104",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Superior Tribunal de Justiça",
+          "what": "O STJ compõe-se de, no mínimo, trinta e três Ministros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "no mínimo trinta e três Ministros",
+          "scope": "",
+          "refs": [],
+          "quote": "O Superior Tribunal de Justiça compõe-se de, no mínimo, trinta e três Ministros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente da República e Senado Federal",
+          "what": "Os Ministros do STJ são nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta do Senado Federal",
+          "scope": "",
+          "refs": [],
+          "quote": "depois de aprovada a escolha pela maioria absoluta do Senado Federal"
+        },
+        {
+          "kind": "definition",
+          "who": "candidatos a Ministro do STJ",
+          "what": "Os Ministros do STJ são escolhidos dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais de trinta e cinco e menos de setenta anos de idade",
+          "scope": "para a escolha dos Ministros do STJ",
+          "refs": [],
+          "quote": "dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juízes dos TRFs e desembargadores dos TJs",
+          "what": "Um terço dos Ministros do STJ é escolhido entre juízes dos Tribunais Regionais Federais e um terço entre desembargadores dos Tribunais de Justiça, indicados em lista tríplice elaborada pelo próprio Tribunal.",
+          "cond": [
+            "indicados em lista tríplice elaborada pelo próprio Tribunal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "um terço de cada origem",
+          "scope": "",
+          "refs": [],
+          "quote": "um terço dentre juízes dos Tribunais Regionais Federais e um terço dentre desembargadores dos Tribunais de Justiça, indicados em lista tríplice elaborada pelo próprio Tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados e membros do Ministério Público",
+          "what": "Um terço dos Ministros do STJ é escolhido, em partes iguais e alternadamente, dentre advogados e membros do Ministério Público Federal, Estadual, do Distrito Federal e Territórios, indicados na forma do art. 94.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um terço, em partes iguais",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:94",
+              "path": ""
+            }
+          ],
+          "quote": "um terço, em partes iguais, dentre advogados e membros do Ministério Público Federal, Estadual, do Distrito Federal e Territórios, alternadamente, indicados na forma do art. 94."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

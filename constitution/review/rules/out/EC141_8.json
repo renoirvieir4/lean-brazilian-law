@@ -1,0 +1,88 @@
+{
+  "art": "EC141:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "empregado com diploma de nível superior",
+          "what": "Ao empregado com diploma de nível superior e remuneração mensal igual ou superior a duas vezes e meia o limite máximo dos benefícios do RGPS não se aplicam as regras sobre duração do trabalho e controle da jornada, salvo liberalidade do empregador ou previsão em acordo ou convenção coletiva, respeitados o inciso XV e o § 2º do art. 7º da Constituição.",
+          "cond": [
+            "diploma de nível superior",
+            "remuneração mensal igual ou superior a duas vezes e meia o limite máximo dos benefícios do RGPS"
+          ],
+          "exc": [
+            "salvo por liberalidade do empregador",
+            "salvo se houver previsão em acordo ou convenção coletiva de trabalho",
+            "respeitados o inciso XV e o § 2º do art. 7º da Constituição"
+          ],
+          "when": "",
+          "amt": "duas vezes e meia o limite máximo dos benefícios do RGPS",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "XV"
+            },
+            {
+              "art": "CF:7",
+              "path": "p2"
+            }
+          ],
+          "quote": "Ao empregado portador de diploma de nível superior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "empregados públicos da administração direta e indireta da União, dos Estados, do DF e dos Municípios",
+          "what": "A regra do caput não se aplica aos empregados públicos da administração direta e indireta de quaisquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "regra do caput deste artigo",
+          "refs": [
+            {
+              "art": "EC141:8",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto no caput deste artigo não se aplica aos empregados públicos da administração direta e indireta de quaisquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar as ações relativas ao disposto no caput deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC141:8",
+              "path": ""
+            }
+          ],
+          "quote": "Compete à Justiça do Trabalho processar e julgar as ações relativas ao disposto no caput deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

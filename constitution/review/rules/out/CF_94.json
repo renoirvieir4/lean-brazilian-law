@@ -1,0 +1,63 @@
+{
+  "art": "CF:94",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunais Regionais Federais; Tribunais dos Estados e do Distrito Federal e Territórios",
+          "what": "Um quinto dos lugares desses tribunais é composto de membros do Ministério Público com mais de dez anos de carreira e de advogados de notório saber jurídico e de reputação ilibada com mais de dez anos de efetiva atividade profissional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um quinto",
+          "scope": "",
+          "refs": [],
+          "quote": "Um quinto dos lugares dos Tribunais Regionais Federais, dos Tribunais dos Estados, e do Distrito Federal e Territórios será composto de membros, do Ministério Público, com mais de dez anos de carreira"
+        },
+        {
+          "kind": "procedure",
+          "who": "Órgãos de representação das classes",
+          "what": "Os membros do Ministério Público e os advogados dessas vagas são indicados em lista sêxtupla pelos órgãos de representação das respectivas classes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "lista sêxtupla",
+          "scope": "",
+          "refs": [],
+          "quote": "indicados em lista sêxtupla pelos órgãos de representação das respectivas classes"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "será composto de membros, do Ministério Público, com mais de dez anos de carreira",
+          "why": "A comma separates 'membros' from its restrictive complement 'do Ministério Público' (read: 'membros do Ministério Público, com mais de dez anos de carreira'); the meaning is clear. The comma is in the 1988 text.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunal; Poder Executivo",
+          "what": "Recebidas as indicações, o tribunal forma lista tríplice e a envia ao Poder Executivo, que escolhe um dos integrantes para nomeação.",
+          "cond": [],
+          "exc": [],
+          "when": "nos vinte dias subseqüentes ao envio da lista tríplice",
+          "amt": "lista tríplice",
+          "scope": "",
+          "refs": [],
+          "quote": "Recebidas as indicações, o tribunal formará lista tríplice, enviando-a ao Poder Executivo, que, nos vinte dias subseqüentes, escolherá um de seus integrantes para nomeação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "art": "ADCT:107-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (proposta orçamentária)",
+          "what": "Até o fim de 2026, o limite para alocar na proposta orçamentária, em cada exercício, as despesas com sentenças judiciárias do art. 100 da CF é o valor pago em 2016, corrigido em 7,2% para 2017 e depois pelo IPCA.",
+          "cond": [],
+          "exc": [],
+          "when": "até o fim de 2026",
+          "amt": "valor pago em 2016, corrigido em 7,2% (sete inteiros e dois décimos por cento) para 2017 e pelo IPCA nos exercícios seguintes",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "fica estabelecido, para cada exercício financeiro, limite para alocação na proposta orçamentária das despesas com pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal"
+        },
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "O espaço fiscal da diferença entre os precatórios expedidos e o limite deve ser destinado ao programa do parágrafo único do art. 6º e à seguridade social, nos termos do art. 194 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:6",
+              "path": "pu"
+            },
+            {
+              "art": "CF:194",
+              "path": ""
+            }
+          ],
+          "quote": "devendo o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o respectivo limite ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Para 2022, o espaço fiscal da diferença entre os precatórios expedidos e o limite do caput deve ser destinado ao programa do parágrafo único do art. 6º e à seguridade social.",
+          "cond": [],
+          "exc": [],
+          "when": "exercício de 2022",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            },
+            {
+              "art": "CF:6",
+              "path": "pu"
+            },
+            {
+              "art": "CF:194",
+              "path": ""
+            }
+          ],
+          "quote": "no exercício de 2022, o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o limite estabelecido no caput deste artigo deverá ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Para 2023, o espaço fiscal é a diferença entre os precatórios expedidos entre 2 de julho de 2021 e 2 de abril de 2022 e o limite do caput válido para 2023.",
+          "cond": [],
+          "exc": [],
+          "when": "exercício de 2023; precatórios expedidos entre 2 de julho de 2021 e 2 de abril de 2022",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            }
+          ],
+          "quote": "no exercício de 2023, pela diferença entre o total de precatórios expedidos entre 2 de julho de 2021 e 2 de abril de 2022 e o limite de que trata o caput deste artigo válido para o exercício de 2023"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Nos exercícios de 2024 a 2026, o espaço fiscal é a diferença entre os precatórios expedidos entre 3 de abril de dois anos antes e 2 de abril do ano anterior e o limite do caput válido para o exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "exercícios de 2024 a 2026",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            }
+          ],
+          "quote": "nos exercícios de 2024 a 2026, pela diferença entre o total de precatórios expedidos entre 3 de abril de dois anos anteriores e 2 de abril do ano anterior ao exercício e o limite de que trata o caput deste artigo válido para o mesmo exercício"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "O limite para pagamento de precatórios em cada exercício é o limite do caput reduzido da projeção para as requisições de pequeno valor, que têm prioridade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            }
+          ],
+          "quote": "O limite para o pagamento de precatórios corresponderá, em cada exercício, ao limite previsto no caput deste artigo, reduzido da projeção para a despesa com o pagamento de requisições de pequeno valor para o mesmo exercício, que terão prioridade no pagamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (precatórios não pagos)",
+          "what": "Os precatórios não pagos em razão deste artigo têm prioridade nos exercícios seguintes, observada a ordem cronológica e o § 8º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": "p8"
+            }
+          ],
+          "quote": "Os precatórios que não forem pagos em razão do previsto neste artigo terão prioridade para pagamento em exercícios seguintes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor de precatório não pago em razão deste artigo",
+          "what": "O credor de precatório não pago por este artigo pode optar por acordo direto em parcela única, até o fim do exercício seguinte, com renúncia de 40% do crédito.",
+          "cond": [
+            "precatório não pago em razão deste artigo",
+            "além das hipóteses do § 11 do art. 100 da CF, sem prejuízo dos §§ 9º e 21 do art. 100"
+          ],
+          "exc": [],
+          "when": "em parcela única, até o final do exercício seguinte",
+          "amt": "renúncia de 40% (quarenta por cento) do valor do crédito",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p11"
+            },
+            {
+              "art": "CF:100",
+              "path": "p9"
+            },
+            {
+              "art": "CF:100",
+              "path": "p21"
+            }
+          ],
+          "quote": "optar pelo recebimento, mediante acordos diretos perante Juízos Auxiliares de Conciliação de Pagamento de Condenações Judiciais contra a Fazenda Pública Federal, em parcela única, até o final do exercício seguinte, com renúncia de 40% (quarenta por cento) do valor desse crédito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ deve regulamentar a atuação dos Presidentes dos Tribunais competentes para o cumprimento deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho Nacional de Justiça regulamentará a atuação dos Presidentes dos Tribunais competentes para o cumprimento deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "despesas com precatórios (§§ 11, 20 e 21 do art. 100 da CF e § 3º deste artigo)",
+          "what": "Não entram no limite do caput as despesas dos §§ 11, 20 e 21 do art. 100 da CF e do § 3º deste artigo, nem a atualização monetária dos precatórios inscritos no exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p11"
+            },
+            {
+              "art": "CF:100",
+              "path": "p20"
+            },
+            {
+              "art": "CF:100",
+              "path": "p21"
+            },
+            {
+              "art": "ADCT:107-A",
+              "path": "p3"
+            }
+          ],
+          "quote": "Não se incluem no limite estabelecido neste artigo as despesas para fins de cumprimento do disposto nos §§ 11, 20 e 21 do art. 100 da Constituição Federal e no § 3º deste artigo, bem como a atualização monetária dos precatórios inscritos no exercício"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "despesas com precatórios (§§ 11, 20 e 21 do art. 100 da CF e § 3º deste artigo)",
+          "what": "Não se incluem nos limites do art. 107 do ADCT (revogado pela EC 126/2022) as despesas dos §§ 11, 20 e 21 do art. 100 da CF e do § 3º deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107",
+              "path": ""
+            },
+            {
+              "art": "CF:100",
+              "path": "p11"
+            },
+            {
+              "art": "CF:100",
+              "path": "p20"
+            },
+            {
+              "art": "CF:100",
+              "path": "p21"
+            },
+            {
+              "art": "ADCT:107-A",
+              "path": "p3"
+            }
+          ],
+          "quote": "Não se incluem nos limites estabelecidos no art. 107 deste Ato das Disposições Constitucionais Transitórias o previsto nos §§ 11, 20 e 21 do art. 100 da Constituição Federal e no § 3º deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": "Cita os limites do art. 107 do ADCT, revogado pela EC 126/2022 (o programa já aponta a citação); a regra ficou sem objeto próprio, e o § 5º já exclui as mesmas despesas do limite deste artigo."
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União (precatórios fora da proposta orçamentária de 2022)",
+          "what": "Para os precatórios do § 3º não incluídos na proposta orçamentária de 2022, os valores são providos por créditos adicionais durante o exercício de 2022.",
+          "cond": [],
+          "exc": [],
+          "when": "durante o exercício de 2022",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": "p3"
+            }
+          ],
+          "quote": "para os precatórios não incluídos na proposta orçamentária de 2022, os valores necessários à sua quitação serão providenciados pela abertura de créditos adicionais durante o exercício de 2022"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (pagamentos de sentenças judiciais)",
+          "what": "Os pagamentos de sentenças do art. 100 da CF são realizados na ordem dos incisos I a V deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "serão realizados na seguinte ordem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (obrigações de pequeno valor)",
+          "what": "Em primeiro lugar, pagam-se as obrigações de pequeno valor definidas em lei, na ordem do inciso I.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "obrigações definidas em lei como de pequeno valor, previstas no § 3º do art. 100 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (precatórios alimentícios de titulares idosos, doentes ou com deficiência)",
+          "what": "Depois do inciso I, pagam-se os precatórios alimentícios de titulares com 60 anos ou mais, com doença grave ou com deficiência, até o triplo do pequeno valor.",
+          "cond": [
+            "titulares com 60 anos ou mais, com doença grave ou com deficiência, na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "triplo do montante fixado em lei como obrigação de pequeno valor",
+          "scope": "",
+          "refs": [],
+          "quote": "precatórios de natureza alimentícia cujos titulares, originários ou por sucessão hereditária, tenham no mínimo 60 (sessenta) anos de idade, ou sejam portadores de doença grave ou pessoas com deficiência, assim definidos na forma da lei, até o valor equivalente ao triplo do montante fixado em lei como obrigação de pequeno valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (demais precatórios alimentícios)",
+          "what": "Depois do inciso II, pagam-se os demais precatórios alimentícios até o triplo do pequeno valor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "triplo do montante fixado em lei como obrigação de pequeno valor",
+          "scope": "",
+          "refs": [],
+          "quote": "demais precatórios de natureza alimentícia até o valor equivalente ao triplo do montante fixado em lei como obrigação de pequeno valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/IV",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (demais precatórios alimentícios)",
+          "what": "Depois do inciso III, pagam-se os demais precatórios alimentícios que excedam o valor do inciso III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": "p8/III"
+            }
+          ],
+          "quote": "demais precatórios de natureza alimentícia além do valor previsto no inciso III deste parágrafo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8/V",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (demais precatórios)",
+          "what": "Por último, pagam-se os demais precatórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "demais precatórios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

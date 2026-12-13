@@ -1,0 +1,178 @@
+{
+  "art": "ADCT:53",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ex-combatente da Segunda Guerra Mundial",
+          "what": "Ao ex-combatente que tenha efetivamente participado de operações bélicas na Segunda Guerra Mundial são assegurados os direitos dos incisos seguintes.",
+          "cond": [
+            "participação efetiva em operações bélicas durante a Segunda Guerra Mundial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao ex-combatente que tenha efetivamente participado de operações bélicas durante a Segunda Guerra Mundial, nos termos da Lei nº 5.315, de 12 de setembro de 1967, serão assegurados os seguintes direitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ex-combatente",
+          "what": "Ao ex-combatente é assegurado aproveitamento no serviço público, sem concurso, com estabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aproveitamento no serviço público, sem a exigência de concurso, com estabilidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ex-combatente",
+          "what": "Ao ex-combatente é assegurada pensão especial igual à deixada por segundo-tenente das Forças Armadas, requerível a qualquer tempo, inacumulável com rendimentos dos cofres públicos, exceto benefícios previdenciários, ressalvado o direito de opção.",
+          "cond": [
+            "inacumulável com rendimentos recebidos dos cofres públicos"
+          ],
+          "exc": [
+            "benefícios previdenciários",
+            "ressalvado o direito de opção"
+          ],
+          "when": "requerível a qualquer tempo",
+          "amt": "pensão igual à deixada por segundo-tenente das Forças Armadas",
+          "scope": "",
+          "refs": [],
+          "quote": "pensão especial correspondente à deixada por segundo-tenente das Forças Armadas, que poderá ser requerida a qualquer tempo, sendo inacumulável com quaisquer rendimentos recebidos dos cofres públicos, exceto os benefícios previdenciários, ressalvado o direito de opção;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "viúva, companheira ou dependente do ex-combatente",
+          "what": "Em caso de morte do ex-combatente, é assegurada pensão proporcional à viúva, companheira ou dependente, de valor igual ao do inciso II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "valor igual ao do inciso II",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:53",
+              "path": "II"
+            }
+          ],
+          "quote": "em caso de morte, pensão à viúva ou companheira ou dependente, de forma proporcional, de valor igual à do inciso anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ex-combatente e seus dependentes",
+          "what": "Ao ex-combatente e aos seus dependentes é assegurada assistência médica, hospitalar e educacional gratuita.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assistência médica, hospitalar e educacional gratuita, extensiva aos dependentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ex-combatente",
+          "what": "Ao ex-combatente é assegurada aposentadoria com proventos integrais após vinte e cinco anos de serviço efetivo.",
+          "cond": [
+            "serviço efetivo em qualquer regime jurídico"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "vinte e cinco anos de serviço efetivo; proventos integrais",
+          "scope": "",
+          "refs": [],
+          "quote": "aposentadoria com proventos integrais aos vinte e cinco anos de serviço efetivo, em qualquer regime jurídico;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ex-combatente sem casa própria e suas viúvas ou companheiras",
+          "what": "Ao ex-combatente que não possua casa própria, e às suas viúvas ou companheiras, é assegurada prioridade na aquisição da casa própria.",
+          "cond": [
+            "não possuir casa própria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prioridade na aquisição da casa própria, para os que não a possuam ou para suas viúvas ou companheiras."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "ex-combatente",
+          "what": "A pensão especial do inciso II substitui, para todos os efeitos legais, qualquer outra pensão já concedida ao ex-combatente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:53",
+              "path": "II"
+            }
+          ],
+          "quote": "A concessão da pensão especial do inciso II substitui, para todos os efeitos legais, qualquer outra pensão já concedida ao ex-combatente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

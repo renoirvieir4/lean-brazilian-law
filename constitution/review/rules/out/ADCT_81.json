@@ -1,0 +1,151 @@
+{
+  "art": "ADCT:81",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "União",
+          "what": "Fica instituído Fundo constituído pelos recursos que a União recebe da desestatização de sociedades de economia mista ou empresas públicas, quando há alienação do controle acionário a não integrante da Administração Pública, ou de participação remanescente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:79",
+              "path": ""
+            }
+          ],
+          "quote": "É instituído Fundo constituído pelos recursos recebidos pela União em decorrência da desestatização de sociedades de economia mista ou empresas públicas por ela controladas, direta ou indiretamente"
+        },
+        {
+          "kind": "allocation",
+          "who": "Fundo de Combate e Erradicação da Pobreza",
+          "what": "Os rendimentos do Fundo, gerados a partir de 18 de junho de 2002, revertem ao Fundo de Combate e Erradicação da Pobreza.",
+          "cond": [],
+          "exc": [],
+          "when": "rendimentos gerados a partir de 18 de junho de 2002",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:79",
+              "path": ""
+            }
+          ],
+          "quote": "cujos rendimentos, gerados a partir de 18 de junho de 2002, reverterão ao Fundo de Combate e Erradicação de Pobreza."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "Fundo de Combate e Erradicação de Pobreza",
+          "why": "'Erradicação de Pobreza' lacks the article ('da Pobreza'), the fund's name in art. 79, in § 1º of this article and in art. 80; the slip is in EC 31/2000 as enacted. Meaning clear.",
+          "other": [
+            {
+              "art": "ADCT:79",
+              "path": ""
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Se o montante anual dos rendimentos transferidos ao Fundo não alcançar quatro bilhões de reais, far-se-á complementação na forma do art. 80, IV.",
+          "cond": [
+            "montante anual dos rendimentos inferior a quatro bilhões de reais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "quatro bilhões de reais",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:80",
+              "path": "IV"
+            }
+          ],
+          "quote": "far-se-à complementação na forma do art. 80, inciso IV, do Ato das disposições Constitucionais Transitórias."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "reais. far-se-à complementação",
+          "why": "A full stop cuts the conditional clause ('Caso ... não alcance o valor de quatro bilhões de reais') off from its main clause, which then starts in lower case; it should be a comma. The full stop is in EC 31/2000 as enacted, which reads 'far-se-á'; the grave accent of 'far-se-à' comes from the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo pode destinar ao Fundo outras receitas decorrentes da alienação de bens da União, sem prejuízo do § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:81",
+              "path": "p1"
+            }
+          ],
+          "quote": "o Poder Executivo poderá destinar ao Fundo a que se refere este artigo outras receitas decorrentes da alienação de bens da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei",
+          "what": "A constituição do Fundo, as transferências de recursos a ele e as disposições do § 1º são disciplinadas em lei, sem se aplicar o disposto no art. 165, § 9º, II, da Constituição.",
+          "cond": [],
+          "exc": [
+            "não se aplicando o disposto no art. 165, § 9º, inciso II, da Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:81",
+              "path": ""
+            },
+            {
+              "art": "ADCT:81",
+              "path": "p1"
+            },
+            {
+              "art": "CF:165",
+              "path": "p9/II"
+            }
+          ],
+          "quote": "serão disciplinadas em lei, não se aplicando o disposto no art. 165, § 9º, inciso II, da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

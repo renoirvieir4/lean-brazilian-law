@@ -1,0 +1,127 @@
+{
+  "art": "CF:98",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"criarão:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União (no DF e nos Territórios) e Estados",
+          "what": "A União, no Distrito Federal e nos Territórios, e os Estados devem criar juizados especiais, providos por juízes togados, ou togados e leigos, competentes para a conciliação, o julgamento e a execução de causas cíveis de menor complexidade e infrações penais de menor potencial ofensivo, pelos procedimentos oral e sumaríssimo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "juizados especiais, providos por juízes togados, ou togados e leigos, competentes para a conciliação, o julgamento e a execução de causas cíveis de menor complexidade e infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo"
+        },
+        {
+          "kind": "permission",
+          "who": "juizados especiais",
+          "what": "Nos juizados especiais podem ser admitidos, nas hipóteses previstas em lei, a transação e o julgamento de recursos por turmas de juízes de primeiro grau.",
+          "cond": [
+            "nas hipóteses previstas em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "permitidos, nas hipóteses previstas em lei, a transação e o julgamento de recursos por turmas de juízes de primeiro grau"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União (no DF e nos Territórios) e Estados",
+          "what": "A União, no Distrito Federal e nos Territórios, e os Estados devem criar justiça de paz, remunerada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "justiça de paz, remunerada"
+        },
+        {
+          "kind": "organization",
+          "who": "cidadãos eleitos (juízes de paz)",
+          "what": "A justiça de paz é composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de quatro anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos"
+        },
+        {
+          "kind": "power",
+          "who": "justiça de paz",
+          "what": "A justiça de paz, na forma da lei, celebra casamentos, verifica, de ofício ou em face de impugnação apresentada, o processo de habilitação e exerce atribuições conciliatórias, sem caráter jurisdicional, além de outras previstas na legislação.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competência para, na forma da lei, celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de habilitação e exercer atribuições conciliatórias, sem caráter jurisdicional, além de outras previstas na legislação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Congresso Nacional (lei federal)",
+          "what": "Lei federal deve dispor sobre a criação de juizados especiais no âmbito da Justiça Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei federal disporá sobre a criação de juizados especiais no âmbito da Justiça Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Judiciário (receita de custas e emolumentos)",
+          "what": "As custas e os emolumentos da Justiça são destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

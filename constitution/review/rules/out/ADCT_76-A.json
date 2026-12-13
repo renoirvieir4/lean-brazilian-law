@@ -1,0 +1,152 @@
+{
+  "art": "ADCT:76-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados e Distrito Federal",
+          "what": "Até 31 de dezembro de 2032, 30% das receitas dos Estados e do DF (impostos, taxas e multas, adicionais e outras receitas correntes) ficam desvinculados de órgão, fundo ou despesa.",
+          "cond": [],
+          "exc": [],
+          "when": "até 31 de dezembro de 2032",
+          "amt": "30% (trinta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Excetuam-se da desvinculação de que trata o caput:'); the incisos I to V carry the exceptions."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados e Distrito Federal (saúde e ensino)",
+          "what": "Ficam fora da desvinculação os recursos da saúde e do ensino dos incisos II e III do § 2º do art. 198 e do art. 212 da Constituição.",
+          "cond": [],
+          "exc": [
+            "recursos da saúde e do ensino"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2/II"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2/III"
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "ADCT:76-A",
+              "path": ""
+            }
+          ],
+          "quote": "recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, os incisos II e III do § 2º do art. 198 e o art. 212 da Constituição Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Ficam fora da desvinculação as receitas que pertencem aos Municípios por transferências previstas na Constituição.",
+          "cond": [],
+          "exc": [
+            "receitas municipais de transferências constitucionais"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receitas que pertencem aos Municípios decorrentes de transferências previstas na Constituição Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "servidores",
+          "what": "Ficam fora da desvinculação as receitas de contribuições previdenciárias e de assistência à saúde dos servidores.",
+          "cond": [],
+          "exc": [
+            "contribuições previdenciárias e assistência à saúde dos servidores"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receitas de contribuições previdenciárias e de assistência à saúde dos servidores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "entes da Federação",
+          "what": "Ficam fora da desvinculação as transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei.",
+          "cond": [],
+          "exc": [
+            "transferências entre entes da Federação com destinação especificada em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/V",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Judiciário, Tribunais de Contas, Ministério Público, Defensorias e Procuradorias-Gerais",
+          "what": "Ficam fora da desvinculação os fundos instituídos por esses órgãos nos Estados e no Distrito Federal.",
+          "cond": [],
+          "exc": [
+            "fundos desses órgãos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fundos instituídos pelo Poder Judiciário, pelos Tribunais de Contas, pelo Ministério Público, pelas Defensorias Públicas e pelas Procuradorias-Gerais dos Estados e do Distrito Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

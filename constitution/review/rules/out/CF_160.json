@@ -1,0 +1,109 @@
+{
+  "art": "CF:160",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União e Estados (quem entrega os recursos)",
+          "what": "É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção (repartição das receitas tributárias), aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e Estados",
+          "what": "A vedação do caput não impede a União e os Estados de condicionar a entrega de recursos nas hipóteses dos incisos deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A vedação prevista neste artigo não impede a União e os Estados de condicionarem a entrega de recursos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e Estados",
+          "what": "A União e os Estados podem condicionar a entrega de recursos ao pagamento de seus créditos, inclusive de suas autarquias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao pagamento de seus créditos, inclusive de suas autarquias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União e Estados",
+          "what": "A União e os Estados podem condicionar a entrega de recursos ao cumprimento do disposto no art. 198, § 2º, incisos II e III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2/II"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2/III"
+            }
+          ],
+          "quote": "ao cumprimento do disposto no art. 198, § 2º, incisos II e III."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Os contratos, acordos, convênios, parcelamentos e renegociações de débitos firmados pela União com entes federativos devem conter cláusula que autorize deduzir os valores devidos dos montantes repassados das cotas dos Fundos de Participação ou dos precatórios federais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "conterão cláusulas para autorizar a dedução dos valores devidos dos montantes a serem repassados relacionados às respectivas cotas nos Fundos de Participação ou aos precatórios federais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

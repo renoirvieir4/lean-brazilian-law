@@ -1,0 +1,144 @@
+{
+  "art": "ADCT:78",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entidades devedoras de precatórios",
+          "what": "Os precatórios pendentes na promulgação da Emenda nº 30 e os decorrentes de ações ajuizadas até 31 de dezembro de 1999 são liquidados pelo valor real, com juros legais, em prestações anuais, iguais e sucessivas, em até dez anos, excetuados os créditos de pequeno valor, alimentares, do art. 33 do ADCT e os já liberados ou depositados em juízo.",
+          "cond": [
+            "precatórios pendentes na data de promulgação da Emenda nº 30",
+            "ações iniciais ajuizadas até 31 de dezembro de 1999"
+          ],
+          "exc": [
+            "créditos de pequeno valor",
+            "créditos de natureza alimentícia",
+            "créditos de que trata o art. 33 do ADCT e suas complementações",
+            "créditos já liberados ou depositados em juízo"
+          ],
+          "when": "no prazo máximo de dez anos",
+          "amt": "dez anos (prazo máximo); prestações anuais, iguais e sucessivas",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:33",
+              "path": ""
+            }
+          ],
+          "quote": "serão liquidados pelo seu valor real, em moeda corrente, acrescido de juros legais, em prestações anuais, iguais e sucessivas, no prazo máximo de dez anos, permitida a cessão dos créditos."
+        },
+        {
+          "kind": "permission",
+          "who": "credores de precatórios",
+          "what": "É permitida a cessão dos créditos de precatórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "permitida a cessão dos créditos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "credor",
+          "what": "O credor pode pedir a decomposição das parcelas de precatório.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É permitida a decomposição de parcelas, a critério do credor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "entidade devedora",
+          "what": "As prestações anuais não liquidadas até o fim do exercício de referência têm poder liberatório do pagamento de tributos da entidade devedora.",
+          "cond": [
+            "não liquidadas até o final do exercício"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:78",
+              "path": ""
+            }
+          ],
+          "quote": "terão, se não liquidadas até o final do exercício a que se referem, poder liberatório do pagamento de tributos da entidade devedora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "credores de precatórios de desapropriação de imóvel residencial",
+          "what": "Nos precatórios de desapropriação de imóvel residencial único do credor, o prazo do caput fica reduzido para dois anos.",
+          "cond": [
+            "imóvel residencial do credor, único à época da imissão na posse"
+          ],
+          "exc": [],
+          "when": "dois anos",
+          "amt": "dois anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:78",
+              "path": ""
+            }
+          ],
+          "quote": "O prazo referido no caput deste artigo fica reduzido para dois anos, nos casos de precatórios judiciais originários de desapropriação de imóvel residencial do credor, desde que comprovadamente único à época da imissão na posse."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Presidente do Tribunal competente",
+          "what": "Vencido o prazo, ou havendo omissão no orçamento ou preterição ao direito de precedência, o Presidente do Tribunal deve, a requerimento do credor, requisitar ou determinar o sequestro de recursos da entidade executada.",
+          "cond": [
+            "prazo vencido",
+            "omissão no orçamento",
+            "preterição ao direito de precedência",
+            "requerimento do credor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente do Tribunal competente deverá, vencido o prazo ou em caso de omissão no orçamento, ou preterição ao direito de precedência, a requerimento do credor, requisitar ou determinar o seqüestro de recursos financeiros da entidade executada, suficientes à satisfação da prestação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

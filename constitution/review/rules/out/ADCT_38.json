@@ -1,0 +1,184 @@
+{
+ "art": "ADCT:38",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Até a lei complementar do art. 169, a despesa com pessoal não pode passar de sessenta e cinco por cento da receita corrente.",
+     "cond": [
+      "antes da promulgação da lei complementar do art. 169"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "sessenta e cinco por cento da receita corrente",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:169",
+       "path": ""
+      }
+     ],
+     "quote": "Até a promulgação da lei complementar referida no art. 169, a União, os Estados, o Distrito Federal e os Municípios não poderão despender com pessoal mais do que sessenta e cinco por cento do valor das respectivas receitas correntes."
+    }
+   ],
+   "faults": [],
+   "note": "Regra com período próprio (até a lei complementar do art. 169). Não se aponta falha; ver a nota do § 1º."
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Quando a despesa com pessoal exceder o limite deste artigo, o ente deve retornar ao limite reduzindo o excedente à razão de um quinto por ano.",
+     "cond": [
+      "despesa com pessoal acima do limite do artigo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "um quinto por ano",
+     "scope": "",
+     "refs": [],
+     "quote": "A União, os Estados, o Distrito Federal e os Municípios, quando a respectiva despesa de pessoal exceder o limite previsto neste artigo, deverão retornar àquele limite, reduzindo o percentual excedente à razão de um quinto por ano."
+    }
+   ],
+   "faults": [],
+   "note": "É o parágrafo único do texto de 1988, renumerado como § 1º pela EC 127/2022 (que só acrescentou o § 2º). O \"limite previsto neste artigo\" é o do caput, que vale até a lei complementar do art. 169; a regra tem o mesmo período do caput e não se aponta falha."
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: as despesas com pessoal decorrentes dos §§ 12 a 15 do art. 198 são contabilizadas pelos incisos I a III."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Até o fim do exercício subsequente à publicação, as despesas decorrentes do art. 198, §§ 12 a 15, não são contabilizadas para os limites de pessoal.",
+     "cond": [
+      "até o fim do exercício financeiro subsequente à publicação"
+     ],
+     "exc": [],
+     "when": "até o fim do exercício financeiro subsequente à publicação",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:198",
+       "path": "p12"
+      },
+      {
+       "art": "CF:198",
+       "path": "p13"
+      },
+      {
+       "art": "CF:198",
+       "path": "p14"
+      },
+      {
+       "art": "CF:198",
+       "path": "p15"
+      },
+      {
+       "art": "CF:169",
+       "path": ""
+      }
+     ],
+     "quote": "até o fim do exercício financeiro subsequente ao da publicação deste dispositivo, não serão contabilizadas para esses limites;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "No segundo exercício subsequente à publicação, as despesas do art. 198, §§ 12 a 15, são deduzidas em noventa por cento do valor.",
+     "cond": [],
+     "exc": [],
+     "when": "no segundo exercício financeiro subsequente à publicação",
+     "amt": "90% do valor deduzido",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:198",
+       "path": "p12"
+      },
+      {
+       "art": "CF:198",
+       "path": "p13"
+      },
+      {
+       "art": "CF:198",
+       "path": "p14"
+      },
+      {
+       "art": "CF:198",
+       "path": "p15"
+      },
+      {
+       "art": "CF:169",
+       "path": ""
+      }
+     ],
+     "quote": "no segundo exercício financeiro subsequente ao da publicação deste dispositivo, serão deduzidas em 90% (noventa por cento) do seu valor;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Do terceiro ao décimo segundo exercício subsequente à publicação, a dedução do inciso II cai, a cada ano, dez por cento do seu valor.",
+     "cond": [],
+     "exc": [],
+     "when": "entre o terceiro e o décimo segundo exercício financeiro subsequente à publicação",
+     "amt": "dez por cento do valor por ano",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:198",
+       "path": "p12"
+      },
+      {
+       "art": "CF:198",
+       "path": "p13"
+      },
+      {
+       "art": "CF:198",
+       "path": "p14"
+      },
+      {
+       "art": "CF:198",
+       "path": "p15"
+      },
+      {
+       "art": "CF:169",
+       "path": ""
+      },
+      {
+       "art": "ADCT:38",
+       "path": "p2/II"
+      }
+     ],
+     "quote": "entre o terceiro e o décimo segundo exercício financeiro subsequente ao da publicação deste dispositivo, a dedução de que trata o inciso II deste parágrafo será reduzida anualmente na proporção de 10% (dez por cento) de seu valor."
+    }
+   ],
+   "faults": [],
+   "note": "Aritmética: 90% no 2º exercício, menos 10% do valor (9 pontos) por ano do 3º ao 12º: 81, 72, 63, 54, 45, 36, 27, 18, 9, 0. Zera no 12º exercício, o que fecha com o prazo. Sem falha."
+  }
+ ]
+}

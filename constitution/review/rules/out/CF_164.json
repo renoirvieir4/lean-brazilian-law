@@ -1,0 +1,97 @@
+{
+  "art": "CF:164",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "banco central",
+          "what": "A União emite moeda exclusivamente por meio do banco central.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A competência da União para emitir moeda será exercida exclusivamente pelo banco central."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "banco central",
+          "what": "É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "banco central",
+          "what": "O banco central pode comprar e vender títulos de emissão do Tesouro Nacional para regular a oferta de moeda ou a taxa de juros.",
+          "cond": [
+            "objetivo de regular a oferta de moeda ou a taxa de juros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O banco central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "As disponibilidades de caixa da União devem ser depositadas no banco central.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As disponibilidades de caixa da União serão depositadas no banco central;"
+        },
+        {
+          "kind": "duty",
+          "who": "Estados, Distrito Federal, Municípios e entidades do Poder Público e suas controladas",
+          "what": "As disponibilidades de caixa desses entes devem ser depositadas em instituições financeiras oficiais, salvo os casos previstos em lei.",
+          "cond": [],
+          "exc": [
+            "ressalvados os casos previstos em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as dos Estados, do Distrito Federal, dos Municípios e dos órgãos ou entidades do Poder Público e das empresas por ele controladas, em instituições financeiras oficiais, ressalvados os casos previstos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

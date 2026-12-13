@@ -1,0 +1,338 @@
+{
+  "art": "ADCT:47",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "devedores de empréstimos bancários (mutuários)",
+          "what": "Na liquidação de débitos de empréstimos concedidos por bancos e instituições financeiras, ainda que ajuizados ou renegociados, não há correção monetária nas hipóteses dos incisos I e II.",
+          "cond": [
+            "empréstimo concedido nas hipóteses dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na liquidação dos débitos, inclusive suas renegociações e composições posteriores, ainda que ajuizados, decorrentes de quaisquer empréstimos concedidos por bancos e por instituições financeiras, não existirá correção monetária desde que o empréstimo tenha sido concedido:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "micro e pequenos empresários e seus estabelecimentos",
+          "what": "Não há correção monetária nos débitos de empréstimos concedidos aos micro e pequenos empresários ou a seus estabelecimentos no período de 28 de fevereiro de 1986 a 28 de fevereiro de 1987.",
+          "cond": [],
+          "exc": [],
+          "when": "empréstimo concedido de 28 de fevereiro de 1986 a 28 de fevereiro de 1987",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos micro e pequenos empresários ou seus estabelecimentos no período de 28 de fevereiro de 1986 a 28 de fevereiro de 1987;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "mini, pequenos e médios produtores rurais",
+          "what": "Não há correção monetária nos débitos de crédito rural concedido aos mini, pequenos e médios produtores rurais no período de 28 de fevereiro de 1986 a 31 de dezembro de 1987.",
+          "cond": [
+            "crédito rural"
+          ],
+          "exc": [],
+          "when": "crédito concedido de 28 de fevereiro de 1986 a 31 de dezembro de 1987",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao mini, pequenos e médios produtores rurais no período de 28 de fevereiro de 1986 a 31 de dezembro de 1987, desde que relativos a crédito rural."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "ao mini, pequenos e médios produtores rurais",
+          "why": "'ao' (singular) does not agree with the plural 'mini, pequenos e médios produtores rurais'; the 1988 text reads 'aos mini, pequenos e médios produtores rurais', so the slip comes from the compiled text. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "microempresas e pequenas empresas",
+          "what": "Para este artigo, são microempresas as pessoas jurídicas e firmas individuais com receita anual de até dez mil Obrigações do Tesouro Nacional, e pequenas empresas as de receita anual de até vinte e cinco mil Obrigações do Tesouro Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "receita anual de até dez mil (microempresa) e de até vinte e cinco mil (pequena empresa) Obrigações do Tesouro Nacional",
+          "scope": "para efeito deste artigo",
+          "refs": [],
+          "quote": "Consideram-se, para efeito deste artigo, microempresas as pessoas jurídicas e as firmas individuais com receitas anuais de até dez mil Obrigações do Tesouro Nacional, e pequenas empresas as pessoas jurídicas e as firmas individuais com receita anual de até vinte e cinco mil Obrigações do Tesouro Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "produtores rurais",
+          "what": "A classificação de mini, pequeno e médio produtor rural segue as normas de crédito rural vigentes à época do contrato.",
+          "cond": [
+            "à época do contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A classificação de mini, pequeno e médio produtor rural será feita obedecendo-se às normas de crédito rural vigentes à época do contrato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "devedor beneficiário da isenção de correção monetária",
+          "what": "A isenção da correção monetária do art. 47 só é concedida nos casos dos incisos I a V do § 3º.",
+          "cond": [
+            "casos dos incisos I a V do § 3º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A isenção da correção monetária a que se refere este artigo só será concedida nos seguintes casos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "mutuário",
+          "what": "A isenção vale se a liquidação do débito inicial, com juros legais e taxas judiciais, for feita em noventa dias da promulgação da Constituição.",
+          "cond": [
+            "liquidação do débito inicial com juros legais e taxas judiciais"
+          ],
+          "exc": [],
+          "when": "noventa dias a contar da promulgação da Constituição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a liquidação do débito inicial, acrescido de juros legais e taxas judiciais, vier a ser efetivada no prazo de noventa dias, a contar da data da promulgação da Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "mutuário",
+          "what": "A isenção vale se a aplicação dos recursos não contrariar a finalidade do financiamento.",
+          "cond": [
+            "aplicação dos recursos conforme a finalidade do financiamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se a aplicação dos recursos não contrariar a finalidade do financiamento, cabendo o ônus da prova à instituição credora;"
+        },
+        {
+          "kind": "procedure",
+          "who": "instituição credora",
+          "what": "Cabe à instituição credora o ônus da prova da finalidade do financiamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo o ônus da prova à instituição credora;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "mutuário",
+          "what": "A isenção vale se a instituição credora não demonstrar que o mutuário tem meios para pagar a dívida, excluídos dessa demonstração o estabelecimento, a casa de moradia e os instrumentos de trabalho e produção.",
+          "cond": [
+            "não demonstração pela instituição credora de meios de pagamento do mutuário"
+          ],
+          "exc": [
+            "estabelecimento, casa de moradia e instrumentos de trabalho e produção excluídos da demonstração"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "se não for demonstrado pela instituição credora que o mutuário dispõe de meios para o pagamento de seu débito, excluído desta demonstração seu estabelecimento, a casa de moradia e os instrumentos de trabalho e produção;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "mutuário",
+          "what": "A isenção vale se o financiamento inicial não ultrapassar cinco mil Obrigações do Tesouro Nacional.",
+          "cond": [
+            "financiamento inicial dentro do limite"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "cinco mil Obrigações do Tesouro Nacional (limite do financiamento inicial)",
+          "scope": "",
+          "refs": [],
+          "quote": "se o financiamento inicial não ultrapassar o limite de cinco mil Obrigações do Tesouro Nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/V",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "beneficiário",
+          "what": "A isenção vale se o beneficiário não for proprietário de mais de cinco módulos rurais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "cinco módulos rurais (limite de propriedade)",
+          "scope": "",
+          "refs": [],
+          "quote": "se o beneficiário não for proprietário de mais de cinco módulos rurais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "beneficiários dos benefícios do art. 47",
+          "what": "Os benefícios do art. 47 não se estendem aos débitos já quitados nem aos devedores que sejam constituintes.",
+          "cond": [],
+          "exc": [
+            "débitos já quitados",
+            "devedores que sejam constituintes"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os benefícios de que trata este artigo não se estendem aos débitos já quitados e aos devedores que sejam constituintes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "bancos e instituições financeiras",
+          "what": "Havendo interesse do mutuário em operações com vencimento posterior à data-limite de liquidação da dívida, bancos e instituições financeiras devem alterar, por instrumento próprio, as condições contratuais originais para ajustá-las ao benefício.",
+          "cond": [
+            "operações com vencimento posterior à data-limite de liquidação da dívida",
+            "interesse do mutuário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os bancos e as instituições financeiras promoverão, por instrumento próprio, alteração nas condições contratuais originais de forma a ajustá-las ao presente benefício."
+        }
+      ],
+      "faults": [],
+      "note": "Hyphen-space in 'data- limite' read as a layout residue of the source, not flagged."
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Poder Público",
+          "what": "A concessão do benefício por bancos comerciais privados não pode acarretar ônus para o Poder Público, nem mesmo por refinanciamento ou repasse de recursos pelo banco central.",
+          "cond": [
+            "concessão por bancos comerciais privados"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A concessão do presente benefício por bancos comerciais privados em nenhuma hipótese acarretará ônus para o Poder Público, ainda que através de refinanciamento e repasse de recursos pelo banco central."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "fonte de recursos originária",
+          "what": "Havendo repasse a agentes financeiros oficiais ou cooperativas de crédito, o ônus recai sobre a fonte originária dos recursos.",
+          "cond": [
+            "repasse a agentes financeiros oficiais ou cooperativas de crédito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de repasse a agentes financeiros oficiais ou cooperativas de crédito, o ônus recairá sobre a fonte de recursos originária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

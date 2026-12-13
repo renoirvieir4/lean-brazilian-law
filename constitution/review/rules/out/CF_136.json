@@ -1,0 +1,412 @@
+{
+ "art": "CF:136",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República",
+     "what": "O Presidente da República pode decretar estado de defesa, ouvidos o Conselho da República e o Conselho de Defesa Nacional, para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social.",
+     "cond": [
+      "ouvidos o Conselho da República e o Conselho de Defesa Nacional",
+      "ordem pública ou paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Presidente da República (decreto de estado de defesa)",
+     "what": "O decreto que institui o estado de defesa deve fixar o tempo de sua duração e especificar as áreas abrangidas, e indicar, nos termos e limites da lei, as medidas coercitivas a vigorar, dentre as que seguem nos incisos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O decreto que instituir o estado de defesa determinará o tempo de sua duração, especificará as áreas a serem abrangidas e indicará, nos termos e limites da lei, as medidas coercitivas a vigorarem, dentre as seguintes:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"restrições aos direitos de:\" introduz as alíneas a a c, que carregam as regras."
+  },
+  {
+   "path": "p1/I/a",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República (decreto); pessoas nas áreas abrangidas",
+     "what": "O decreto de estado de defesa pode indicar, nos termos e limites da lei, como medida coercitiva, a restrição ao direito de reunião, ainda que exercida no seio das associações.",
+     "cond": [
+      "medida indicada no decreto que institui o estado de defesa",
+      "nos termos e limites da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "reunião, ainda que exercida no seio das associações;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I/b",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República (decreto); pessoas nas áreas abrangidas",
+     "what": "O decreto de estado de defesa pode indicar, nos termos e limites da lei, como medida coercitiva, a restrição ao sigilo de correspondência.",
+     "cond": [
+      "medida indicada no decreto que institui o estado de defesa",
+      "nos termos e limites da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sigilo de correspondência;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I/c",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República (decreto); pessoas nas áreas abrangidas",
+     "what": "O decreto de estado de defesa pode indicar, nos termos e limites da lei, como medida coercitiva, a restrição ao sigilo de comunicação telegráfica e telefônica.",
+     "cond": [
+      "medida indicada no decreto que institui o estado de defesa",
+      "nos termos e limites da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sigilo de comunicação telegráfica e telefônica;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República (decreto)",
+     "what": "O decreto de estado de defesa pode indicar, nos termos e limites da lei, como medida coercitiva, a ocupação e o uso temporário de bens e serviços públicos, na hipótese de calamidade pública.",
+     "cond": [
+      "hipótese de calamidade pública",
+      "nos termos e limites da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ocupação e uso temporário de bens e serviços públicos, na hipótese de calamidade pública, respondendo a União pelos danos e custos decorrentes."
+    },
+    {
+     "kind": "duty",
+     "who": "União",
+     "what": "A União responde pelos danos e custos decorrentes da ocupação e uso temporário de bens e serviços públicos.",
+     "cond": [
+      "ocupação e uso temporário de bens e serviços públicos em calamidade pública"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "respondendo a União pelos danos e custos decorrentes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Presidente da República (decreto de estado de defesa)",
+     "what": "A duração do estado de defesa não será superior a trinta dias, podendo ser prorrogada uma vez, por igual período, se persistirem as razões que justificaram a decretação.",
+     "cond": [
+      "para a prorrogação, persistirem as razões que justificaram a decretação"
+     ],
+     "exc": [],
+     "when": "até trinta dias, prorrogável uma vez por igual período",
+     "amt": "trinta dias (máximo)",
+     "scope": "",
+     "refs": [],
+     "quote": "O tempo de duração do estado de defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Na vigência do estado de defesa:\" introduz os incisos I a IV, que carregam as regras."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "executor da medida",
+     "what": "Na vigência do estado de defesa, a prisão por crime contra o Estado, determinada pelo executor da medida, deve ser por ele comunicada imediatamente ao juiz competente.",
+     "cond": [
+      "na vigência do estado de defesa",
+      "prisão por crime contra o Estado determinada pelo executor da medida"
+     ],
+     "exc": [],
+     "when": "imediatamente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a prisão por crime contra o Estado, determinada pelo executor da medida, será por este comunicada imediatamente ao juiz competente, que a relaxará, se não for legal, facultado ao preso requerer exame de corpo de delito à autoridade policial;"
+    },
+    {
+     "kind": "duty",
+     "who": "juiz competente",
+     "what": "Na vigência do estado de defesa, o juiz competente deve relaxar a prisão por crime contra o Estado, se não for legal.",
+     "cond": [
+      "na vigência do estado de defesa",
+      "prisão por crime contra o Estado comunicada ao juiz, se não for legal"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a prisão por crime contra o Estado, determinada pelo executor da medida, será por este comunicada imediatamente ao juiz competente, que a relaxará, se não for legal, facultado ao preso requerer exame de corpo de delito à autoridade policial;"
+    },
+    {
+     "kind": "permission",
+     "who": "preso",
+     "what": "Na vigência do estado de defesa, o preso pode requerer exame de corpo de delito à autoridade policial.",
+     "cond": [
+      "na vigência do estado de defesa",
+      "prisão por crime contra o Estado"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a prisão por crime contra o Estado, determinada pelo executor da medida, será por este comunicada imediatamente ao juiz competente, que a relaxará, se não for legal, facultado ao preso requerer exame de corpo de delito à autoridade policial;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "autoridade que comunica a prisão",
+     "what": "Na vigência do estado de defesa, a comunicação da prisão deve ser acompanhada de declaração da autoridade sobre o estado físico e mental do detido no momento de sua autuação.",
+     "cond": [
+      "na vigência do estado de defesa",
+      "comunicação de prisão"
+     ],
+     "exc": [],
+     "when": "no momento de sua autuação",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a comunicação será acompanhada de declaração, pela autoridade, do estado físico e mental do detido no momento de sua autuação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "autoridades que determinam ou executam a prisão ou detenção",
+     "what": "Na vigência do estado de defesa, a prisão ou detenção de qualquer pessoa não pode ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário.",
+     "cond": [
+      "na vigência do estado de defesa"
+     ],
+     "exc": [
+      "salvo quando autorizada pelo Poder Judiciário"
+     ],
+     "when": "não superior a dez dias",
+     "amt": "dez dias (máximo)",
+     "scope": "",
+     "refs": [],
+     "quote": "a prisão ou detenção de qualquer pessoa não poderá ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "autoridades que detêm o preso",
+     "what": "Na vigência do estado de defesa, é vedada a incomunicabilidade do preso.",
+     "cond": [
+      "na vigência do estado de defesa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "é vedada a incomunicabilidade do preso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República",
+     "what": "Decretado ou prorrogado o estado de defesa, o Presidente da República deve submeter o ato, com a respectiva justificação, ao Congresso Nacional dentro de vinte e quatro horas.",
+     "cond": [
+      "decretado o estado de defesa ou sua prorrogação"
+     ],
+     "exc": [],
+     "when": "dentro de vinte e quatro horas",
+     "amt": "vinte e quatro horas",
+     "scope": "",
+     "refs": [],
+     "quote": "Decretado o estado de defesa ou sua prorrogação, o Presidente da República, dentro de vinte e quatro horas, submeterá o ato com a respectiva justificação ao Congresso Nacional, que decidirá por maioria absoluta."
+    },
+    {
+     "kind": "procedure",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional decide sobre o ato de decretação ou prorrogação do estado de defesa por maioria absoluta.",
+     "cond": [
+      "ato submetido pelo Presidente da República"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "maioria absoluta",
+     "scope": "",
+     "refs": [],
+     "quote": "que decidirá por maioria absoluta."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Congresso Nacional",
+     "what": "Decretado o estado de defesa ou sua prorrogação, se o Congresso Nacional estiver em recesso, deve ser convocado extraordinariamente no prazo de cinco dias.",
+     "cond": [
+      "decretado o estado de defesa ou sua prorrogação",
+      "Congresso Nacional em recesso"
+     ],
+     "exc": [],
+     "when": "no prazo de cinco dias",
+     "amt": "cinco dias",
+     "scope": "",
+     "refs": [],
+     "quote": "Se o Congresso Nacional estiver em recesso, será convocado, extraordinariamente, no prazo de cinco dias."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional deve apreciar o decreto do estado de defesa dentro de dez dias contados do seu recebimento.",
+     "cond": [
+      "recebimento do decreto"
+     ],
+     "exc": [],
+     "when": "dentro de dez dias contados de seu recebimento",
+     "amt": "dez dias",
+     "scope": "",
+     "refs": [],
+     "quote": "O Congresso Nacional apreciará o decreto dentro de dez dias contados de seu recebimento,"
+    },
+    {
+     "kind": "duty",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional deve continuar funcionando enquanto vigorar o estado de defesa.",
+     "cond": [
+      "enquanto vigorar o estado de defesa"
+     ],
+     "exc": [],
+     "when": "enquanto vigorar o estado de defesa",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "devendo continuar funcionando enquanto vigorar o estado de defesa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "Rejeitado o decreto de estado de defesa, o estado de defesa cessa de imediato.",
+     "cond": [
+      "decreto rejeitado"
+     ],
+     "exc": [],
+     "when": "imediatamente",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Rejeitado o decreto, cessa imediatamente o estado de defesa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

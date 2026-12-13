@@ -1,0 +1,19 @@
+{"batch": "penal-08",
+ "read": ["L7492:14", "L7492:15", "L7492:16", "L7492:17", "L7492:18", "L7492:19", "L7492:20", "L7492:21", "L7492:22", "L7492:23", "L7492:25", "L7492:26", "L7492:27", "L7492:28", "L7492:29", "L7492:30", "L7492:31", "L7492:33", "L7492:34", "L7492:35",
+          "L9613:1", "L9613:2", "L9613:4", "L9613:4-A", "L9613:4-B", "L9613:5", "L9613:6", "L9613:7", "L9613:8", "L9613:9", "L9613:10", "L9613:10-A", "L9613:11", "L9613:11-A", "L9613:12", "L9613:12-A", "L9613:14", "L9613:15", "L9613:17-A", "L9613:17-B", "L9613:17-C", "L9613:17-D", "L9613:17-E", "L9613:18",
+          "L8137:1", "L8137:2", "L8137:3", "L8137:4", "L8137:7", "L8137:8", "L8137:9", "L8137:10", "L8137:11", "L8137:12", "L8137:15", "L8137:16", "L8137:17", "L8137:19"],
+ "faults": [
+  {"kind": "contradiction",
+   "site": {"art": "L9613:4", "path": "p3"},
+   "quote": "Nenhum pedido de liberação será conhecido sem o comparecimento pessoal do acusado",
+   "target": [{"art": "CF:5", "path": "LV", "quote": "aos acusados em geral são assegurados o contraditório e ampla defesa"}],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "Lei 9.613, art. 4º, § 3º, says no request to release restrained assets is heard unless the accused, or the interposed person, appears in person. Art. 5º, LV, of the Constitution assures the accused in general the contraditório and ampla defesa, with the means and remedies inherent to them, and sets no condition of personal appearance, so an accused who is abroad or absent cannot have a release request heard, and both rules cannot be followed in that case. The Constitution prevails and the § 3º is unconstitutional (a newer law) to the extent it bars the hearing. Read as written it reaches every release request, including one made through counsel, so a court may narrow it; that is why the severity is medium."}
+ ],
+ "holdings": [
+  {"art": "L8137:1", "path": "", "case": "Súmula Vinculante 24 (STF)", "note": "As I recall, the binding summary says the material crimes of incisos I to IV of art. 1 are not typified before the definitive tax assessment (lançamento definitivo). A lead only: it bears on the caput and its incisos I to IV."},
+  {"art": "L7492:31", "path": "", "case": "Súmula 9 (STJ)", "note": "As I recall, the Superior Court of Justice held that requiring provisional imprisonment before appealing does not offend the presumption of innocence. A lead on the appeal-and-bail rule; it is an STJ precedent, not a Supreme Court holding."},
+  {"art": "L7492:29", "path": "pu", "case": "RE 1.055.941 (Tema 990, STF)", "note": "As I recall, the Court held that financial-intelligence reports and tax data may be shared with criminal prosecution bodies for criminal purposes without prior judicial authorization, with secrecy kept. A lead on the rule that financial secrecy is no obstacle to the requisition."},
+  {"art": "L7492:29", "path": "pu", "case": "RE 418.416 (STF)", "note": "As I recall, the Court held that the inviolability in CF 5, XII, protects the communication of data, not data stored and seized from a computer. A lead on whether bank records fall under XII at all."}
+ ]}

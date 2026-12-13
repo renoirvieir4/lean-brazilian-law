@@ -1,0 +1,262 @@
+{
+ "art": "ADCT:13",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Estado de Goiás; Estado do Tocantins",
+     "what": "É criado o Estado do Tocantins, pelo desmembramento da área descrita neste artigo, instalado no 46º dia após a eleição do § 3º, mas não antes de 1º de janeiro de 1989.",
+     "cond": [],
+     "exc": [],
+     "when": "no quadragésimo sexto dia após a eleição do § 3º, mas não antes de 1º de janeiro de 1989",
+     "amt": "quadragésimo sexto dia após a eleição",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:13",
+       "path": "p3"
+      }
+     ],
+     "quote": "É criado o Estado do Tocantins, pelo desmembramento da área descrita neste artigo, dando-se sua instalação no quadragésimo sexto dia após a eleição prevista no § 3º, mas não antes de 1º de janeiro de 1989."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Estado do Tocantins",
+     "what": "O Estado do Tocantins integra a Região Norte; limita-se com o Estado de Goiás pelas divisas norte dos Municípios de São Miguel do Araguaia, Porangatu, Formoso, Minaçu, Cavalcante, Monte Alegre de Goiás e Campos Belos, e conserva a leste, norte e oeste as divisas atuais de Goiás com os Estados da Bahia, Piauí, Maranhão, Pará e Mato Grosso.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Estado do Tocantins integra a Região Norte e limita-se com o Estado de Goiás pelas divisas norte dos Municípios de São Miguel do Araguaia, Porangatu, Formoso, Minaçu, Cavalcante, Monte Alegre de Goiás e Campos Belos, conservando a leste, norte e oeste as divisas atuais de Goiás com os Estados da Bahia, Piauí, Maranhão, Pará e Mato Grosso."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Poder Executivo",
+     "what": "O Poder Executivo designa uma cidade do Estado como Capital provisória até a aprovação da sede definitiva do governo pela Assembleia Constituinte.",
+     "cond": [],
+     "exc": [],
+     "when": "até a aprovação da sede definitiva do governo pela Assembleia Constituinte",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Poder Executivo designará uma das cidades do Estado para sua Capital provisória até a aprovação da sede definitiva do governo pela Assembléia Constituinte."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Justiça Eleitoral; Tribunal Superior Eleitoral",
+     "what": "Governador, Vice-Governador, Senadores, Deputados Federais e Estaduais são eleitos em turno único, até setenta e cinco dias após a promulgação da Constituição, mas não antes de 15 de novembro de 1988, a critério do TSE.",
+     "cond": [],
+     "exc": [],
+     "when": "até setenta e cinco dias após a promulgação da Constituição, mas não antes de 15 de novembro de 1988",
+     "amt": "setenta e cinco dias; turno único",
+     "scope": "",
+     "refs": [],
+     "quote": "O Governador, o Vice-Governador, os Senadores, os Deputados Federais e os Deputados Estaduais serão eleitos, em um único turno, até setenta e cinco dias após a promulgação da Constituição, mas não antes de 15 de novembro de 1988, a critério do Tribunal Superior Eleitoral, obedecidas, entre outras, as seguintes normas:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "candidatos filiados a partido",
+     "what": "Nas eleições do Estado do Tocantins previstas no § 3º, o prazo de filiação partidária dos candidatos encerra-se setenta e cinco dias antes da data das eleições.",
+     "cond": [],
+     "exc": [],
+     "when": "setenta e cinco dias antes da data das eleições",
+     "amt": "setenta e cinco dias",
+     "scope": "",
+     "refs": [],
+     "quote": "o prazo de filiação partidária dos candidatos será encerrado setenta e cinco dias antes da data das eleições;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Justiça Eleitoral; partidos políticos",
+     "what": "Nas eleições do Estado do Tocantins previstas no § 3º, as datas das convenções regionais partidárias (coligações e escolha de candidatos), do requerimento de registro dos candidatos escolhidos e dos demais procedimentos legais são fixadas, em calendário especial, pela Justiça Eleitoral.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as datas das convenções regionais partidárias destinadas a deliberar sobre coligações e escolha de candidatos, de apresentação de requerimento de registro dos candidatos escolhidos e dos demais procedimentos legais serão fixadas, em calendário especial, pela Justiça Eleitoral;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "ocupantes de cargos estaduais ou municipais",
+     "what": "Nas eleições do Estado do Tocantins previstas no § 3º, são inelegíveis os ocupantes de cargos estaduais ou municipais que deles não se tenham afastado, em caráter definitivo, setenta e cinco dias antes da data das eleições.",
+     "cond": [],
+     "exc": [],
+     "when": "setenta e cinco dias antes da data das eleições",
+     "amt": "setenta e cinco dias",
+     "scope": "",
+     "refs": [],
+     "quote": "são inelegíveis os ocupantes de cargos estaduais ou municipais que não se tenham deles afastado, em caráter definitivo, setenta e cinco dias antes da data das eleições previstas neste parágrafo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "comissões executivas nacionais dos partidos",
+     "what": "Ficam mantidos os diretórios regionais dos partidos de Goiás; as comissões executivas nacionais designam comissões provisórias no Estado do Tocantins, nos termos da lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ficam mantidos os atuais diretórios regionais dos partidos políticos do Estado de Goiás, cabendo às comissões executivas nacionais designar comissões provisórias no Estado do Tocantins, nos termos e para os fins previstos na lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Governador, Vice-Governador, Deputados Federais e Estaduais; Senadores eleitos em 1986",
+     "what": "Os mandatos eleitos na forma do § 3º extinguem-se junto com os das demais unidades da Federação; o Senador eleito menos votado extingue-se nessa mesma oportunidade, e os outros dois junto com os dos Senadores eleitos em 1986.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:13",
+       "path": "p3"
+      }
+     ],
+     "quote": "Os mandatos do Governador, do Vice-Governador, dos Deputados Federais e Estaduais eleitos na forma do parágrafo anterior extinguir-se-ão concomitantemente aos das demais unidades da Federação; o mandato do Senador eleito menos votado extinguir-se-á nessa mesma oportunidade, e os dos outros dois, juntamente com os dos Senadores eleitos em 1986 nos demais Estados."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Assembleia Estadual Constituinte; Presidente do TRE de Goiás",
+     "what": "A Assembleia Estadual Constituinte é instalada no quadragésimo sexto dia da eleição de seus integrantes, mas não antes de 1º de janeiro de 1989, sob a presidência do Presidente do TRE de Goiás, e dá posse ao Governador e ao Vice-Governador eleitos.",
+     "cond": [],
+     "exc": [],
+     "when": "quadragésimo sexto dia da eleição de seus integrantes; não antes de 1º de janeiro de 1989",
+     "amt": "quadragésimo sexto dia",
+     "scope": "",
+     "refs": [],
+     "quote": "A Assembléia Estadual Constituinte será instalada no quadragésimo sexto dia da eleição de seus integrantes, mas não antes de 1º de janeiro de 1989, sob a presidência do Presidente do Tribunal Regional Eleitoral do Estado de Goiás, e dará posse, na mesma data, ao Governador e ao Vice-Governador eleitos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "União; Estado do Tocantins",
+     "what": "Aplicam-se à criação e instalação do Estado do Tocantins, no que couber, as normas que disciplinaram a divisão do Estado de Mato Grosso, observado o art. 234 da Constituição.",
+     "cond": [],
+     "exc": [
+      "observado o disposto no art. 234 da Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:234",
+       "path": ""
+      }
+     ],
+     "quote": "Aplicam-se à criação e instalação do Estado do Tocantins, no que couber, as normas legais disciplinadoras da divisão do Estado de Mato Grosso, observado o disposto no art. 234 da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "Estado de Goiás",
+     "what": "O Estado de Goiás fica liberado dos débitos e encargos decorrentes de empreendimentos no território do novo Estado.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Fica o Estado de Goiás liberado dos débitos e encargos decorrentes de empreendimentos no território do novo Estado"
+    },
+    {
+     "kind": "permission",
+     "who": "União",
+     "what": "A União fica autorizada, a seu critério, a assumir os débitos referidos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "e autorizada a União, a seu critério, a assumir os referidos débitos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

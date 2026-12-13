@@ -1,0 +1,122 @@
+{
+  "art": "EC103:12",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "A União deve instituir sistema integrado de dados sobre remunerações, proventos e pensões dos regimes de previdência, dos programas de assistência social e das atividades militares, para gestão, governança e transparência e para o cumprimento dos incisos XI e XVI do art. 37 da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            },
+            {
+              "art": "CF:201",
+              "path": ""
+            },
+            {
+              "art": "CF:202",
+              "path": ""
+            },
+            {
+              "art": "CF:203",
+              "path": ""
+            },
+            {
+              "art": "CF:42",
+              "path": ""
+            },
+            {
+              "art": "CF:142",
+              "path": ""
+            },
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:37",
+              "path": "XVI"
+            }
+          ],
+          "quote": "A União instituirá sistema integrado de dados relativos às remunerações, proventos e pensões dos segurados dos regimes de previdência"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal, Municípios e órgãos e entidades gestoras dos regimes e programas",
+          "what": "Devem disponibilizar as informações necessárias para estruturar o sistema integrado de dados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:12",
+              "path": ""
+            }
+          ],
+          "quote": "disponibilizarão as informações necessárias para a estruturação do sistema integrado de dados"
+        },
+        {
+          "kind": "right",
+          "who": "União, Estados, Distrito Federal, Municípios e órgãos e entidades gestoras dos regimes e programas",
+          "what": "Têm acesso ao compartilhamento dessas informações, na forma da legislação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:12",
+              "path": ""
+            }
+          ],
+          "quote": "terão acesso ao compartilhamento das referidas informações, na forma da legislação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "qualquer pessoa física ou jurídica",
+          "what": "É vedado transmitir as informações do sistema a quem as use para atividade não relacionada à fiscalização dos regimes, sistemas e programas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:12",
+              "path": ""
+            }
+          ],
+          "quote": "É vedada a transmissão das informações de que trata este artigo a qualquer pessoa física ou jurídica para a prática de atividade não relacionada à fiscalização dos regimes, dos sistemas e dos programas a que se refere o caput."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

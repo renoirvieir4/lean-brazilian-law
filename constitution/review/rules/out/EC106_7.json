@@ -1,0 +1,170 @@
+{
+ "art": "EC106:7",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Banco Central do Brasil",
+     "what": "O Banco Central, limitado ao enfrentamento da calamidade e com vigência e efeitos restritos ao seu período, fica autorizado a comprar e vender os títulos e ativos dos incisos I e II.",
+     "cond": [
+      "limitado ao enfrentamento da calamidade pública nacional",
+      "vigência e efeitos restritos ao período de duração da calamidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:1",
+       "path": ""
+      }
+     ],
+     "quote": "fica autorizado a comprar e a vender"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Banco Central do Brasil",
+     "what": "O Banco Central pode comprar e vender, na forma do caput, títulos de emissão do Tesouro Nacional nos mercados secundários local e internacional.",
+     "cond": [
+      "limitado ao enfrentamento da calamidade pública nacional"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "títulos de emissão do Tesouro Nacional, nos mercados secundários local e internacional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Banco Central do Brasil",
+     "what": "O Banco Central pode comprar e vender, na forma do caput, ativos em mercados secundários nacionais (financeiro, de capitais e de pagamentos) que, na compra, tenham classificação de risco no mercado local de BB- ou superior e preço de referência publicado por entidade acreditada pelo Banco Central.",
+     "cond": [
+      "classificação de risco no mercado local de BB- ou superior, conferida por pelo menos 1 das 3 maiores agências internacionais",
+      "preço de referência publicado por entidade do mercado financeiro acreditada pelo Banco Central"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "BB- ou superior; 1 (uma) das 3 (três) maiores agências",
+     "scope": "",
+     "refs": [],
+     "quote": "classificação em categoria de risco de crédito no mercado local equivalente a BB- ou superior"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Banco Central do Brasil",
+     "what": "Respeitadas as condições do inciso II, o Banco Central dá preferência à aquisição de títulos emitidos por microempresas e por pequenas e médias empresas.",
+     "cond": [
+      "respeitadas as condições do inciso II do caput"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:7",
+       "path": "II"
+      }
+     ],
+     "quote": "será dada preferência à aquisição de títulos emitidos por microempresas e por pequenas e médias empresas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Banco Central do Brasil",
+     "what": "O Banco Central publica diariamente as operações realizadas, individualizadas, com suas informações (condições financeiras e econômicas, taxas de juros, valores e prazos).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fará publicar diariamente as operações realizadas, de forma individualizada"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente do Banco Central do Brasil",
+     "what": "O Presidente do Banco Central presta contas ao Congresso Nacional, a cada 30 dias, do conjunto das operações do artigo, sem prejuízo do § 2º.",
+     "cond": [],
+     "exc": [],
+     "when": "a cada 30 (trinta) dias",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:7",
+       "path": "p2"
+      }
+     ],
+     "quote": "prestará contas ao Congresso Nacional, a cada 30 (trinta) dias, do conjunto das operações previstas neste artigo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Banco Central do Brasil",
+     "what": "A alienação dos ativos adquiridos pelo Banco Central pode ocorrer depois do fim da calamidade, se o interesse público assim justificar.",
+     "cond": [
+      "se assim justificar o interesse público"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:1",
+       "path": ""
+      }
+     ],
+     "quote": "poderá dar-se em data posterior à vigência do estado de calamidade pública nacional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

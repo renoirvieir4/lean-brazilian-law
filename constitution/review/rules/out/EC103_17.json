@@ -1,0 +1,87 @@
+{
+  "art": "EC103:17",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurado filiado ao RGPS até a entrada em vigor desta Emenda que tenha mais de 28 anos (mulher) ou 33 anos (homem) de contribuição na data da EC",
+          "what": "Fica assegurado o direito à aposentadoria quando preenchidos, cumulativamente, os requisitos dos incisos I e II.",
+          "cond": [
+            "mais de 28 anos de contribuição (mulher) ou 33 anos (homem) na data da EC"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "28 anos (mulher); 33 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "fica assegurado o direito à aposentadoria quando preencher, cumulativamente, os seguintes requisitos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado de que trata o caput",
+          "what": "Requisito de contribuição: 30 anos (mulher) e 35 anos (homem).",
+          "cond": [
+            "cumulativamente com o inciso II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "30 anos (mulher); 35 anos (homem) de contribuição",
+          "scope": "",
+          "refs": [],
+          "quote": "30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado de que trata o caput",
+          "what": "Período adicional de 50% do tempo que faltaria, na data da EC, para 30 anos (mulher) e 35 anos (homem) de contribuição.",
+          "cond": [
+            "cumulativamente com o inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "50% (cinquenta por cento) do tempo faltante",
+          "scope": "",
+          "refs": [],
+          "quote": "cumprimento de período adicional correspondente a 50% (cinquenta por cento) do tempo que, na data de entrada em vigor desta Emenda Constitucional, faltaria para atingir 30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "segurado de que trata o caput",
+          "what": "O benefício tem valor apurado pela média aritmética simples dos salários de contribuição e das remunerações, multiplicada pelo fator previdenciário (§§ 7º a 9º do art. 29 da Lei nº 8.213/1991).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá seu valor apurado de acordo com a média aritmética simples dos salários de contribuição e das remunerações calculada na forma da lei, multiplicada pelo fator previdenciário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

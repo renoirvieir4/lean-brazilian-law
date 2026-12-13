@@ -1,0 +1,52 @@
+{
+  "art": "EC78:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "dependentes dos seringueiros",
+          "what": "A indenização do art. 54-A do ADCT só se estende aos dependentes dos seringueiros que já eram dependentes, nos termos do § 2º do art. 54, na entrada em vigor desta emenda.",
+          "cond": [
+            "condição de dependente na forma do art. 54, § 2º, do ADCT na entrada em vigor desta emenda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:54-A",
+              "path": ""
+            },
+            {
+              "art": "ADCT:54",
+              "path": "p2"
+            }
+          ],
+          "quote": "somente se estende aos dependentes dos seringueiros que, na data de entrada em vigor desta Emenda Constitucional, detenham a condição de dependentes na forma do § 2º do art. 54 do Ato das Disposições Constitucionais Transitórias"
+        },
+        {
+          "kind": "allocation",
+          "who": "pensionistas dos seringueiros",
+          "what": "A indenização de R$ 25.000,00 é rateada entre os pensionistas na proporção de sua cota-parte na pensão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "R$ 25.000,00 (vinte e cinco mil reais)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:54-A",
+              "path": ""
+            }
+          ],
+          "quote": "devendo o valor de R$ 25.000,00 (vinte e cinco mil reais) ser rateado entre os pensionistas na proporção de sua cota-parte na pensão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

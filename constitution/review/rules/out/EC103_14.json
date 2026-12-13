@@ -1,0 +1,191 @@
+{
+  "art": "EC103:14",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Ficam vedadas a adesão de novos segurados e a instituição de novos regimes de previdência para titulares de mandato eletivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Vedadas a adesão de novos segurados e a instituição de novos regimes dessa natureza"
+        },
+        {
+          "kind": "permission",
+          "who": "segurados atuais do regime de previdência de titulares de mandato eletivo",
+          "what": "Por opção expressa, esses segurados podem retirar-se dos regimes previdenciários aos quais estão vinculados.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo de 180 (cento e oitenta) dias, contado da data de entrada em vigor desta Emenda Constitucional",
+          "amt": "180 (cento e oitenta) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão, por meio de opção expressa formalizada no prazo de 180 (cento e oitenta) dias, contado da data de entrada em vigor desta Emenda Constitucional, retirar-se dos regimes previdenciários aos quais se encontrem vinculados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "segurados atuais e anteriores do regime da Lei nº 9.506/1997 que optarem por permanecer",
+          "what": "Devem cumprir período adicional de 30% do tempo de contribuição que faltaria, na data da EC, para a aposentadoria.",
+          "cond": [
+            "optar por permanecer no regime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "30% (trinta por cento) do tempo de contribuição faltante",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:14",
+              "path": ""
+            }
+          ],
+          "quote": "deverão cumprir período adicional correspondente a 30% (trinta por cento) do tempo de contribuição que faltaria para aquisição do direito à aposentadoria na data de entrada em vigor desta Emenda Constitucional"
+        },
+        {
+          "kind": "transitional",
+          "who": "segurados atuais e anteriores do regime da Lei nº 9.506/1997 que optarem por permanecer",
+          "what": "Somente podem aposentar-se a partir dos 62 anos de idade (mulher) e 65 anos (homem).",
+          "cond": [
+            "optar por permanecer no regime"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "62 anos (mulher); 65 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "somente poderão aposentar-se a partir dos 62 (sessenta e dois) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurados que exercerem a opção do caput",
+          "what": "Se a opção for exercida, assegura-se a contagem do tempo de contribuição vertido para o regime anterior, nos termos do § 9º do art. 201 da CF.",
+          "cond": [
+            "exercício da opção do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p9"
+            },
+            {
+              "art": "EC103:14",
+              "path": ""
+            }
+          ],
+          "quote": "será assegurada a contagem do tempo de contribuição vertido para o regime de previdência ao qual o segurado se encontrava vinculado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "titulares de mandato eletivo e dependentes de titular falecido",
+          "what": "A aposentadoria e a pensão por morte são asseguradas a qualquer tempo, se os requisitos forem cumpridos até a entrada em vigor desta Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "requisitos cumpridos até a data de entrada em vigor desta Emenda Constitucional",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será assegurada, a qualquer tempo, desde que cumpridos os requisitos para obtenção desses benefícios até a data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "segurados dos regimes de que trata o caput",
+          "what": "O tempo de contribuição já considerado para benefício em um regime não pode ser usado para obter benefício em outro, observados os §§ 9º e 9º-A do art. 201 da CF.",
+          "cond": [],
+          "exc": [
+            "observado o disposto nos §§ 9º e 9º-A do art. 201 da Constituição Federal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p9"
+            },
+            {
+              "art": "CF:201",
+              "path": "p9-A"
+            },
+            {
+              "art": "CF:42",
+              "path": ""
+            },
+            {
+              "art": "CF:142",
+              "path": ""
+            },
+            {
+              "art": "EC103:14",
+              "path": ""
+            }
+          ],
+          "quote": "não poderá ser utilizado para obtenção de benefício naqueles regimes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estado, Distrito Federal ou Município, por lei específica",
+          "what": "A lei específica do ente deve disciplinar a regra de transição dos segurados que optarem por permanecer no regime.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:14",
+              "path": ""
+            }
+          ],
+          "quote": "Lei específica do Estado, do Distrito Federal ou do Município deverá disciplinar a regra de transição a ser aplicada aos segurados que, na forma do caput, fizerem a opção de permanecer no regime previdenciário de que trata este artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

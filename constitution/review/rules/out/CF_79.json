@@ -1,0 +1,58 @@
+{
+  "art": "CF:79",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Vice-Presidente da República",
+          "what": "O Vice-Presidente substitui o Presidente no caso de impedimento e o sucede no de vaga.",
+          "cond": [
+            "impedimento do Presidente (substituição)",
+            "vaga do cargo de Presidente (sucessão)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Substituirá o Presidente, no caso de impedimento, e suceder-lhe-á, no de vaga, o Vice-Presidente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Vice-Presidente da República",
+          "what": "O Vice-Presidente tem outras atribuições que lhe forem conferidas por lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "além de outras atribuições que lhe forem conferidas por lei complementar"
+        },
+        {
+          "kind": "duty",
+          "who": "Vice-Presidente da República",
+          "what": "O Vice-Presidente deve auxiliar o Presidente sempre que este o convocar para missões especiais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "auxiliará o Presidente, sempre que por ele convocado para missões especiais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

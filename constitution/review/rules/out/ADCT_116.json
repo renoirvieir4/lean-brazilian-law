@@ -1,0 +1,739 @@
+{
+ "art": "ADCT:116",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios, incluídas suas autarquias e fundações",
+     "what": "Fica excepcionalmente autorizado aos Municípios o parcelamento, no Regime Geral de Previdência Social, dos débitos de contribuições previdenciárias com vencimento até 31 de agosto de 2025, inclusive em execução fiscal, de obrigações acessórias e de parcelamentos anteriores não quitados, em até 300 prestações mensais.",
+     "cond": [
+      "débitos com vencimento até 31 de agosto de 2025",
+      "inclusive em fase de execução fiscal ajuizada"
+     ],
+     "exc": [],
+     "when": "vencimento até 31 de agosto de 2025; até 300 prestações mensais",
+     "amt": "300 (trezentas) prestações mensais",
+     "scope": "",
+     "refs": [],
+     "quote": "Fica excepcionalmente autorizado o parcelamento dos débitos decorrentes de contribuições previdenciárias dos Municípios, incluídas suas autarquias e fundações, com o Regime Geral de Previdência Social, com vencimento até 31 de agosto de 2025"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios com regime próprio de previdência social",
+     "what": "Esses Municípios devem comprovar, para continuar o parcelamento com o Regime Geral de Previdência Social, ter atendido, até 1º de março de 2027, as condições dos incisos I a IV do caput do art. 115 ADCT.",
+     "cond": [],
+     "exc": [],
+     "when": "até 1º de março de 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:115",
+       "path": "I"
+      },
+      {
+       "art": "ADCT:115",
+       "path": "II"
+      },
+      {
+       "art": "ADCT:115",
+       "path": "III"
+      },
+      {
+       "art": "ADCT:115",
+       "path": "IV"
+      }
+     ],
+     "quote": "deverão comprovar, para fins de continuidade do parcelamento com o Regime Geral de Previdência Social de que trata este artigo, ter atendido, até 1º de março de 2027, as condições estabelecidas nos incisos I, II, III e IV do caput do art. 115"
+    },
+    {
+     "kind": "effect",
+     "who": "Municípios com regime próprio de previdência social",
+     "what": "Se não atendidas essas condições, o parcelamento é suspenso e fica proibida a renegociação das dívidas até o ulterior cumprimento.",
+     "cond": [
+      "não comprovação das condições até 1º de março de 2027"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sob pena de suspensão do parcelamento e de proibição de renegociação de suas respectivas dívidas até ulterior cumprimento das condições"
+    }
+   ],
+   "faults": [],
+   "note": "O prazo de 1º de março de 2027 difere do de quinze meses do caput e do § 2º do art. 115 ADCT, para as mesmas condições; aqui vale para a continuidade deste parcelamento (regra especial), não é conflito."
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "Municípios devedores no parcelamento do caput",
+     "what": "Os débitos parcelados têm redução de 40% das multas de mora, de ofício e isoladas, de 80% dos juros de mora, de 40% dos encargos legais e de 25% dos honorários advocatícios.",
+     "cond": [
+      "débitos parcelados nos termos do caput"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "40% das multas; 80% dos juros de mora; 40% dos encargos legais; 25% dos honorários advocatícios",
+     "scope": "",
+     "refs": [],
+     "quote": "Os débitos parcelados terão redução de 40% (quarenta por cento) das multas de mora, de ofício e isoladas, de 80% (oitenta por cento) dos juros de mora, de 40% (quarenta por cento) dos encargos legais e de 25% (vinte e cinco por cento) dos honorários advocatícios."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios devedores",
+     "what": "Cada parcela é acrescida de atualização monetária e juros, acumulados mensalmente, calculados do mês seguinte ao da consolidação até o mês anterior ao do pagamento, nos termos dos incisos I a V.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O valor de cada parcela será acrescido de atualização monetária e juros, acumulados mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, nos seguintes termos:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios devedores",
+     "what": "A atualização monetária das parcelas é pela variação do IPCA ou por índice que vier a substituí-lo, na forma do § 3º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "variação do IPCA",
+     "scope": "",
+     "refs": [],
+     "quote": "atualização monetária pela variação do IPCA ou por índice que vier a substituí-lo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios que quitarem no mínimo 20% da dívida",
+     "what": "Os juros reais são de 0% ao ano para os Municípios que, em até 18 meses após a promulgação do inciso, quitarem no mínimo 20% da dívida de que trata este artigo.",
+     "cond": [
+      "quitação mínima de 20% da dívida em até 18 meses após a promulgação do inciso"
+     ],
+     "exc": [],
+     "when": "em até 18 (dezoito) meses após a promulgação deste inciso",
+     "amt": "juros reais de 0% a.a.; quitação mínima de 20%",
+     "scope": "",
+     "refs": [],
+     "quote": "juros reais de 0% a.a. (zero por cento ao ano) para os Municípios que, em até 18 (dezoito) meses após a promulgação deste inciso, quitarem, no mínimo, 20% (vinte por cento) da dívida de que trata este artigo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios que quitarem no mínimo 10% da dívida consolidada",
+     "what": "Os juros reais são de 1% ao ano para os Municípios que, em até 18 meses após a promulgação do inciso, quitarem no mínimo 10% da dívida consolidada de que trata este artigo.",
+     "cond": [
+      "quitação mínima de 10% da dívida consolidada em até 18 meses após a promulgação do inciso"
+     ],
+     "exc": [],
+     "when": "em até 18 (dezoito) meses após a promulgação deste inciso",
+     "amt": "juros reais de 1% a.a.; quitação mínima de 10%",
+     "scope": "",
+     "refs": [],
+     "quote": "juros reais de 1% a.a. (um por cento ao ano) para os Municípios que, em até 18 (dezoito) meses após a promulgação deste inciso, quitarem, no mínimo, 10% (dez por cento) da dívida consolidada de que trata este artigo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios que quitarem no mínimo 5% da dívida",
+     "what": "Os juros reais são de 2% ao ano para os Municípios que, em até 18 meses após a promulgação do inciso, quitarem no mínimo 5% da dívida de que trata este artigo.",
+     "cond": [
+      "quitação mínima de 5% da dívida em até 18 meses após a promulgação do inciso"
+     ],
+     "exc": [],
+     "when": "em até 18 (dezoito) meses após a promulgação deste inciso",
+     "amt": "juros reais de 2% a.a.; quitação mínima de 5%",
+     "scope": "",
+     "refs": [],
+     "quote": "juros reais de 2% a.a. (dois por cento ao ano) para os Municípios que, em até 18 (dezoito) meses após a promulgação deste inciso, quitarem, no mínimo, 5% (cinco por cento) da dívida de que trata este artigo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios que não se enquadrarem nos incisos II, III ou IV",
+     "what": "Os juros reais são de 4% ao ano para os Municípios que não se enquadrem nos incisos II, III ou IV do § 3º.",
+     "cond": [
+      "não enquadramento nos incisos II, III ou IV"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "juros reais de 4% a.a.",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:116",
+       "path": "p3/II"
+      },
+      {
+       "art": "ADCT:116",
+       "path": "p3/III"
+      },
+      {
+       "art": "ADCT:116",
+       "path": "p3/IV"
+      }
+     ],
+     "quote": "juros reais de 4% a.a. (quatro por cento ao ano) para os Municípios que não se enquadrarem nos incisos II, III ou IV deste parágrafo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Não constituem débitos dos Municípios, para o parcelamento, os créditos considerados prescritos ou atingidos pela decadência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para o parcelamento deste artigo",
+     "refs": [],
+     "quote": "Não constituem débitos dos Municípios aqueles considerados prescritos ou atingidos pela decadência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Secretaria Especial da Receita Federal do Brasil e Procuradoria-Geral da Fazenda Nacional",
+     "what": "Devem fixar os critérios do parcelamento e disponibilizar aos Municípios as informações sobre o montante das dívidas, as formas de parcelamento, os juros e os encargos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "deverão fixar os critérios para o parcelamento previsto neste artigo, bem como disponibilizar as informações aos Municípios sobre o montante das dívidas, as formas de parcelamento, os juros e os encargos incidentes"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "Municípios",
+     "what": "O parcelamento é excluído se houver inadimplência de três meses consecutivos ou de seis meses alternados das contribuições referidas no caput.",
+     "cond": [
+      "inadimplência por 3 (três) meses consecutivos ou 6 (seis) meses alternados"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:116",
+       "path": ""
+      }
+     ],
+     "quote": "O parcelamento será excluído na hipótese de inadimplência por 3 (três) meses consecutivos ou por 6 (seis) meses alternados, relativa às contribuições previdenciárias referidas no caput deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Município excluído do parcelamento por inadimplência",
+     "what": "O Município excluído por inadimplência fica impedido de receber transferências voluntárias da União, inclusive emendas parlamentares, enquanto perdurar a inadimplência.",
+     "cond": [
+      "exclusão do parcelamento por inadimplência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Em caso de exclusão por inadimplência, o Município ficará impedido de receber transferências voluntárias da União, inclusive de emendas parlamentares, enquanto perdurar a inadimplência."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "chefe do Poder Executivo municipal",
+     "what": "O chefe do Poder Executivo de Município inadimplente responde na forma da legislação de responsabilidade fiscal e de improbidade administrativa.",
+     "cond": [
+      "Município inadimplente"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O chefe do Poder Executivo do Município inadimplente responderá na forma da legislação de responsabilidade fiscal e de improbidade administrativa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "Municípios e seus chefes do Poder Executivo",
+     "what": "Não são responsabilizados os Municípios e seus chefes do Poder Executivo que demonstrarem que a inadimplência decorreu de variações negativas inesperadas e significativas nas receitas, ou de incremento de despesas não decorrentes de decisões próprias.",
+     "cond": [
+      "demonstração de variações negativas inesperadas e significativas nas receitas, ou de incremento de despesas não decorrente de decisões próprias"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Não serão responsabilizados os Municípios e os respectivos chefes do Poder Executivo que demonstrarem que a inadimplência ocorreu por variações negativas inesperadas e significativas nas receitas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios devedores",
+     "what": "Cada parcela equivale ao saldo da dívida fracionado em até 300 parcelas ou a 1% da média mensal da receita corrente líquida do ano anterior ao vencimento, o que resultar na menor prestação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "até 300 parcelas; 1% (um por cento) da média mensal da receita corrente líquida",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:116",
+       "path": ""
+      }
+     ],
+     "quote": "As parcelas a que se refere o caput deste artigo serão equivalentes ao saldo da dívida fracionado em até 300 (trezentas) parcelas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Municípios devedores",
+     "what": "Encerrado o prazo do parcelamento, o resíduo não quitado pode ser pago à vista ou parcelado em até 60 prestações mensais, na forma da legislação da Fazenda Pública federal.",
+     "cond": [],
+     "exc": [],
+     "when": "após o encerramento do prazo do parcelamento",
+     "amt": "até 60 (sessenta) prestações mensais",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:116",
+       "path": ""
+      }
+     ],
+     "quote": "Encerrado o prazo do parcelamento, eventual resíduo da dívida não quitado na forma do caput deste artigo poderá ser pago à vista ou parcelado em até 60 (sessenta) prestações mensais, na forma da legislação aplicável à Fazenda Pública federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Municípios devedores",
+     "what": "A quitação antecipada de parcela da dívida do § 3º pode ser feita pelos instrumentos dos incisos I a VIII deste parágrafo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:116",
+       "path": "p3"
+      }
+     ],
+     "quote": "A quitação antecipada de parcela da dívida de que trata o § 3º deste artigo poderá ser realizada por meio dos seguintes instrumentos:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/I",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município",
+     "what": "Pode quitar antecipadamente parcela da dívida por transferência de valores em moeda corrente à conta única do Tesouro Nacional, como amortização extraordinária do saldo devedor.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "transferência de valores em moeda corrente à conta única do Tesouro Nacional, a título de amortização extraordinária do saldo devedor;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/II",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Pode quitar antecipadamente parcela da dívida transferindo à União participações societárias em empresas municipais, desde que a operação seja autorizada por leis específicas da União e do Município.",
+     "cond": [
+      "autorização por leis específicas da União e do Município"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "transferência, para a União, de participações societárias em empresas de propriedade do Município, desde que a operação seja autorizada mediante leis específicas da União e do Município;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/III",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Pode quitar antecipadamente parcela da dívida transferindo à União bens móveis ou imóveis, com aceite de ambas as partes e autorização por lei específica do Município.",
+     "cond": [
+      "aceite de ambas as partes",
+      "autorização por lei específica do Município"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "transferência de bens móveis ou imóveis do Município para a União, desde que haja manifestação de aceite por ambas as partes e a operação seja autorizada mediante lei específica do Município;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/IV",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e setor privado",
+     "what": "Pode quitar antecipadamente parcela da dívida cedendo créditos líquidos e certos do Município ao setor privado, desde que previamente aceitos pela União.",
+     "cond": [
+      "créditos líquidos e certos",
+      "aceite prévio da União"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cessão de créditos líquidos e certos do Município para o setor privado, desde que previamente aceitos pela União;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/V",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Pode quitar antecipadamente parcela da dívida por transferência de créditos do Município com a União reconhecidos por ambas as partes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "transferência de créditos do Município com a União reconhecidos por ambas as partes;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Pode quitar antecipadamente parcela da dívida cedendo à União recebíveis de créditos da dívida ativa municipal confessados e considerados recuperáveis, nas condições das alíneas a a g.",
+     "cond": [
+      "créditos confessados e considerados recuperáveis"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cessão, para a União, dos recebíveis originados de créditos inscritos na dívida ativa da Fazenda Pública municipal confessados e considerados recuperáveis nos termos da legislação aplicável, nas seguintes condições:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/a",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Município e União",
+     "what": "Na cessão do inciso VI, o valor para amortização é o valor atualizado dos créditos, com ou sem deságio, negociado entre as partes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o valor considerado para amortização da dívida será o valor atualizado dos créditos com ou sem deságio, negociado entre as partes;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/b",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "devedor cedente",
+     "what": "Na cessão do inciso VI, o crédito cedido não altera a situação do devedor e não enseja expedição de certidão negativa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a cessão do crédito não gerará qualquer alteração na situação do devedor nem ensejará expedição de certidão negativa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/c",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Executivo, por regulamento",
+     "what": "Na hipótese de crédito cedido, o regulamento disporá sobre as regras às quais se submeterão os sujeitos passivos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "na hipótese de crédito cedido, regulamento disporá sobre as regras às quais se submeterão os sujeitos passivos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/d",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Os valores dos créditos cedidos, líquidos do deságio da alínea a, podem ser usados como pagamento da dívida com a União até o limite de 10% do montante da dívida.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "10% (dez por cento) do montante da dívida",
+     "scope": "",
+     "refs": [],
+     "quote": "os valores dos créditos de que trata este inciso, líquidos do deságio a que se refere a alínea \"a\" deste inciso, poderão ser utilizados como pagamento da dívida com a União até o limite de 10% (dez por cento) do montante da dívida"
+    },
+    {
+     "kind": "procedure",
+     "who": "União e Município cedente",
+     "what": "A cessão do inciso VI terá de ser aceita em comum acordo entre a União e o Município cedente.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a cessão terá de ser aceita em comum acordo entre a União e o Município cedente"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/e",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Município",
+     "what": "O Município deve fornecer à Procuradoria-Geral da Fazenda Nacional todas as informações necessárias à avaliação da carteira de dívida ativa cedida, especialmente quanto à expectativa de recebimento do fluxo futuro.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o Município deverá fornecer todas as informações necessárias à avaliação"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/f",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Fazendas Públicas municipais e Procuradoria-Geral da Fazenda Nacional",
+     "what": "Podem implementar soluções integradas para otimizar a administração, a cobrança e a representação judicial e extrajudicial dos créditos inscritos em dívida ativa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as Fazendas Públicas municipais e a Procuradoria-Geral da Fazenda Nacional poderão implementar soluções integradas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VI/g",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União e Municípios",
+     "what": "A cessão do inciso VI preserva a base de cálculo das vinculações constitucionais no exercício em que o contribuinte efetuar o pagamento.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a cessão prevista neste inciso preservará a base de cálculo das vinculações constitucionais no exercício financeiro em que o contribuinte efetuar o pagamento;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VII",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Pode quitar antecipadamente parcela da dívida cedendo outros ativos que, em comum acordo, sirvam ao pagamento, nos termos de ato do Poder Executivo federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cessão de outros ativos que, em comum acordo entre as partes, possam ser utilizados para pagamento das dívidas, nos termos de ato do Poder Executivo federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12/VIII",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Município e União",
+     "what": "Pode quitar antecipadamente parcela da dívida cedendo à União recebíveis da compensação financeira por exploração de petróleo, gás natural, recursos hídricos ou minerais, conforme definição em ato do Poder Executivo federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "cessão, para a União, dos recebíveis originados da compensação financeira advinda da exploração de petróleo ou gás natural"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

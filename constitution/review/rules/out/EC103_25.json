@@ -1,0 +1,101 @@
+{
+ "art": "EC103:25",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurado do RGPS",
+     "what": "Fica assegurada a contagem de tempo fictício no RGPS, prevista na legislação vigente até a entrada em vigor da EC, para aposentadoria; a partir da entrada em vigor aplica-se o § 14 do art. 201 CF.",
+     "cond": [
+      "hipóteses da legislação vigente até a entrada em vigor da EC"
+     ],
+     "exc": [],
+     "when": "a partir da entrada em vigor da EC, aplica-se o § 14 do art. 201",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:201",
+       "path": "p14"
+      }
+     ],
+     "quote": "Será assegurada a contagem de tempo de contribuição fictício no Regime Geral de Previdência Social decorrente de hipóteses descritas na legislação vigente até a data de entrada em vigor desta Emenda Constitucional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados trabalhadores rurais",
+     "what": "Para comprovar atividade rural exercida até a entrada em vigor da EC, o prazo da Lei nº 8.213 fica prorrogado até o CNIS atingir cobertura mínima de 50% dos trabalhadores do § 8º do art. 195 CF, apurada pela Pnad Contínua.",
+     "cond": [
+      "atividade rural exercida até a entrada em vigor da EC"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "cobertura mínima de 50% (cinquenta por cento) dos trabalhadores do § 8º do art. 195",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "p8"
+      }
+     ],
+     "quote": "será prorrogado até a data em que o Cadastro Nacional de Informações Sociais (CNIS) atingir a cobertura mínima de 50% (cinquenta por cento)"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurado do RGPS",
+     "what": "Reconhece-se a conversão de tempo especial em comum, na forma da Lei nº 8.213/1991, para o tempo cumprido até a entrada em vigor da EC; não se converte o tempo cumprido depois dessa data.",
+     "cond": [
+      "atividade sujeita a condições especiais que efetivamente prejudiquem a saúde"
+     ],
+     "exc": [
+      "vedada a conversão para o tempo cumprido após esta data"
+     ],
+     "when": "tempo cumprido até a data de entrada em vigor da EC",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Será reconhecida a conversão de tempo especial em comum, na forma prevista na Lei nº 8.213, de 24 de julho de 1991"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "invalidity",
+     "who": "segurado; regime próprio de previdência social",
+     "what": "É nula a aposentadoria concedida ou a conceder por regime próprio com contagem recíproca do RGPS que compute tempo sem o recolhimento da contribuição ou da indenização devida pelo segurado obrigatório responsável.",
+     "cond": [
+      "cômputo de tempo sem o recolhimento da contribuição ou da indenização"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Considera-se nula a aposentadoria que tenha sido concedida ou que venha a ser concedida por regime próprio de previdência social com contagem recíproca do Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

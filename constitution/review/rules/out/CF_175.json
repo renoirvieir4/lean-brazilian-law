@@ -1,0 +1,108 @@
+{
+  "art": "CF:175",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Público",
+          "what": "O Poder Público deve prestar os serviços públicos, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre mediante licitação.",
+          "cond": [
+            "prestação direta ou sob regime de concessão ou permissão"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A lei disporá sobre:' introduz os incisos I a IV, que trazem as regras."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador; concessionárias e permissionárias de serviços públicos",
+          "what": "A lei deve dispor sobre o regime das concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação, e as condições de caducidade, fiscalização e rescisão da concessão ou permissão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e rescisão da concessão ou permissão;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador; usuários de serviços públicos",
+          "what": "A lei deve dispor sobre os direitos dos usuários de serviços públicos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os direitos dos usuários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve dispor sobre a política tarifária dos serviços públicos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "política tarifária;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador; concessionárias e permissionárias",
+          "what": "A lei deve dispor sobre a obrigação de manter serviço adequado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a obrigação de manter serviço adequado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

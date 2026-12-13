@@ -1,0 +1,74 @@
+{
+  "art": "ADCT:98",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Defensoria Pública (União, Estados e Distrito Federal)",
+          "what": "O número de defensores públicos em cada unidade jurisdicional é proporcional à demanda efetiva pelo serviço da Defensoria Pública e à população respectiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União, Estados e Distrito Federal",
+          "what": "No prazo de oito anos, a União, os Estados e o Distrito Federal devem ter defensores públicos em todas as unidades jurisdicionais, observado o caput.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo de 8 (oito) anos",
+          "amt": "8 (oito) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:98",
+              "path": ""
+            }
+          ],
+          "quote": "No prazo de 8 (oito) anos, a União, os Estados e o Distrito Federal deverão contar com defensores públicos em todas as unidades jurisdicionais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União, Estados e Distrito Federal",
+          "what": "Durante o prazo do § 1º, a lotação dos defensores públicos se dá, prioritariamente, nas regiões com maiores índices de exclusão social e adensamento populacional.",
+          "cond": [
+            "durante o decurso do prazo do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:98",
+              "path": "p1"
+            }
+          ],
+          "quote": "a lotação dos defensores públicos ocorrerá, prioritariamente, atendendo as regiões com maiores índices de exclusão social e adensamento populacional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

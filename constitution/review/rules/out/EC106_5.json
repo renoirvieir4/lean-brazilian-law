@@ -1,0 +1,82 @@
+{
+ "art": "EC106:5",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"deverão:\". Incisos I and II carry the duties."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Poder Executivo",
+     "what": "As autorizações de despesa da calamidade devem constar de programações orçamentárias específicas ou ter marcadores que as identifiquem.",
+     "cond": [
+      "autorizações de despesa relacionadas ao enfrentamento da calamidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "constar de programações orçamentárias específicas ou contar com marcadores que as identifiquem"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República",
+     "what": "As autorizações de despesa da calamidade devem ser avaliadas separadamente na prestação de contas do Presidente e evidenciadas em até 30 dias após o fim de cada bimestre, no relatório do § 3º do art. 165 CF.",
+     "cond": [
+      "autorizações de despesa relacionadas ao enfrentamento da calamidade"
+     ],
+     "exc": [],
+     "when": "até 30 (trinta) dias após o encerramento de cada bimestre",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p3"
+      }
+     ],
+     "quote": "ser separadamente avaliadas na prestação de contas do Presidente da República e evidenciadas, até 30 (trinta) dias após o encerramento de cada bimestre"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República",
+     "what": "Decreto do Presidente, editado até 15 dias após a entrada em vigor da EC, dispõe sobre a forma de identificação das autorizações de despesa, inclusive as anteriores à EC.",
+     "cond": [],
+     "exc": [],
+     "when": "até 15 (quinze) dias após a entrada em vigor da EC",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:5",
+       "path": ""
+      }
+     ],
+     "quote": "Decreto do Presidente da República, editado até 15 (quinze) dias após a entrada em vigor desta Emenda Constitucional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

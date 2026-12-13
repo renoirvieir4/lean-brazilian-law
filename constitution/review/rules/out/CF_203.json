@@ -1,0 +1,171 @@
+{
+  "art": "CF:203",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "quem dela necessitar",
+          "what": "A assistência social é prestada a quem dela necessitar, independentemente de contribuição à seguridade social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "A assistência social tem por objetivo a proteção à família, à maternidade, à infância, à adolescência e à velhice.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:203",
+              "path": ""
+            }
+          ],
+          "quote": "a proteção à família, à maternidade, à infância, à adolescência e à velhice;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "A assistência social tem por objetivo o amparo às crianças e adolescentes carentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:203",
+              "path": ""
+            }
+          ],
+          "quote": "o amparo às crianças e adolescentes carentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "A assistência social tem por objetivo a promoção da integração ao mercado de trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:203",
+              "path": ""
+            }
+          ],
+          "quote": "a promoção da integração ao mercado de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "A assistência social tem por objetivo a habilitação e reabilitação das pessoas com deficiência e a promoção de sua integração à vida comunitária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:203",
+              "path": ""
+            }
+          ],
+          "quote": "a habilitação e reabilitação das pessoas portadoras de deficiência e a promoção de sua integração à vida comunitária;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "pessoa com deficiência e idoso",
+          "what": "A assistência social garante um salário mínimo de benefício mensal à pessoa com deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família.",
+          "cond": [
+            "comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família",
+            "conforme dispuser a lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "um salário mínimo de benefício mensal",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:203",
+              "path": ""
+            }
+          ],
+          "quote": "a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "A assistência social tem por objetivo a redução da vulnerabilidade socioeconômica de famílias em situação de pobreza ou de extrema pobreza.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:203",
+              "path": ""
+            }
+          ],
+          "quote": "a redução da vulnerabilidade socioeconômica de famílias em situação de pobreza ou de extrema pobreza."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "art": "CF:77",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Eleitores",
+          "what": "A eleição do Presidente e do Vice-Presidente da República ocorre simultaneamente, em primeiro turno no primeiro domingo de outubro e, se houver, em segundo turno no último domingo de outubro, do ano anterior ao término do mandato vigente.",
+          "cond": [
+            "segundo turno, se houver"
+          ],
+          "exc": [],
+          "when": "primeiro domingo de outubro (primeiro turno) e último domingo de outubro (segundo turno), do ano anterior ao término do mandato presidencial vigente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A eleição do Presidente e do Vice-Presidente da República realizar-se-á, simultaneamente, no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato presidencial vigente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Vice-Presidente da República",
+          "what": "A eleição do Presidente da República importa a do Vice-Presidente com ele registrado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A eleição do Presidente da República importará a do Vice-Presidente com ele registrado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Candidato a Presidente da República",
+          "what": "Considera-se eleito Presidente o candidato registrado por partido político que obtiver maioria absoluta de votos.",
+          "cond": [
+            "registrado por partido político"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta de votos, não computados os em branco e os nulos",
+          "scope": "",
+          "refs": [],
+          "quote": "Será considerado eleito Presidente o candidato que, registrado por partido político, obtiver a maioria absoluta de votos, não computados os em branco e os nulos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Eleitores; candidatos",
+          "what": "Se nenhum candidato alcançar maioria absoluta no primeiro turno, far-se-á nova eleição em até vinte dias após a proclamação do resultado, entre os dois candidatos mais votados.",
+          "cond": [
+            "nenhum candidato alcança maioria absoluta na primeira votação"
+          ],
+          "exc": [],
+          "when": "em até vinte dias após a proclamação do resultado",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se nenhum candidato alcançar maioria absoluta na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos."
+        },
+        {
+          "kind": "definition",
+          "who": "Candidato a Presidente da República",
+          "what": "No segundo turno, é considerado eleito o candidato que obtiver a maioria dos votos válidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria dos votos válidos",
+          "scope": "",
+          "refs": [],
+          "quote": "considerando-se eleito aquele que obtiver a maioria dos votos válidos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Candidatos remanescentes",
+          "what": "Se, antes do segundo turno, houver morte, desistência ou impedimento legal de candidato, convoca-se, dentre os remanescentes, o de maior votação.",
+          "cond": [
+            "morte, desistência ou impedimento legal de candidato antes do segundo turno"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Nas hipóteses dos parágrafos anteriores, se mais de um candidato remanescer em segundo lugar com a mesma votação, qualifica-se o mais idoso.",
+          "cond": [
+            "hipóteses dos §§ 3º e 4º",
+            "mais de um candidato em segundo lugar com a mesma votação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:77",
+              "path": "p3"
+            },
+            {
+              "art": "CF:77",
+              "path": "p4"
+            }
+          ],
+          "quote": "Se, na hipótese dos parágrafos anteriores, remanescer, em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso."
+        }
+      ],
+      "faults": [],
+      "note": "The machine citation resolved only to § 4º; the plural 'parágrafos anteriores' also reaches § 3º, so both are listed."
+    }
+  ]
+}

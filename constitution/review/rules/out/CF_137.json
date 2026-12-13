@@ -1,0 +1,88 @@
+{
+ "art": "CF:137",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de:\" introduz os incisos I e II, que carregam as regras."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República",
+     "what": "O Presidente da República pode solicitar ao Congresso Nacional autorização para decretar estado de sítio, ouvidos os Conselhos da República e de Defesa Nacional, em caso de comoção grave de repercussão nacional ou de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa.",
+     "cond": [
+      "comoção grave de repercussão nacional",
+      "ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República",
+     "what": "O Presidente da República pode solicitar ao Congresso Nacional autorização para decretar estado de sítio, ouvidos os Conselhos da República e de Defesa Nacional, em caso de declaração de estado de guerra ou de resposta a agressão armada estrangeira.",
+     "cond": [
+      "declaração de estado de guerra",
+      "resposta a agressão armada estrangeira"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "declaração de estado de guerra ou resposta a agressão armada estrangeira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República",
+     "what": "Ao solicitar autorização para decretar ou prorrogar o estado de sítio, o Presidente da República deve relatar os motivos determinantes do pedido.",
+     "cond": [
+      "solicitação de autorização para estado de sítio ou sua prorrogação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Presidente da República, ao solicitar autorização para decretar o estado de sítio ou sua prorrogação, relatará os motivos determinantes do pedido,"
+    },
+    {
+     "kind": "procedure",
+     "who": "Congresso Nacional",
+     "what": "O Congresso Nacional decide o pedido de autorização para estado de sítio ou sua prorrogação por maioria absoluta.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "maioria absoluta",
+     "scope": "",
+     "refs": [],
+     "quote": "devendo o Congresso Nacional decidir por maioria absoluta."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

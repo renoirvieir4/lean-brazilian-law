@@ -1,0 +1,398 @@
+{
+  "art": "CF:39",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Cada ente instituirá conselho de política de administração e remuneração de pessoal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "instituirão conselho de política de administração e remuneração de pessoal"
+        },
+        {
+          "kind": "organization",
+          "who": "conselho de política de administração e remuneração de pessoal",
+          "what": "O conselho é integrado por servidores designados pelos respectivos Poderes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "integrado por servidores designados pelos respectivos Poderes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará:\" introduz os incisos I a III, que trazem o que deve ser observado."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (fixação de vencimentos)",
+          "what": "Na fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório, observa-se a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (fixação de vencimentos)",
+          "what": "Na fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório, observam-se os requisitos para a investidura.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os requisitos para a investidura;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (fixação de vencimentos)",
+          "what": "Na fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório, observam-se as peculiaridades dos cargos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as peculiaridades dos cargos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados e Distrito Federal",
+          "what": "A União, os Estados e o Distrito Federal mantêm escolas de governo para a formação e o aperfeiçoamento dos servidores públicos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União, os Estados e o Distrito Federal manterão escolas de governo para a formação e o aperfeiçoamento dos servidores públicos"
+        },
+        {
+          "kind": "procedure",
+          "who": "servidores em carreira",
+          "what": "A participação nos cursos das escolas de governo é requisito para a promoção na carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira"
+        },
+        {
+          "kind": "permission",
+          "who": "entes federados",
+          "what": "Para a formação dos servidores, os entes federados podem celebrar convênios ou contratos entre si.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultada, para isso, a celebração de convênios ou contratos entre os entes federados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores ocupantes de cargo público",
+          "what": "Aos servidores ocupantes de cargo público aplica-se o disposto no art. 7º, nos incisos IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "IV"
+            },
+            {
+              "art": "CF:7",
+              "path": "VII"
+            },
+            {
+              "art": "CF:7",
+              "path": "VIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "IX"
+            },
+            {
+              "art": "CF:7",
+              "path": "XII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XV"
+            },
+            {
+              "art": "CF:7",
+              "path": "XVI"
+            },
+            {
+              "art": "CF:7",
+              "path": "XVII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XVIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XIX"
+            },
+            {
+              "art": "CF:7",
+              "path": "XX"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXX"
+            }
+          ],
+          "quote": "Aplica-se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX"
+        },
+        {
+          "kind": "permission",
+          "who": "lei",
+          "what": "A lei pode estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.",
+          "cond": [
+            "natureza do cargo o exigir"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "membros de Poder, detentores de mandato eletivo, Ministros de Estado e Secretários Estaduais e Municipais",
+          "what": "O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais são remunerados exclusivamente por subsídio fixado em parcela única, obedecido, em qualquer caso, o art. 37, X e XI.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "X"
+            },
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "serão remunerados exclusivamente por subsídio fixado em parcela única"
+        },
+        {
+          "kind": "prohibition",
+          "who": "membros de Poder, detentores de mandato eletivo, Ministros de Estado e Secretários Estaduais e Municipais",
+          "what": "É vedado acrescentar ao subsídio do membro de Poder, do detentor de mandato eletivo, dos Ministros de Estado e dos Secretários Estaduais e Municipais qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "X"
+            },
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei da União, dos Estados, do DF e dos Municípios",
+          "what": "A lei de cada ente pode estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, observado o art. 37, XI.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "Lei da União, dos Estados, do Distrito Federal e dos Municípios poderá estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 37, XI."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poderes Executivo, Legislativo e Judiciário",
+          "what": "Cada Poder publica anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos.",
+          "cond": [],
+          "exc": [],
+          "when": "anualmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Poderes Executivo, Legislativo e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei de cada ente",
+          "what": "A lei de cada ente disciplina a aplicação de recursos orçamentários provenientes da economia com despesas correntes em cada órgão, autarquia e fundação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "disciplinará a aplicação de recursos orçamentários provenientes da economia com despesas correntes em cada órgão, autarquia e fundação"
+        },
+        {
+          "kind": "allocation",
+          "who": "órgãos, autarquias e fundações",
+          "what": "Os recursos orçamentários da economia com despesas correntes são aplicados em programas de qualidade, produtividade, treinamento, modernização e racionalização do serviço público, inclusive como adicional ou prêmio de produtividade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "para aplicação no desenvolvimento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização do serviço público"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "servidores organizados em carreira",
+          "what": "A remuneração dos servidores organizados em carreira pode ser fixada na forma de subsídio, nos termos do § 4º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:39",
+              "path": "p4"
+            }
+          ],
+          "quote": "A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos termos do § 4º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Administração pública (remuneração do cargo efetivo)",
+          "what": "É vedada a incorporação à remuneração do cargo efetivo de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

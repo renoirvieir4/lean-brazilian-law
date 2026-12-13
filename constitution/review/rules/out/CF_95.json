@@ -1,0 +1,229 @@
+{
+  "art": "CF:95",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Os juízes gozam das seguintes garantias:'; the incisos I to III carry the guarantees."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Juízes",
+          "what": "Os juízes têm vitaliciedade, que, no primeiro grau, só é adquirida após dois anos de exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois anos de exercício (primeiro grau)",
+          "scope": "",
+          "refs": [],
+          "quote": "vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício"
+        },
+        {
+          "kind": "procedure",
+          "who": "Tribunal a que o juiz está vinculado",
+          "what": "Nos dois primeiros anos de exercício no primeiro grau, antes de adquirida a vitaliciedade, a perda do cargo depende de deliberação do tribunal a que o juiz estiver vinculado; nos demais casos, depende de sentença judicial transitada em julgado.",
+          "cond": [
+            "perda do cargo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de sentença judicial transitada em julgado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Juízes",
+          "what": "Os juízes têm inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII.",
+          "cond": [],
+          "exc": [
+            "salvo por motivo de interesse público, na forma do art. 93, VIII"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:93",
+              "path": "VIII"
+            }
+          ],
+          "quote": "inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "Juízes",
+          "what": "Os juízes têm irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "X"
+            },
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:39",
+              "path": "p4"
+            },
+            {
+              "art": "CF:150",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Aos juízes é vedado:'; the incisos I to V carry the prohibitions."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Juízes",
+          "what": "Aos juízes é vedado exercer, ainda que em disponibilidade, outro cargo ou função.",
+          "cond": [],
+          "exc": [
+            "salvo uma de magistério"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Juízes",
+          "what": "Aos juízes é vedado receber, a qualquer título ou pretexto, custas ou participação em processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber, a qualquer título ou pretexto, custas ou participação em processo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Juízes",
+          "what": "Aos juízes é vedado dedicar-se à atividade político-partidária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dedicar-se à atividade político-partidária."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "dedicar-se à atividade político-partidária.",
+          "why": "III keeps the full stop it had as the last inciso in 1988, although EC 45/2004, which left III unchanged, added IV and V after it; the other incisos end with ';'. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "pu/IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Juízes",
+          "what": "Aos juízes é vedado receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas.",
+          "cond": [],
+          "exc": [
+            "ressalvadas as exceções previstas em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/V",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Juízes",
+          "what": "Aos juízes é vedado exercer a advocacia no juízo ou tribunal do qual se afastaram antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração.",
+          "cond": [],
+          "exc": [],
+          "when": "antes de decorridos três anos do afastamento do cargo",
+          "amt": "três anos",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "art": "CF:53",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Deputados e Senadores",
+          "what": "Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Os Deputados e Senadores, desde a expedição do diploma, são julgados pelo Supremo Tribunal Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "desde a expedição do diploma",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Deputados e Senadores, desde a expedição do diploma, serão submetidos a julgamento perante o Supremo Tribunal Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "membros do Congresso Nacional",
+          "what": "Desde a expedição do diploma, os membros do Congresso Nacional não podem ser presos, salvo em flagrante de crime inafiançável.",
+          "cond": [],
+          "exc": [
+            "salvo em flagrante de crime inafiançável"
+          ],
+          "when": "desde a expedição do diploma",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável."
+        },
+        {
+          "kind": "procedure",
+          "who": "Casa respectiva",
+          "what": "Em caso de prisão em flagrante de crime inafiançável, os autos são remetidos em vinte e quatro horas à Casa respectiva, que, pelo voto da maioria de seus membros, decide sobre a prisão.",
+          "cond": [
+            "prisão em flagrante de crime inafiançável"
+          ],
+          "exc": [],
+          "when": "dentro de vinte e quatro horas",
+          "amt": "maioria de seus membros",
+          "scope": "",
+          "refs": [],
+          "quote": "Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Supremo Tribunal Federal",
+          "what": "Recebida a denúncia contra Senador ou Deputado por crime ocorrido após a diplomação, o Supremo Tribunal Federal dá ciência à Casa respectiva.",
+          "cond": [
+            "crime ocorrido após a diplomação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Recebida a denúncia contra o Senador ou Deputado, por crime ocorrido após a diplomação, o Supremo Tribunal Federal dará ciência à Casa respectiva"
+        },
+        {
+          "kind": "power",
+          "who": "Casa respectiva (Câmara ou Senado)",
+          "what": "A Casa respectiva pode, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, sustar o andamento da ação até a decisão final.",
+          "cond": [
+            "crime ocorrido após a diplomação",
+            "iniciativa de partido político representado na Casa"
+          ],
+          "exc": [],
+          "when": "até a decisão final",
+          "amt": "maioria de seus membros",
+          "scope": "",
+          "refs": [],
+          "quote": "que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Casa respectiva",
+          "what": "O pedido de sustação é apreciado pela Casa respectiva no prazo improrrogável de quarenta e cinco dias do recebimento pela Mesa Diretora.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo improrrogável de quarenta e cinco dias do recebimento pela Mesa Diretora",
+          "amt": "quarenta e cinco dias",
+          "scope": "",
+          "refs": [],
+          "quote": "O pedido de sustação será apreciado pela Casa respectiva no prazo improrrogável de quarenta e cinco dias do seu recebimento pela Mesa Diretora."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Processo criminal contra Deputado ou Senador",
+          "what": "A sustação do processo suspende a prescrição enquanto durar o mandato.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto durar o mandato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A sustação do processo suspende a prescrição, enquanto durar o mandato."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Deputados e Senadores",
+          "what": "Os Deputados e Senadores não são obrigados a testemunhar sobre informações recebidas ou prestadas em razão do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Deputados e Senadores não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Deputados e Senadores",
+          "what": "A incorporação às Forças Armadas de Deputados e Senadores, ainda que militares e mesmo em tempo de guerra, depende de prévia licença da Casa respectiva.",
+          "cond": [
+            "prévia licença da Casa respectiva"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A incorporação às Forças Armadas de Deputados e Senadores, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Casa respectiva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Deputados e Senadores",
+          "what": "As imunidades de Deputados e Senadores subsistem durante o estado de sítio.",
+          "cond": [
+            "durante o estado de sítio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As imunidades de Deputados ou Senadores subsistirão durante o estado de sítio"
+        },
+        {
+          "kind": "procedure",
+          "who": "Casa respectiva",
+          "what": "Durante o estado de sítio, as imunidades só podem ser suspensas pelo voto de dois terços dos membros da Casa respectiva, e apenas nos casos de atos praticados fora do recinto do Congresso Nacional que sejam incompatíveis com a execução da medida.",
+          "cond": [
+            "atos praticados fora do recinto do Congresso Nacional",
+            "atos incompatíveis com a execução da medida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços dos membros da Casa respectiva",
+          "scope": "",
+          "refs": [],
+          "quote": "só podendo ser suspensas mediante o voto de dois terços dos membros da Casa respectiva, nos casos de atos praticados fora do recinto do Congresso Nacional, que sejam incompatíveis com a execução da medida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

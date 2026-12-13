@@ -1,0 +1,593 @@
+{
+  "art": "CF:150",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:' introduz os incisos I a VI, que carregam as regras; a cláusula 'sem prejuízo' é repetida como exc nos incisos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado exigir ou aumentar tributo sem lei que o estabeleça.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exigir ou aumentar tributo sem lei que o estabeleça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado instituir tratamento desigual entre contribuintes em situação equivalente, bem como qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos.",
+          "cond": [
+            "contribuintes em situação equivalente"
+          ],
+          "exc": [
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'cobrar tributos:' introduz as alíneas a a c, que carregam as regras."
+    },
+    {
+      "path": "III/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado cobrar tributos em relação a fatos geradores ocorridos antes do início da vigência da lei que os instituiu ou aumentou.",
+          "cond": [
+            "fatos geradores ocorridos antes do início da vigência da lei"
+          ],
+          "exc": [
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado cobrar tributos no mesmo exercício financeiro em que publicada a lei que os instituiu ou aumentou.",
+          "cond": [
+            "no mesmo exercício financeiro em que publicada a lei que os instituiu ou aumentou"
+          ],
+          "exc": [
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "no mesmo exercício financeiro da publicação da lei que os instituiu ou aumentou",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou;"
+        }
+      ],
+      "faults": [],
+      "note": "As exceções do § 1º (tributos aos quais a vedação não se aplica) estão nas palavras do § 1º e codificadas em CF:150 p1."
+    },
+    {
+      "path": "III/c",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado cobrar tributos antes de decorridos noventa dias da publicação da lei que os instituiu ou aumentou, observada a alínea b.",
+          "cond": [
+            "antes de decorridos noventa dias da publicação da lei que os instituiu ou aumentou"
+          ],
+          "exc": [
+            "observado o disposto na alínea b",
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "antes de decorridos noventa dias da publicação da lei",
+          "amt": "noventa dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/b"
+            }
+          ],
+          "quote": "antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b;"
+        }
+      ],
+      "faults": [],
+      "note": "Figura conferida: noventa dias. O art. 195, § 6º fixa o mesmo prazo para as contribuições sociais; não há conflito. As exceções do § 1º estão nas palavras do § 1º e codificadas em CF:150 p1."
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado utilizar tributo com efeito de confisco.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "utilizar tributo com efeito de confisco;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado estabelecer limitações ao tráfego de pessoas ou bens por meio de tributos interestaduais ou intermunicipais.",
+          "cond": [
+            "por meio de tributos interestaduais ou intermunicipais"
+          ],
+          "exc": [
+            "ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público",
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'instituir impostos sobre:' introduz as alíneas a a e, que carregam as regras (os §§ 2º a 4º delimitam o alcance das alíneas a, b e c)."
+    },
+    {
+      "path": "VI/a",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É vedado instituir impostos sobre patrimônio, renda ou serviços uns dos outros.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo de outras garantias asseguradas ao contribuinte"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "patrimônio, renda ou serviços, uns dos outros;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/b",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entidades religiosas e templos de qualquer culto",
+          "what": "É vedado à União, aos Estados, ao Distrito Federal e aos Municípios instituir impostos sobre entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;"
+        }
+      ],
+      "faults": [],
+      "note": "O alcance da vedação (patrimônio, renda e serviços relacionados com as finalidades essenciais) é dado pelo § 4º, codificado em CF:150 p4."
+    },
+    {
+      "path": "VI/c",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "partidos políticos, entidades sindicais dos trabalhadores e instituições de educação e de assistência social sem fins lucrativos",
+          "what": "É vedado instituir impostos sobre o patrimônio, a renda ou os serviços dos partidos políticos e de suas fundações, das entidades sindicais dos trabalhadores e das instituições de educação e de assistência social sem fins lucrativos, atendidos os requisitos da lei.",
+          "cond": [
+            "atendidos os requisitos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;"
+        }
+      ],
+      "faults": [],
+      "note": "O alcance da vedação (patrimônio, renda e serviços relacionados com as finalidades essenciais) é dado pelo § 4º, codificado em CF:150 p4."
+    },
+    {
+      "path": "VI/d",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "livros, jornais, periódicos e papel destinado à impressão",
+          "what": "É vedado instituir impostos sobre livros, jornais, periódicos e o papel destinado à sua impressão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "livros, jornais, periódicos e o papel destinado a sua impressão."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "livros, jornais, periódicos e o papel destinado a sua impressão.",
+          "why": "A alínea d, última da lista em 1988, conserva o ponto final, mas a EC 75/2013 acrescentou a alínea e depois dela; deveria terminar em ponto e vírgula. Sentido claro.",
+          "other": [
+            {
+              "art": "CF:150",
+              "path": "VI/e"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "VI/e",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "produtores de fonogramas e videofonogramas musicais produzidos no Brasil",
+          "what": "É vedado instituir impostos sobre fonogramas e videofonogramas musicais produzidos no Brasil com obras de autores brasileiros ou obras interpretadas por artistas brasileiros, e sobre seus suportes materiais ou arquivos digitais, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.",
+          "cond": [
+            "produzidos no Brasil com obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros"
+          ],
+          "exc": [
+            "salvo na etapa de replicação industrial de mídias ópticas de leitura a laser"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "A vedação de cobrar tributo no mesmo exercício financeiro em que publicada a lei que o instituiu ou aumentou (inciso III, b) não se aplica ao empréstimo compulsório do art. 148, I, aos impostos do art. 153, I, II, IV e V, e aos impostos extraordinários do art. 154, II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/b"
+            },
+            {
+              "art": "CF:148",
+              "path": "I"
+            },
+            {
+              "art": "CF:153",
+              "path": "I"
+            },
+            {
+              "art": "CF:153",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "IV"
+            },
+            {
+              "art": "CF:153",
+              "path": "V"
+            },
+            {
+              "art": "CF:154",
+              "path": "II"
+            }
+          ],
+          "quote": "A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II;"
+        },
+        {
+          "kind": "permission",
+          "who": "União; Estados, Distrito Federal e Municípios (base de cálculo do IPVA e do IPTU)",
+          "what": "A vedação de cobrar tributo antes de decorridos noventa dias da publicação da lei que o instituiu ou aumentou (inciso III, c) não se aplica ao empréstimo compulsório do art. 148, I, aos impostos do art. 153, I, II, III e V, e aos impostos extraordinários do art. 154, II, nem à fixação da base de cálculo dos impostos dos arts. 155, III, e 156, I.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/c"
+            },
+            {
+              "art": "CF:148",
+              "path": "I"
+            },
+            {
+              "art": "CF:153",
+              "path": "I"
+            },
+            {
+              "art": "CF:153",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "V"
+            },
+            {
+              "art": "CF:154",
+              "path": "II"
+            },
+            {
+              "art": "CF:155",
+              "path": "III"
+            },
+            {
+              "art": "CF:156",
+              "path": "I"
+            }
+          ],
+          "quote": "e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I."
+        }
+      ],
+      "faults": [],
+      "note": "As duas listas são distintas por desenho: o IPI (art. 153, IV) fica fora da alínea b, mas não da c; o imposto de renda (art. 153, III) fica fora da alínea c, mas não da b. Não há conflito."
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "autarquias, fundações instituídas e mantidas pelo poder público e empresa pública prestadora de serviço postal",
+          "what": "A vedação do inciso VI, a, estende-se às autarquias, às fundações instituídas e mantidas pelo poder público e à empresa pública de serviço postal, quanto ao patrimônio, à renda e aos serviços vinculados às suas finalidades essenciais ou delas decorrentes.",
+          "cond": [
+            "quanto ao patrimônio, à renda e aos serviços vinculados às finalidades essenciais ou delas decorrentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "VI/a"
+            }
+          ],
+          "quote": "A vedação do inciso VI, \"a\", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entes federados e entidades do § 2º",
+          "what": "As vedações do inciso VI, a, e do § 2º não se aplicam ao patrimônio, à renda e aos serviços relacionados à exploração de atividade econômica regida pelas normas de empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário.",
+          "cond": [
+            "exploração de atividade econômica regida pelas normas aplicáveis a empreendimentos privados",
+            "contraprestação ou pagamento de preços ou tarifas pelo usuário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "VI/a"
+            },
+            {
+              "art": "CF:150",
+              "path": "p2"
+            }
+          ],
+          "quote": "As vedações do inciso VI, \"a\", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário"
+        },
+        {
+          "kind": "duty",
+          "who": "promitente comprador",
+          "what": "A vedação não exonera o promitente comprador da obrigação de pagar imposto sobre o bem imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "VI/a"
+            }
+          ],
+          "quote": "nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "nem exonera o promitente comprador",
+          "why": "O sujeito do período é plural ('As vedações do inciso VI, \"a\", e do parágrafo anterior não se aplicam'), mas o verbo coordenado está no singular: 'nem exonera' deveria ser 'nem exoneram'. Sentido claro; o deslize está no texto de 1988.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "entidades das alíneas b e c do inciso VI",
+          "what": "As vedações do inciso VI, alíneas b e c, abrangem somente o patrimônio, a renda e os serviços relacionados às finalidades essenciais dessas entidades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "VI/b"
+            },
+            {
+              "art": "CF:150",
+              "path": "VI/c"
+            }
+          ],
+          "quote": "As vedações expressas no inciso VI, alíneas \"b\" e \"c\", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei",
+          "what": "A lei deve determinar medidas para que os consumidores sejam esclarecidos sobre os impostos que incidam sobre mercadorias e serviços.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "entes federados (benefícios fiscais)",
+          "what": "Qualquer subsídio, isenção, redução de base de cálculo, crédito presumido, anistia ou remissão relativo a impostos, taxas ou contribuições só pode ser concedido por lei específica que regule exclusivamente a matéria ou o tributo.",
+          "cond": [
+            "lei específica, federal, estadual ou municipal",
+            "que regule exclusivamente a matéria ou o tributo ou contribuição"
+          ],
+          "exc": [
+            "sem prejuízo do disposto no art. 155, § 2º, XII, g"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p2/XII/g"
+            }
+          ],
+          "quote": "só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei",
+          "what": "A lei pode atribuir ao sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição cujo fato gerador deva ocorrer posteriormente.",
+          "cond": [
+            "fato gerador que deva ocorrer posteriormente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente"
+        },
+        {
+          "kind": "right",
+          "who": "responsável tributário (sujeito passivo)",
+          "what": "O responsável tem direito à imediata e preferencial restituição da quantia paga se o fato gerador presumido não se realizar.",
+          "cond": [
+            "caso não se realize o fato gerador presumido"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "art": "EC106:3",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "proposições legislativas e atos do Poder Executivo com propósito exclusivo de enfrentar a calamidade",
+     "what": "Proposições e atos do Poder Executivo, com propósito exclusivo de enfrentar a calamidade e vigência restrita à sua duração, ficam dispensados das limitações legais à criação ou ampliação de despesa e à concessão de benefício tributário com renúncia de receita.",
+     "cond": [
+      "desde que não impliquem despesa permanente",
+      "propósito exclusivo de enfrentar a calamidade e suas consequências",
+      "vigência e efeitos restritos à duração da calamidade"
+     ],
+     "exc": [],
+     "when": "enquanto durar a calamidade pública nacional",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ficam dispensados da observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "pessoa jurídica em débito com a seguridade social",
+     "what": "Durante a calamidade de que trata o art. 1º da EC, não se aplica a vedação do § 3º do art. 195 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "durante a vigência da calamidade pública nacional",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "p3"
+      },
+      {
+       "art": "EC106:1",
+       "path": ""
+      }
+     ],
+     "quote": "não se aplica o disposto no"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

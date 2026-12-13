@@ -1,0 +1,165 @@
+{
+  "art": "EC14:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Nos dez primeiros anos da promulgação da emenda, esses entes destinam não menos de sessenta por cento dos recursos do caput do art. 212 à manutenção e ao desenvolvimento do ensino fundamental.",
+          "cond": [],
+          "exc": [],
+          "when": "nos dez primeiros anos da promulgação da EC 14/1996",
+          "amt": "sessenta por cento (60%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:60",
+              "path": ""
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            }
+          ],
+          "quote": "Nos dez primeiros anos da promulgação desta emenda, os Estados, o Distrito Federal e os Municípios destinarão não menos de sessenta por cento dos recursos a que se refere o caput do art. 212 da Constituição Federal, a manutenção e ao desenvolvimento do ensino fundamental"
+        },
+        {
+          "kind": "organization",
+          "who": "Estados e Distrito Federal",
+          "what": "Cada Estado e o Distrito Federal criam, no âmbito de cada um, um fundo contábil de manutenção e desenvolvimento do ensino fundamental e de valorização do magistério, com a distribuição de responsabilidades e recursos entre o Estado e seus Municípios.",
+          "cond": [
+            "na forma do art. 211 da Constituição Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:211",
+              "path": ""
+            }
+          ],
+          "quote": "assegurada mediante a criação, no âmbito de cada Estado e do Distrito Federal, de um fundo de manutenção e desenvolvimento do ensino fundamental e de valorização do magistério, de natureza contábil."
+        },
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios (fundo)",
+          "what": "O fundo é constituído por pelo menos quinze por cento de receitas estaduais e de repartição (arts. 155, II; 158, IV; 159, I, a e b, e II) e distribuído a cada Estado e seus Municípios proporcionalmente ao número de alunos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quinze por cento (15%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "II"
+            },
+            {
+              "art": "CF:158",
+              "path": "IV"
+            },
+            {
+              "art": "CF:159",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:159",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            }
+          ],
+          "quote": "será constituído por, pelo menos, quinze por cento dos recursos a que se referem os arts. 155, inciso II; 158, inciso IV; e 159, inciso I, alíneas \"a\" e \"b\"; e inciso II, da Constituição Federal"
+        },
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A União complementa os recursos dos fundos sempre que o valor por aluno de um Estado ou do Distrito Federal não alcançar o mínimo definido nacionalmente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União complementará os recursos dos Fundos a que se refere o § 1º, sempre que, em cada Estado e no Distrito Federal, seu valor por aluno não alcançar o mínimo definido nacionalmente."
+        },
+        {
+          "kind": "transitional",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Ajustam progressivamente suas contribuições aos fundos, em cinco anos, para garantir valor por aluno correspondente a padrão mínimo de qualidade de ensino.",
+          "cond": [],
+          "exc": [],
+          "when": "em um prazo de cinco anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ajustarão progressivamente, em um prazo de cinco anos, suas contribuições ao Fundo"
+        },
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios (fundos)",
+          "what": "No mínimo sessenta por cento dos recursos de cada fundo se destinam ao pagamento dos professores do ensino fundamental em efetivo exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "sessenta por cento (60%)",
+          "scope": "",
+          "refs": [],
+          "quote": "Uma proporção não inferior a sessenta por cento dos recursos de cada Fundo referido no § 1º será destinada ao pagamento dos professores do ensino fundamental em efetivo exercício no magistério."
+        },
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A União aplica, na erradicação do analfabetismo e no ensino fundamental, nunca menos que trinta por cento dos recursos do caput do art. 212.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "trinta por cento (30%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:212",
+              "path": ""
+            }
+          ],
+          "quote": "nunca menos que o equivalente a trinta por cento dos recursos a que se refere o caput do art. 212 da Constituição Federal."
+        },
+        {
+          "kind": "duty",
+          "who": "legislador (lei)",
+          "what": "A lei dispõe sobre a organização dos fundos, a distribuição proporcional de seus recursos, sua fiscalização e controle e o cálculo do valor mínimo nacional por aluno.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre a organização dos Fundos, a distribuição proporcional de seus recursos, sua fiscalização e controle, bem como sobre a forma de cálculo do valor mínimo nacional por aluno."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "na forma do disposto no art. 211 da Constituição Federal, e assegurada mediante a criação",
+          "why": "\"e assegurada\" está por \"é assegurada\": sem o verbo o período do § 1º (\"A distribuição de responsabilidades e recursos ... é assegurada mediante a criação ... de um fundo\") não tem predicado; o mesmo lapso está no texto da Presidência. Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        },
+        {
+          "kind": "wrongWord",
+          "quote": "a manutenção e ao desenvolvimento do ensino fundamental",
+          "why": "Falta a crase: \"destinarão ... sessenta por cento dos recursos ..., a manutenção e ao desenvolvimento\" por \"à manutenção e ao desenvolvimento\" (o paralelo \"ao desenvolvimento\" mostra a preposição); o mesmo lapso está no texto da Presidência. Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": "Texto do art. 60 do ADCT na redação da EC 14/1996 (FUNDEF); o art. 60 foi reescrito pela EC 53/2006 e depois pela EC 108/2020, cujos §§ 1º e 2º tratam de outra matéria, por isso as remissões internas (\"§ 1º\", \"parágrafo anterior\") não são ligadas a ADCT:60 p1/p2. A citação \"art. 60 do ADCT\" é ADCT:60 (o resolvedor automático a apontou a CF:60)."
+    }
+  ]
+}

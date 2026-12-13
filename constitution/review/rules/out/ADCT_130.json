@@ -1,0 +1,811 @@
+{
+ "art": "ADCT:130",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal",
+     "what": "Resolução do Senado Federal fixa, para todas as esferas federativas, as alíquotas de referência do IBS (art. 156-A) e da CBS (art. 195, V), observadas a forma de cálculo e os limites da lei complementar, de forma a assegurar os incisos I a III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:195",
+       "path": "V"
+      }
+     ],
+     "quote": "Resolução do Senado Federal fixará, para todas as esferas federativas, as alíquotas de referência dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, observados a forma de cálculo e os limites previstos em lei complementar, de forma a assegurar:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "De 2027 a 2033, a receita da União com a CBS e com o IS deve ser equivalente à redução de receita das alíneas a a c.",
+     "cond": [],
+     "exc": [],
+     "when": "de 2027 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "CF:153",
+       "path": "VIII"
+      }
+     ],
+     "quote": "de 2027 a 2033, que a receita da União com a contribuição prevista no art. 195, V, e com o imposto previsto no art. 153, VIII, todos da Constituição Federal, seja equivalente à redução da receita:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/a",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "De 2027 a 2033, a receita da União com a CBS e com o IS deve ser equivalente à redução das contribuições do art. 195, I, b e IV, e do PIS (art. 239).",
+     "cond": [],
+     "exc": [],
+     "when": "de 2027 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      }
+     ],
+     "quote": "das contribuições previstas no art. 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/b",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "De 2027 a 2033, a receita da União com a CBS e com o IS deve ser equivalente à redução do IPI (art. 153, IV).",
+     "cond": [],
+     "exc": [],
+     "when": "de 2027 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "IV"
+      }
+     ],
+     "quote": "do imposto previsto no art. 153, IV; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/c",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "De 2027 a 2033, a receita da União com a CBS e com o IS deve ser equivalente à redução do IOF sobre operações de seguros (art. 153, V).",
+     "cond": [],
+     "exc": [],
+     "when": "de 2027 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "V"
+      }
+     ],
+     "quote": "do imposto previsto no art. 153, V, da Constituição Federal, sobre operações de seguros;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados e Distrito Federal",
+     "what": "De 2029 a 2033, a receita dos Estados e do Distrito Federal com o IBS deve ser equivalente à redução das alíneas a e b.",
+     "cond": [],
+     "exc": [],
+     "when": "de 2029 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "de 2029 a 2033, que a receita dos Estados e do Distrito Federal com o imposto previsto no art. 156-A da Constituição Federal seja equivalente à redução:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/a",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados e Distrito Federal",
+     "what": "De 2029 a 2033, a receita do IBS dos Estados e do Distrito Federal deve equivaler à redução da receita do ICMS (art. 155, II).",
+     "cond": [],
+     "exc": [],
+     "when": "de 2029 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "da receita do imposto previsto no art. 155, II, da Constituição Federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/b",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados e Distrito Federal",
+     "what": "De 2029 a 2033, a receita do IBS dos Estados e do Distrito Federal deve equivaler à redução das receitas de fundos estaduais financiados por contribuições, em funcionamento em 30 de abril de 2023, excetuadas as receitas mantidas na forma do art. 136 ADCT.",
+     "cond": [
+      "fundos estaduais em funcionamento em 30 de abril de 2023"
+     ],
+     "exc": [
+      "excetuadas as receitas dos fundos mantidas na forma do art. 136 ADCT"
+     ],
+     "when": "de 2029 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "ADCT:136",
+       "path": ""
+      }
+     ],
+     "quote": "das receitas destinadas a fundos estaduais financiados por contribuições estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Municípios e Distrito Federal",
+     "what": "De 2029 a 2033, a receita dos Municípios e do Distrito Federal com o IBS deve ser equivalente à redução da receita do ISS (art. 156, III).",
+     "cond": [],
+     "exc": [],
+     "when": "de 2029 a 2033",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:156",
+       "path": "III"
+      }
+     ],
+     "quote": "de 2029 a 2033, que a receita dos Municípios e do Distrito Federal com o imposto previsto no art. 156-A seja equivalente à redução da receita do imposto previsto no art. 156, III, ambos da Constituição Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Senado Federal e Tribunal de Contas da União",
+     "what": "As alíquotas de referência são fixadas no ano anterior ao de sua vigência, com base em cálculo do Tribunal de Contas da União.",
+     "cond": [],
+     "exc": [
+      "não se aplica o disposto no art. 150, III, c, da Constituição Federal (noventena)"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:150",
+       "path": "III/c"
+      }
+     ],
+     "quote": "As alíquotas de referência serão fixadas no ano anterior ao de sua vigência, não se aplicando o disposto no art. 150, III, \"c\", da Constituição Federal, com base em cálculo realizado pelo Tribunal de Contas da União."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Senado Federal",
+     "what": "Na fixação das alíquotas de referência devem ser considerados os efeitos sobre a arrecadação dos regimes específicos, diferenciados ou favorecidos e de qualquer regime que arrecade menos do que a alíquota padrão.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Na fixação das alíquotas de referência, deverão ser considerados os efeitos sobre a arrecadação dos regimes específicos, diferenciados ou favorecidos e de qualquer outro regime que resulte em arrecadação menor do que a que seria obtida com a aplicação da alíquota padrão."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [],
+   "faults": [],
+   "note": "Caput do § 3º apenas introduz os incisos I a V, que definem os termos para os §§ 4º a 6º."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Teto de Referência da União: média da receita de 2012 a 2021, como proporção do PIB, do IPI, das contribuições do art. 195, I, b e IV, do PIS (art. 239) e do IOF sobre seguros (art. 153, V).",
+     "cond": [],
+     "exc": [],
+     "when": "média de 2012 a 2021",
+     "amt": "",
+     "scope": "para os §§ 4º a 6º deste artigo",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "IV"
+      },
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      },
+      {
+       "art": "CF:153",
+       "path": "V"
+      }
+     ],
+     "quote": "Teto de Referência da União: a média da receita no período de 2012 a 2021, apurada como proporção do PIB"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Teto de Referência Total: média da receita de 2012 a 2021, como proporção do PIB, dos impostos dos arts. 153, IV, 155, II e 156, III, das contribuições do art. 195, I, b e IV, do PIS (art. 239) e do IOF sobre seguros (art. 153, V).",
+     "cond": [],
+     "exc": [],
+     "when": "média de 2012 a 2021",
+     "amt": "",
+     "scope": "para os §§ 4º a 6º deste artigo",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "IV"
+      },
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:156",
+       "path": "III"
+      },
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      },
+      {
+       "art": "CF:153",
+       "path": "V"
+      }
+     ],
+     "quote": "Teto de Referência Total: a média da receita no período de 2012 a 2021, apurada como proporção do PIB"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Receita-Base da União: a receita da União com a CBS (art. 195, V) e com o IS (art. 153, VIII), apurada como proporção do PIB.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os §§ 4º a 6º deste artigo",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "CF:153",
+       "path": "VIII"
+      }
+     ],
+     "quote": "Receita-Base da União: a receita da União com a contribuição prevista no art. 195, V, e com o imposto previsto no art. 153, VIII, ambos da Constituição Federal, apurada como proporção do PIB;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Receita-Base dos Entes Subnacionais: a receita de Estados, Distrito Federal e Municípios com o IBS (art. 156-A), deduzida da parcela da alínea b do inciso II do caput, como proporção do PIB.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os §§ 4º a 6º deste artigo",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "ADCT:130",
+       "path": "II/b"
+      }
+     ],
+     "quote": "Receita-Base dos Entes Subnacionais: a receita dos Estados, do Distrito Federal e dos Municípios com o imposto previsto no art. 156-A da Constituição Federal, deduzida da parcela a que se refere a alínea \"b\" do inciso II do caput, apurada como proporção do PIB;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Receita-Base Total é a soma da Receita-Base da União com a Receita-Base dos Entes Subnacionais, esta última multiplicada conforme as alíneas a a e, por ano.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os §§ 4º a 6º deste artigo",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": "p3/III"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p3/IV"
+      }
+     ],
+     "quote": "Receita-Base Total: a soma da Receita-Base da União com a Receita-Base dos Entes Subnacionais, sendo essa última:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V/a",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "-",
+     "what": "Na Receita-Base Total, a Receita-Base dos Entes Subnacionais é multiplicada por 10 (dez) em 2029.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2029",
+     "amt": "10 (dez) vezes",
+     "scope": "Receita-Base Total (§ 3º, V)",
+     "refs": [],
+     "quote": "multiplicada por 10 (dez) em 2029;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V/b",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "-",
+     "what": "Na Receita-Base Total, a Receita-Base dos Entes Subnacionais é multiplicada por 5 (cinco) em 2030.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2030",
+     "amt": "5 (cinco) vezes",
+     "scope": "Receita-Base Total (§ 3º, V)",
+     "refs": [],
+     "quote": "multiplicada por 5 (cinco) em 2030;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V/c",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "-",
+     "what": "Na Receita-Base Total, a Receita-Base dos Entes Subnacionais é multiplicada por 10 (dez) e dividida por 3 (três) em 2031.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2031",
+     "amt": "10 (dez) dividido por 3 (três)",
+     "scope": "Receita-Base Total (§ 3º, V)",
+     "refs": [],
+     "quote": "multiplicada por 10 (dez) e dividida por 3 (três) em 2031;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V/d",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "-",
+     "what": "Na Receita-Base Total, a Receita-Base dos Entes Subnacionais é multiplicada por 10 (dez) e dividida por 4 (quatro) em 2032.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2032",
+     "amt": "10 (dez) dividido por 4 (quatro)",
+     "scope": "Receita-Base Total (§ 3º, V)",
+     "refs": [],
+     "quote": "multiplicada por 10 (dez) e dividida por 4 (quatro) em 2032;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V/e",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "-",
+     "what": "Na Receita-Base Total, a Receita-Base dos Entes Subnacionais é multiplicada por 1 (um) em 2033.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2033",
+     "amt": "1 (um) vez",
+     "scope": "Receita-Base Total (§ 3º, V)",
+     "refs": [],
+     "quote": "multiplicada por 1 (um) em 2033."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "A alíquota de referência da CBS é reduzida em 2030 se a média da Receita-Base da União em 2027 e 2028 exceder o Teto de Referência da União.",
+     "cond": [
+      "média da Receita-Base da União em 2027 e 2028 excede o Teto de Referência da União"
+     ],
+     "exc": [],
+     "when": "em 2030",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p3/I"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p3/III"
+      }
+     ],
+     "quote": "A alíquota de referência da contribuição a que se refere o art. 195, V, da Constituição Federal será reduzida em 2030 caso a média da Receita-Base da União em 2027 e 2028 exceda o Teto de Referência da União."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "As alíquotas de referência da CBS e do IBS são reduzidas em 2035 se a média da Receita-Base Total entre 2029 e 2033 exceder o Teto de Referência Total.",
+     "cond": [
+      "média da Receita-Base Total entre 2029 e 2033 excede o Teto de Referência Total"
+     ],
+     "exc": [],
+     "when": "em 2035",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p3/II"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p3/V"
+      }
+     ],
+     "quote": "As alíquotas de referência da contribuição a que se refere o art. 195, V, e do imposto a que se refere o art. 156-A, ambos da Constituição Federal, serão reduzidas em 2035 caso a média da Receita-Base Total entre 2029 e 2033 exceda o Teto de Referência Total."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [],
+   "faults": [],
+   "note": "Caput do § 6º apenas introduz os incisos I e II, que definem a forma das reduções dos §§ 4º e 5º."
+  },
+  {
+   "path": "p6/I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "As reduções dos §§ 4º e 5º são definidas de forma que a Receita-Base seja igual ao respectivo Teto de Referência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "definidas de forma a que a Receita-Base seja igual ao respectivo Teto de Referência;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "No caso do § 5º, as reduções são proporcionais para as alíquotas de referência federal, estadual e municipal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": "p5"
+      }
+     ],
+     "quote": "no caso do § 5º, proporcionais para as alíquotas de referência federal, estadual e municipal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "A revisão das alíquotas de referência dos §§ 4º a 6º não implica cobrança ou restituição de tributo de anos anteriores, nem transferência de recursos entre os entes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": "p4"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p5"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p6"
+      }
+     ],
+     "quote": "A revisão das alíquotas de referência em função do disposto nos §§ 4º, 5º e 6º não implicará cobrança ou restituição de tributo relativo a anos anteriores ou transferência de recursos entre os entes federativos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "entes federativos e Comitê Gestor do Imposto sobre Bens e Serviços",
+     "what": "Devem fornecer ao Tribunal de Contas da União as informações necessárias para o cálculo dos §§ 1º, 4º e 5º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": "p1"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p4"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "p5"
+      }
+     ],
+     "quote": "Os entes federativos e o Comitê Gestor do Imposto sobre Bens e Serviços fornecerão ao Tribunal de Contas da União as informações necessárias para o cálculo a que se referem os §§ 1º, 4º e 5º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "-",
+     "what": "Nos cálculos das alíquotas, deve ser considerada a arrecadação do IBS e da CBS cuja cobrança tenha começado antes dos períodos dos incisos I, II e III do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "I"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "II"
+      },
+      {
+       "art": "ADCT:130",
+       "path": "III"
+      }
+     ],
+     "quote": "Nos cálculos das alíquotas de que trata o caput, deverá ser considerada a arrecadação dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, cuja cobrança tenha sido iniciada antes dos períodos de que tratam os incisos I, II e III do caput."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Poder Executivo da União e Comitê Gestor do Imposto sobre Bens e Serviços",
+     "what": "O cálculo das alíquotas é feito com base em propostas desses órgãos, que fornecem ao Tribunal de Contas da União os subsídios necessários, por compartilhamento de dados, nos termos de lei complementar.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O cálculo das alíquotas a que se refere este artigo será realizado com base em propostas encaminhadas pelo Poder Executivo da União e pelo Comitê Gestor do Imposto sobre Bens e Serviços"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "art": "ADCT:14",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Territórios Federais de Roraima e do Amapá",
+     "what": "Os Territórios Federais de Roraima e do Amapá são transformados em Estados Federados, mantidos seus atuais limites geográficos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os Territórios Federais de Roraima e do Amapá são transformados em Estados Federados, mantidos seus atuais limites geográficos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados de Roraima e do Amapá; governadores eleitos",
+     "what": "A instalação dos Estados de Roraima e do Amapá dá-se com a posse dos governadores eleitos em 1990.",
+     "cond": [],
+     "exc": [],
+     "when": "posse dos governadores eleitos em 1990",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A instalação dos Estados dar-se-á com a posse dos governadores eleitos em 1990."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Poder Público",
+     "what": "Aplicam-se à transformação e instalação dos Estados de Roraima e Amapá as normas e critérios seguidos na criação do Estado de Rondônia, respeitados a Constituição e este Ato.",
+     "cond": [],
+     "exc": [
+      "respeitado o disposto na Constituição e neste Ato"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Aplicam-se à transformação e instalação dos Estados de Roraima e Amapá as normas e critérios seguidos na criação do Estado de Rondônia, respeitado o disposto na Constituição e neste Ato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Presidente da República",
+     "what": "O Presidente da República, até quarenta e cinco dias após a promulgação da Constituição, encaminha ao Senado Federal os nomes dos governadores de Roraima e do Amapá que exercerão o Poder Executivo até a posse dos governadores eleitos.",
+     "cond": [],
+     "exc": [],
+     "when": "até quarenta e cinco dias após a promulgação da Constituição",
+     "amt": "quarenta e cinco dias",
+     "scope": "",
+     "refs": [],
+     "quote": "O Presidente da República, até quarenta e cinco dias após a promulgação da Constituição, encaminhará à apreciação do Senado Federal os nomes dos governadores dos Estados de Roraima e do Amapá que exercerão o Poder Executivo até a instalação dos novos Estados com a posse dos governadores eleitos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União; Territórios de Roraima e do Amapá",
+     "what": "Enquanto não concretizada a transformação em Estados, os Territórios de Roraima e do Amapá recebem a transferência de recursos prevista no art. 159, I, a, da Constituição e no art. 34, § 2º, II, deste Ato.",
+     "cond": [
+      "não concretizada a transformação em Estados"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/a"
+      },
+      {
+       "art": "ADCT:34",
+       "path": "p2/II"
+      }
+     ],
+     "quote": "Enquanto não concretizada a transformação em Estados, nos termos deste artigo, os Territórios Federais de Roraima e do Amapá serão beneficiados pela transferência de recursos prevista nos arts. 159, I, \"a\", da Constituição, e 34, § 2º, II, deste Ato."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

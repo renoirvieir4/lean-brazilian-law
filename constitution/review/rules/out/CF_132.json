@@ -1,0 +1,70 @@
+{
+  "art": "CF:132",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Procuradores dos Estados e do Distrito Federal",
+          "what": "Os Procuradores dos Estados e do Distrito Federal são organizados em carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Procuradores dos Estados e do Distrito Federal, organizados em carreira"
+        },
+        {
+          "kind": "procedure",
+          "who": "candidatos à carreira de Procurador; Ordem dos Advogados do Brasil",
+          "what": "O ingresso na carreira depende de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases"
+        },
+        {
+          "kind": "power",
+          "who": "Procuradores dos Estados e do Distrito Federal",
+          "what": "Os Procuradores dos Estados e do Distrito Federal exercem a representação judicial e a consultoria jurídica das respectivas unidades federadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "procuradores referidos no art. 132",
+          "what": "Os procuradores referidos no art. 132 têm estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias.",
+          "cond": [
+            "avaliação de desempenho perante os órgãos próprios",
+            "relatório circunstanciado das corregedorias"
+          ],
+          "exc": [],
+          "when": "após três anos de efetivo exercício",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

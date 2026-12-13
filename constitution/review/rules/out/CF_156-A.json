@@ -1,0 +1,1644 @@
+{
+ "art": "CF:156-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar deve instituir o imposto sobre bens e serviços (IBS), de competência compartilhada entre Estados, Distrito Federal e Municípios.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Lei complementar instituirá imposto sobre bens e serviços de competência compartilhada entre Estados, Distrito Federal e Municípios."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "-",
+     "what": "O IBS será informado pelo princípio da neutralidade e observará os incisos I a XIII deste parágrafo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "será informado pelo princípio da neutralidade e atenderá ao seguinte:"
+    }
+   ],
+   "faults": [],
+   "note": "Lead-in do § 1º com princípio próprio; os incisos I a XIII carregam as regras (cada um se refere ao IBS do caput)."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "O IBS incide sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "O IBS incide também sobre a importação de bens materiais ou imateriais, inclusive direitos, ou de serviços realizada por pessoa física ou jurídica, ainda que não seja sujeito passivo habitual do imposto, qualquer que seja a sua finalidade.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "incidirá também sobre a importação de bens materiais ou imateriais, inclusive direitos, ou de serviços realizada por pessoa física ou jurídica, ainda que não seja sujeito passivo habitual do imposto, qualquer que seja a sua finalidade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "exportadores",
+     "what": "O IBS não incide sobre as exportações.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "não incidirá sobre as exportações"
+    },
+    {
+     "kind": "right",
+     "who": "exportadores",
+     "what": "Ao exportador são assegurados a manutenção e o aproveitamento dos créditos do IBS relativos às operações nas quais seja adquirente de bem material ou imaterial, inclusive direitos, ou serviço, observado o disposto no § 5º, III (forma e prazo do ressarcimento de créditos acumulados).",
+     "cond": [],
+     "exc": [
+      "observado o disposto no § 5º, III"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p5/III"
+      }
+     ],
+     "quote": "assegurados ao exportador a manutenção e o aproveitamento dos créditos relativos às operações nas quais seja adquirente de bem material ou imaterial, inclusive direitos, ou serviço, observado o disposto no § 5º, III"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "entes federativos (legislação do IBS)",
+     "what": "A legislação do IBS deve ser única e uniforme em todo o território nacional, ressalvado o disposto no § 1º, V.",
+     "cond": [],
+     "exc": [
+      "ressalvado o disposto no § 1º, V"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      }
+     ],
+     "quote": "terá legislação única e uniforme em todo o território nacional, ressalvado o disposto no inciso V;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "cada ente federativo (Estados, Distrito Federal e Municípios)",
+     "what": "Cada ente federativo fixa sua própria alíquota do IBS, por lei específica.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "cada ente federativo fixará sua alíquota própria por lei específica;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VI",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "ente federativo que fixa a alíquota",
+     "what": "A alíquota fixada por ente federativo na forma do § 1º, V deve ser a mesma para todas as operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, ressalvadas as hipóteses previstas nesta Constituição.",
+     "cond": [],
+     "exc": [
+      "ressalvadas as hipóteses previstas nesta Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      }
+     ],
+     "quote": "a alíquota fixada pelo ente federativo na forma do inciso V será a mesma para todas as operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, ressalvadas as hipóteses previstas nesta Constituição;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "O IBS é cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/VIII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "contribuinte do IBS",
+     "what": "O IBS é não cumulativo: o imposto devido pelo contribuinte é compensado com o montante cobrado sobre todas as operações em que seja adquirente de bem ou serviço, salvo as de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição.",
+     "cond": [],
+     "exc": [
+      "excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar",
+      "as hipóteses previstas nesta Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "será não cumulativo, compensando-se o imposto devido pelo contribuinte com o montante cobrado sobre todas as operações nas quais seja adquirente"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IX",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "-",
+     "what": "O IBS não integra sua própria base de cálculo nem a dos tributos dos arts. 153, VIII, e 195, I, b, IV e V, nem a da contribuição PIS de que trata o art. 239.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "VIII"
+      },
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:195",
+       "path": "V"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      }
+     ],
+     "quote": "não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, \"b\", IV e V, e da contribuição para o Programa de Integração Social de que trata o art. 239;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/X",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Não podem ser concedidos incentivos e benefícios financeiros ou fiscais relativos ao IBS, nem regimes específicos, diferenciados ou favorecidos de tributação, salvo as hipóteses previstas nesta Constituição.",
+     "cond": [],
+     "exc": [
+      "excetuadas as hipóteses previstas nesta Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação, excetuadas as hipóteses previstas nesta Constituição;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/XI",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "prestadores de serviço de radiodifusão",
+     "what": "O IBS não incide sobre as prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "não incidirá nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/XII",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal",
+     "what": "Resolução do Senado Federal fixa a alíquota de referência do IBS para cada esfera federativa, nos termos de lei complementar, aplicável se outra não houver sido estabelecida pelo próprio ente federativo.",
+     "cond": [
+      "outra alíquota não houver sido estabelecida pelo próprio ente federativo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "resolução do Senado Federal fixará alíquota de referência do imposto para cada esfera federativa, nos termos de lei complementar, que será aplicada se outra não houver sido estabelecida pelo próprio ente federativo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/XIII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "documento fiscal",
+     "what": "Sempre que possível, o valor do IBS deve ser informado, de forma específica, no respectivo documento fiscal.",
+     "cond": [
+      "sempre que possível"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "sempre que possível, terá seu valor informado, de forma específica, no respectivo documento fiscal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Distrito Federal",
+     "what": "Para os fins do § 1º, V, o Distrito Federal exerce as competências estadual e municipal na fixação de suas alíquotas do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      },
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "o Distrito Federal exercerá as competências estadual e municipal na fixação de suas alíquotas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "Lei complementar pode definir como sujeito passivo do IBS a pessoa que concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "Lei complementar poderá definir como sujeito passivo do imposto a pessoa que concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Para fins de distribuição do produto da arrecadação do imposto, o Comitê Gestor do Imposto sobre Bens e Serviços:\" introduz os incisos I e II, que carregam as regras."
+  },
+  {
+   "path": "p4/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Comitê Gestor do IBS",
+     "what": "Para distribuição do IBS, o Comitê Gestor retém montante equivalente ao saldo acumulado de créditos do imposto não compensados e não ressarcidos ao final de cada período de apuração, e os valores decorrentes do cumprimento do § 5º, VIII.",
+     "cond": [
+      "saldo acumulado de créditos não compensados e não ressarcidos"
+     ],
+     "exc": [],
+     "when": "ao final de cada período de apuração",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p5/VIII"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p4"
+      }
+     ],
+     "quote": "reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração e aos valores decorrentes do cumprimento do § 5º, VIII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "ente federativo de destino das operações sem creditamento",
+     "what": "O Comitê Gestor distribui o produto da arrecadação do IBS, deduzida a retenção do § 4º, I, ao ente federativo de destino das operações que não tenham gerado creditamento.",
+     "cond": [
+      "operações que não tenham gerado creditamento"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p4/I"
+      }
+     ],
+     "quote": "distribuirá o produto da arrecadação do imposto, deduzida a retenção de que trata o inciso I deste parágrafo, ao ente federativo de destino das operações que não tenham gerado creditamento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Lei complementar disporá sobre:\" introduz os incisos I a IX do § 5º, que carregam as regras."
+  },
+  {
+   "path": "p5/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre as regras para a distribuição do produto da arrecadação do IBS, disciplinando, entre outros aspectos, os das alíneas a a c.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "as regras para a distribuição do produto da arrecadação do imposto, disciplinando, entre outros aspectos:"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (dever de dispor sobre a distribuição, com rol não exaustivo); as alíneas a a c carregam os aspectos."
+  },
+  {
+   "path": "p5/I/a",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre a forma de cálculo da distribuição do produto da arrecadação do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "a sua forma de cálculo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I/b",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre o tratamento das operações de IBS não recolhido tempestivamente, na distribuição do produto da arrecadação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "o tratamento em relação às operações em que o imposto não seja recolhido tempestivamente;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I/c",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre as regras de distribuição aplicáveis aos regimes favorecidos, específicos e diferenciados de tributação previstos nesta Constituição.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "as regras de distribuição aplicáveis aos regimes favorecidos, específicos e diferenciados de tributação previstos nesta Constituição;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre o regime de compensação do IBS, podendo estabelecer hipóteses em que o aproveitamento do crédito fica condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação, desde que atendida a alínea a ou a alínea b.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação com bens materiais ou imateriais, inclusive direitos, ou com serviços, desde que:"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (dever de dispor sobre o regime de compensação); as alíneas a e b carregam as condições alternativas da faculdade."
+  },
+  {
+   "path": "p5/II/a",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "A lei complementar pode condicionar o aproveitamento do crédito do IBS à verificação do efetivo recolhimento do imposto, desde que o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços.",
+     "cond": [
+      "o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/II/b",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "A lei complementar pode condicionar o aproveitamento do crédito do IBS à verificação do efetivo recolhimento do imposto, desde que o recolhimento ocorra na liquidação financeira da operação.",
+     "cond": [
+      "o recolhimento do imposto ocorra na liquidação financeira da operação"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "o recolhimento do imposto ocorra na liquidação financeira da operação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre os critérios para a definição do destino da operação com IBS, que poderá ser o local da entrega, da disponibilização ou da localização do bem, o da prestação ou da disponibilização do serviço, ou o do domicílio ou da localização do adquirente ou destinatário, admitidas diferenciações em razão das características da operação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "os critérios para a definição do destino da operação, que poderá ser, inclusive, o local da entrega, da disponibilização ou da localização do bem"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/V",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre a forma de desoneração da aquisição de bens de capital pelos contribuintes do IBS, que poderá ser implementada pelos meios das alíneas a a c.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "a forma de desoneração da aquisição de bens de capital pelos contribuintes, que poderá ser implementada por meio de:"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (dever de dispor sobre a desoneração dos bens de capital); as alíneas a a c carregam os meios admitidos."
+  },
+  {
+   "path": "p5/V/a",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "contribuintes (aquisição de bens de capital)",
+     "what": "A desoneração da aquisição de bens de capital pelos contribuintes pode ser feita por crédito integral e imediato do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "crédito integral e imediato do imposto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/V/b",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "contribuintes (aquisição de bens de capital)",
+     "what": "A desoneração da aquisição de bens de capital pelos contribuintes pode ser feita por diferimento do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "diferimento; ou"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/V/c",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "contribuintes (aquisição de bens de capital)",
+     "what": "A desoneração da aquisição de bens de capital pelos contribuintes pode ser feita por redução em 100% (cem por cento) das alíquotas do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "redução de 100% (cem por cento) das alíquotas",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "redução em 100% (cem por cento) das alíquotas do imposto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/VI",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre as hipóteses de diferimento e desoneração do IBS aplicáveis aos regimes aduaneiros especiais e às zonas de processamento de exportação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "as hipóteses de diferimento e desoneração do imposto aplicáveis aos regimes aduaneiros especiais e às zonas de processamento de exportação;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/VII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre o processo administrativo fiscal do IBS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "o processo administrativo fiscal do imposto;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/VIII",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre as hipóteses de devolução do IBS a pessoas físicas, inclusive limites e beneficiários, com o objetivo de reduzir as desigualdades de renda.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "as hipóteses de devolução do imposto a pessoas físicas, inclusive os limites e os beneficiários, com o objetivo de reduzir as desigualdades de renda;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/IX",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre os critérios para as obrigações tributárias acessórias do IBS, visando à sua simplificação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "os critérios para as obrigações tributárias acessórias, visando à sua simplificação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Lei complementar disporá sobre regimes específicos de tributação para:\" introduz os incisos I a VI do § 6º, que carregam as regras."
+  },
+  {
+   "path": "p6/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre regime específico de tributação do IBS para combustíveis e lubrificantes, sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, observado o disposto nas alíneas a a c.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que:"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (regime específico com incidência única); as alíneas a a c carregam as regras do regime."
+  },
+  {
+   "path": "p6/I/a",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar (combustíveis e lubrificantes de incidência única)",
+     "what": "Nos combustíveis e lubrificantes de incidência única do IBS, as alíquotas são uniformes em todo o território nacional, específicas por unidade de medida e diferenciadas por produto, admitida a não aplicação do § 1º, V a VII.",
+     "cond": [],
+     "exc": [
+      "admitida a não aplicação do disposto no § 1º, V a VII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VI"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VII"
+      }
+     ],
+     "quote": "serão as alíquotas uniformes em todo o território nacional, específicas por unidade de medida e diferenciadas por produto, admitida a não aplicação do disposto no § 1º, V a VII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/I/b",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "lei complementar (combustíveis e lubrificantes de incidência única)",
+     "what": "Nos combustíveis e lubrificantes de incidência única do IBS, é vedada a apropriação de créditos nas aquisições destinadas a distribuição, comercialização ou revenda.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "será vedada a apropriação de créditos em relação às aquisições dos produtos de que trata este inciso destinados a distribuição, comercialização ou revenda;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/I/c",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "sujeito passivo do IBS (combustíveis e lubrificantes de incidência única)",
+     "what": "Nos combustíveis e lubrificantes de incidência única do IBS, deve ser concedido crédito nas aquisições dos produtos por sujeito passivo do imposto, observado o disposto na alínea b e no § 1º, VIII.",
+     "cond": [],
+     "exc": [
+      "observado o disposto na alínea b e no § 1º, VIII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p6/I/b"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VIII"
+      }
+     ],
+     "quote": "será concedido crédito nas aquisições dos produtos de que trata este inciso por sujeito passivo do imposto, observado o disposto na alínea \"b\" e no § 1º, VIII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre regime específico de tributação do IBS para serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos, podendo prever o disposto nas alíneas a e b.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos, podendo prever:"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (dever de instituir o regime específico); as alíneas a e b carregam o que a lei pode prever."
+  },
+  {
+   "path": "p6/II/a",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "Para serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos, a lei complementar pode prever alterações nas alíquotas, nas regras de creditamento e na base de cálculo.",
+     "cond": [],
+     "exc": [
+      "admitida, em relação aos adquirentes dos bens e serviços de que trata este inciso, a não aplicação do disposto no § 1º, VIII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/VIII"
+      }
+     ],
+     "quote": "alterações nas alíquotas, nas regras de creditamento e na base de cálculo, admitida, em relação aos adquirentes dos bens e serviços de que trata este inciso, a não aplicação do disposto no § 1º, VIII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/II/b",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "Para os mesmos bens e serviços, a lei complementar pode prever hipóteses em que o IBS incida sobre a receita ou o faturamento, com alíquota uniforme em todo o território nacional.",
+     "cond": [],
+     "exc": [
+      "admitida a não aplicação do disposto no § 1º, V a VII",
+      "em relação aos adquirentes, também a não aplicação do disposto no § 1º, VIII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VI"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VII"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VIII"
+      }
+     ],
+     "quote": "hipóteses em que o imposto incidirá sobre a receita ou o faturamento, com alíquota uniforme em todo o território nacional, admitida a não aplicação do disposto no § 1º, V a VII, e, em relação aos adquirentes dos bens e serviços de que trata este inciso, também do disposto no § 1º, VIII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre regime específico de tributação do IBS para as sociedades cooperativas, optativo, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive, o disposto nas alíneas a e b.",
+     "cond": [],
+     "exc": [
+      "observados os princípios da livre concorrência e da isonomia tributária"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "sociedades cooperativas, que será optativo, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive:"
+    }
+   ],
+   "faults": [],
+   "note": "O inciso tem regra própria (regime específico optativo para cooperativas); as alíneas a e b carregam o que a lei definirá."
+  },
+  {
+   "path": "p6/III/a",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "sociedades cooperativas, seus associados e cooperativas associadas (regime optativo)",
+     "what": "Para as sociedades cooperativas, em regime optativo, a lei complementar define as hipóteses em que o IBS não incide sobre as operações entre a cooperativa e seus associados, entre estes e a cooperativa, e entre cooperativas associadas para a consecução dos objetivos sociais.",
+     "cond": [
+      "operações entre a cooperativa e seus associados",
+      "operações entre os associados e a cooperativa",
+      "operações entre cooperativas associadas para a consecução dos objetivos sociais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as hipóteses em que o imposto não incidirá sobre as operações realizadas entre a sociedade cooperativa e seus associados, entre estes e aquela e pelas sociedades cooperativas entre si quando associadas para a consecução dos objetivos sociais;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/III/b",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar (sociedades cooperativas, regime optativo)",
+     "what": "Para as sociedades cooperativas, em regime optativo, a lei complementar define o regime de aproveitamento do crédito das etapas anteriores.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o regime de aproveitamento do crédito das etapas anteriores;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/IV",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre regime específico de tributação do IBS para serviços de hotelaria, parques de diversão e parques temáticos, agências de viagens e de turismo, bares e restaurantes, atividade esportiva desenvolvida por Sociedade Anônima do Futebol e aviação regional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "serviços de hotelaria, parques de diversão e parques temáticos, agências de viagens e de turismo, bares e restaurantes, atividade esportiva desenvolvida por Sociedade Anônima do Futebol e aviação regional"
+    },
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "Para serviços de hotelaria, parques de diversão e temáticos, agências de viagens e de turismo, bares e restaurantes, atividade esportiva de Sociedade Anônima do Futebol e aviação regional, a lei complementar pode prever alterações nas alíquotas, nas bases de cálculo e nas regras de creditamento.",
+     "cond": [],
+     "exc": [
+      "admitida a não aplicação do disposto no § 1º, V a VIII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VI"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VII"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VIII"
+      }
+     ],
+     "quote": "podendo prever hipóteses de alterações nas alíquotas, nas bases de cálculo e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/V",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre regime específico de tributação para as operações alcançadas por tratado ou convenção internacional, inclusive as referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e seus funcionários acreditados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "operações alcançadas por tratado ou convenção internacional, inclusive referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e respectivos funcionários acreditados;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6/VI",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "Lei complementar disporá sobre regime específico de tributação do IBS para serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário"
+    },
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "Para serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário, a lei complementar pode prever alterações nas alíquotas e nas regras de creditamento.",
+     "cond": [],
+     "exc": [
+      "admitida a não aplicação do disposto no § 1º, V a VIII"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/V"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VI"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VII"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p1/VIII"
+      }
+     ],
+     "quote": "podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"A isenção e a imunidade:\" introduz os incisos I e II, que carregam as regras."
+  },
+  {
+   "path": "p7/I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "contribuintes do IBS",
+     "what": "A isenção e a imunidade do IBS não geram crédito para compensação com o montante devido nas operações seguintes.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "não implicarão crédito para compensação com o montante devido nas operações seguintes;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7/II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "contribuintes do IBS",
+     "what": "A isenção e a imunidade do IBS acarretam a anulação do crédito relativo às operações anteriores, salvo, na hipótese da imunidade, inclusive a do § 1º, XI, quando lei complementar determinar em contrário.",
+     "cond": [],
+     "exc": [
+      "na hipótese da imunidade, inclusive em relação ao § 1º, XI, quando determinado em contrário em lei complementar"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/XI"
+      }
+     ],
+     "quote": "acarretarão a anulação do crédito relativo às operações anteriores, salvo, na hipótese da imunidade, inclusive em relação ao inciso XI do § 1º, quando determinado em contrário em lei complementar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "lei complementar do IBS",
+     "what": "Para os fins do art. 156-A, a lei complementar do IBS pode estabelecer o conceito de operações com serviços, seu conteúdo e alcance, admitida essa definição para qualquer operação que não seja classificada como operação com bens materiais ou imateriais, inclusive direitos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "a lei complementar de que trata o caput poderá estabelecer o conceito de operações com serviços, seu conteúdo e alcance, admitida essa definição para qualquer operação que não seja classificada como operação com bens materiais ou imateriais, inclusive direitos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Qualquer alteração na legislação federal que reduza ou eleve a arrecadação do imposto:\" introduz os incisos I e II, que carregam as regras."
+  },
+  {
+   "path": "p9/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Senado Federal",
+     "what": "Qualquer alteração na legislação federal que reduza ou eleve a arrecadação do IBS deve ser compensada pela elevação ou redução, pelo Senado Federal, das alíquotas de referência (§ 1º, XII), de modo a preservar a arrecadação das esferas federativas, nos termos de lei complementar.",
+     "cond": [
+      "alteração na legislação federal que reduza ou eleve a arrecadação do IBS"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/XII"
+      }
+     ],
+     "quote": "deverá ser compensada pela elevação ou redução, pelo Senado Federal, das alíquotas de referência de que trata o § 1º, XII, de modo a preservar a arrecadação das esferas federativas, nos termos de lei complementar;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9/II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "A alteração da legislação federal de que trata o § 9º só entra em vigor com o início da produção de efeitos do ajuste das alíquotas de referência (§ 9º, I).",
+     "cond": [],
+     "exc": [],
+     "when": "com o início da produção de efeitos do ajuste das alíquotas de referência",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p9/I"
+      }
+     ],
+     "quote": "somente entrará em vigor com o início da produção de efeitos do ajuste das alíquotas de referência de que trata o inciso I deste parágrafo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Os Estados, o Distrito Federal e os Municípios podem optar por vincular suas alíquotas do IBS à alíquota de referência (§ 1º, XII).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/XII"
+      }
+     ],
+     "quote": "Os Estados, o Distrito Federal e os Municípios poderão optar por vincular suas alíquotas à alíquota de referência de que trata o § 1º, XII."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Congresso Nacional",
+     "what": "Projeto de lei complementar em tramitação no Congresso Nacional que reduza ou aumente a arrecadação do IBS somente será apreciado se acompanhado de estimativa de impacto no valor das alíquotas de referência (§ 1º, XII).",
+     "cond": [
+      "projeto de lei complementar em tramitação que reduza ou aumente a arrecadação do IBS"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p1/XII"
+      }
+     ],
+     "quote": "Projeto de lei complementar em tramitação no Congresso Nacional que reduza ou aumente a arrecadação do imposto somente será apreciado se acompanhado de estimativa de impacto no valor das alíquotas de referência de que trata o § 1º, XII."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p12",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União, Estados, Distrito Federal e Municípios (bases das vinculações)",
+     "what": "A devolução do IBS de que trata o § 5º, VIII, não é considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p5/VIII"
+      },
+      {
+       "art": "CF:29-A",
+       "path": ""
+      },
+      {
+       "art": "CF:198",
+       "path": "p2"
+      },
+      {
+       "art": "CF:204",
+       "path": "pu"
+      },
+      {
+       "art": "CF:212",
+       "path": ""
+      },
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      },
+      {
+       "art": "CF:216",
+       "path": "p6"
+      }
+     ],
+     "quote": "A devolução de que trata o § 5º, VIII, não será considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º"
+    },
+    {
+     "kind": "allocation",
+     "who": "Municípios (cota-parte do IBS distribuído aos Estados)",
+     "what": "À devolução do IBS de que trata o § 5º, VIII, não se aplica o disposto no art. 158, IV, b (entrega aos Municípios de 25% do produto da arrecadação do IBS distribuída aos Estados).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p5/VIII"
+      },
+      {
+       "art": "CF:158",
+       "path": "IV/b"
+      }
+     ],
+     "quote": "não se aplicando a ela, ainda, o disposto no art. 158, IV, \"b\""
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p13",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "consumidor de baixa renda (beneficiário da devolução do IBS)",
+     "what": "A devolução do § 5º, VIII, é obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda.",
+     "cond": [
+      "operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p5/VIII"
+      }
+     ],
+     "quote": "será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda,"
+    },
+    {
+     "kind": "permission",
+     "who": "lei complementar",
+     "what": "Lei complementar pode determinar que a devolução nessas operações seja calculada e concedida no momento da cobrança da operação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": "p5/VIII"
+      }
+     ],
+     "quote": "podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

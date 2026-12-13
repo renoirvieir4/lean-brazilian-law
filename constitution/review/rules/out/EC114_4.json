@@ -1,0 +1,119 @@
+{
+  "art": "EC114:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União (devedora dos precatórios do Fundef)",
+          "what": "Os precatórios decorrentes de complementação da União aos Estados e Municípios pelo Fundef são pagos em três parcelas anuais e sucessivas, nas proporções dos incisos I a III.",
+          "cond": [
+            "precatórios decorrentes de demandas de complementação da União ao Fundef"
+          ],
+          "exc": [],
+          "when": "em 3 (três) parcelas anuais e sucessivas",
+          "amt": "3 (três) parcelas",
+          "scope": "",
+          "refs": [],
+          "quote": "serão pagos em 3 (três) parcelas anuais e sucessivas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "Quarenta por cento dos precatórios do Fundef são pagos no primeiro ano, como primeira das três parcelas do caput.",
+          "cond": [
+            "precatórios do Fundef, parcelas do caput"
+          ],
+          "exc": [],
+          "when": "no primeiro ano",
+          "amt": "40% (quarenta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "40% (quarenta por cento) no primeiro ano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "Trinta por cento dos precatórios do Fundef são pagos no segundo ano, como segunda das três parcelas do caput.",
+          "cond": [
+            "precatórios do Fundef, parcelas do caput"
+          ],
+          "exc": [],
+          "when": "no segundo ano",
+          "amt": "30% (trinta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "30% (trinta por cento) no segundo ano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "Trinta por cento dos precatórios do Fundef são pagos no terceiro ano, como terceira das três parcelas do caput.",
+          "cond": [
+            "precatórios do Fundef, parcelas do caput"
+          ],
+          "exc": [],
+          "when": "no terceiro ano",
+          "amt": "30% (trinta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "30% (trinta por cento) no terceiro ano."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União (despesas com precatórios do Fundef)",
+          "what": "As despesas para pagamento desses precatórios não entram nos limites de despesas dos arts. 107 e 107-A do ADCT, a partir de 2022.",
+          "cond": [
+            "despesas para os fins do caput"
+          ],
+          "exc": [],
+          "when": "a partir de 2022",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107",
+              "path": ""
+            },
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            }
+          ],
+          "quote": "Não se incluem nos limites estabelecidos nos arts. 107 e 107-A do Ato das Disposições Constitucionais Transitórias, a partir de 2022, as despesas para os fins de que trata este artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

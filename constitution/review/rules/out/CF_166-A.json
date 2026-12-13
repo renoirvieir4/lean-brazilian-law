@@ -1,0 +1,317 @@
+{
+  "art": "CF:166-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "emendas individuais impositivas",
+          "what": "As emendas individuais impositivas ao projeto de lei orçamentária anual podem alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de transferência especial ou de transferência com finalidade definida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "emendas individuais impositivas",
+          "what": "As emendas individuais impositivas podem alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de transferência especial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "transferência especial; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "emendas individuais impositivas",
+          "what": "As emendas individuais impositivas podem alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de transferência com finalidade definida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "transferência com finalidade definida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Estados, Distrito Federal e Municípios (receita e limites de pessoal e dívida)",
+          "what": "Os recursos transferidos nas formas do caput não integram a receita do ente para fins de repartição, nem para o cálculo dos limites de despesa com pessoal e de endividamento do ente federado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166",
+              "path": "p16"
+            }
+          ],
+          "quote": "não integrarão a receita do Estado, do Distrito Federal e dos Municípios para fins de repartição e para o cálculo dos limites da despesa com pessoal ativo e inativo, nos termos do § 16 do art. 166, e de endividamento do ente federado"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados, Distrito Federal e Municípios (beneficiários)",
+          "what": "É vedada, em qualquer caso, a aplicação dos recursos do caput no pagamento de despesas com pessoal e encargos sociais de ativos, inativos e pensionistas, e no pagamento de encargos do serviço da dívida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166-A",
+              "path": ""
+            }
+          ],
+          "quote": "vedada, em qualquer caso, a aplicação dos recursos a que se refere o caput deste artigo no pagamento de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "entes beneficiários",
+          "what": "É vedada a aplicação dos recursos do caput no pagamento de despesas com pessoal e encargos sociais relativas a ativos e inativos, e com pensionistas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "despesas com pessoal e encargos sociais relativas a ativos e inativos, e com pensionistas; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "entes beneficiários",
+          "what": "É vedada a aplicação dos recursos do caput no pagamento de encargos referentes ao serviço da dívida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "encargos referentes ao serviço da dívida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Na transferência especial a que se refere o inciso I do caput deste artigo, os recursos:\" introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "Na transferência especial, os recursos são repassados diretamente ao ente federado beneficiado, independentemente de celebração de convênio ou instrumento congênere.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão repassados diretamente ao ente federado beneficiado, independentemente de celebração de convênio ou de instrumento congênere;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ente federado beneficiado",
+          "what": "Na transferência especial, os recursos pertencem ao ente federado no ato da efetiva transferência financeira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pertencerão ao ente federado no ato da efetiva transferência financeira; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ente federado beneficiado (Poder Executivo)",
+          "what": "Na transferência especial, os recursos são aplicados em programações finalísticas das áreas de competência do Poder Executivo do ente beneficiado.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no § 5º deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166-A",
+              "path": "p5"
+            }
+          ],
+          "quote": "serão aplicadas em programações finalísticas das áreas de competência do Poder Executivo do ente federado beneficiado, observado o disposto no § 5º deste artigo."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "serão aplicadas em programações finalísticas",
+          "why": "O sujeito é 'os recursos' do caput do § 2º ('os recursos: I - serão repassados ...; II - pertencerão ...'); a concordância pede 'serão aplicados', como no § 4º, II ('aplicados nas áreas de competência constitucional da União'). Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "ente federado beneficiado",
+          "what": "O ente beneficiário da transferência especial pode firmar contratos de cooperação técnica para subsidiar o acompanhamento da execução orçamentária na aplicação dos recursos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166-A",
+              "path": "I"
+            }
+          ],
+          "quote": "O ente federado beneficiado da transferência especial a que se refere o inciso I do caput deste artigo poderá firmar contratos de cooperação técnica para fins de subsidiar o acompanhamento da execução orçamentária na aplicação dos recursos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Na transferência com finalidade definida a que se refere o inciso II do caput deste artigo, os recursos serão:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ente federado beneficiado",
+          "what": "Na transferência com finalidade definida, os recursos são vinculados à programação estabelecida na emenda parlamentar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vinculados à programação estabelecida na emenda parlamentar; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "ente federado beneficiado",
+          "what": "Na transferência com finalidade definida, os recursos são aplicados nas áreas de competência constitucional da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aplicados nas áreas de competência constitucional da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "entes beneficiários de transferência especial",
+          "what": "Pelo menos setenta por cento das transferências especiais do inciso I devem ser aplicados em despesas de capital.",
+          "cond": [],
+          "exc": [
+            "observada a restrição a que se refere o inciso II do § 1º deste artigo"
+          ],
+          "when": "",
+          "amt": "70% (setenta por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166-A",
+              "path": "I"
+            },
+            {
+              "art": "CF:166-A",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "Pelo menos 70% (setenta por cento) das transferências especiais de que trata o inciso I do caput deste artigo deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o inciso II do § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

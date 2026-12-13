@@ -1,0 +1,174 @@
+{
+  "art": "CF:99",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Poder Judiciário",
+          "what": "Ao Poder Judiciário é assegurada autonomia administrativa e financeira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ao Poder Judiciário é assegurada autonomia administrativa e financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "tribunais",
+          "what": "Os tribunais devem elaborar suas propostas orçamentárias dentro dos limites estipulados conjuntamente com os demais Poderes na lei de diretrizes orçamentárias.",
+          "cond": [
+            "dentro dos limites estipulados conjuntamente com os demais Poderes na lei de diretrizes orçamentárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os tribunais elaborarão suas propostas orçamentárias dentro dos limites estipulados conjuntamente com os demais Poderes na lei de diretrizes orçamentárias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O encaminhamento da proposta, ouvidos os outros tribunais interessados, compete:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidentes do STF e dos Tribunais Superiores",
+          "what": "Ouvidos os outros tribunais interessados, compete aos Presidentes do STF e dos Tribunais Superiores encaminhar, no âmbito da União, a proposta orçamentária do Judiciário, com a aprovação dos respectivos tribunais.",
+          "cond": [
+            "ouvidos os outros tribunais interessados",
+            "com a aprovação dos respectivos tribunais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no âmbito da União, aos Presidentes do Supremo Tribunal Federal e dos Tribunais Superiores, com a aprovação dos respectivos tribunais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidentes dos Tribunais de Justiça",
+          "what": "Ouvidos os outros tribunais interessados, compete aos Presidentes dos Tribunais de Justiça encaminhar, no âmbito dos Estados e do Distrito Federal e Territórios, a proposta orçamentária do Judiciário, com a aprovação dos respectivos tribunais.",
+          "cond": [
+            "ouvidos os outros tribunais interessados",
+            "com a aprovação dos respectivos tribunais"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "no âmbito dos Estados e no do Distrito Federal e Territórios, aos Presidentes dos Tribunais de Justiça, com a aprovação dos respectivos tribunais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Executivo",
+          "what": "Se os órgãos do § 2º não encaminharem suas propostas no prazo da lei de diretrizes orçamentárias, o Poder Executivo considerará, para a consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados aos limites do § 1º.",
+          "cond": [
+            "propostas não encaminhadas no prazo estabelecido na lei de diretrizes orçamentárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:99",
+              "path": "p2"
+            },
+            {
+              "art": "CF:99",
+              "path": "p1"
+            }
+          ],
+          "quote": "o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Executivo",
+          "what": "Se as propostas forem encaminhadas em desacordo com os limites do § 1º, o Poder Executivo faz os ajustes necessários para a consolidação da proposta orçamentária anual.",
+          "cond": [
+            "propostas encaminhadas em desacordo com os limites do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:99",
+              "path": "p1"
+            }
+          ],
+          "quote": "o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Poder Público (execução orçamentária)",
+          "what": "Durante a execução orçamentária do exercício, não podem ser realizadas despesas nem assumidas obrigações que extrapolem os limites da lei de diretrizes orçamentárias.",
+          "cond": [
+            "durante a execução orçamentária do exercício"
+          ],
+          "exc": [
+            "exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

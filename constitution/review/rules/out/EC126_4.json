@@ -1,0 +1,52 @@
+{
+  "art": "EC126:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União (atos editados em 2023 sobre os programas)",
+          "what": "Os atos editados em 2023 sobre o Auxílio Brasil (ou programa que o substitua) e o Gás dos Brasileiros ficam dispensados das limitações legais à criação, expansão ou aperfeiçoamento de ação governamental, inclusive da compensação.",
+          "cond": [
+            "atos editados em 2023 relativos aos programas do art. 2º da Lei 14.284/2021 (ou substituto) e ao Gás dos Brasileiros"
+          ],
+          "exc": [],
+          "when": "atos editados em 2023",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficam dispensados da observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental, inclusive quanto à necessidade de compensação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União",
+          "what": "A dispensa do caput não alcança os atos cujos efeitos financeiros comecem a partir do exercício de 2024.",
+          "cond": [],
+          "exc": [
+            "atos cujos efeitos financeiros tenham início a partir do exercício de 2024"
+          ],
+          "when": "a partir do exercício de 2024",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:4",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto no caput deste artigo não se aplica a atos cujos efeitos financeiros tenham início a partir do exercício de 2024."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

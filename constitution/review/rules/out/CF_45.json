@@ -1,0 +1,74 @@
+{
+  "art": "CF:45",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Câmara dos Deputados",
+          "what": "A Câmara dos Deputados é composta de representantes do povo, eleitos pelo sistema proporcional em cada Estado, em cada Território e no Distrito Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Congresso Nacional, por lei complementar",
+          "what": "O número total de Deputados e a representação de cada Estado e do Distrito Federal são fixados por lei complementar, em proporção à população, com os ajustes necessários no ano anterior às eleições.",
+          "cond": [],
+          "exc": [],
+          "when": "no ano anterior às eleições",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, será estabelecido por lei complementar, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições"
+        },
+        {
+          "kind": "organization",
+          "who": "unidades da Federação",
+          "what": "A distribuição de Deputados deve garantir que nenhuma unidade da Federação tenha menos de oito nem mais de setenta Deputados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mínimo de oito e máximo de setenta Deputados por unidade da Federação",
+          "scope": "",
+          "refs": [],
+          "quote": "para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "eleitores de cada Território",
+          "what": "Cada Território elegerá quatro Deputados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quatro Deputados",
+          "scope": "",
+          "refs": [],
+          "quote": "Cada Território elegerá quatro Deputados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

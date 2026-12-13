@@ -1,0 +1,72 @@
+{
+  "art": "EC58:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Vigência: entra em vigor na data de sua promulgação, produzindo efeitos conforme os incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "data de sua promulgação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Esta Emenda Constitucional entra em vigor na data de sua promulgação, produzindo efeitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "vereadores (art. 1º da EC 58)",
+          "what": "O disposto no art. 1º produz efeitos a partir do processo eleitoral de 2008.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir do processo eleitoral de 2008",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC58:1",
+              "path": ""
+            }
+          ],
+          "quote": "o disposto no art. 1º, a partir do processo eleitoral de 2008; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Câmaras municipais (art. 2º da EC 58)",
+          "what": "O disposto no art. 2º produz efeitos a partir de 1º de janeiro do ano seguinte ao da promulgação.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro do ano subsequente ao da promulgação",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC58:2",
+              "path": ""
+            }
+          ],
+          "quote": "o disposto no art. 2º, a partir de 1º de janeiro do ano subsequente ao da promulgação desta Emenda."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

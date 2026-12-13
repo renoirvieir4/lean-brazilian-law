@@ -1,0 +1,32 @@
+{
+  "art": "EC52:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Vigência: entra em vigor na data de sua publicação; o texto diz que se aplica às eleições de 2002.",
+          "cond": [],
+          "exc": [],
+          "when": "data de sua publicação; eleições referidas como de 2002",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Esta Emenda Constitucional entra em vigor na data de sua publicação, aplicando-se às eleições que ocorrerão no ano de 2002."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "vacuousCondition",
+          "quote": "aplicando-se às eleições que ocorrerão no ano de 2002.",
+          "why": "A EC 52 foi promulgada em 8 de março de 2006 (texto da Presidência: \"Brasília, em 8 de março de 2006\") e manda aplicar-se \"às eleições que ocorrerão no ano de 2002\", que já tinham ocorrido; a cláusula, como escrita, não podia aplicar-se a nenhuma eleição já no dia em que foi publicada.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

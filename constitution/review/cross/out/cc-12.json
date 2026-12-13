@@ -1,0 +1,181 @@
+{
+ "batch": "cc-12",
+ "read": [
+  "CC:1.510-A",
+  "CC:1.510-B",
+  "CC:1.510-C",
+  "CC:1.510-D",
+  "CC:1.510-E",
+  "CC:1.511",
+  "CC:1.512",
+  "CC:1.513",
+  "CC:1.514",
+  "CC:1.515",
+  "CC:1.516",
+  "CC:1.517",
+  "CC:1.518",
+  "CC:1.519",
+  "CC:1.520",
+  "CC:1.521",
+  "CC:1.522",
+  "CC:1.523",
+  "CC:1.524",
+  "CC:1.525",
+  "CC:1.526",
+  "CC:1.527",
+  "CC:1.528",
+  "CC:1.529",
+  "CC:1.530",
+  "CC:1.531",
+  "CC:1.532",
+  "CC:1.533",
+  "CC:1.534",
+  "CC:1.535",
+  "CC:1.536",
+  "CC:1.537",
+  "CC:1.538",
+  "CC:1.539",
+  "CC:1.540",
+  "CC:1.541",
+  "CC:1.542",
+  "CC:1.543",
+  "CC:1.544",
+  "CC:1.545",
+  "CC:1.546",
+  "CC:1.547",
+  "CC:1.548",
+  "CC:1.549",
+  "CC:1.550",
+  "CC:1.551",
+  "CC:1.552",
+  "CC:1.553",
+  "CC:1.554",
+  "CC:1.555",
+  "CC:1.556",
+  "CC:1.557",
+  "CC:1.558",
+  "CC:1.559",
+  "CC:1.560",
+  "CC:1.561",
+  "CC:1.562",
+  "CC:1.563",
+  "CC:1.564",
+  "CC:1.565",
+  "CC:1.566",
+  "CC:1.567",
+  "CC:1.568",
+  "CC:1.569",
+  "CC:1.570",
+  "CC:1.571",
+  "CC:1.572",
+  "CC:1.573",
+  "CC:1.574",
+  "CC:1.575",
+  "CC:1.576",
+  "CC:1.577",
+  "CC:1.578",
+  "CC:1.579",
+  "CC:1.580",
+  "CC:1.581",
+  "CC:1.582",
+  "CC:1.583",
+  "CC:1.584",
+  "CC:1.585",
+  "CC:1.586",
+  "CC:1.587",
+  "CC:1.588",
+  "CC:1.589",
+  "CC:1.590",
+  "CC:1.591",
+  "CC:1.592",
+  "CC:1.593",
+  "CC:1.594",
+  "CC:1.595",
+  "CC:1.596",
+  "CC:1.597",
+  "CC:1.598",
+  "CC:1.599",
+  "CC:1.600"
+ ],
+ "faults": [
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CC:1.523",
+    "path": "II"
+   },
+   "quote": "a viúva, ou a mulher cujo casamento se desfez",
+   "target": [
+    {
+     "art": "CF:5",
+     "path": "I",
+     "quote": "homens e mulheres são iguais em direitos e obrigações"
+    },
+    {
+     "art": "CF:226",
+     "path": "p5",
+     "quote": "são exercidos igualmente pelo homem e pela mulher"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CC 1.523, II bars a widow, or a woman whose marriage was void or annulled, from marrying for ten months, and its pu makes only her prove she is not pregnant; a widower faces no such bar or proof. CF 5, I says men and women are equal in rights and obligations, and CF 226, § 5 says the rights and duties of the marital society are exercised equally by husband and wife, with no sex-based exception for marriage. The only ground offered is paternity certainty, which the Constitution does not use to limit one sex's marriage, so the Constitution prevails and the rule is unconstitutional."
+  },
+  {
+   "kind": "contradiction",
+   "site": {
+    "art": "CC:1.580",
+    "path": "p2"
+   },
+   "quote": "no caso de comprovada separação de fato por mais de dois anos",
+   "target": [
+    {
+     "art": "CF:226",
+     "path": "p6",
+     "quote": "O casamento civil pode ser dissolvido pelo divórcio"
+    }
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CC 1.580, p2 lets a divorce be requested only in the case of proven de facto separation for more than two years, and its caput makes conversion of a judicial separation wait one year. CF 226, § 6, as amended by EC 66/2010, says marriage can be dissolved by divorce, with no prior separation and no period, so a couple outside those periods cannot both follow the code and obtain the divorce the Constitution grants. The Constitution prevails: the two-year period is unconstitutional since EC 66, and divorce is now granted without it in practice."
+  },
+  {
+   "kind": "gap",
+   "site": {
+    "art": "CC:1.597",
+    "path": "II"
+   },
+   "quote": "por morte, separação judicial, nulidade e anulação do casamento",
+   "target": [
+    {
+     "art": "CF:226",
+     "path": "p6",
+     "quote": "O casamento civil pode ser dissolvido pelo divórcio"
+    }
+   ],
+   "shape": "case covered by no branch",
+   "severity": "medium",
+   "explanation": "CC 1.597, II presumes paternity for children born within 300 days after the dissolution of the marriage, but lists only death, judicial separation, nullity and annulment, not divorce. CC 1.571, IV names divorce as ending the marital society, and CF 226, § 6 makes divorce the constitutional way to dissolve marriage, so a child born within 300 days after a divorce falls under no branch although the rule plainly means to cover it. The Constitution's divorce rule prevails, and the presumption must be read to reach divorce; this is a gap to fill, not a conflict to strike down."
+  }
+ ],
+ "holdings": [
+  {
+   "art": "CC:1.514",
+   "path": "",
+   "case": "ADI 4.277 and ADPF 132 (STF, 2011); REsp 1.183.378/RS (STJ, 2011)",
+   "note": "The STF read CF 226, § 3 ('entre o homem e a mulher') to cover same-sex unions, and the STJ allowed same-sex marriage in 2011. The code's 'homem e mulher' is read in that light, so this is a lead, not a fault."
+  },
+  {
+   "art": "CC:1.565",
+   "path": "",
+   "case": "ADI 4.277 and ADPF 132 (STF, 2011); REsp 1.183.378/RS (STJ, 2011)",
+   "note": "Same words 'homem e mulher' in the rule on the effects of marriage; the same 2011 holdings apply."
+  },
+  {
+   "art": "CC:1.593",
+   "path": "",
+   "case": "RE 898.060 (STF, Tema 622, 2016)",
+   "note": "Socioaffective parenthood was recognized alongside biological parenthood, with multiple parenthood, under CF 226 and 227, § 6; a lead for the 'outra origem' of kinship."
+  }
+ ]
+}

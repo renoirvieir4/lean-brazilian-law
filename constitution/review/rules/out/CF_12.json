@@ -1,0 +1,422 @@
+{
+ "art": "CF:12",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: os incisos I e II definem os brasileiros natos e os naturalizados."
+  },
+  {
+   "path": "I",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do inciso: as alíneas a a c definem os brasileiros natos."
+  },
+  {
+   "path": "I/a",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "nascidos na República Federativa do Brasil",
+     "what": "São brasileiros natos os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país.",
+     "cond": [
+      "nascido na República Federativa do Brasil",
+      "se os pais forem estrangeiros, que nenhum deles esteja a serviço de seu país"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/b",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "nascidos no estrangeiro com pai ou mãe brasileiro",
+     "what": "São brasileiros natos os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil.",
+     "cond": [
+      "nascido no estrangeiro",
+      "pai ou mãe brasileiro",
+      "pai ou mãe a serviço da República Federativa do Brasil"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/c",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "nascidos no estrangeiro com pai ou mãe brasileiro",
+     "what": "São brasileiros natos os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira.",
+     "cond": [
+      "nascido no estrangeiro de pai brasileiro ou de mãe brasileira",
+      "registro em repartição brasileira competente, ou residência na República Federativa do Brasil e opção pela nacionalidade brasileira, em qualquer tempo, depois de atingida a maioridade"
+     ],
+     "exc": [],
+     "when": "opção em qualquer tempo, depois de atingida a maioridade",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do inciso: as alíneas a e b definem os brasileiros naturalizados."
+  },
+  {
+   "path": "II/a",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "estrangeiros que adquiram a nacionalidade brasileira na forma da lei (naturalizados)",
+     "what": "São brasileiros naturalizados os que, na forma da lei, adquiram a nacionalidade brasileira.",
+     "cond": [
+      "aquisição da nacionalidade brasileira na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "os que, na forma da lei, adquiram a nacionalidade brasileira"
+    },
+    {
+     "kind": "definition",
+     "who": "originários de países de língua portuguesa",
+     "what": "Para a naturalização dos originários de países de língua portuguesa exigem-se apenas residência por um ano ininterrupto e idoneidade moral.",
+     "cond": [
+      "originário de país de língua portuguesa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "um ano ininterrupto de residência",
+     "scope": "",
+     "refs": [],
+     "quote": "exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II/b",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "estrangeiros de qualquer nacionalidade residentes no Brasil há mais de quinze anos",
+     "what": "São brasileiros naturalizados os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de quinze anos ininterruptos e sem condenação penal, que requeiram a nacionalidade brasileira.",
+     "cond": [
+      "residência na República Federativa do Brasil há mais de quinze anos ininterruptos",
+      "sem condenação penal",
+      "requerimento da nacionalidade brasileira"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "mais de quinze anos ininterruptos de residência",
+     "scope": "",
+     "refs": [],
+     "quote": "os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de quinze anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "portugueses com residência permanente no País",
+     "what": "Aos portugueses com residência permanente no País, havendo reciprocidade em favor de brasileiros, são atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos nesta Constituição.",
+     "cond": [
+      "residência permanente no País",
+      "reciprocidade em favor de brasileiros"
+     ],
+     "exc": [
+      "casos previstos nesta Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos nesta Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "legislador (lei)",
+     "what": "A lei não pode estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos nesta Constituição.",
+     "cond": [],
+     "exc": [
+      "casos previstos nesta Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos nesta Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do § 3º: os incisos I a VII enumeram os cargos privativos de brasileiro nato."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato o cargo de Presidente e Vice-Presidente da República.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "de Presidente e Vice-Presidente da República;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato o cargo de Presidente da Câmara dos Deputados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "de Presidente da Câmara dos Deputados;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato o cargo de Presidente do Senado Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "de Presidente do Senado Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato o cargo de Ministro do Supremo Tribunal Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "de Ministro do Supremo Tribunal Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato os cargos da carreira diplomática.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "da carreira diplomática;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/VI",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato os cargos de oficial das Forças Armadas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "de oficial das Forças Armadas."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "de oficial das Forças Armadas.",
+     "why": "O inciso VI, último da lista no texto de 1988, conserva o ponto final, mas a EC 23/1999 acrescentou o inciso VII depois dele; deveria terminar em ponto e vírgula, como os incisos I a V. Sentido claro.",
+     "other": [
+      {
+       "art": "CF:12",
+       "path": "p3/VII"
+      }
+     ],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p3/VII",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "brasileiro nato",
+     "what": "São privativos de brasileiro nato o cargo de Ministro de Estado da Defesa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "cargos enumerados no § 3º",
+     "refs": [],
+     "quote": "de Ministro de Estado da Defesa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in do § 4º: os incisos I e II enumeram os casos em que será declarada a perda da nacionalidade, e cada um carrega o seu caso."
+  },
+  {
+   "path": "p4/I",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "brasileiro naturalizado cuja naturalização seja cancelada",
+     "what": "Será declarada a perda da nacionalidade do brasileiro que tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático.",
+     "cond": [
+      "naturalização cancelada por sentença judicial",
+      "fraude relacionada ao processo de naturalização ou atentado contra a ordem constitucional e o Estado Democrático"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/II",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "brasileiro que peça expressamente a perda da nacionalidade",
+     "what": "Será declarada a perda da nacionalidade do brasileiro que fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas as situações que acarretem apatridia.",
+     "cond": [
+      "pedido expresso perante autoridade brasileira competente"
+     ],
+     "exc": [
+      "situações que acarretem apatridia"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "interessado que renunciou à nacionalidade brasileira",
+     "what": "A renúncia da nacionalidade, nos termos do inciso II do § 4º, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei.",
+     "cond": [
+      "renúncia nos termos do inciso II do § 4º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:12",
+       "path": "p4/II"
+      }
+     ],
+     "quote": "A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

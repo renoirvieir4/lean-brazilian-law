@@ -1,0 +1,163 @@
+{
+  "art": "CF:111-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunal Superior do Trabalho; Presidente da República; Senado Federal",
+          "what": "O Tribunal Superior do Trabalho tem vinte e sete Ministros, escolhidos entre brasileiros de notável saber jurídico e reputação ilibada, com mais de trinta e cinco e menos de setenta anos de idade, nomeados pelo Presidente da República após aprovação da maioria absoluta do Senado Federal, na forma dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "vinte e sete Ministros; idade superior a trinta e cinco e inferior a setenta anos; maioria absoluta do Senado",
+          "scope": "",
+          "refs": [],
+          "quote": "compõe-se de vinte e sete Ministros, escolhidos dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada, nomeados pelo Presidente da República após aprovação pela maioria absoluta do Senado Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados; membros do Ministério Público do Trabalho",
+          "what": "Um quinto dos Ministros do Tribunal Superior do Trabalho é escolhido entre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, observado o disposto no art. 94.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 94"
+          ],
+          "when": "",
+          "amt": "um quinto; mais de dez anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:94",
+              "path": ""
+            }
+          ],
+          "quote": "um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, observado o disposto no art. 94;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juízes dos Tribunais Regionais do Trabalho; Tribunal Superior do Trabalho",
+          "what": "Os demais Ministros do Tribunal Superior do Trabalho são escolhidos entre juízes dos Tribunais Regionais do Trabalho oriundos da magistratura de carreira, indicados pelo próprio Tribunal Superior.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os demais dentre juízes dos Tribunais Regionais do Trabalho, oriundos da magistratura da carreira, indicados pelo próprio Tribunal Superior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei federal)",
+          "what": "A lei deve dispor sobre a competência do Tribunal Superior do Trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre a competência do Tribunal Superior do Trabalho."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Funcionarão junto ao Tribunal Superior do Trabalho:' introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Trabalho",
+          "what": "Junto ao Tribunal Superior do Trabalho funciona a Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Trabalho, à qual cabe, entre outras funções, regulamentar os cursos oficiais para ingresso e promoção na carreira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Trabalho, cabendo-lhe, dentre outras funções, regulamentar os cursos oficiais para o ingresso e promoção na carreira;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Superior da Justiça do Trabalho",
+          "what": "Junto ao Tribunal Superior do Trabalho funciona o Conselho Superior da Justiça do Trabalho, ao qual cabe, na forma da lei, a supervisão administrativa, orçamentária, financeira e patrimonial da Justiça do Trabalho de primeiro e segundo graus, como órgão central do sistema.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Conselho Superior da Justiça do Trabalho, cabendo-lhe exercer, na forma da lei, a supervisão administrativa, orçamentária, financeira e patrimonial da Justiça do Trabalho de primeiro e segundo graus, como órgão central do sistema, cujas decisões terão efeito vinculante."
+        },
+        {
+          "kind": "effect",
+          "who": "órgãos da Justiça do Trabalho de primeiro e segundo graus",
+          "what": "As decisões do Conselho Superior da Justiça do Trabalho têm efeito vinculante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cujas decisões terão efeito vinculante."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Superior do Trabalho",
+          "what": "Compete ao Tribunal Superior do Trabalho processar e julgar originariamente a reclamação para preservar a sua competência e garantir a autoridade de suas decisões.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete ao Tribunal Superior do Trabalho processar e julgar, originariamente, a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "art": "CF:18",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Brasília é a Capital Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Brasília é a Capital Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Territórios Federais; União",
+          "what": "Os Territórios Federais integram a União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Territórios Federais integram a União, e sua criação, transformação em Estado ou reintegração ao Estado de origem serão reguladas em lei complementar."
+        },
+        {
+          "kind": "duty",
+          "who": "legislador complementar federal",
+          "what": "Lei complementar deve regular a criação, a transformação em Estado e a reintegração ao Estado de origem dos Territórios Federais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e sua criação, transformação em Estado ou reintegração ao Estado de origem serão reguladas em lei complementar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados",
+          "what": "Os Estados podem incorporar-se entre si, subdividir-se ou desmembrar-se para se anexarem a outros, ou formarem novos Estados ou Territórios Federais.",
+          "cond": [
+            "mediante aprovação da população diretamente interessada, por plebiscito",
+            "e do Congresso Nacional, por lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Estados podem incorporar-se entre si, subdividir-se ou desmembrar-se para se anexarem a outros, ou formarem novos Estados ou Territórios Federais"
+        },
+        {
+          "kind": "procedure",
+          "who": "população diretamente interessada; Congresso Nacional",
+          "what": "A alteração territorial dos Estados depende de aprovação da população diretamente interessada, por plebiscito, e do Congresso Nacional, por lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante aprovação da população diretamente interessada, através de plebiscito, e do Congresso Nacional, por lei complementar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados (lei estadual); populações dos Municípios envolvidos",
+          "what": "A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período fixado em lei complementar federal, e dependem de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal.",
+          "cond": [
+            "consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos",
+            "após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei"
+          ],
+          "exc": [],
+          "when": "dentro do período determinado por Lei Complementar Federal",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "far-se-ão por lei estadual, dentro do período determinado por Lei Complementar Federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "desmembramento de Municípios, far-se-ão",
+          "why": "A comma separates the compound subject ('A criação, a incorporação, a fusão e o desmembramento de Municípios') from its verb 'far-se-ão'; the meaning is clear. The comma is in EC 15/1996 as enacted.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

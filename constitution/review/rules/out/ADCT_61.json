@@ -1,0 +1,42 @@
+{
+  "art": "ADCT:61",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "entidades educacionais do art. 213 e fundações de ensino e pesquisa autorizadas por lei",
+          "what": "As entidades educacionais e as fundações de ensino e pesquisa que preencham os requisitos dos incisos I e II do art. 213 e receberam recursos públicos nos últimos três anos podem continuar a recebê-los.",
+          "cond": [
+            "preencher os requisitos dos incisos I e II do art. 213",
+            "ter recebido recursos públicos nos últimos três anos"
+          ],
+          "exc": [
+            "disposição legal em contrário"
+          ],
+          "when": "nos últimos três anos",
+          "amt": "três anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:213",
+              "path": ""
+            },
+            {
+              "art": "CF:213",
+              "path": "I"
+            },
+            {
+              "art": "CF:213",
+              "path": "II"
+            }
+          ],
+          "quote": "poderão continuar a recebê-los, salvo disposição legal em contrário."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

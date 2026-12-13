@@ -1,0 +1,78 @@
+{
+  "art": "EC98:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "pessoa optante",
+          "what": "O direito de opção do art. 31 da EC 19/1998 deve ser exercido no prazo de até trinta dias contados da data de regulamentação desta Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo de até trinta dias, contado a partir da data de regulamentação desta Emenda Constitucional",
+          "amt": "trinta dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC19:31",
+              "path": ""
+            }
+          ],
+          "quote": "O direito à opção, nos termos previstos no art. 31 da Emenda Constitucional nº 19, de 4 de junho de 1998, deverá ser exercido no prazo de até trinta dias, contado a partir da data de regulamentação desta Emenda Constitucional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoa optante",
+          "what": "Convalidam-se os direitos já exercidos até a regulamentação desta Emenda, inclusive quando o enquadramento ainda não se efetivou, aplicando-se a legislação da época da opção ou, se mais favorável, as normas desta Emenda e de seu regulamento.",
+          "cond": [],
+          "exc": [],
+          "when": "até a data de regulamentação desta Emenda Constitucional",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São convalidados todos os direitos já exercidos até a data de regulamentação desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoa optante",
+          "what": "Entre a promulgação desta Emenda e a publicação de seu regulamento, a opção é exercida com base na EC 79/2014 e em suas normas regulamentares, sem prejuízo do § 1º.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo do disposto no § 1º deste artigo"
+          ],
+          "when": "entre a data de promulgação desta Emenda e a de publicação de seu regulamento",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC79:5",
+              "path": ""
+            },
+            {
+              "art": "EC98:3",
+              "path": "p1"
+            }
+          ],
+          "quote": "Entre a data de promulgação desta Emenda Constitucional e a de publicação de seu regulamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

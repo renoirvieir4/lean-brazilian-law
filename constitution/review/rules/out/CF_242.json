@@ -1,0 +1,71 @@
+{
+  "art": "CF:242",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "instituições educacionais oficiais criadas por lei estadual ou municipal",
+          "what": "O princípio do art. 206, IV (gratuidade do ensino público em estabelecimentos oficiais) não se aplica às instituições educacionais oficiais criadas por lei estadual ou municipal e existentes na promulgação da Constituição, que não sejam total ou preponderantemente mantidas com recursos públicos.",
+          "cond": [
+            "criadas por lei estadual ou municipal",
+            "existentes na data da promulgação desta Constituição",
+            "não total ou preponderantemente mantidas com recursos públicos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:206",
+              "path": "IV"
+            }
+          ],
+          "quote": "O princípio do art. 206, IV, não se aplica às instituições educacionais oficiais criadas por lei estadual ou municipal e existentes na data da promulgação desta Constituição, que não sejam total ou preponderantemente mantidas com recursos públicos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sistemas de ensino",
+          "what": "O ensino da História do Brasil deve levar em conta as contribuições das diferentes culturas e etnias para a formação do povo brasileiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O ensino da História do Brasil levará em conta as contribuições das diferentes culturas e etnias para a formação do povo brasileiro."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "O Colégio Pedro II, localizado na cidade do Rio de Janeiro, deve ser mantido na órbita federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Colégio Pedro II, localizado na cidade do Rio de Janeiro, será mantido na órbita federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

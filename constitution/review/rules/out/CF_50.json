@@ -1,0 +1,112 @@
+{
+  "art": "CF:50",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados, Senado Federal ou suas Comissões",
+          "what": "A Câmara dos Deputados, o Senado Federal ou qualquer de suas Comissões podem convocar Ministro de Estado, titular de órgão diretamente subordinado à Presidência da República ou o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços, para prestar pessoalmente informações sobre assunto previamente determinado.",
+          "cond": [
+            "assunto previamente determinado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão convocar Ministro de Estado, quaisquer titulares de órgãos diretamente subordinados à Presidência da República ou o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços para prestarem, pessoalmente, informações sobre assunto previamente determinado"
+        },
+        {
+          "kind": "effect",
+          "who": "Ministro de Estado, titular de órgão ou Presidente do Comitê Gestor do IBS convocado",
+          "what": "A ausência sem justificação adequada à convocação importa crime de responsabilidade.",
+          "cond": [
+            "ausência sem justificação adequada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "importando crime de responsabilidade a ausência sem justificação adequada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Ministros de Estado",
+          "what": "Os Ministros de Estado podem comparecer ao Senado Federal, à Câmara dos Deputados ou a qualquer de suas Comissões, por iniciativa própria e mediante entendimento com a Mesa respectiva, para expor assunto de relevância de seu Ministério.",
+          "cond": [
+            "por iniciativa do próprio Ministro",
+            "mediante entendimento com a Mesa respectiva",
+            "assunto de relevância de seu Ministério"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Ministros de Estado poderão comparecer ao Senado Federal, à Câmara dos Deputados, ou a qualquer de suas Comissões, por sua iniciativa e mediante entendimentos com a Mesa respectiva, para expor assunto de relevância de seu Ministério."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Mesas da Câmara dos Deputados e do Senado Federal",
+          "what": "As Mesas da Câmara dos Deputados e do Senado Federal podem encaminhar pedidos escritos de informações a Ministros de Estado ou às pessoas referidas no caput deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:50",
+              "path": ""
+            }
+          ],
+          "quote": "As Mesas da Câmara dos Deputados e do Senado Federal poderão encaminhar pedidos escritos de informações a Ministros de Estado ou a qualquer das pessoas referidas no caput deste artigo"
+        },
+        {
+          "kind": "effect",
+          "who": "Ministros de Estado ou pessoas referidas no caput",
+          "what": "A recusa ou o não atendimento, no prazo de trinta dias, a pedido escrito de informações, bem como a prestação de informações falsas, importam crime de responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo de trinta dias para atendimento",
+          "amt": "trinta dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:50",
+              "path": ""
+            }
+          ],
+          "quote": "importando em crime de responsabilidade a recusa, ou o não - atendimento, no prazo de trinta dias, bem como a prestação de informações falsas."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "o não - atendimento",
+          "why": "Composto 'não-atendimento' grafado com espaços em torno do hífen ('o não - atendimento'); o sentido é claro. O texto promulgado da ECR 2/1994 (e o de 1988) traz 'não-atendimento': o deslize é do texto compilado.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

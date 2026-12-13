@@ -1,0 +1,1056 @@
+{
+  "art": "EC132:9",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar do imposto do art. 156-A e da contribuição do art. 195, V",
+          "what": "A lei complementar que instituir o imposto do art. 156-A e a contribuição do art. 195, V, pode prever regimes diferenciados de tributação, desde que uniformes em todo o território nacional e com ajustes nas alíquotas de referência.",
+          "cond": [
+            "regimes uniformes em todo o território nacional",
+            "ajustes nas alíquotas de referência para reequilibrar a arrecadação da esfera federativa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "poderá prever os regimes diferenciados de tributação de que trata este artigo, desde que sejam uniformes em todo o território nacional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "A lei complementar define as operações beneficiadas com redução de 60% das alíquotas do caput, entre os bens e serviços dos incisos I a XIII deste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 60% (sessenta por cento) das alíquotas",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "A lei complementar definirá as operações beneficiadas com redução de 60% (sessenta por cento) das alíquotas dos tributos de que trata o caput"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os serviços de educação.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "serviços de educação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os serviços de saúde.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "serviços de saúde;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os dispositivos médicos.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "dispositivos médicos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os dispositivos de acessibilidade para pessoas com deficiência.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "dispositivos de acessibilidade para pessoas com deficiência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os medicamentos.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "medicamentos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VI",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os produtos de cuidados básicos à saúde menstrual.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "produtos de cuidados básicos à saúde menstrual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VIII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os alimentos destinados ao consumo humano.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "alimentos destinados ao consumo humano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IX",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os produtos de higiene pessoal e limpeza majoritariamente consumidos por famílias de baixa renda.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "produtos de higiene pessoal e limpeza majoritariamente consumidos por famílias de baixa renda;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/X",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/XI",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os insumos agropecuários e aquícolas.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "insumos agropecuários e aquícolas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/XII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, as produções artísticas, culturais, de eventos, jornalísticas e audiovisuais nacionais, as atividades desportivas e a comunicação institucional.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "produções artísticas, culturais, de eventos, jornalísticas e audiovisuais nacionais, atividades desportivas e comunicação institucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/XIII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se, entre os bens e serviços com redução de 60% do § 1º, os bens e serviços relacionados a soberania e segurança nacional, segurança da informação e segurança cibernética.",
+          "cond": [
+            "operações a serem definidas pela lei complementar entre os bens e serviços do § 1º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a redução de 60% do § 1º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "bens e serviços relacionados a soberania e segurança nacional, segurança da informação e segurança cibernética."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "legislador (fixação do percentual de redução)",
+          "what": "É vedado fixar percentual de redução diferente do § 1º para as hipóteses nele previstas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "É vedada a fixação de percentual de redução distinto do previsto no § 1º em relação às hipóteses nele previstas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('A lei complementar a que se refere o caput preverá hipóteses de:'); os itens I a IV carregam as regras."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (isenção)",
+          "what": "A lei complementar do caput deve prever hipóteses de isenção dos tributos do caput em relação aos serviços de transporte público coletivo de passageiros do § 1º, VII.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1/VII"
+            }
+          ],
+          "quote": "isenção, em relação aos serviços de que trata o § 1º, VII;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('redução em 100% (cem por cento) das alíquotas dos tributos referidos no caput para:'); as alíneas a a d carregam as regras."
+    },
+    {
+      "path": "p3/II/a",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (redução de 100%)",
+          "what": "A lei complementar prevê redução de 100% das alíquotas dos tributos do caput para os bens do § 1º, III a VI.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 100% (cem por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1/III"
+            },
+            {
+              "art": "EC132:9",
+              "path": "p1/IV"
+            },
+            {
+              "art": "EC132:9",
+              "path": "p1/V"
+            },
+            {
+              "art": "EC132:9",
+              "path": "p1/VI"
+            },
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "bens de que trata o § 1º, III a VI;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II/b",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (redução de 100%)",
+          "what": "A lei complementar prevê redução de 100% das alíquotas dos tributos do caput para produtos hortícolas, frutas e ovos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 100% (cem por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "produtos hortícolas, frutas e ovos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II/c",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (redução de 100%)",
+          "what": "A lei complementar prevê redução de 100% das alíquotas dos tributos do caput para serviços de ICT sem fins lucrativos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 100% (cem por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "serviços prestados por Instituição Científica, Tecnológica e de Inovação (ICT) sem fins lucrativos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II/d",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (redução de 100%)",
+          "what": "A lei complementar prevê redução de 100% das alíquotas dos tributos do caput para automóveis de passageiros, conforme critérios e requisitos de lei complementar, adquiridos por pessoas com deficiência ou com transtorno do espectro autista (diretamente ou por seu representante legal) ou por motoristas profissionais que destinem o automóvel à categoria de aluguel (táxi).",
+          "cond": [
+            "aquisição por pessoa com deficiência ou com transtorno do espectro autista, diretamente ou por intermédio de seu representante legal",
+            "ou aquisição por motorista profissional que destine o automóvel à utilização na categoria de aluguel (táxi)",
+            "critérios e requisitos estabelecidos em lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 100% (cem por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "automóveis de passageiros, conforme critérios e requisitos estabelecidos em lei complementar, quando adquiridos por pessoas com deficiência e pessoas com transtorno do espectro autista"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (contribuição do art. 195, V)",
+          "what": "A lei complementar prevê redução de 100% da alíquota da contribuição do art. 195, V, para serviços de educação superior no Prouni.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 100% (cem por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "redução em 100% (cem por cento) da alíquota da contribuição de que trata o art. 195, V, da Constituição Federal, para serviços de educação de ensino superior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/IV",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "lei complementar (reabilitação urbana)",
+          "what": "A lei complementar prevê isenção ou redução de até 100% das alíquotas dos tributos do caput para atividades de reabilitação urbana de zonas históricas e áreas críticas de recuperação urbanística.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "até 100% (cem por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "isenção ou redução em até 100% (cem por cento) das alíquotas dos tributos referidos no caput para atividades de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "produtor rural pessoa física ou jurídica com receita anual inferior ao limite; produtor integrado",
+          "what": "O produtor rural com receita anual inferior a R$ 3.600.000,00, atualizada pelo IPCA, e o produtor integrado do art. 2º, II, da Lei 13.288/2016 podem optar por ser contribuintes dos tributos do caput.",
+          "cond": [
+            "receita anual inferior a R$ 3.600.000,00, atualizada anualmente pelo IPCA",
+            "produtor integrado do art. 2º, II, da Lei 13.288/2016, na redação vigente em 31 de maio de 2023"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "R$ 3.600.000,00 (três milhões e seiscentos mil reais), atualizada anualmente pelo IPCA",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "O produtor rural pessoa física ou jurídica que obtiver receita anual inferior a R$ 3.600.000,00 (três milhões e seiscentos mil reais)"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contribuinte adquirente de bens e serviços de produtor rural que não optou por ser contribuinte",
+          "what": "É autorizada, nos termos da lei complementar, a concessão de crédito ao contribuinte adquirente de bens e serviços de produtor rural que não opte por ser contribuinte na hipótese do § 4º, observados os incisos I e II deste parágrafo.",
+          "cond": [
+            "nos termos da lei complementar",
+            "observado o disposto no § 5º, I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p4"
+            }
+          ],
+          "quote": "É autorizada a concessão de crédito ao contribuinte adquirente de bens e serviços de produtor rural pessoa física ou jurídica que não opte por ser contribuinte na hipótese de que trata o § 4º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Poder Executivo da União e Comitê Gestor do Imposto de Bens e Serviços",
+          "what": "O Poder Executivo da União e o Comitê Gestor do IBS podem revisar anualmente, pelos critérios da lei complementar, o valor do crédito presumido, sem aplicar o art. 150, I, da CF.",
+          "cond": [],
+          "exc": [
+            "não se aplica o disposto no art. 150, I, da CF (legalidade tributária)"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "I"
+            }
+          ],
+          "quote": "o Poder Executivo da União e o Comitê Gestor do Imposto de Bens e Serviços poderão revisar, anualmente, de acordo com critérios estabelecidos em lei complementar, o valor do crédito presumido concedido, não se aplicando o disposto no art. 150, I, da Constituição Federal"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "Comitê Gestor do Imposto de Bens e Serviços",
+          "why": "O órgão chama-se 'Comitê Gestor do Imposto sobre Bens e Serviços' (art. 156-B da CF e todas as demais menções da EC 132/2023, p. ex. ADCT arts. 125, § 3º, I, e 130, §§ 8º e 10); aqui está 'do Imposto de Bens e Serviços'. O lapso está no texto publicado da EC 132/2023 (DOU). Sentido claro.",
+          "other": [
+            {
+              "art": "CF:156-B",
+              "path": ""
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "contribuinte adquirente (crédito presumido do § 5º)",
+          "what": "O crédito presumido do § 5º tem por objetivo permitir a apropriação dos créditos não aproveitados pelo produtor rural não contribuinte do imposto na hipótese do caput do § 5º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p5"
+            }
+          ],
+          "quote": "o crédito presumido de que trata este parágrafo terá como objetivo permitir a apropriação de créditos não aproveitados por não contribuinte do imposto"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "contribuinte adquirente dos bens e serviços dos incisos I e II do § 6º",
+          "what": "Observado o § 5º, I, é autorizada a concessão de crédito ao contribuinte adquirente dos bens e serviços indicados nos incisos I e II deste parágrafo.",
+          "cond": [
+            "observado o disposto no § 5º, I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p5/I"
+            }
+          ],
+          "quote": "é autorizada a concessão de crédito ao contribuinte adquirente de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Os serviços de transportador autônomo de carga pessoa física não contribuinte são um dos bens e serviços que geram crédito, nos termos da lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crédito do § 6º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p6"
+            }
+          ],
+          "quote": "serviços de transportador autônomo de carga pessoa física que não seja contribuinte do imposto, nos termos da lei complementar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Os resíduos e demais materiais destinados à reciclagem, reutilização ou logística reversa, de pessoa física, cooperativa ou organização popular, são objeto do crédito do § 6º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o crédito do § 6º",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p6"
+            }
+          ],
+          "quote": "resíduos e demais materiais destinados à reciclagem, reutilização ou logística reversa, de pessoa física, cooperativa ou outra forma de organização popular."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar",
+          "what": "A lei complementar pode prever crédito ao contribuinte que adquira bens móveis usados de pessoa física não contribuinte para revenda, se a revenda for tributada e o crédito vinculado ao bem.",
+          "cond": [
+            "revenda tributada",
+            "crédito vinculado ao respectivo bem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar poderá prever a concessão de crédito ao contribuinte que adquira bens móveis usados de pessoa física não contribuinte para revenda, desde que esta seja tributada e o crédito seja vinculado ao respectivo bem"
+        },
+        {
+          "kind": "prohibition",
+          "who": "contribuinte que recebe o crédito do § 7º",
+          "what": "É vedado o ressarcimento do crédito de que trata o § 7º.",
+          "cond": [
+            "crédito de que trata o § 7º"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedado o ressarcimento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei complementar dos tributos do caput (benefícios especiais deste artigo)",
+          "what": "Os benefícios especiais deste artigo são concedidos observando-se o art. 149-B, III, da CF, exceto quanto ao § 3º, III.",
+          "cond": [],
+          "exc": [
+            "exceto em relação ao § 3º, III, deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149-B",
+              "path": "III"
+            },
+            {
+              "art": "EC132:9",
+              "path": "p3/III"
+            }
+          ],
+          "quote": "Os benefícios especiais de que trata este artigo serão concedidos observando-se o disposto no art. 149-B, III, da Constituição Federal, exceto em relação ao § 3º, III, deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União (imposto do art. 153, VIII)",
+          "what": "O imposto do art. 153, VIII, da CF não incide sobre os bens e serviços cujas alíquotas sejam reduzidas nos termos do § 1º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "VIII"
+            },
+            {
+              "art": "EC132:9",
+              "path": "p1"
+            }
+          ],
+          "quote": "O imposto previsto no art. 153, VIII, da Constituição Federal não incidirá sobre os bens ou serviços cujas alíquotas sejam reduzidas nos termos do § 1º deste artigo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (avaliação dos regimes diferenciados)",
+          "what": "Os regimes diferenciados deste artigo devem ser avaliados a cada cinco anos quanto ao custo-benefício.",
+          "cond": [],
+          "exc": [],
+          "when": "a cada cinco anos (avaliação quinquenal)",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "serão submetidos a avaliação quinquenal de custo-benefício"
+        },
+        {
+          "kind": "permission",
+          "who": "lei",
+          "what": "A lei pode fixar regime de transição para a alíquota padrão, sem observar o § 2º, garantidos os ajustes nas alíquotas de referência.",
+          "cond": [
+            "garantidos os respectivos ajustes nas alíquotas de referência"
+          ],
+          "exc": [
+            "não observado o disposto no § 2º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p2"
+            }
+          ],
+          "quote": "podendo a lei fixar regime de transição para a alíquota padrão, não observado o disposto no § 2º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (avaliação do § 10)",
+          "what": "A avaliação do § 10 deve examinar o impacto da legislação dos tributos do caput na promoção da igualdade entre homens e mulheres.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p10"
+            },
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "deverá examinar o impacto da legislação dos tributos a que se refere o caput deste artigo na promoção da igualdade entre homens e mulheres"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "A lei complementar define as operações com redução de 30% das alíquotas do caput, para serviços de profissão intelectual de natureza científica, literária ou artística sujeitos à fiscalização por conselho profissional.",
+          "cond": [
+            "serviços de profissão intelectual, de natureza científica, literária ou artística",
+            "serviços submetidos a fiscalização por conselho profissional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 30% (trinta por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": ""
+            }
+          ],
+          "quote": "A lei complementar estabelecerá as operações beneficiadas com redução de 30% (trinta por cento) das alíquotas dos tributos de que trata o caput"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Para fins deste artigo, incluem-se:'); os itens I e II carregam as regras."
+    },
+    {
+      "path": "p13/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se entre os medicamentos do § 1º, V, as composições para nutrição enteral ou parenteral e as composições especiais e fórmulas nutricionais para pessoas com erros inatos do metabolismo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins deste artigo",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1/V"
+            }
+          ],
+          "quote": "entre os medicamentos de que trata o inciso V do § 1º, as composições para nutrição enteral ou parenteral e as composições especiais e fórmulas nutricionais destinadas às pessoas com erros inatos do metabolismo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Incluem-se entre os alimentos do § 1º, VIII, os sucos naturais sem adição de açúcares e conservantes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins deste artigo",
+          "refs": [
+            {
+              "art": "EC132:9",
+              "path": "p1/VIII"
+            }
+          ],
+          "quote": "entre os alimentos de que trata o inciso VIII do § 1º, os sucos naturais sem adição de açúcares e conservantes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

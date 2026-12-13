@@ -1,0 +1,155 @@
+{
+  "art": "CF:27",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Assembleia Legislativa (Estados)",
+          "what": "O número de Deputados à Assembleia Legislativa corresponde ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, é acrescido de tantos quantos forem os Deputados Federais acima de doze.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "triplo da representação do Estado na Câmara dos Deputados; trinta e seis; acima de doze Deputados Federais",
+          "scope": "",
+          "refs": [],
+          "quote": "O número de Deputados à Assembléia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Deputados Estaduais",
+          "what": "O mandato dos Deputados Estaduais é de quatro anos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de quatro anos",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Será de quatro anos o mandato dos Deputados Estaduais"
+        },
+        {
+          "kind": "organization",
+          "who": "Deputados Estaduais",
+          "what": "Aplicam-se aos Deputados Estaduais as regras desta Constituição sobre sistema eleitoral, inviolabilidade, imunidades, remuneração, perda de mandato, licença, impedimentos e incorporação às Forças Armadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as regras desta Constituição sobre sistema eleitoral, inviolabilidade, imunidades, remuneração, perda de mandato, licença, impedimentos e incorporação às Forças Armadas"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "aplicando- sê-lhes",
+          "why": "Should read 'aplicando-se-lhes': 'sê' is written for the pronoun 'se', with a stray space after the hyphen. The 1988 DOU text (data/source2/cf1988-original.html) reads 'aplicando-se-lhes', so the slip is in the Presidency's compiled text.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Deputados Estaduais; Estado",
+          "what": "O subsídio dos Deputados Estaduais não pode ultrapassar, no máximo, setenta e cinco por cento do subsídio, em espécie, estabelecido para os Deputados Federais, observado o que dispõem os arts. 39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I.",
+          "cond": [],
+          "exc": [
+            "observado o que dispõem os arts. 39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I"
+          ],
+          "when": "",
+          "amt": "setenta e cinco por cento do subsídio dos Deputados Federais (máximo)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:39",
+              "path": "p4"
+            },
+            {
+              "art": "CF:57",
+              "path": "p7"
+            },
+            {
+              "art": "CF:150",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para os Deputados Federais"
+        },
+        {
+          "kind": "procedure",
+          "who": "Assembleia Legislativa",
+          "what": "O subsídio dos Deputados Estaduais é fixado por lei de iniciativa da Assembleia Legislativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O subsídio dos Deputados Estaduais será fixado por lei de iniciativa da Assembléia Legislativa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Assembleias Legislativas",
+          "what": "Compete às Assembleias Legislativas dispor sobre seu regimento interno, polícia e serviços administrativos de sua secretaria, e prover os respectivos cargos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete às Assembléias Legislativas dispor sobre seu regimento interno, polícia e serviços administrativos de sua secretaria, e prover os respectivos cargos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei)",
+          "what": "A lei disporá sobre a iniciativa popular no processo legislativo estadual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre a iniciativa popular no processo legislativo estadual."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

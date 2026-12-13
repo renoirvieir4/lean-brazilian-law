@@ -1,0 +1,137 @@
+{
+  "art": "EC41:6",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor da União, Estados, DF e Municípios que ingressou até a publicação desta Emenda",
+          "what": "Pode aposentar-se com proventos integrais, iguais à totalidade da remuneração do cargo efetivo, quando cumpridas cumulativamente as condições dos incisos I a IV.",
+          "cond": [
+            "cumprimento cumulativo dos incisos I a IV, com as reduções de idade e tempo do § 5º do art. 40"
+          ],
+          "exc": [
+            "ressalvado o direito de opção pelas normas do art. 40 ou pelas regras do art. 2º desta Emenda"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": ""
+            },
+            {
+              "art": "EC41:2",
+              "path": ""
+            },
+            {
+              "art": "CF:40",
+              "path": "p5"
+            }
+          ],
+          "quote": "poderá aposentar-se com proventos integrais, que corresponderão à totalidade da remuneração do servidor no cargo efetivo em que se der a aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até a publicação da EC 41/2003",
+          "what": "Para aposentar-se com proventos integrais pelo art. 6º da EC 41/2003 (ingresso no serviço público até a publicação dessa Emenda), o servidor deve preencher, cumulativamente com os demais incisos e observadas as reduções do art. 40, § 5º, o requisito de sessenta anos de idade, se homem, e cinquenta e cinco anos, se mulher.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "60 anos (homem) e 55 anos (mulher)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p5"
+            }
+          ],
+          "quote": "sessenta anos de idade, se homem, e cinqüenta e cinco anos de idade, se mulher;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até a publicação da EC 41/2003",
+          "what": "Para aposentar-se com proventos integrais pelo art. 6º da EC 41/2003 (ingresso no serviço público até a publicação dessa Emenda), o servidor deve preencher, cumulativamente com os demais incisos e observadas as reduções do art. 40, § 5º, o requisito de trinta e cinco anos de contribuição, se homem, e trinta anos, se mulher.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "35 anos (homem) e 30 anos (mulher)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p5"
+            }
+          ],
+          "quote": "trinta e cinco anos de contribuição, se homem, e trinta anos de contribuição, se mulher;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até a publicação da EC 41/2003",
+          "what": "Para aposentar-se com proventos integrais pelo art. 6º da EC 41/2003 (ingresso no serviço público até a publicação dessa Emenda), o servidor deve preencher, cumulativamente com os demais incisos e observadas as reduções do art. 40, § 5º, o requisito de vinte anos de efetivo exercício no serviço público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "vinte anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p5"
+            }
+          ],
+          "quote": "vinte anos de efetivo exercício no serviço público; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor que ingressou no serviço público até a publicação da EC 41/2003",
+          "what": "Para aposentar-se com proventos integrais pelo art. 6º da EC 41/2003 (ingresso no serviço público até a publicação dessa Emenda), o servidor deve preencher, cumulativamente com os demais incisos e observadas as reduções do art. 40, § 5º, o requisito de dez anos de carreira e cinco anos de efetivo exercício no cargo em que se der a aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dez anos de carreira e cinco anos no cargo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p5"
+            }
+          ],
+          "quote": "dez anos de carreira e cinco anos de efetivo exercício no cargo em que se der a aposentadoria."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

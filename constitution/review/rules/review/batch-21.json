@@ -1,0 +1,1350 @@
+{
+ "batch": "21",
+ "units": [
+  {
+   "art": "EC1:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC2:único",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC2:único",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC2:único",
+   "path": "p2",
+   "verdict": "fixed",
+   "fields": [
+    "cond"
+   ],
+   "note": "cond \"lei ordinária\" is not in the words (\"A lei poderá dispor\"); removed."
+  },
+  {
+   "art": "EC2:único",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC3:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC3:2",
+   "path": "p1",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "the ceiling on the rate (\"não excederá\") is a prohibition, not a power."
+  },
+  {
+   "art": "EC3:2",
+   "path": "p2",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "who",
+    "what"
+   ],
+   "note": "the words exclude the anteriority rule and the immunities of art. 150, VI for this tax; that widens the taxing power, it is not an immunity (kind was \"immunity\", who \"contribuintes\")."
+  },
+  {
+   "art": "EC3:2",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC3:3",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what",
+    "amt"
+   ],
+   "note": "\"reduzindo-se a alíquota, pelo menos, a 2,5%\" means a rate of 2,5% or less; \"reduzida para pelo menos 2,5%\" read as a floor."
+  },
+  {
+   "art": "EC3:4",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what",
+    "amt"
+   ],
+   "note": "\"reduzindo-se a alíquota, pelo menos, a 1,5%\" means a rate of 1,5% or less; \"reduzida para pelo menos 1,5%\" read as a floor."
+  },
+  {
+   "art": "EC3:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC3:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC6:2",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "stated the inserted 1995 text as the text of CF:246; CF:246 now reads as rewritten by EC 32/2001 (amendments promulgated from 1º/1/1995 up to EC 32/2001)."
+  },
+  {
+   "art": "EC6:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC7:2",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "stated the inserted 1995 text as the text of CF:246; CF:246 now reads as rewritten by EC 32/2001 (amendments promulgated from 1º/1/1995 up to EC 32/2001)."
+  },
+  {
+   "art": "EC8:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC9:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC10:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC11:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC14:5",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "refs"
+   ],
+   "note": "refs ADCT:60 p1 and p2 pointed to the paragraphs now in force (EC 108/2020, complementação da União ao Fundeb), not to the FUNDEF paragraphs inserted by these words; removed, note corrected."
+  },
+  {
+   "art": "EC14:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC16:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC17:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC17:3",
+   "path": "I",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (who pays, to whom, on what base)."
+  },
+  {
+   "art": "EC17:3",
+   "path": "II",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (who pays, to whom, on what base)."
+  },
+  {
+   "art": "EC17:3",
+   "path": "III",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (who pays, to whom, on what base)."
+  },
+  {
+   "art": "EC17:3",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC17:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC17:4",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC17:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC17:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC18:2",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "renaming of the section headings is not the organization of an organ: kind \"other\"; note added that art. 42 §§ 1º-2º as written here were rewritten by EC 20/1998 and EC 41/2003."
+  },
+  {
+   "art": "EC18:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:16",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "renaming a section heading is not the organization of an organ: kind \"other\"."
+  },
+  {
+   "art": "EC19:25",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:26",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:27",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:28",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:29",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:30",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p4",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p4/I",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p4/II",
+   "verdict": "fixed",
+   "fields": [
+    "what",
+    "scope",
+    "refs"
+   ],
+   "note": "left out the payments made from participation funds or special funds (tabelas especiais), which the words also admit as proof."
+  },
+  {
+   "art": "EC19:31",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:31",
+   "path": "p6",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:33",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC19:34",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:3",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:3",
+   "path": "p2",
+   "verdict": "fixed",
+   "fields": [
+    "what",
+    "when"
+   ],
+   "note": "\"integrais ou proporcionais ao tempo de serviço já exercido\" was put in \"when\" and left out of what."
+  },
+  {
+   "art": "EC20:3",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:5",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what",
+    "when"
+   ],
+   "note": "read \"terá vigência no prazo de dois anos\" as \"vale por dois anos\"; the words set the date the parity rule takes effect."
+  },
+  {
+   "art": "EC20:6",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "rule 2 merged two consequences (\"sob pena de intervenção\" falls on the entity; civil and criminal liability on the dirigentes)."
+  },
+  {
+   "art": "EC20:7",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:11",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "who"
+   ],
+   "note": "who said \"por concurso\" only; the words add \"e pelas demais formas previstas na Constituição Federal\"."
+  },
+  {
+   "art": "EC20:12",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:14",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:16",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC20:17",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC21:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC22:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC23:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC24:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC24:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC24:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC25:3",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "what said \"na data de sua publicação\"; the words fix 1º de janeiro de 2001."
+  },
+  {
+   "art": "EC26:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC27:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC28:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC28:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC29:8",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC30:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC31:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC32:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC32:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC33:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC33:5",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "what said \"publicação\"; the words say \"promulgação\"."
+  },
+  {
+   "art": "EC34:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC35:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC36:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC37:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC38:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC39:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC40:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:2",
+   "path": "I",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "what lacked the caput's lead-in."
+  },
+  {
+   "art": "EC41:2",
+   "path": "II",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "what lacked the caput's lead-in."
+  },
+  {
+   "art": "EC41:2",
+   "path": "III",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:2",
+   "path": "III/a",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the lead-ins of the caput and of inciso III (a sum with alínea b)."
+  },
+  {
+   "art": "EC41:2",
+   "path": "III/b",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the lead-ins of the caput and of inciso III."
+  },
+  {
+   "art": "EC41:2",
+   "path": "p1",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "a reduction of the benefit by law for early retirement is an effect, not an allocation of public money."
+  },
+  {
+   "art": "EC41:2",
+   "path": "p1/I",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the lead-in of § 1º (reduction of the proventos per year anticipated)."
+  },
+  {
+   "art": "EC41:2",
+   "path": "p1/II",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the lead-in of § 1º (reduction of the proventos per year anticipated)."
+  },
+  {
+   "art": "EC41:2",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:2",
+   "path": "p3",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:2",
+   "path": "p4",
+   "verdict": "fixed",
+   "fields": [
+    "cond"
+   ],
+   "note": "left out the condition that the teacher opt to retire under the caput."
+  },
+  {
+   "art": "EC41:2",
+   "path": "p5",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:2",
+   "path": "p6",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "described CF:40 § 8º as \"paridade\"; § 8º (redação da EC 41/2003) assures readjustment to preserve real value, not parity."
+  },
+  {
+   "art": "EC41:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:3",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:3",
+   "path": "p2",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "left out \"em termos integrais ou proporcionais ao tempo de contribuição já exercido até a data de publicação desta Emenda\"."
+  },
+  {
+   "art": "EC41:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:4",
+   "path": "pu",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "a threshold of non-incidence of the contribution, not an allocation of public money."
+  },
+  {
+   "art": "EC41:4",
+   "path": "pu/I",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what",
+    "refs"
+   ],
+   "note": "\"O limite da contribuição é de x% do teto\" misread the figure: it is the threshold above which the contribution falls (lead-in of the parágrafo único)."
+  },
+  {
+   "art": "EC41:4",
+   "path": "pu/II",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what",
+    "refs"
+   ],
+   "note": "\"O limite da contribuição é de x% do teto\" misread the figure: it is the threshold above which the contribution falls (lead-in of the parágrafo único)."
+  },
+  {
+   "art": "EC41:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:6",
+   "path": "I",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (integral retirement of art. 6º, reductions of art. 40, § 5º)."
+  },
+  {
+   "art": "EC41:6",
+   "path": "II",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (integral retirement of art. 6º, reductions of art. 40, § 5º)."
+  },
+  {
+   "art": "EC41:6",
+   "path": "III",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (integral retirement of art. 6º, reductions of art. 40, § 5º)."
+  },
+  {
+   "art": "EC41:6",
+   "path": "IV",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what",
+    "refs"
+   ],
+   "note": "what lacked the caput's lead-in (integral retirement of art. 6º, reductions of art. 40, § 5º)."
+  },
+  {
+   "art": "EC41:6-A",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:6-A",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:7",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:8",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what",
+    "kind",
+    "who",
+    "when"
+   ],
+   "note": "rule 1 left out the limits by Power (Prefeito, Governador, Deputados); rule 2 dropped that the Judiciary limit is the Desembargadores' subsídio capped at 90,25%, and it belongs to the same transition."
+  },
+  {
+   "art": "EC41:9",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:10",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC41:11",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC42:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC42:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC42:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC43:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC44:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:4",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:5",
+   "path": "p1",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:5",
+   "path": "p2",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:7",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "left out the commission's second task (changes to federal law for wider access to justice and speedier adjudication)."
+  },
+  {
+   "art": "EC45:8",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:9",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC45:10",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC46:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC47:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC47:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC47:3",
+   "path": "I",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "what lacked the caput's lead-in."
+  },
+  {
+   "art": "EC47:3",
+   "path": "II",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "what lacked the caput's lead-in."
+  },
+  {
+   "art": "EC47:3",
+   "path": "III",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "what lacked the caput's lead-in."
+  },
+  {
+   "art": "EC47:3",
+   "path": "pu",
+   "verdict": "fixed",
+   "fields": [
+    "who",
+    "what"
+   ],
+   "note": "who named only the pensionistas, but the rule applies first to the proventos of the retired servants."
+  },
+  {
+   "art": "EC47:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC47:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC47:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC48:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC49:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC50:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC51:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC51:2",
+   "path": "pu",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC51:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC52:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC53:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC54:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC55:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC55:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC56:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC57:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC58:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC58:3",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC58:3",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC59:6",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "cond"
+   ],
+   "note": "left out \"nos termos do Plano Nacional de Educação\"."
+  },
+  {
+   "art": "EC59:7",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC60:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC61:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:4",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:4",
+   "path": "I",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:4",
+   "path": "II",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:5",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:6",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC62:7",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC63:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC64:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC65:1",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "kind",
+    "what"
+   ],
+   "note": "renaming a chapter heading is not the organization of an organ: kind \"other\"."
+  },
+  {
+   "art": "EC65:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC66:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC67:1",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC67:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC68:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC69:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC69:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC69:4",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "who"
+   ],
+   "note": "art. 1º of EC 69/2012 moves the Defensoria Pública do DF from the União to the DF; who named the União, States, DF and Municipalities."
+  },
+  {
+   "art": "EC70:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC70:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC71:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC73:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC73:3",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC74:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC75:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC76:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC78:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC78:3",
+   "path": "",
+   "verdict": "fixed",
+   "fields": [
+    "what"
+   ],
+   "note": "what said \"na data de sua publicação\"; the words say \"no exercício financeiro seguinte ao de sua publicação\"."
+  },
+  {
+   "art": "EC79:2",
+   "path": "",
+   "verdict": "ok"
+  },
+  {
+   "art": "EC79:3",
+   "path": "",
+   "verdict": "ok"
+  }
+ ],
+ "citations": [
+  {
+   "art": "EC14:5",
+   "path": "",
+   "citation": "art. 60",
+   "verdict": "wrong",
+   "should": "ADCT:60",
+   "note": "The words say \"art. 60 do ADCT\"; the program resolved it to CF:60."
+  },
+  {
+   "art": "EC47:2",
+   "path": "",
+   "citation": "art. 7º",
+   "verdict": "wrong",
+   "should": "EC41:7",
+   "note": "\"o disposto no art. 7º da mesma Emenda\" is art. 7º of EC 41/2003 (named just before), not art. 7º of the Constitution."
+  }
+ ],
+ "faults": [
+  {
+   "art": "EC52:2",
+   "path": "",
+   "kind": "vacuousCondition",
+   "verdict": "confirmed",
+   "why": "Promulgated 8 March 2006 (Presidency text), it applies itself to 'the elections that will take place in 2002', which had already been held: the clause could not apply even on the day it was published."
+  },
+  {
+   "art": "EC18:2",
+   "path": "",
+   "kind": "missingWord",
+   "verdict": "added",
+   "why": "The citation 'art. 142, 3º, inciso X' lacks the '§' (it can only be art. 142, § 3º, X, cited as '§§ 2º. e 3º.' just before); same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC14:5",
+   "path": "",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "In the § 1º it inserted into ADCT art. 60, 'e assegurada' stands for 'é assegurada' (without the verb the sentence has no predicate); same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC45:5",
+   "path": "p1",
+   "kind": "punctuation",
+   "verdict": "added",
+   "why": "'realizálas' lacks the hyphen of the enclitic pronoun ('realizá-las'); same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC62:3",
+   "path": "",
+   "kind": "punctuation",
+   "verdict": "added",
+   "why": "The parenthesis spelling out the number closes after 'dias': '90 (noventa dias)' for '90 (noventa) dias'; same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC14:5",
+   "path": "",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "'a manutenção e ao desenvolvimento' lacks the crase ('à manutenção'), as the parallel 'ao desenvolvimento' shows; same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC17:3",
+   "path": "pu",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "'obedecerá a mesma periodicidade e aos mesmos critérios' lacks the crase ('à mesma periodicidade'), as the parallel 'aos mesmos critérios' shows; same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC18:2",
+   "path": "",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "'Policias' lacks the accent of 'Polícias' (accented in 1998 too, and in art. 42 as it stands); same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC19:31",
+   "path": "p3",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "Agreement slip: the subject of 'se referem' is 'este artigo' (singular), so 'a que se refere este artigo'; EC 98/2017's wording, same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC19:31",
+   "path": "p6",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "Agreement slip: the subject of 'se referem' is 'este artigo' (singular), so 'a que se refere este artigo'; EC 98/2017's wording, same in the Presidency's text. Meaning clear."
+  },
+  {
+   "art": "EC24:2",
+   "path": "",
+   "kind": "wrongWord",
+   "verdict": "added",
+   "why": "'juizes' lacks the accent of 'juízes'; the slip is in EC 24/1999's own text (same in the Presidency's text). Meaning clear."
+  }
+ ],
+ "summary": {
+  "units": 200,
+  "ok": 153,
+  "fixed": 47,
+  "faultsConfirmed": 1,
+  "faultsRejected": 0,
+  "faultsAdded": 10
+ }
+}

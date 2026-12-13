@@ -1,0 +1,32 @@
+{
+ "batch": "penal-01",
+ "read": ["CP:1", "CP:2", "CP:3", "CP:4", "CP:5", "CP:6", "CP:7", "CP:8", "CP:9", "CP:10", "CP:11", "CP:12", "CP:13", "CP:14", "CP:15", "CP:16", "CP:17", "CP:18", "CP:19", "CP:20", "CP:21", "CP:22", "CP:23", "CP:24", "CP:25", "CP:26", "CP:27", "CP:28", "CP:29", "CP:30", "CP:31", "CP:32", "CP:33", "CP:34", "CP:35", "CP:36", "CP:37", "CP:38", "CP:39", "CP:40", "CP:41", "CP:42", "CP:43", "CP:44", "CP:45", "CP:46", "CP:47", "CP:48", "CP:49", "CP:50", "CP:51", "CP:52", "CP:53", "CP:54", "CP:55", "CP:56", "CP:57", "CP:58", "CP:59", "CP:60", "CP:61", "CP:62", "CP:63", "CP:64", "CP:65", "CP:66", "CP:67", "CP:68", "CP:69", "CP:70", "CP:71", "CP:72", "CP:73", "CP:74", "CP:75", "CP:76", "CP:77", "CP:78", "CP:79", "CP:80", "CP:81", "CP:82"],
+ "faults": [
+  {"kind": "contradiction",
+   "site": {"art": "CP:22", "path": ""},
+   "quote": "só é punível o autor da coação ou da ordem",
+   "target": [{"art": "CF:5", "path": "XLIII", "quote": "por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem"}],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP:22 says that a fact committed in strict obedience to an order from a superior that is not manifestly unlawful is punishable only in the person of the one who gave the order, so the executor goes unpunished. CF 5 XLIII lists torture, drug trafficking, terrorism and heinous crimes as crimes the law must treat as non-bailable and not subject to pardon or amnesty, and says that for them the instigators, the executors and those who omit when able to prevent them answer. An executor of torture acting on such an order cannot both go unpunished under CP:22 (which CP:12 applies to the special laws on these crimes unless they provide otherwise) and answer as CF 5 XLIII states. The Constitution prevails; CP:22 belongs to the 1940 code (reformed in 1984), so it was not received for these crimes."},
+  {"kind": "contradiction",
+   "site": {"art": "CP:45", "path": "p1"},
+   "quote": "não inferior a 1 (um) salário mínimo nem superior a 360 (trezentos e sessenta) salários mínimos",
+   "target": [{"art": "CF:7", "path": "IV", "quote": "sendo vedada sua vinculação para qualquer fim"}],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP:45 § 1º fixes the prestação pecuniária between one and 360 minimum wages, so the penal amount is tied to the salário mínimo. CF 7º IV says the minimum wage is fixed by law and that its vinculação for any purpose is forbidden. Setting a penal amount by reference to the minimum wage is such a tie, so the two cannot both be followed; the Constitution prevails and the 1984 text, older than 5 October 1988, is not received on this point. Medium because I do not recall a court ruling on penal amounts; the reading of 'vinculação' is the open question."},
+  {"kind": "contradiction",
+   "site": {"art": "CP:49", "path": "p1"},
+   "quote": "não podendo ser inferior a um trigésimo do maior salário mínimo mensal vigente ao tempo do fato",
+   "target": [{"art": "CF:7", "path": "IV", "quote": "sendo vedada sua vinculação para qualquer fim"}],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "CP:49 § 1º sets the value of the dia-multa between one thirtieth and five times the highest minimum wage in force when the fact was committed, so the value of a penal fine moves with the minimum wage. CF 7º IV says the minimum wage's vinculação is forbidden for any purpose, and the two cannot both be followed. The Constitution prevails; the provision is from the 1984 text, older than 5 October 1988, so it is not received on this point. Medium because the reading of 'vinculação' is contested and I do not recall a ruling on penal fines."}
+ ],
+ "holdings": [
+  {"art": "CP:49", "path": "p1", "case": "Súmula Vinculante 4 (STF)", "note": "Recalled, verify: the minimum wage may not be used as an indexer of the base of a public servant's or employee's advantage, nor replaced by judicial decision. A lead on CF 7º IV only; I do not recall it being applied to penal fines."},
+  {"art": "CP:45", "path": "p1", "case": "Súmula Vinculante 4 (STF)", "note": "Same lead as for CP:49 p1, for the prestação pecuniária range; no holding on penal amounts recalled."},
+  {"art": "CP:44", "path": "", "case": "HC 97.256 (STF, Pleno)", "note": "Recalled, verify: held unconstitutional the ban in Lei 11.343, art. 44 on converting drug-trafficking sentences into restrictive penalties. A lead for CP:44 as it reaches crimes a special law singles out; not a holding on this unit."}
+ ]
+}

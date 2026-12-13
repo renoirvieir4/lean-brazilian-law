@@ -1,0 +1,21 @@
+{"batch": "penal-04",
+ "read": ["CP:155", "CP:156", "CP:157", "CP:158", "CP:159", "CP:160", "CP:161", "CP:162", "CP:163", "CP:164", "CP:165", "CP:166", "CP:167", "CP:168", "CP:168-A", "CP:169", "CP:170", "CP:171", "CP:171-A", "CP:172", "CP:173", "CP:174", "CP:175", "CP:176", "CP:177", "CP:178", "CP:179", "CP:180", "CP:180-A", "CP:181", "CP:182", "CP:183", "CP:183-A", "CP:184", "CP:186", "CP:197", "CP:198", "CP:199", "CP:200", "CP:201", "CP:202"],
+ "faults": [
+  {"kind": "contradiction",
+   "site": {"art": "CP:201", "path": ""},
+   "quote": "Participar de suspensão ou abandono coletivo de trabalho, provocando a interrupção de obra pública ou serviço de interesse coletivo",
+   "target": [
+     {"art": "CF:9", "path": "", "quote": "É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo"},
+     {"art": "CF:9", "path": "p1", "quote": "A lei definirá os serviços ou atividades essenciais"}
+   ],
+   "shape": "two rules",
+   "severity": "high",
+   "explanation": "CP 201 makes it a crime (detenção de seis meses a dois anos) to take part in a collective stoppage of work that interrupts a public work or a service of collective interest, whether or not the stoppage is abusive or the service essential. CF 9 guarantees the right to strike and leaves the decision on its timing and aims to the workers; the only limits it lets the law set are the definition of essential services and needs (§ 1) and the penalty for abuses (§ 2), so punishing a lawful strike outside essential services conflicts with it. The Constitution prevails, and because the Penal Code dates from 1940 this provision is not received for such strikes."}
+ ],
+ "holdings": [
+  {"art": "CP:201", "path": "", "case": "MI 708 (STF, 2007)", "note": "Recalled: the STF recognised the constitutional right of public servants to strike pending a specific law and applied Lei 7.783/1989 by analogy. A lead on CF 9 and CF 37 VII, not a holding on CP 201 itself."},
+  {"art": "CP:171", "path": "p2/VI", "case": "Súmula 554 (STF)", "note": "Recalled: payment of a cheque issued without funds, after the complaint is received, does not stop the criminal case. A lead only; it concerns the cheque offence, not a constitutional question."},
+  {"art": "CP:168", "path": "", "case": "Súmula Vinculante 25 (STF)", "note": "Recalled: civil arrest of the depositário infiel is unlawful whatever the form of deposit. It does not reach the criminal offence of apropriação indébita, so a lead only."},
+  {"art": "CP:159", "path": "", "case": "HC 82.959 (STF, 2006)", "note": "Recalled: the STF struck the total bar on progression of regime for hediondo crimes in Lei 8.072 art. 2 §1. CP 159 is hediondo through Lei 8.072 art. 1, not by its own text, so a lead only."}
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "art": "EC98:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "A União deve regulamentar, no prazo máximo de noventa dias contados da publicação desta Emenda, o disposto no art. 31 da EC 19/1998, para que se exerça o direito de opção nele previsto.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo máximo de noventa dias, contado a partir da data de publicação desta Emenda Constitucional",
+          "amt": "noventa dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC19:31",
+              "path": ""
+            }
+          ],
+          "quote": "Cabe à União, no prazo máximo de noventa dias, contado a partir da data de publicação desta Emenda Constitucional, regulamentar o disposto no art. 31 da Emenda Constitucional nº 19, de 4 de junho de 1998, a fim de que se exerça o direito de opção nele previsto."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "pessoa a quem assista o direito de opção",
+          "what": "Descumprido o prazo do caput, a pessoa optante faz jus ao pagamento de eventuais acréscimos remuneratórios desde o fim desse prazo, se confirmado o seu enquadramento.",
+          "cond": [
+            "descumprido o prazo do caput",
+            "confirmado o enquadramento"
+          ],
+          "exc": [],
+          "when": "desde a data de encerramento desse prazo",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC98:2",
+              "path": ""
+            }
+          ],
+          "quote": "Descumprido o prazo de que trata o caput deste artigo, a pessoa a quem assista o direito de opção fará jus ao pagamento de eventuais acréscimos remuneratórios, desde a data de encerramento desse prazo, caso se confirme o seu enquadramento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União e demais pagadores",
+          "what": "É vedado pagar acréscimo remuneratório, ressarcimento, auxílio, salário, retribuição ou valor em virtude de ato ou fato anterior ao enquadramento da pessoa optante.",
+          "cond": [],
+          "exc": [
+            "ressalvado o pagamento de que trata o § 1º deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC98:2",
+              "path": "p1"
+            }
+          ],
+          "quote": "É vedado o pagamento, a qualquer título, de acréscimo remuneratório, ressarcimento, auxílio, salário, retribuição ou valor em virtude de ato ou fato anterior à data de enquadramento da pessoa optante, ressalvado o pagamento de que trata o § 1º deste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

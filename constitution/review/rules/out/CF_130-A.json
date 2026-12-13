@@ -1,0 +1,495 @@
+{
+  "art": "CF:130-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho Nacional do Ministério Público; Presidente da República; Senado Federal",
+          "what": "O Conselho Nacional do Ministério Público tem quatorze membros, nomeados pelo Presidente da República após aprovação da escolha pela maioria absoluta do Senado Federal, na forma dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de dois anos, admitida uma recondução",
+          "amt": "quatorze membros; maioria absoluta do Senado",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho Nacional do Ministério Público compõe-se de quatorze membros nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal, para um mandato de dois anos, admitida uma recondução, sendo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Procurador-Geral da República",
+          "what": "O Procurador-Geral da República integra o Conselho Nacional do Ministério Público e o preside.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Procurador-Geral da República, que o preside;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "membros do Ministério Público da União",
+          "what": "Quatro membros do Conselho Nacional do Ministério Público são do Ministério Público da União, com representação de cada uma de suas carreiras.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quatro membros",
+          "scope": "",
+          "refs": [],
+          "quote": "quatro membros do Ministério Público da União, assegurada a representação de cada uma de suas carreiras;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "membros do Ministério Público dos Estados",
+          "what": "Três membros do Conselho Nacional do Ministério Público são do Ministério Público dos Estados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três membros",
+          "scope": "",
+          "refs": [],
+          "quote": "três membros do Ministério Público dos Estados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juízes; Supremo Tribunal Federal; Superior Tribunal de Justiça",
+          "what": "Dois juízes integram o Conselho Nacional do Ministério Público, indicados um pelo Supremo Tribunal Federal e outro pelo Superior Tribunal de Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois juízes",
+          "scope": "",
+          "refs": [],
+          "quote": "dois juízes, indicados um pelo Supremo Tribunal Federal e outro pelo Superior Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados; Conselho Federal da Ordem dos Advogados do Brasil",
+          "what": "Dois advogados integram o Conselho Nacional do Ministério Público, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois advogados",
+          "scope": "",
+          "refs": [],
+          "quote": "dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "cidadãos; Câmara dos Deputados; Senado Federal",
+          "what": "Dois cidadãos de notável saber jurídico e reputação ilibada integram o Conselho Nacional do Ministério Público, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois cidadãos",
+          "scope": "",
+          "refs": [],
+          "quote": "dois cidadãos de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministérios Públicos respectivos",
+          "what": "Os membros do Conselho oriundos do Ministério Público são indicados pelos respectivos Ministérios Públicos, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os membros do Conselho oriundos do Ministério Público serão indicados pelos respectivos Ministérios Públicos, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "cabendo lhe:",
+          "why": "The enclitic 'cabendo-lhe' is printed without its hyphen ('cabendo lhe:'); every other occurrence in the Constitution (arts. 102, 103-B § 4º, 105, 111-A § 2º, 131) reads 'cabendo-lhe'. Meaning clear; the slip is in the official compiled text.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "No exercício desse controle, o Conselho deve zelar pela autonomia funcional e administrativa do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "zelar pela autonomia funcional e administrativa do Ministério Público"
+        },
+        {
+          "kind": "power",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "O Conselho pode expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "É vedado ao Conselho adotar quaisquer medidas que atentem contra as competências do Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "No exercício desse controle, o Conselho deve zelar pela observância do art. 37.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": ""
+            }
+          ],
+          "quote": "zelar pela observância do art. 37"
+        },
+        {
+          "kind": "power",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "O Conselho pode apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da competência dos Tribunais de Contas"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "Cabe ao Conselho receber e conhecer das reclamações contra membros ou órgãos do Ministério Público da União ou dos Estados, inclusive contra seus serviços auxiliares.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da competência disciplinar e correicional da instituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber e conhecer das reclamações contra membros ou órgãos do Ministério Público da União ou dos Estados, inclusive contra seus serviços auxiliares"
+        },
+        {
+          "kind": "power",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "O Conselho pode avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, com ampla defesa.",
+          "cond": [
+            "assegurada ampla defesa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "O Conselho pode rever, de ofício ou mediante provocação, os processos disciplinares de membros do Ministério Público da União ou dos Estados julgados há menos de um ano.",
+          "cond": [
+            "processos disciplinares julgados há menos de um ano"
+          ],
+          "exc": [],
+          "when": "processos julgados há menos de um ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "rever, de ofício ou mediante provocação, os processos disciplinares de membros do Ministério Público da União ou dos Estados julgados há menos de um ano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional do Ministério Público",
+          "what": "O Conselho deve elaborar relatório anual, propondo providências sobre a situação do Ministério Público no País e sobre as atividades do Conselho; esse relatório integra a mensagem prevista no art. 84, XI.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:84",
+              "path": "XI"
+            }
+          ],
+          "quote": "elaborar relatório anual, propondo as providências que julgar necessárias sobre a situação do Ministério Público no País e as atividades do Conselho, o qual deve integrar a mensagem prevista no art. 84, XI."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho Nacional do Ministério Público; Corregedor nacional",
+          "what": "O Conselho escolhe, em votação secreta, um Corregedor nacional dentre os membros do Ministério Público que o integram.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho escolherá, em votação secreta, um Corregedor nacional, dentre os membros do Ministério Público que o integram"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Corregedor nacional",
+          "what": "É vedada a recondução do Corregedor nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a recondução"
+        },
+        {
+          "kind": "power",
+          "who": "Corregedor nacional",
+          "what": "Ao Corregedor nacional compete, além das atribuições que a lei lhe conferir, as atribuições dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competindo-lhe, além das atribuições que lhe forem conferidas pela lei, as seguintes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Corregedor nacional",
+          "what": "Ao Corregedor nacional compete receber reclamações e denúncias, de qualquer interessado, relativas aos membros do Ministério Público e de seus serviços auxiliares.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber reclamações e denúncias, de qualquer interessado, relativas aos membros do Ministério Público e dos seus serviços auxiliares;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Corregedor nacional",
+          "what": "Ao Corregedor nacional compete exercer funções executivas do Conselho e de inspeção e correição geral.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer funções executivas do Conselho, de inspeção e correição geral;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Corregedor nacional",
+          "what": "Ao Corregedor nacional compete requisitar e designar membros do Ministério Público, delegando-lhes atribuições, e requisitar servidores de órgãos do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "requisitar e designar membros do Ministério Público, delegando-lhes atribuições, e requisitar servidores de órgãos do Ministério Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente do Conselho Federal da Ordem dos Advogados do Brasil",
+          "what": "O Presidente do Conselho Federal da Ordem dos Advogados do Brasil oficia junto ao Conselho Nacional do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente do Conselho Federal da Ordem dos Advogados do Brasil oficiará junto ao Conselho."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legisladores da União e dos Estados",
+          "what": "As leis da União e dos Estados devem criar ouvidorias do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Leis da União e dos Estados criarão ouvidorias do Ministério Público"
+        },
+        {
+          "kind": "power",
+          "who": "ouvidorias do Ministério Público",
+          "what": "As ouvidorias do Ministério Público são competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Ministério Público, inclusive contra seus serviços auxiliares, representando diretamente ao Conselho Nacional do Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Ministério Público, inclusive contra seus serviços auxiliares, representando diretamente ao Conselho Nacional do Ministério Público"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

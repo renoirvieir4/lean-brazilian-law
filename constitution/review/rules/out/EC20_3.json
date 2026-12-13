@@ -1,0 +1,103 @@
+{
+  "art": "EC20:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores públicos, segurados do regime geral e seus dependentes",
+          "what": "Garante-se a aposentadoria e a pensão, a qualquer tempo, a quem tenha cumprido os requisitos até a publicação desta Emenda, com base na legislação então vigente.",
+          "cond": [
+            "cumprimento dos requisitos até a data da publicação desta Emenda"
+          ],
+          "exc": [],
+          "when": "a qualquer tempo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurada a concessão de aposentadoria e pensão, a qualquer tempo, aos servidores públicos e aos segurados do regime geral de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "servidor que completou exigências para aposentadoria integral e opta por permanecer em atividade",
+          "what": "Esse servidor fica isento da contribuição previdenciária até completar as exigências do art. 40, § 1º, III, a.",
+          "cond": [
+            "completou as exigências para aposentadoria integral",
+            "optou por permanecer em atividade"
+          ],
+          "exc": [],
+          "when": "até completar as exigências para aposentadoria do art. 40, § 1º, III, a",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "fará jus à isenção da contribuição previdenciária"
+        }
+      ],
+      "faults": [],
+      "note": "A alínea a do § 1º, III do art. 40 não existe mais no texto (EC 103/2019); o alvo é lido em CF:40 p1/III."
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidores e pensionistas abrangidos pelo caput",
+          "what": "Os proventos da aposentadoria dos servidores referidos no caput, integrais ou proporcionais ao tempo de serviço já exercido até a publicação desta Emenda, e as pensões de seus dependentes, são calculados pela legislação vigente à época em que atendidos os requisitos para a concessão, ou nas condições da legislação vigente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC20:3",
+              "path": ""
+            }
+          ],
+          "quote": "serão calculados de acordo com a legislação em vigor à época em que foram atendidas as prescrições nela estabelecidas para a concessão destes benefícios ou nas condições da legislação vigente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores e militares, inativos e pensionistas, anistiados e ex-combatentes",
+          "what": "Mantêm-se os direitos e garantias das disposições constitucionais vigentes na data de publicação desta Emenda, inclusive para quem já cumpriu os requisitos até então, observado o art. 37, XI.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 37, XI, da Constituição Federal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "São mantidos todos os direitos e garantias assegurados nas disposições constitucionais vigentes à data de publicação desta Emenda"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

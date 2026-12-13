@@ -1,0 +1,139 @@
+{
+  "art": "CF:108",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Compete aos Tribunais Regionais Federais:' introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'processar e julgar, originariamente:' introduz as alíneas a a e, cada uma com sua regra completa."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Regional Federal",
+          "what": "Compete ao Tribunal Regional Federal processar e julgar originariamente os juízes federais da sua área de jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do Ministério Público da União.",
+          "cond": [
+            "crimes comuns e de responsabilidade"
+          ],
+          "exc": [
+            "ressalvada a competência da Justiça Eleitoral"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os juízes federais da área de sua jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do Ministério Público da União, ressalvada a competência da Justiça Eleitoral;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Regional Federal",
+          "what": "Compete ao Tribunal Regional Federal processar e julgar originariamente as revisões criminais e as ações rescisórias de julgados seus ou dos juízes federais da região.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as revisões criminais e as ações rescisórias de julgados seus ou dos juízes federais da região;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Regional Federal",
+          "what": "Compete ao Tribunal Regional Federal processar e julgar originariamente os mandados de segurança e os habeas data contra ato do próprio Tribunal ou de juiz federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os mandados de segurança e os habeas data contra ato do próprio Tribunal ou de juiz federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Regional Federal",
+          "what": "Compete ao Tribunal Regional Federal processar e julgar originariamente os habeas corpus quando a autoridade coatora for juiz federal.",
+          "cond": [
+            "a autoridade coatora é juiz federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os habeas corpus, quando a autoridade coatora for juiz federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/e",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Regional Federal",
+          "what": "Compete ao Tribunal Regional Federal processar e julgar originariamente os conflitos de competência entre juízes federais vinculados ao Tribunal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os conflitos de competência entre juízes federais vinculados ao Tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal Regional Federal",
+          "what": "Compete ao Tribunal Regional Federal julgar, em grau de recurso, as causas decididas pelos juízes federais e pelos juízes estaduais no exercício da competência federal da área de sua jurisdição.",
+          "cond": [
+            "no exercício da competência federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "julgar, em grau de recurso, as causas decididas pelos juízes federais e pelos juízes estaduais no exercício da competência federal da área de sua jurisdição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

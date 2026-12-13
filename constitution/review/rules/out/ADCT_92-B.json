@@ -1,0 +1,300 @@
+{
+  "art": "ADCT:92-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legisladores das leis instituidoras do IBS (art. 156-A) e da contribuição do art. 195, V",
+          "what": "As leis que instituem o IBS e a contribuição do art. 195, V, da Constituição devem criar mecanismos, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo da Zona Franca de Manaus e das áreas de livre comércio, nos níveis da legislação dos tributos extintos.",
+          "cond": [
+            "áreas de livre comércio existentes em 31 de maio de 2023"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            },
+            {
+              "art": "ADCT:40",
+              "path": ""
+            },
+            {
+              "art": "ADCT:92-A",
+              "path": ""
+            },
+            {
+              "art": "ADCT:126",
+              "path": ""
+            },
+            {
+              "art": "ADCT:127",
+              "path": ""
+            },
+            {
+              "art": "ADCT:128",
+              "path": ""
+            },
+            {
+              "art": "ADCT:129",
+              "path": ""
+            }
+          ],
+          "quote": "estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legisladores das leis instituidoras dos tributos do caput",
+          "what": "Para assegurar o diferencial do caput devem ser utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:92-B",
+              "path": ""
+            }
+          ],
+          "quote": "serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Congresso Nacional e União",
+          "what": "Lei complementar deve instituir o Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas, constituído com recursos da União e por ela gerido, com efetiva participação do Estado, para fomentar a diversificação econômica estadual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar instituirá Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: a lei complementar do § 2º deve observar os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar do § 2º",
+          "what": "A lei complementar do Fundo do Amazonas (§ 2º) deve fixar o montante mínimo anual de aporte de recursos ao Fundo e os critérios para sua correção.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:92-B",
+              "path": "p2"
+            }
+          ],
+          "quote": "estabelecerá o montante mínimo de aporte anual de recursos ao Fundo, bem como os critérios para sua correção;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar do § 2º",
+          "what": "A lei complementar do Fundo do Amazonas (§ 2º) deve prever a possibilidade de usar recursos do Fundo para compensar perda de receita do Estado do Amazonas decorrente dos tributos dos arts. 156-A e 195, V.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            },
+            {
+              "art": "ADCT:92-B",
+              "path": "p2"
+            }
+          ],
+          "quote": "preverá a possibilidade de utilização dos recursos do Fundo para compensar eventual perda de receita do Estado do Amazonas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União (com o Estado do Amazonas)",
+          "what": "A União, por acordo com o Estado do Amazonas, pode reduzir o alcance dos instrumentos do § 1º, desde que haja aporte adicional ao Fundo e sejam asseguradas a diversificação econômica e a antecedência mínima de três anos.",
+          "cond": [
+            "mediante acordo com o Estado do Amazonas",
+            "condicionado ao aporte de recursos adicionais ao Fundo do § 2º",
+            "asseguradas a diversificação das atividades econômicas"
+          ],
+          "exc": [],
+          "when": "com antecedência mínima de 3 (três) anos",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:92-B",
+              "path": "p1"
+            },
+            {
+              "art": "ADCT:92-B",
+              "path": "p2"
+            }
+          ],
+          "quote": "poderá reduzir o alcance dos instrumentos previstos no § 1º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "leis instituidoras do IBS (art. 156-A) e da contribuição do art. 195, V (mecanismos do caput)",
+          "what": "Os mecanismos do caput (diferencial competitivo da Zona Franca de Manaus e das áreas de livre comércio) não se sujeitam aos incisos III e IV do caput do art. 149-B da Constituição: neles, o IBS e a contribuição do art. 195, V, não precisam observar as mesmas regras quanto a regimes específicos, diferenciados ou favorecidos e quanto a não cumulatividade e creditamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:149-B",
+              "path": "III"
+            },
+            {
+              "art": "CF:149-B",
+              "path": "IV"
+            },
+            {
+              "art": "ADCT:92-B",
+              "path": ""
+            }
+          ],
+          "quote": "Não se aplica aos mecanismos previstos no caput o disposto nos incisos III e IV do caput do art. 149-B da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Congresso Nacional (lei complementar)",
+          "what": "Lei complementar deve instituir o Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, constituído com recursos da União e por ela gerido, com efetiva participação desses Estados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados onde estão as áreas de livre comércio",
+          "what": "O Fundo do § 6º é integrado pelos Estados onde estão as áreas de livre comércio do caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:92-B",
+              "path": "p6"
+            },
+            {
+              "art": "ADCT:92-B",
+              "path": ""
+            }
+          ],
+          "quote": "será integrado pelos Estados onde estão localizadas as áreas de livre comércio"
+        },
+        {
+          "kind": "duty",
+          "who": "gestão do Fundo do § 6º",
+          "what": "O Fundo do § 6º observa, no que couber, o disposto no § 3º, I e II (considerados os Estados quanto ao inciso II) e no § 4º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:92-B",
+              "path": "p3/I"
+            },
+            {
+              "art": "ADCT:92-B",
+              "path": "p3/II"
+            },
+            {
+              "art": "ADCT:92-B",
+              "path": "p4"
+            }
+          ],
+          "quote": "observará, no que couber, o disposto no § 3º, I e II"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

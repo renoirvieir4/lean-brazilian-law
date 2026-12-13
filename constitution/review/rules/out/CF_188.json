@@ -1,0 +1,72 @@
+{
+  "art": "CF:188",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Público",
+          "what": "A destinação de terras públicas e devolutas deve ser compatibilizada com a política agrícola e com o plano nacional de reforma agrária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A destinação de terras públicas e devolutas será compatibilizada com a política agrícola e com o plano nacional de reforma agrária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional (aprovação prévia)",
+          "what": "A alienação ou concessão, a qualquer título, de terras públicas com área superior a dois mil e quinhentos hectares a pessoa física ou jurídica, ainda que por interposta pessoa, depende de prévia aprovação do Congresso Nacional.",
+          "cond": [
+            "terras públicas com área superior a dois mil e quinhentos hectares",
+            "alienação ou concessão a pessoa física ou jurídica, mesmo por interposta pessoa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "dois mil e quinhentos hectares",
+          "scope": "",
+          "refs": [],
+          "quote": "A alienação ou a concessão, a qualquer título, de terras públicas com área superior a dois mil e quinhentos hectares a pessoa física ou jurídica, ainda que por interposta pessoa, dependerá de prévia aprovação do Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": "Mesmo limite de 2.500 ha em CF:49 XVII. ADCT:51 fixa 3.000 ha só para a revisão de atos de 1962 a 1987; é outro objeto e outro período, sem conflito. O § 2º excetua deste parágrafo as alienações e concessões para fins de reforma agrária."
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "alienações e concessões de terras públicas para reforma agrária",
+          "what": "As alienações e concessões de terras públicas para fins de reforma agrária ficam excetuadas da exigência de aprovação prévia do Congresso Nacional.",
+          "cond": [
+            "para fins de reforma agrária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:188",
+              "path": "p1"
+            }
+          ],
+          "quote": "Excetuam-se do disposto no parágrafo anterior as alienações ou as concessões de terras públicas para fins de reforma agrária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

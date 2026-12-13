@@ -1,0 +1,45 @@
+[
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "EC20:14",
+   "path": ""
+  },
+  "quote": "fixado em R$ 1.200,00 (um mil e duzentos reais)",
+  "other": [
+   {
+    "art": "EC41:5",
+    "path": "",
+    "quote": "fixado em R$ 2.400,00 (dois mil e quatrocentos reais)"
+   }
+  ],
+  "shape": "two figures",
+  "severity": "medium",
+  "explanation": "EC 20/1998, art. 14 fixes the RGPS benefit ceiling at R$ 1.200,00 from the amendment's publication, and EC 41/2003, art. 5 fixes the same ceiling at R$ 2.400,00 from its own publication. Both are printed in force for the same benefits, and neither says it replaces the other, so the text does not decide which figure governs after 2003; reading EC 41 as an implicit revocation of EC 20 is doctrine's answer, not something the words say, and practice applies the later figure.",
+  "candidate": "pair (similarity 1.00): EC20:14 caput / EC41:5 caput"
+ },
+ {
+  "kind": "conflictingFigures",
+  "site": {
+   "art": "ADCT:116",
+   "path": "p3/II"
+  },
+  "quote": "juros reais de 0% a.a. (zero por cento ao ano) para os Municípios que, em até 18 (dezoito) meses após a promulgação deste inciso, quitarem, no mínimo, 20% (vinte por cento)",
+  "other": [
+   {
+    "art": "ADCT:116",
+    "path": "p3/III",
+    "quote": "juros reais de 1% a.a. (um por cento ao ano) para os Municípios que, em até 18 (dezoito) meses após a promulgação deste inciso, quitarem, no mínimo, 10% (dez por cento)"
+   },
+   {
+    "art": "ADCT:116",
+    "path": "p3/IV",
+    "quote": "juros reais de 2% a.a. (dois por cento ao ano) para os Municípios que, em até 18 (dezoito) meses após a promulgação deste inciso, quitarem, no mínimo, 5% (cinco por cento)"
+   }
+  ],
+  "shape": "overlapping thresholds",
+  "severity": "high",
+  "explanation": "Art. 116, § 3º, II sets real interest at 0% for municipalities that pay at least 20% of the debt within 18 months; III sets 1% for at least 10% and IV sets 2% for at least 5%. Because the thresholds are minimums, a municipality that pays 20% meets II, III and IV at once, and the text gives it 0%, 1% or 2% with nothing saying which applies. The residual clause in V (4% for those 'que não se enquadrarem nos incisos II, III ou IV') presupposes exclusive brackets that the nested 'no mínimo' thresholds do not create.",
+  "candidate": "pair (similarity 0.94): ADCT:116 p3/II / ADCT:116 p3/IV; pair (similarity 0.83): ADCT:116 p3/III / ADCT:116 p3/IV"
+ }
+]

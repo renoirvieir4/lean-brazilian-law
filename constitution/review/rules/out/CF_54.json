@@ -1,0 +1,166 @@
+{
+  "art": "CF:54",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Os Deputados e Senadores não poderão:'); os incisos I e II, com alíneas, trazem as proibições."
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('desde a expedição do diploma:'); as alíneas a) e b) trazem as proibições, com essa condição de tempo."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Deputados e Senadores",
+          "what": "Desde a expedição do diploma, Deputados e Senadores não podem firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes.",
+          "cond": [
+            "desde a expedição do diploma"
+          ],
+          "exc": [
+            "salvo quando o contrato obedecer a cláusulas uniformes"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Deputados e Senadores",
+          "what": "Desde a expedição do diploma, Deputados e Senadores não podem aceitar ou exercer cargo, função ou emprego remunerado, inclusive os demissíveis ad nutum, nas entidades da alínea a do inciso I.",
+          "cond": [
+            "desde a expedição do diploma"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:54",
+              "path": "I/a"
+            }
+          ],
+          "quote": "aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que sejam demissíveis \"ad nutum\", nas entidades constantes da alínea anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('desde a posse:'); as alíneas a) a d) trazem as proibições, com essa condição de tempo."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Deputados e Senadores",
+          "what": "Desde a posse, Deputados e Senadores não podem ser proprietários, controladores ou diretores de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público, nem nela exercer função remunerada.",
+          "cond": [
+            "desde a posse"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ser proprietários, controladores ou diretores de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público, ou nela exercer função remunerada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Deputados e Senadores",
+          "what": "Desde a posse, Deputados e Senadores não podem ocupar cargo ou função demissível ad nutum nas entidades referidas no inciso I, alínea a.",
+          "cond": [
+            "desde a posse"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:54",
+              "path": "I/a"
+            }
+          ],
+          "quote": "ocupar cargo ou função de que sejam demissíveis \"ad nutum\", nas entidades referidas no inciso I, \"a\";"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/c",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Deputados e Senadores",
+          "what": "Desde a posse, Deputados e Senadores não podem patrocinar causa em que seja interessada qualquer das entidades referidas no inciso I, alínea a.",
+          "cond": [
+            "desde a posse"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:54",
+              "path": "I/a"
+            }
+          ],
+          "quote": "patrocinar causa em que seja interessada qualquer das entidades a que se refere o inciso I, \"a\";"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/d",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Deputados e Senadores",
+          "what": "Desde a posse, Deputados e Senadores não podem ser titulares de mais de um cargo ou mandato público eletivo.",
+          "cond": [
+            "desde a posse"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mais de um cargo ou mandato público eletivo",
+          "scope": "",
+          "refs": [],
+          "quote": "ser titulares de mais de um cargo ou mandato público eletivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

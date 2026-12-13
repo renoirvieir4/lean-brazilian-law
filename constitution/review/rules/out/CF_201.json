@@ -1,0 +1,701 @@
+{
+  "art": "CF:201",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "previdência social (Regime Geral de Previdência Social)",
+          "what": "A previdência social é organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória.",
+          "cond": [
+            "observados critérios que preservem o equilíbrio financeiro e atuarial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória"
+        },
+        {
+          "kind": "duty",
+          "who": "Poder Público (Regime Geral de Previdência Social)",
+          "what": "O Regime Geral de Previdência Social atende, na forma da lei, às coberturas dos incisos I a V.",
+          "cond": [
+            "observados critérios que preservem o equilíbrio financeiro e atuarial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "I"
+            },
+            {
+              "art": "CF:201",
+              "path": "II"
+            },
+            {
+              "art": "CF:201",
+              "path": "III"
+            },
+            {
+              "art": "CF:201",
+              "path": "IV"
+            },
+            {
+              "art": "CF:201",
+              "path": "V"
+            }
+          ],
+          "quote": "e atenderá, na forma da lei, a:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurados",
+          "what": "Os segurados têm cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e de idade avançada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurados (proteção à maternidade), especialmente a gestante",
+          "what": "A previdência protege a maternidade, especialmente a gestante.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proteção à maternidade, especialmente à gestante;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador em desemprego involuntário",
+          "what": "A previdência protege o trabalhador em situação de desemprego involuntário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proteção ao trabalhador em situação de desemprego involuntário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "dependentes dos segurados de baixa renda",
+          "what": "Os dependentes dos segurados de baixa renda têm direito a salário-família e a auxílio-reclusão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuge, companheiro e dependentes do segurado",
+          "what": "Os cônjuges, companheiros e dependentes do segurado, homem ou mulher, têm direito à pensão por morte.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no § 2º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p2"
+            }
+          ],
+          "quote": "pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "legislador do Regime Geral de Previdência Social",
+          "what": "É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios do Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [
+            "ressalvada, nos termos de lei complementar, a previsão de idade e tempo de contribuição distintos da regra geral para aposentadoria exclusivamente em favor dos segurados dos incisos I e II"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p1/I"
+            },
+            {
+              "art": "CF:201",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar",
+          "what": "Por exceção ao § 1º, lei complementar pode prever idade e tempo de contribuição distintos da regra geral para a aposentadoria dos segurados com deficiência, previamente submetidos a avaliação biopsicossocial.",
+          "cond": [
+            "segurados com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p1"
+            }
+          ],
+          "quote": "com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar",
+          "what": "Por exceção ao § 1º, lei complementar pode prever idade e tempo de contribuição distintos da regra geral para a aposentadoria dos segurados cujas atividades expõem efetivamente a agentes químicos, físicos e biológicos prejudiciais à saúde.",
+          "cond": [
+            "exposição efetiva a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p1"
+            }
+          ],
+          "quote": "cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes"
+        },
+        {
+          "kind": "prohibition",
+          "who": "legislador do Regime Geral de Previdência Social",
+          "what": "Essa exposição não pode ser caracterizada por categoria profissional ou ocupação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a caracterização por categoria profissional ou ocupação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurado",
+          "what": "Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado pode ter valor mensal inferior ao salário mínimo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "salário mínimo (valor mensal mínimo)",
+          "scope": "",
+          "refs": [],
+          "quote": "Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal inferior ao salário mínimo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Público",
+          "what": "Os salários de contribuição considerados para o cálculo de benefício são atualizados na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todos os salários de contribuição considerados para o cálculo de benefício serão devidamente atualizados, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "beneficiários do Regime Geral de Previdência Social",
+          "what": "É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios definidos em lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios definidos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoa participante de regime próprio de previdência",
+          "what": "É vedada a filiação ao Regime Geral de Previdência Social, como segurado facultativo, de pessoa participante de regime próprio de previdência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a filiação ao regime geral de previdência social, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentados e pensionistas",
+          "what": "A gratificação natalina dos aposentados e pensionistas tem por base o valor dos proventos do mês de dezembro de cada ano.",
+          "cond": [],
+          "exc": [],
+          "when": "mês de dezembro de cada ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A gratificação natalina dos aposentados e pensionistas terá por base o valor dos proventos do mês de dezembro de cada ano."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurados",
+          "what": "É assegurada aposentadoria no Regime Geral de Previdência Social, nos termos da lei, obedecidas as condições dos incisos I e II.",
+          "cond": [
+            "nos termos da lei",
+            "obedecidas as condições dos incisos I e II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p7/I"
+            },
+            {
+              "art": "CF:201",
+              "path": "p7/II"
+            }
+          ],
+          "quote": "É assegurada aposentadoria no regime geral de previdência social, nos termos da lei, obedecidas as seguintes condições:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "segurado",
+          "what": "Na regra geral, a aposentadoria exige do homem 65 anos de idade e da mulher 62 anos de idade, observado tempo mínimo de contribuição.",
+          "cond": [
+            "observado tempo mínimo de contribuição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "65 (sessenta e cinco) anos (homem); 62 (sessenta e dois) anos (mulher)",
+          "scope": "para a aposentadoria no Regime Geral de Previdência Social (art. 201, § 7º)",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p7"
+            }
+          ],
+          "quote": "65 (sessenta e cinco) anos de idade, se homem, e 62 (sessenta e dois) anos de idade, se mulher, observado tempo mínimo de contribuição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "trabalhadores rurais; regime de economia familiar (produtor rural, garimpeiro e pescador artesanal)",
+          "what": "Para os trabalhadores rurais e para os que exerçam atividades em regime de economia familiar, a aposentadoria exige 60 anos de idade do homem e 55 anos de idade da mulher.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "60 (sessenta) anos (homem); 55 (cinquenta e cinco) anos (mulher)",
+          "scope": "para a aposentadoria no Regime Geral de Previdência Social (art. 201, § 7º)",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p7"
+            }
+          ],
+          "quote": "60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de idade, se mulher, para os trabalhadores rurais e para os que exerçam suas atividades em regime de economia familiar, nestes incluídos o produtor rural, o garimpeiro e o pescador artesanal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "professor com tempo de magistério na educação infantil, ensino fundamental e médio",
+          "what": "O requisito de idade do inciso I do § 7º é reduzido em cinco anos para o professor que comprove tempo de efetivo exercício do magistério na educação infantil e no ensino fundamental e médio, conforme lei complementar.",
+          "cond": [
+            "comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio, fixado em lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "5 (cinco) anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p7/I"
+            }
+          ],
+          "quote": "O requisito de idade a que se refere o inciso I do § 7º será reduzido em 5 (cinco) anos, para o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8-A",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "agente comunitário de saúde e agente de combate às endemias",
+          "what": "Para o agente comunitário de saúde e o agente de combate às endemias que comprovem 25 anos de tempo de contribuição e de efetivo exercício na atividade, a idade do inciso I do § 7º é de 57 anos (mulher) e 60 anos (homem).",
+          "cond": [
+            "comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "57 (cinquenta e sete) anos (mulher); 60 (sessenta) anos (homem); 25 (vinte e cinco) anos de contribuição",
+          "scope": "para a aposentadoria no Regime Geral de Previdência Social (art. 201, § 8º-A)",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p7/I"
+            }
+          ],
+          "quote": "será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurados e servidores de regimes próprios",
+          "what": "Para fins de aposentadoria, é assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral de Previdência Social e os regimes próprios de previdência social, e destes entre si.",
+          "cond": [],
+          "exc": [
+            "observada a compensação financeira, de acordo com os critérios estabelecidos em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral de Previdência Social e os regimes próprios de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9-A",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "militares; segurados do Regime Geral e de regimes próprios de previdência social",
+          "what": "O tempo de serviço militar das atividades dos arts. 42, 142 e 143 e o tempo de contribuição ao regime geral ou a regime próprio têm contagem recíproca para inativação militar ou aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:42",
+              "path": ""
+            },
+            {
+              "art": "CF:142",
+              "path": ""
+            },
+            {
+              "art": "CF:143",
+              "path": ""
+            }
+          ],
+          "quote": "terão contagem recíproca para fins de inativação militar ou aposentadoria"
+        },
+        {
+          "kind": "allocation",
+          "who": "regimes de previdência dos militares e demais regimes (Regime Geral e regimes próprios)",
+          "what": "A compensação financeira é devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição aos demais regimes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a compensação financeira será devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição aos demais regimes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar",
+          "what": "Lei complementar pode disciplinar a cobertura de benefícios não programados, inclusive os de acidente do trabalho, atendida concorrentemente pelo Regime Geral de Previdência Social e pelo setor privado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar poderá disciplinar a cobertura de benefícios não programados, inclusive os decorrentes de acidente do trabalho, a ser atendida concorrentemente pelo Regime Geral de Previdência Social e pelo setor privado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "empregado",
+          "what": "Os ganhos habituais do empregado, a qualquer título, são incorporados ao salário para efeito de contribuição previdenciária e de repercussão em benefícios.",
+          "cond": [
+            "nos casos e na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os ganhos habituais do empregado, a qualquer título, serão incorporados ao salário para efeito de contribuição previdenciária e conseqüente repercussão em benefícios, nos casos e na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "Lei deve instituir sistema especial de inclusão previdenciária, com alíquotas diferenciadas, para trabalhadores de baixa renda, inclusive informais, e para pessoas sem renda própria dedicadas ao trabalho doméstico em sua residência, de famílias de baixa renda.",
+          "cond": [
+            "trabalhadores de baixa renda, inclusive em informalidade, ou pessoas sem renda própria dedicadas ao trabalho doméstico em sua residência, de famílias de baixa renda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei instituirá sistema especial de inclusão previdenciária, com alíquotas diferenciadas, para atender aos trabalhadores de baixa renda"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurado de que trata o § 12",
+          "what": "A aposentadoria concedida ao segurado de que trata o § 12 tem valor de um salário mínimo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "1 (um) salário-mínimo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p12"
+            }
+          ],
+          "quote": "A aposentadoria concedida ao segurado de que trata o § 12 terá valor de 1 (um) salário-mínimo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "legislador e administração previdenciária",
+          "what": "É vedada a contagem de tempo de contribuição fictício para concessão de benefícios previdenciários e para contagem recíproca.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a contagem de tempo de contribuição fictício para efeito de concessão dos benefícios previdenciários e de contagem recíproca."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "Lei complementar estabelece vedações, regras e condições para a acumulação de benefícios previdenciários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar estabelecerá vedações, regras e condições para a acumulação de benefícios previdenciários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "empregados de consórcios públicos, empresas públicas, sociedades de economia mista e subsidiárias",
+          "what": "Os empregados dos consórcios públicos, das empresas públicas, das sociedades de economia mista e das suas subsidiárias são aposentados compulsoriamente ao atingir a idade máxima do art. 40, § 1º, II, observado o cumprimento do tempo mínimo de contribuição, na forma da lei.",
+          "cond": [
+            "observado o cumprimento do tempo mínimo de contribuição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "serão aposentados compulsoriamente, observado o cumprimento do tempo mínimo de contribuição, ao atingir a idade máxima de que trata o inciso II do § 1º do art. 40, na forma estabelecida em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

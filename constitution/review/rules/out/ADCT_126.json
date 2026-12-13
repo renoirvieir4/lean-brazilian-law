@@ -1,0 +1,159 @@
+{
+ "art": "ADCT:126",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Caput apenas fixa o início do regime (a partir de 2027) e introduz os incisos I a III, que trazem as regras."
+  },
+  {
+   "path": "I",
+   "rules": [],
+   "faults": [],
+   "note": "Caput do inciso I apenas introduz as alíneas a e b (serão cobrados), que trazem as regras."
+  },
+  {
+   "path": "I/a",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "A partir de 2027, será cobrada a contribuição prevista no art. 195, V (CBS).",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "V"
+      }
+     ],
+     "quote": "a contribuição prevista no art. 195, V, da Constituição Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I/b",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "A partir de 2027, será cobrado o imposto previsto no art. 153, VIII (imposto seletivo).",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "VIII"
+      }
+     ],
+     "quote": "o imposto previsto no art. 153, VIII, da Constituição Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "A partir de 2027, são extintas as contribuições do art. 195, I, b e IV, e a contribuição para o PIS (art. 239), desde que instituída a CBS da alínea a do inciso I.",
+     "cond": [
+      "instituição da CBS referida na alínea a do inciso I"
+     ],
+     "exc": [],
+     "when": "a partir de 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      },
+      {
+       "art": "ADCT:126",
+       "path": "I/a"
+      }
+     ],
+     "quote": "serão extintas as contribuições previstas no art. 195, I, \"b\", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea \"a\" do inciso I;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [],
+   "faults": [],
+   "note": "Caput do inciso III apenas nomeia o IPI (art. 153, IV) e introduz as alíneas a e b, que trazem as regras."
+  },
+  {
+   "path": "III/a",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "A partir de 2027, o IPI (art. 153, IV) tem alíquotas reduzidas a zero, exceto para produtos com industrialização incentivada na Zona Franca de Manaus, nos critérios de lei complementar.",
+     "cond": [],
+     "exc": [
+      "produtos com industrialização incentivada na Zona Franca de Manaus"
+     ],
+     "when": "a partir de 2027",
+     "amt": "alíquotas reduzidas a zero",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "IV"
+      }
+     ],
+     "quote": "terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III/b",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "A partir de 2027, o IPI não incide de forma cumulativa com o imposto seletivo (art. 153, VIII).",
+     "cond": [],
+     "exc": [],
+     "when": "a partir de 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:153",
+       "path": "VIII"
+      }
+     ],
+     "quote": "não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

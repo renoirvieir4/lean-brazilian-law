@@ -1,0 +1,317 @@
+{
+  "art": "CF:96",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Compete privativamente:\" introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"aos tribunais:\" introduz as alineas a a f, que carregam as regras."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tribunais",
+          "what": "Compete privativamente aos tribunais eleger seus órgãos diretivos e elaborar seus regimentos internos, dispondo sobre a competência e o funcionamento dos respectivos órgãos jurisdicionais e administrativos.",
+          "cond": [],
+          "exc": [
+            "com observância das normas de processo e das garantias processuais das partes"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "eleger seus órgãos diretivos e elaborar seus regimentos internos, com observância das normas de processo e das garantias processuais das partes, dispondo sobre a competência e o funcionamento dos respectivos órgãos jurisdicionais e administrativos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tribunais",
+          "what": "Compete privativamente aos tribunais organizar suas secretarias e serviços auxiliares e os dos juízos que lhes forem vinculados, velando pelo exercício da atividade correicional respectiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "organizar suas secretarias e serviços auxiliares e os dos juízos que lhes forem vinculados, velando pelo exercício da atividade correicional respectiva;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tribunais",
+          "what": "Compete privativamente aos tribunais prover, na forma prevista nesta Constituição, os cargos de juiz de carreira da respectiva jurisdição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prover, na forma prevista nesta Constituição, os cargos de juiz de carreira da respectiva jurisdição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tribunais",
+          "what": "Compete privativamente aos tribunais propor a criação de novas varas judiciárias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "propor a criação de novas varas judiciárias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/e",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tribunais",
+          "what": "Compete privativamente aos tribunais prover, por concurso público de provas ou de provas e títulos, os cargos necessários à administração da Justiça, salvo os de confiança definidos em lei, observado o disposto no art. 169, parágrafo único (hoje § 1º do art. 169).",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 169, parágrafo único",
+            "os cargos de confiança assim definidos em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": "p1"
+            }
+          ],
+          "quote": "prover, por concurso público de provas, ou de provas e títulos, obedecido o disposto no art. 169, parágrafo único, os cargos necessários à administração da Justiça, exceto os de confiança assim definidos em lei;"
+        }
+      ],
+      "faults": [],
+      "note": "Citação \"art. 169, parágrafo único\" ligada a CF:169 p1: o parágrafo único foi renumerado como § 1º pela EC 19/1998; o programa não acha a unidade \"pu\" do art. 169."
+    },
+    {
+      "path": "I/f",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "tribunais",
+          "what": "Compete privativamente aos tribunais conceder licença, férias e outros afastamentos a seus membros e aos juízes e servidores que lhes forem imediatamente vinculados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "conceder licença, férias e outros afastamentos a seus membros e aos juízes e servidores que lhes forem imediatamente vinculados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"propor ao Poder Legislativo respectivo, observado o disposto no art. 169:\" introduz as alineas a a d, que carregam as regras."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STF, Tribunais Superiores e Tribunais de Justiça",
+          "what": "Compete ao STF, aos Tribunais Superiores e aos Tribunais de Justiça propor ao Poder Legislativo respectivo, observado o disposto no art. 169, a alteração do número de membros dos tribunais inferiores.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 169"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": ""
+            }
+          ],
+          "quote": "a alteração do número de membros dos tribunais inferiores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STF, Tribunais Superiores e Tribunais de Justiça",
+          "what": "Compete ao STF, aos Tribunais Superiores e aos Tribunais de Justiça propor ao Poder Legislativo respectivo, observado o disposto no art. 169, a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes, inclusive dos tribunais inferiores, onde houver.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 169"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": ""
+            }
+          ],
+          "quote": "a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes, inclusive dos tribunais inferiores, onde houver;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STF, Tribunais Superiores e Tribunais de Justiça",
+          "what": "Compete ao STF, aos Tribunais Superiores e aos Tribunais de Justiça propor ao Poder Legislativo respectivo, observado o disposto no art. 169, a criação ou extinção dos tribunais inferiores.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 169"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": ""
+            }
+          ],
+          "quote": "a criação ou extinção dos tribunais inferiores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "STF, Tribunais Superiores e Tribunais de Justiça",
+          "what": "Compete ao STF, aos Tribunais Superiores e aos Tribunais de Justiça propor ao Poder Legislativo respectivo, observado o disposto no art. 169, a alteração da organização e da divisão judiciárias.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 169"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:169",
+              "path": ""
+            }
+          ],
+          "quote": "a alteração da organização e da divisão judiciárias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunais de Justiça",
+          "what": "Compete aos Tribunais de Justiça julgar os juízes estaduais e do Distrito Federal e Territórios, bem como os membros do Ministério Público, nos crimes comuns e de responsabilidade.",
+          "cond": [
+            "crimes comuns e de responsabilidade"
+          ],
+          "exc": [
+            "ressalvada a competência da Justiça Eleitoral"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos Tribunais de Justiça julgar os juízes estaduais e do Distrito Federal e Territórios, bem como os membros do Ministério Público, nos crimes comuns e de responsabilidade, ressalvada a competência da Justiça Eleitoral."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Tribunais de Justiça com mais de 170 desembargadores em efetivo exercício",
+          "what": "Nos Tribunais de Justiça com mais de 170 (cento e setenta) desembargadores em efetivo exercício, a eleição para os cargos diretivos (alínea a do inciso I) é feita entre os membros do tribunal pleno, por maioria absoluta e por voto direto e secreto.",
+          "cond": [
+            "tribunal com mais de 170 (cento e setenta) desembargadores em efetivo exercício"
+          ],
+          "exc": [],
+          "when": "mandato de 2 (dois) anos",
+          "amt": "maioria absoluta dos membros do tribunal pleno",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:96",
+              "path": "I/a"
+            }
+          ],
+          "quote": "será realizada entre os membros do tribunal pleno, por maioria absoluta e por voto direto e secreto, para um mandato de 2 (dois) anos"
+        },
+        {
+          "kind": "prohibition",
+          "who": "membros eleitos para cargos diretivos desses tribunais",
+          "what": "É vedada mais de uma recondução sucessiva ao cargo diretivo eleito nesses tribunais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "uma recondução sucessiva, no máximo",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:96",
+              "path": "I/a"
+            }
+          ],
+          "quote": "vedada mais de 1 (uma) recondução sucessiva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

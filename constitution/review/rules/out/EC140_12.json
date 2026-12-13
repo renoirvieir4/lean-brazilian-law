@@ -1,0 +1,112 @@
+{
+  "art": "EC140:12",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "ente federativo respectivo",
+          "what": "Os agentes do § 4º do art. 198 que, na promulgação, estejam vinculados ao SUS sob vínculo temporário, indireto ou precário deverão ser admitidos pelo respectivo ente federativo, com o mesmo regime jurídico dos ocupantes de cargo efetivo.",
+          "cond": [
+            "vínculo temporário, indireto ou precário com o SUS na data de promulgação",
+            "atenção básica ou vigilância epidemiológica e ambiental"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p4"
+            }
+          ],
+          "quote": "deverão ser admitidos pelo respectivo ente federativo, aplicando-se a eles o mesmo regime jurídico aplicável aos servidores ocupantes de cargo efetivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "agentes admitidos pelo ente federativo",
+          "what": "É requisito para a admissão a participação em processo seletivo público, de provas ou de provas e títulos, realizado após 14 de fevereiro de 2006, ou em anterior processo de seleção pública, nos termos do parágrafo único do art. 2º da Emenda Constitucional nº 51/2006.",
+          "cond": [
+            "processo seletivo público realizado após 14 de fevereiro de 2006, ou anterior processo de seleção pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para a admissão de que trata o caput",
+          "refs": [
+            {
+              "art": "EC51:2",
+              "path": "pu"
+            },
+            {
+              "art": "EC140:12",
+              "path": ""
+            }
+          ],
+          "quote": "É requisito para a admissão de que trata o caput deste artigo a participação em processo seletivo público, de provas ou de provas e títulos, realizado após 14 de fevereiro de 2006,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "comissão especial instituída pelo gestor local do SUS",
+          "what": "A comprovação da participação no processo seletivo do § 1º será feita por documentação idônea ou, na sua ausência, por certificação de comissão especial instituída pelo gestor local do SUS, observados os princípios da legalidade, da impessoalidade, da publicidade, da moralidade e da eficiência, na forma da lei.",
+          "cond": [
+            "ausência de documentação idônea"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:12",
+              "path": "p1"
+            }
+          ],
+          "quote": "A comprovação da participação no processo seletivo de que trata o § 1º deste artigo será feita mediante apresentação de documentação idônea ou, no caso de ausência desta, por certificação de comissão especial instituída pelo gestor local do SUS,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "entes federativos",
+          "what": "Os entes federativos deverão efetivar o disposto neste artigo até 31 de dezembro de 2028.",
+          "cond": [],
+          "exc": [],
+          "when": "até 31 de dezembro de 2028",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:12",
+              "path": ""
+            }
+          ],
+          "quote": "Os entes federativos deverão efetivar o disposto neste artigo até 31 de dezembro de 2028."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

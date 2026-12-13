@@ -1,0 +1,282 @@
+{
+  "art": "CF:34",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "A União não pode intervir nos Estados nem no Distrito Federal, salvo nos casos dos incisos I a VII deste artigo.",
+          "cond": [],
+          "exc": [
+            "casos dos incisos I a VII deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União não intervirá nos Estados nem no Distrito Federal, exceto para:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para manter a integridade nacional.",
+          "cond": [
+            "para manter a integridade nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manter a integridade nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para repelir invasão estrangeira ou de uma unidade da Federação em outra.",
+          "cond": [
+            "invasão estrangeira ou de uma unidade da Federação em outra"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "repelir invasão estrangeira ou de uma unidade da Federação em outra;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para pôr termo a grave comprometimento da ordem pública.",
+          "cond": [
+            "grave comprometimento da ordem pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "pôr termo a grave comprometimento da ordem pública;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para garantir o livre exercício de qualquer dos Poderes nas unidades da Federação.",
+          "cond": [
+            "cerceamento do livre exercício de qualquer dos Poderes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "garantir o livre exercício de qualquer dos Poderes nas unidades da Federação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"reorganizar as finanças da unidade da Federação que:\" introduz as alíneas a e b, que trazem os casos."
+    },
+    {
+      "path": "V/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir na unidade da Federação que suspender o pagamento da dívida fundada por mais de dois anos consecutivos, para reorganizar suas finanças.",
+          "cond": [
+            "suspensão do pagamento da dívida fundada por mais de dois anos consecutivos"
+          ],
+          "exc": [
+            "salvo motivo de força maior"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "suspender o pagamento da dívida fundada por mais de dois anos consecutivos, salvo motivo de força maior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir na unidade da Federação que deixar de entregar aos Municípios receitas tributárias fixadas na Constituição, dentro dos prazos da lei, para reorganizar suas finanças.",
+          "cond": [
+            "não entrega aos Municípios de receitas tributárias fixadas na Constituição"
+          ],
+          "exc": [],
+          "when": "dentro dos prazos estabelecidos em lei",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deixar de entregar aos Municípios receitas tributárias fixadas nesta Constituição, dentro dos prazos estabelecidos em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para prover a execução de lei federal, ordem ou decisão judicial.",
+          "cond": [
+            "execução de lei federal, ordem ou decisão judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prover a execução de lei federal, ordem ou decisão judicial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"assegurar a observância dos seguintes princípios constitucionais:\" introduz as alíneas a a e, que trazem os princípios."
+    },
+    {
+      "path": "VII/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para assegurar a observância da forma republicana, do sistema representativo e do regime democrático.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "forma republicana, sistema representativo e regime democrático;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para assegurar a observância dos direitos da pessoa humana.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "direitos da pessoa humana;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII/c",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para assegurar a observância da autonomia municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "autonomia municipal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII/d",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para assegurar a observância da prestação de contas da administração pública, direta e indireta.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prestação de contas da administração pública, direta e indireta."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII/e",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode intervir nos Estados e no Distrito Federal para assegurar a aplicação do mínimo exigido da receita de impostos estaduais, com transferências, em ensino e saúde.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mínimo constitucional da receita de impostos estaduais (ensino e saúde)",
+          "scope": "",
+          "refs": [],
+          "quote": "aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

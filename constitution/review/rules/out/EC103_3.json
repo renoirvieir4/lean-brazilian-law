@@ -1,0 +1,121 @@
+{
+  "art": "EC103:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor público federal (RPPS) e segurado do RGPS, e dependentes para a pensão por morte",
+          "what": "Fica assegurada, a qualquer tempo, a aposentadoria e a pensão por morte a quem tiver cumprido os requisitos até a entrada em vigor desta Emenda, observados os critérios da legislação vigente quando atendidos.",
+          "cond": [
+            "requisitos cumpridos até a data de entrada em vigor desta Emenda"
+          ],
+          "exc": [],
+          "when": "até a data de entrada em vigor desta Emenda Constitucional",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será assegurada, a qualquer tempo, desde que tenham sido cumpridos os requisitos para obtenção desses benefícios até a data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidor público federal de que trata o caput e seus dependentes",
+          "what": "Os proventos e as pensões são calculados e reajustados pela legislação em vigor à época em que atendidos os requisitos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:3",
+              "path": ""
+            }
+          ],
+          "quote": "serão calculados e reajustados de acordo com a legislação em vigor à época em que foram atendidos os requisitos nela estabelecidos para a concessão desses benefícios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado do RGPS de que trata o caput e seus dependentes",
+          "what": "Os proventos e as pensões do segurado são apurados pela legislação em vigor à época em que atendidos os requisitos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:3",
+              "path": ""
+            }
+          ],
+          "quote": "serão apurados de acordo com a legislação em vigor à época em que foram atendidos os requisitos nela estabelecidos para a concessão desses benefícios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor de que trata o caput que cumpriu requisitos de aposentadoria voluntária com regras anteriores à EC e optou por permanecer em atividade",
+          "what": "Esse servidor tem direito a abono de permanência equivalente ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória, enquanto não editada a lei federal do § 19 do art. 40 da CF.",
+          "cond": [
+            "cumpriu os requisitos de aposentadoria voluntária com base em regras anteriores à EC (art. 40, § 1º, III, a, redação anterior; EC 41/2003, arts. 2º, § 1º do art. 3º e 6º; EC 47/2005, art. 3º)",
+            "optou por permanecer em atividade"
+          ],
+          "exc": [],
+          "when": "até que entre em vigor a lei federal do § 19 do art. 40 da CF e até completar a idade para aposentadoria compulsória",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p19"
+            },
+            {
+              "art": "EC103:3",
+              "path": ""
+            },
+            {
+              "art": "EC41:2",
+              "path": ""
+            },
+            {
+              "art": "EC41:3",
+              "path": "p1"
+            },
+            {
+              "art": "EC41:6",
+              "path": ""
+            },
+            {
+              "art": "EC47:3",
+              "path": ""
+            }
+          ],
+          "quote": "fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

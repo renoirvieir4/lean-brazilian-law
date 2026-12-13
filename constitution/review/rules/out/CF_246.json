@@ -1,0 +1,32 @@
+{
+  "art": "CF:246",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória para regulamentar artigo da Constituição cuja redação tenha sido alterada por emenda promulgada entre 1º de janeiro de 1995 e a promulgação desta emenda, inclusive.",
+          "cond": [],
+          "exc": [],
+          "when": "emendas promulgadas de 1º de janeiro de 1995 até a promulgação da EC nº 32, de 2001, inclusive",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a adoção de medida provisória na regulamentação de artigo da Constituição cuja redação tenha sido alterada por meio de emenda promulgada entre 1º de janeiro de 1995 até a promulgação desta emenda, inclusive."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "até a promulgação desta emenda, inclusive",
+          "why": "In the permanent text of the Constitution, 'desta emenda' names no amendment: EC 32/2001 (as enacted) wrote art. 246 with its own self-reference. It should read 'da Emenda Constitucional nº 32, de 2001'; the date meant (its promulgation, 11 September 2001) is clear only from the amendment that gave the article its wording.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": "Janela 1995 a 2001 fechada, mas a vedação continua a valer para os artigos então alterados; não marcado como expirado."
+    }
+  ]
+}

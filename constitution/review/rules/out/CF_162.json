@@ -1,0 +1,43 @@
+{
+  "art": "CF:162",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Os entes divulgam, até o último dia do mês subsequente ao da arrecadação, os montantes de cada tributo arrecadado, os recursos recebidos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio.",
+          "cond": [],
+          "exc": [],
+          "when": "até o último dia do mês subsequente ao da arrecadação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União, os Estados, o Distrito Federal e os Municípios divulgarão, até o último dia do mês subseqüente ao da arrecadação, os montantes de cada um dos tributos arrecadados, os recursos recebidos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União e Estados",
+          "what": "Os dados divulgados pela União devem ser discriminados por Estado e por Município, e os dos Estados por Município.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os dados divulgados pela União serão discriminados por Estado e por Município; os dos Estados, por Município."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

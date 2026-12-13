@@ -1,0 +1,154 @@
+{
+  "art": "CF:176",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "As jazidas, em lavra ou não, os demais recursos minerais e os potenciais de energia hidráulica são propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito de exploração ou aproveitamento",
+          "refs": [],
+          "quote": "As jazidas, em lavra ou não, e demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União"
+        },
+        {
+          "kind": "right",
+          "who": "concessionário de lavra",
+          "what": "O concessionário tem garantida a propriedade do produto da lavra.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "garantida ao concessionário a propriedade do produto da lavra."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "pessoas e empresas (sem autorização ou concessão da União)",
+          "what": "A pesquisa e a lavra de recursos minerais e o aproveitamento dos potenciais do caput só podem ser feitos mediante autorização ou concessão da União, no interesse nacional, por brasileiros ou por empresa constituída sob as leis brasileiras e com sede e administração no País.",
+          "cond": [
+            "pesquisa, lavra ou aproveitamento dos potenciais referidos no caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:176",
+              "path": ""
+            }
+          ],
+          "quote": "somente poderão ser efetuados mediante autorização ou concessão da União, no interesse nacional, por brasileiros ou empresa constituída sob as leis brasileiras e que tenha sua sede e administração no País"
+        },
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve estabelecer as condições específicas para essas atividades quando se desenvolverem em faixa de fronteira ou em terras indígenas.",
+          "cond": [
+            "atividades desenvolvidas em faixa de fronteira ou terras indígenas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que estabelecerá as condições específicas quando essas atividades se desenvolverem em faixa de fronteira ou terras indígenas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "proprietário do solo",
+          "what": "O proprietário do solo tem assegurada participação nos resultados da lavra, na forma e no valor que a lei dispuser.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurada participação ao proprietário do solo nos resultados da lavra, na forma e no valor que dispuser a lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "autorizado de pesquisa mineral",
+          "what": "A autorização de pesquisa é sempre concedida por prazo determinado.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo determinado, fixado em cada autorização",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A autorização de pesquisa será sempre por prazo determinado,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "titulares de autorização ou concessão de pesquisa, lavra ou aproveitamento",
+          "what": "As autorizações e concessões deste artigo não podem ser cedidas ou transferidas, total ou parcialmente, sem prévia anuência do poder concedente.",
+          "cond": [],
+          "exc": [
+            "prévia anuência do poder concedente"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:176",
+              "path": "p1"
+            }
+          ],
+          "quote": "as autorizações e concessões previstas neste artigo não poderão ser cedidas ou transferidas, total ou parcialmente, sem prévia anuência do poder concedente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "titular de aproveitamento de energia renovável de capacidade reduzida",
+          "what": "O aproveitamento do potencial de energia renovável de capacidade reduzida dispensa autorização ou concessão.",
+          "cond": [
+            "energia renovável de capacidade reduzida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não dependerá de autorização ou concessão o aproveitamento do potencial de energia renovável de capacidade reduzida."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{"batch": "penal-09",
+ "read": ["L8137:20", "L8137:21", "L8137:22", "L8137:23", "L6385:27-C", "L6385:27-D", "L6385:27-E", "L6385:27-F", "L12850:1", "L12850:2", "L12850:3", "L12850:3-A", "L12850:3-B", "L12850:3-C", "L12850:4", "L12850:5", "L12850:6", "L12850:7", "L12850:8", "L12850:9", "L12850:10", "L12850:10-A", "L12850:10-B", "L12850:10-C", "L12850:10-D", "L12850:11", "L12850:12", "L12850:13", "L12850:14", "L12850:15", "L12850:16", "L12850:17", "L12850:18", "L12850:19", "L12850:20", "L12850:21", "L12850:21-A", "L12850:21-B", "L12850:22", "L12850:23", "L12850:24", "L12850:25", "L12850:26", "L12850:27", "L8176:1", "L8176:1-A", "L8176:1-B", "L8176:1-C", "L8176:1-D", "L8176:2", "L8176:4", "L8176:5", "L8176:6", "L1521:1", "L1521:2", "L1521:3", "L1521:4"],
+ "faults": [
+  {"kind": "contradiction",
+   "site": {"art": "L12850:2", "path": "p6"},
+   "quote": "acarretará ao funcionário público a perda do cargo, função, emprego ou mandato eletivo",
+   "target": [
+     {"art": "CF:55", "path": "VI", "quote": "que sofrer condenação criminal em sentença transitada em julgado"},
+     {"art": "CF:55", "path": "p2", "quote": "a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal"}
+   ],
+   "shape": "two rules",
+   "severity": "medium",
+   "explanation": "The code makes a final conviction itself cause a public employee to lose the office, function, job or elected mandate, with no step for anyone else to decide. For a Deputado or Senador the Constitution says that after a final criminal conviction the loss of the mandate is decided by the Casa, by absolute majority and after ampla defesa (CF 55, VI and § 2º), so the automatic loss cannot be followed for members of Congress; the penal notion of funcionário público (CP art. 327) is read to reach them. Neither text says which wins, but the Constitution prevails and the code's rule is unconstitutional as applied to them (Lei 12.850 is newer than 1988). Other elected offices and other public servants are not covered by CF 55, and the courts have applied the Casa's role (see holdings), so the severity is medium."}
+ ],
+ "holdings": [
+  {"art": "L12850:2", "path": "p6", "case": "AP 565 (STF, Donadon)", "note": "I recall the Court held that the loss of a deputy's mandate after a final criminal conviction is for the Câmara to decide under CF 55, VI and § 2º, not an automatic effect of the sentence. Lead for the finding above; not checked."},
+  {"art": "L12850:7", "path": "p2", "case": "Súmula Vinculante 14", "note": "I recall the defender's right of broad access to documented investigation evidence that concerns the defence, not conditioned on prior judicial authorization, save ongoing diligences. The words 'devidamente precedido de autorização judicial' are in tension with it. Not reported as a words-based fault: CF 5, LV grants 'meios e recursos a ela inerentes' without saying access is free of judicial control."},
+  {"art": "L12850:23", "path": "", "case": "Súmula Vinculante 14", "note": "Same words ('devidamente precedido de autorização judicial') as L12850:7 p2; see that note."},
+  {"art": "L12850:3", "path": "IV", "case": "RE 418.416", "note": "I recall the Court held that the sigilo of CF 5, XII protects the communication itself, not data already stored (no violation in police access to data on a seized computer). Bears on whether access to call and telematic records without court order (IV; also L12850:16 and L12850:17) conflicts with XII; the text makes a judicial-order exception only for telephone communications."},
+  {"art": "L12850:4", "path": "p6", "case": "HC 127.483", "note": "I recall the Court accepted that a delegado de polícia may take part in a colaboração agreement under Lei 12.850, with the MP's manifestation, and read it against CF 129, I. Lead only; verify the holding and its reasoning."},
+  {"art": "L12850:4", "path": "p2", "case": "ADI 5.508", "note": "As I recall, the PGR challenged the delegado's role in colaboração and perdão requests under Lei 12.850 (art. 4, §§ 2º and 6º). I do not recall the outcome."},
+  {"art": "L1521:4", "path": "a", "case": "Súmula Vinculante 7", "note": "I recall the 12% a.a. ceiling of CF 192, § 3º (revoked by EC 40/2003) was not self-applicable and needed a complementary law. The usury offence refers to the rate 'permitida por lei', so I see no figure conflict."}
+ ]
+}

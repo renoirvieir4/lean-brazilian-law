@@ -1,0 +1,91 @@
+{
+  "art": "CF:183",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "possuidor de área urbana",
+          "what": "Quem possui como sua área urbana de até duzentos e cinquenta metros quadrados, por cinco anos, sem interrupção e sem oposição, para moradia própria ou da família, adquire o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.",
+          "cond": [
+            "posse de área urbana de até duzentos e cinquenta metros quadrados",
+            "posse por cinco anos, ininterrupta e sem oposição",
+            "uso para moradia própria ou da família",
+            "não ser proprietário de outro imóvel urbano ou rural"
+          ],
+          "exc": [],
+          "when": "posse por cinco anos",
+          "amt": "duzentos e cinquenta metros quadrados (área máxima)",
+          "scope": "",
+          "refs": [],
+          "quote": "Aquele que possuir como sua área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "homem ou mulher (titulares do título)",
+          "what": "O título de domínio e a concessão de uso são conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "possuidor",
+          "what": "O mesmo possuidor não pode ser reconhecido mais de uma vez no direito de usucapião urbano previsto no caput.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:183",
+              "path": ""
+            }
+          ],
+          "quote": "Esse direito não será reconhecido ao mesmo possuidor mais de uma vez."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "imóveis públicos",
+          "what": "Imóveis públicos não podem ser adquiridos por usucapião.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os imóveis públicos não serão adquiridos por usucapião."
+        }
+      ],
+      "faults": [],
+      "note": "Mesma regra do art. 191, parágrafo único; repetição, não conflito."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "art": "EC103:16",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurado filiado ao RGPS até a entrada em vigor desta Emenda",
+          "what": "Fica assegurado o direito à aposentadoria quando preenchidos, cumulativamente, os requisitos dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fica assegurado o direito à aposentadoria quando preencher, cumulativamente, os seguintes requisitos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado filiado ao RGPS até a entrada em vigor desta Emenda",
+          "what": "Requisito de contribuição: 30 anos (mulher) e 35 anos (homem).",
+          "cond": [
+            "cumulativamente com o inciso II"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "30 anos (mulher); 35 anos (homem) de contribuição",
+          "scope": "",
+          "refs": [],
+          "quote": "30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado filiado ao RGPS até a entrada em vigor desta Emenda",
+          "what": "Requisito de idade: 56 anos (mulher) e 61 anos (homem).",
+          "cond": [
+            "cumulativamente com o inciso I"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "56 anos (mulher); 61 anos (homem)",
+          "scope": "",
+          "refs": [],
+          "quote": "idade de 56 (cinquenta e seis) anos, se mulher, e 61 (sessenta e um) anos, se homem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "segurado de que trata o caput",
+          "what": "A partir de 1º de janeiro de 2020, a idade do inciso II cresce 6 meses por ano, até 62 anos (mulher) e 65 anos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2020",
+          "amt": "6 meses por ano; até 62 anos (mulher) e 65 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:16",
+              "path": "II"
+            }
+          ],
+          "quote": "A partir de 1º de janeiro de 2020, a idade a que se refere o inciso II do caput será acrescida de 6 (seis) meses a cada ano, até atingir 62 (sessenta e dois) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "professor que comprove exclusivamente tempo de magistério na educação infantil, no ensino fundamental e médio",
+          "what": "Os requisitos de tempo de contribuição e de idade dos incisos I e II são reduzidos em 5 anos, com acréscimo de 6 meses por ano a partir de 2020, até 57 anos (mulher) e 60 anos (homem).",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 1º de janeiro de 2020, até atingirem 57 anos (mulher) e 60 anos (homem)",
+          "amt": "redução de 5 anos; acréscimo de 6 meses por ano; teto de 57 anos (mulher) e 60 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:16",
+              "path": "I"
+            },
+            {
+              "art": "EC103:16",
+              "path": "II"
+            }
+          ],
+          "quote": "o tempo de contribuição e a idade de que tratam os incisos I e II do caput deste artigo serão reduzidos em 5 (cinco) anos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "segurado de que trata o caput",
+          "what": "O valor da aposentadoria concedida nesses termos é apurado na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O valor da aposentadoria concedida nos termos do disposto neste artigo será apurado na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

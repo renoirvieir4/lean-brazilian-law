@@ -1,0 +1,227 @@
+{
+  "art": "CF:125",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estados",
+          "what": "Os Estados devem organizar sua Justiça, observados os princípios estabelecidos nesta Constituição.",
+          "cond": [],
+          "exc": [
+            "observados os princípios estabelecidos nesta Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Constituição do Estado",
+          "what": "A competência dos tribunais estaduais é definida na Constituição do Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A competência dos tribunais será definida na Constituição do Estado"
+        },
+        {
+          "kind": "procedure",
+          "who": "Tribunal de Justiça",
+          "what": "A lei de organização judiciária é de iniciativa do Tribunal de Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a lei de organização judiciária de iniciativa do Tribunal de Justiça"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estados",
+          "what": "Cabe aos Estados instituir representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados",
+          "what": "É vedado aos Estados atribuir a legitimação para agir nessa representação a um único órgão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a atribuição da legitimação para agir a um único órgão."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "legislador estadual; Tribunal de Justiça",
+          "what": "A lei estadual pode criar, por proposta do Tribunal de Justiça, a Justiça Militar estadual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei estadual poderá criar, mediante proposta do Tribunal de Justiça, a Justiça Militar estadual"
+        },
+        {
+          "kind": "organization",
+          "who": "Justiça Militar estadual; juízes de direito; Conselhos de Justiça; Tribunal de Justiça",
+          "what": "Se criada, a Justiça Militar estadual tem em primeiro grau os juízes de direito e os Conselhos de Justiça e, em segundo grau, o próprio Tribunal de Justiça ou, nos Estados em que o efetivo militar seja superior a vinte mil integrantes, um Tribunal de Justiça Militar.",
+          "cond": [
+            "Estados em que o efetivo militar seja superior a vinte mil integrantes (para o tribunal próprio)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "efetivo militar superior a vinte mil integrantes",
+          "scope": "",
+          "refs": [],
+          "quote": "constituída, em primeiro grau, pelos juízes de direito e pelos Conselhos de Justiça e, em segundo grau, pelo próprio Tribunal de Justiça, ou por Tribunal de Justiça Militar nos Estados em que o efetivo militar seja superior a vinte mil integrantes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça Militar estadual",
+          "what": "Compete à Justiça Militar estadual processar e julgar os militares dos Estados nos crimes militares definidos em lei e nas ações judiciais contra atos disciplinares militares.",
+          "cond": [],
+          "exc": [
+            "ressalvada a competência do júri quando a vítima for civil"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares"
+        },
+        {
+          "kind": "power",
+          "who": "tribunal competente",
+          "what": "Cabe ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "juízes de direito do juízo militar",
+          "what": "Os juízes de direito do juízo militar processam e julgam, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares"
+        },
+        {
+          "kind": "power",
+          "who": "Conselho de Justiça",
+          "what": "Ao Conselho de Justiça cabe processar e julgar os demais crimes militares.",
+          "cond": [
+            "sob a presidência de juiz de direito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo ao Conselho de Justiça, sob a presidência de juiz de direito, processar e julgar os demais crimes militares."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Tribunal de Justiça",
+          "what": "O Tribunal de Justiça pode funcionar descentralizadamente, constituindo Câmaras regionais, para assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Tribunal de Justiça poderá funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunal de Justiça",
+          "what": "O Tribunal de Justiça deve instalar a justiça itinerante, com audiências e demais funções da atividade jurisdicional, servindo-se de equipamentos públicos e comunitários.",
+          "cond": [
+            "nos limites territoriais da respectiva jurisdição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Tribunal de Justiça instalará a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

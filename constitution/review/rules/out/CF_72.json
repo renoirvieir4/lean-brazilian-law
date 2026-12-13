@@ -1,0 +1,74 @@
+{
+  "art": "CF:72",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Comissão mista permanente (art. 166, § 1º); autoridade governamental responsável",
+          "what": "A comissão mista permanente pode pedir à autoridade responsável, diante de indícios de despesas não autorizadas, que preste esclarecimentos no prazo de cinco dias.",
+          "cond": [
+            "indícios de despesas não autorizadas, ainda que sob forma de investimentos não programados ou subsídios não aprovados"
+          ],
+          "exc": [],
+          "when": "no prazo de cinco dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166",
+              "path": "p1"
+            }
+          ],
+          "quote": "poderá solicitar à autoridade governamental responsável que, no prazo de cinco dias, preste os esclarecimentos necessários"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Comissão mista permanente; Tribunal de Contas da União",
+          "what": "Não prestados os esclarecimentos, ou considerados insuficientes, a Comissão solicita ao Tribunal pronunciamento conclusivo sobre a matéria.",
+          "cond": [
+            "esclarecimentos não prestados ou considerados insuficientes"
+          ],
+          "exc": [],
+          "when": "no prazo de trinta dias",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não prestados os esclarecimentos, ou considerados estes insuficientes, a Comissão solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Comissão mista permanente; Congresso Nacional",
+          "what": "Se o Tribunal julgar irregular a despesa e a Comissão entender que o gasto pode causar dano irreparável ou grave lesão à economia pública, ela propõe ao Congresso Nacional a sustação.",
+          "cond": [
+            "Tribunal julga a despesa irregular",
+            "gasto pode causar dano irreparável ou grave lesão à economia pública"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Entendendo o Tribunal irregular a despesa, a Comissão, se julgar que o gasto possa causar dano irreparável ou grave lesão à economia pública, proporá ao Congresso Nacional sua sustação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

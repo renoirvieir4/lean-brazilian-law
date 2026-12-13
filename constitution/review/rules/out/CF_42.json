@@ -1,0 +1,136 @@
+{
+  "art": "CF:42",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "membros das Polícias Militares e dos Corpos de Bombeiros Militares",
+          "what": "Os membros das Polícias Militares e dos Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os membros das Polícias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "militares dos Estados, do Distrito Federal e dos Territórios",
+          "what": "Cláusula de aplicação: além do que vier a ser fixado em lei, aplicam-se a esses militares as disposições do art. 14, § 8º, do art. 40, § 9º, e do art. 142, §§ 2º e 3º.",
+          "cond": [
+            "além do que vier a ser fixado em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:14",
+              "path": "p8"
+            },
+            {
+              "art": "CF:40",
+              "path": "p9"
+            },
+            {
+              "art": "CF:142",
+              "path": "p2"
+            },
+            {
+              "art": "CF:142",
+              "path": "p3"
+            }
+          ],
+          "quote": "Aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios, além do que vier a ser fixado em lei, as disposições do art. 14, § 8º; do art. 40, § 9º; e do art. 142, §§ 2º e 3º"
+        },
+        {
+          "kind": "power",
+          "who": "lei estadual específica",
+          "what": "Cabe à lei estadual específica dispor sobre as matérias do art. 142, § 3º, inciso X, aplicadas a esses militares.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:142",
+              "path": "p3/X"
+            }
+          ],
+          "quote": "cabendo a lei estadual específica dispor sobre as matérias do art. 142, § 3º, inciso X"
+        },
+        {
+          "kind": "power",
+          "who": "Governadores dos Estados, do Distrito Federal e dos Territórios",
+          "what": "As patentes dos oficiais militares dos Estados, do Distrito Federal e dos Territórios são conferidas pelos respectivos Governadores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo as patentes dos oficiais conferidas pelos respectivos governadores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estados, Distrito Federal e Territórios (lei específica do ente)",
+          "what": "Aos pensionistas dos militares estaduais, distritais e dos Territórios aplica-se o que for fixado em lei específica do respectivo ente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aos pensionistas dos militares dos Estados, do Distrito Federal e dos Territórios aplica-se o que for fixado em lei específica do respectivo ente estatal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "militares dos Estados, do Distrito Federal e dos Territórios",
+          "what": "Cláusula de aplicação: o art. 37, XVI (acumulação de cargos) aplica-se a esses militares, com prevalência da atividade militar.",
+          "cond": [
+            "com prevalência da atividade militar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XVI"
+            }
+          ],
+          "quote": "Aplica-se aos militares dos Estados, do Distrito Federal e dos Territórios o disposto no art. 37, inciso XVI, com prevalência da atividade militar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

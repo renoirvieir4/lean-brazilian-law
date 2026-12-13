@@ -1,0 +1,107 @@
+{
+ "art": "EC106:8",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Banco Central do Brasil",
+     "what": "Durante a vigência da EC, o Banco Central edita regulamentação sobre contrapartidas exigidas ao comprar ativos de instituições financeiras, em especial as vedações dos incisos I e II.",
+     "cond": [
+      "compra de ativos de instituições financeiras nos termos do inciso II do art. 7º da EC"
+     ],
+     "exc": [],
+     "when": "durante a vigência desta EC",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:7",
+       "path": "II"
+      }
+     ],
+     "quote": "o Banco Central do Brasil editará regulamentação sobre exigências de contrapartidas ao comprar ativos de instituições financeiras"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "instituições financeiras cujos ativos o Banco Central compra",
+     "what": "É vedado pagar juros sobre o capital próprio e dividendos acima do mínimo obrigatório (lei ou estatuto vigente na data de entrada em vigor da EC).",
+     "cond": [
+      "ativos comprados pelo Banco Central nos termos do inciso II do art. 7º"
+     ],
+     "exc": [],
+     "when": "estatuto social vigente na data de entrada em vigor da EC",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:7",
+       "path": "II"
+      }
+     ],
+     "quote": "pagar juros sobre o capital próprio e dividendos acima do mínimo obrigatório estabelecido em lei ou no estatuto social vigente na data de entrada em vigor desta Emenda Constitucional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "instituições financeiras cujos ativos o Banco Central compra",
+     "what": "É vedado aumentar a remuneração fixa ou variável de diretores e membros do conselho de administração das S.A. e dos administradores das sociedades limitadas.",
+     "cond": [
+      "ativos comprados pelo Banco Central nos termos do inciso II do art. 7º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:7",
+       "path": "II"
+      }
+     ],
+     "quote": "aumentar a remuneração, fixa ou variável, de diretores e membros do conselho de administração, no caso das sociedades anônimas, e dos administradores, no caso de sociedades limitadas"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "instituições financeiras cujos ativos o Banco Central compra",
+     "what": "Para o inciso II, a remuneração variável inclui bônus, participação nos lucros, parcelas diferidas e outros incentivos associados ao desempenho.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeito do inciso II do caput deste artigo",
+     "refs": [
+      {
+       "art": "EC106:8",
+       "path": "II"
+      }
+     ],
+     "quote": "A remuneração variável referida no inciso II do caput deste artigo inclui bônus, participação nos lucros e quaisquer parcelas de remuneração diferidas e outros incentivos remuneratórios associados ao desempenho"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

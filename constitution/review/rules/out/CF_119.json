@@ -1,0 +1,106 @@
+{
+  "art": "CF:119",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunal Superior Eleitoral",
+          "what": "O Tribunal Superior Eleitoral tem no mínimo sete membros, escolhidos na forma dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "sete membros, no mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "O Tribunal Superior Eleitoral compor-se-á, no mínimo, de sete membros, escolhidos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'mediante eleição, pelo voto secreto:' introduz as alíneas a e b, cada uma com sua regra completa."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministros do Supremo Tribunal Federal; Tribunal Superior Eleitoral",
+          "what": "Três juízes do Tribunal Superior Eleitoral são eleitos pelo voto secreto dentre os Ministros do Supremo Tribunal Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três juízes",
+          "scope": "",
+          "refs": [],
+          "quote": "três juízes dentre os Ministros do Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministros do Superior Tribunal de Justiça; Tribunal Superior Eleitoral",
+          "what": "Dois juízes do Tribunal Superior Eleitoral são eleitos pelo voto secreto dentre os Ministros do Superior Tribunal de Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois juízes",
+          "scope": "",
+          "refs": [],
+          "quote": "dois juízes dentre os Ministros do Superior Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente da República; Supremo Tribunal Federal; advogados",
+          "what": "Dois juízes do Tribunal Superior Eleitoral são nomeados pelo Presidente da República dentre seis advogados de notável saber jurídico e idoneidade moral indicados pelo Supremo Tribunal Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois juízes; seis advogados indicados",
+          "scope": "",
+          "refs": [],
+          "quote": "por nomeação do Presidente da República, dois juízes dentre seis advogados de notável saber jurídico e idoneidade moral, indicados pelo Supremo Tribunal Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Tribunal Superior Eleitoral",
+          "what": "O Tribunal Superior Eleitoral elege seu Presidente e o Vice-Presidente dentre os Ministros do Supremo Tribunal Federal, e o Corregedor Eleitoral dentre os Ministros do Superior Tribunal de Justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Tribunal Superior Eleitoral elegerá seu Presidente e o Vice-Presidente dentre os Ministros do Supremo Tribunal Federal, e o Corregedor Eleitoral dentre os Ministros do Superior Tribunal de Justiça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

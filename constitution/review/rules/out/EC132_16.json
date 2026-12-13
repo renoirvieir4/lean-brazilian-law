@@ -1,0 +1,122 @@
+{
+  "art": "EC132:16",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Até que lei complementar regule o disposto no art. 155, § 1º, III ... competirá:\" introduces items I to III, which carry the competence rules and their time limit."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado da situação do bem; Distrito Federal",
+          "what": "Até que lei complementar regule o art. 155, § 1º, III, da Constituição, o imposto desse dispositivo, relativo a bens imóveis e respectivos direitos, compete ao Estado da situação do bem ou ao Distrito Federal.",
+          "cond": [
+            "bens imóveis e respectivos direitos"
+          ],
+          "exc": [],
+          "when": "até que lei complementar regule o art. 155, § 1º, III",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "relativamente a bens imóveis e respectivos direitos, ao Estado da situação do bem, ou ao Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"se o doador tiver domicílio ou residência no exterior:\" introduces alíneas a and b, which carry the rules."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado do domicílio do donatário; Distrito Federal",
+          "what": "Até que lei complementar regule o art. 155, § 1º, III, da Constituição, havendo doador com domicílio ou residência no exterior, o imposto compete ao Estado onde tiver domicílio o donatário ou ao Distrito Federal.",
+          "cond": [
+            "doador com domicílio ou residência no exterior"
+          ],
+          "exc": [],
+          "when": "até que lei complementar regule o art. 155, § 1º, III",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "ao Estado onde tiver domicílio o donatário ou ao Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado em que se encontrar o bem; Distrito Federal",
+          "what": "Até que lei complementar regule o art. 155, § 1º, III, da Constituição, se o doador tiver domicílio ou residência no exterior e o donatário também tiver domicílio ou residir no exterior, o imposto compete ao Estado em que se encontrar o bem ou ao Distrito Federal.",
+          "cond": [
+            "doador com domicílio ou residência no exterior",
+            "donatário com domicílio ou residência no exterior"
+          ],
+          "exc": [],
+          "when": "até que lei complementar regule o art. 155, § 1º, III",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "se o donatário tiver domicílio ou residir no exterior, ao Estado em que se encontrar o bem ou ao Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado do domicílio do de cujus; Estado do domicílio do sucessor ou legatário; Distrito Federal",
+          "what": "Até que lei complementar regule o art. 155, § 1º, III, da Constituição, relativamente aos bens do de cujus, ainda que situados no exterior, o imposto compete ao Estado onde ele era domiciliado ou, se domiciliado ou residente no exterior, ao Estado onde tiver domicílio o sucessor ou legatário, ou ao Distrito Federal.",
+          "cond": [
+            "bens do de cujus, ainda que situados no exterior"
+          ],
+          "exc": [],
+          "when": "até que lei complementar regule o art. 155, § 1º, III",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "relativamente aos bens do de cujus, ainda que situados no exterior, ao Estado onde era domiciliado, ou, se domiciliado ou residente no exterior, onde tiver domicílio o sucessor ou legatário, ou ao Distrito Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

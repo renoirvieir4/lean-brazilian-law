@@ -1,0 +1,188 @@
+{
+ "art": "CF:215",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "todos",
+     "what": "O Estado garante a todos o pleno exercício dos direitos culturais e o acesso às fontes da cultura nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Estado garantirá a todos o pleno exercício dos direitos culturais e acesso às fontes da cultura nacional,"
+    },
+    {
+     "kind": "duty",
+     "who": "Estado",
+     "what": "O Estado apoia e incentiva a valorização e a difusão das manifestações culturais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "apoiará e incentivará a valorização e a difusão das manifestações culturais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Estado",
+     "what": "O Estado protege as manifestações das culturas populares, indígenas e afro-brasileiras, e as de outros grupos participantes do processo civilizatório nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Estado protegerá as manifestações das culturas populares, indígenas e afro-brasileiras, e das de outros grupos participantes do processo civilizatório nacional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei (legislador)",
+     "what": "A lei disporá sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos nacionais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A lei disporá sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos nacionais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei (legislador)",
+     "what": "A lei estabelecerá o Plano Nacional de Cultura, de duração plurianual, visando ao desenvolvimento cultural do País e à integração das ações do poder público.",
+     "cond": [],
+     "exc": [],
+     "when": "duração plurianual",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A lei estabelecerá o Plano Nacional de Cultura, de duração plurianual, visando ao desenvolvimento cultural do País e à integração das ações do poder público que conduzem à:"
+    }
+   ],
+   "faults": [],
+   "note": "Os incisos I a V enunciam os objetivos do Plano Nacional de Cultura; cada um é um princípio com regra própria (p3/I a p3/V)."
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "-",
+     "what": "O Plano Nacional de Cultura, de que trata o § 3º, deve conduzir à defesa e valorização do patrimônio cultural brasileiro.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "defesa e valorização do patrimônio cultural brasileiro;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "-",
+     "what": "O Plano Nacional de Cultura, de que trata o § 3º, deve conduzir à produção, promoção e difusão de bens culturais.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "produção, promoção e difusão de bens culturais;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/III",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "-",
+     "what": "O Plano Nacional de Cultura, de que trata o § 3º, deve conduzir à formação de pessoal qualificado para a gestão da cultura em suas múltiplas dimensões.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "formação de pessoal qualificado para a gestão da cultura em suas múltiplas dimensões;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/IV",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "-",
+     "what": "O Plano Nacional de Cultura, de que trata o § 3º, deve conduzir à democratização do acesso aos bens de cultura.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "democratização do acesso aos bens de cultura;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/V",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "-",
+     "what": "O Plano Nacional de Cultura, de que trata o § 3º, deve conduzir à valorização da diversidade étnica e regional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "valorização da diversidade étnica e regional."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

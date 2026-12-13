@@ -1,0 +1,70 @@
+{
+ "art": "ADCT:45",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "refinarias em funcionamento no País",
+     "what": "As refinarias em funcionamento no País, amparadas pelo art. 43 da Lei nº 2.004, de 3 de outubro de 1953, e nas condições do seu art. 45, ficam excluídas do monopólio da refinação do art. 177, II, da Constituição.",
+     "cond": [
+      "refinarias em funcionamento no País"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:177",
+       "path": "II"
+      }
+     ],
+     "quote": "Ficam excluídas do monopólio estabelecido pelo art. 177, II, da Constituição as refinarias em funcionamento no País amparadas pelo art. 43 e nas condições do art. 45 da Lei nº 2.004, de 3 de outubro de 1953."
+    }
+   ],
+   "faults": [],
+   "note": "Os arts. 43 e 45 citados são ambos da Lei nº 2.004, de 1953 (fora do corpus); a leitura mecânica do \"art. 43\" como CF:43 é erro da máquina, não do texto."
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "Petróleo Brasileiro S.A. (Petrobrás); contratos de risco",
+     "what": "Ficam ressalvados da vedação do art. 177, § 1º, os contratos de risco com a Petrobrás para pesquisa de petróleo que estavam em vigor na data da promulgação da Constituição.",
+     "cond": [
+      "contratos em vigor na data da promulgação da Constituição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:177",
+       "path": "p1"
+      }
+     ],
+     "quote": "Ficam ressalvados da vedação do art. 177, § 1º, os contratos de risco feitos com a Petróleo Brasileiro S.A. (Petrobrás), para pesquisa de petróleo, que estejam em vigor na data da promulgação da Constituição."
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongReference",
+     "quote": "Ficam ressalvados da vedação do art. 177, § 1º",
+     "why": "A ressalva é \"da vedação do art. 177, § 1º\", mas desde a EC 9/1995 o § 1º do art. 177 diz que \"A União poderá contratar com empresas estatais ou privadas\" as atividades dos incisos I a IV: é uma permissão e não contém vedação alguma. A vedação visada (vedado à União ceder ou conceder participação na exploração de petróleo ou gás) era a redação de 1988 do § 1º, substituída pela EC 9/1995; a citação não pode ser hoje o dispositivo visado e a ressalva fica sem objeto.",
+     "other": [
+      {
+       "art": "CF:177",
+       "path": "p1"
+      }
+     ],
+     "secondReading": "added"
+    }
+   ],
+   "note": "O § 1º do art. 177, na redação da EC 9/1995, autoriza a União a contratar com empresas; a vedação de 1988 que a ressalva menciona deixou de existir (ver a falha)."
+  }
+ ]
+}

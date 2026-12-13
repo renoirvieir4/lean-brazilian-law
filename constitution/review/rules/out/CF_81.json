@@ -1,0 +1,64 @@
+{
+  "art": "CF:81",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Vagando os cargos de Presidente e Vice-Presidente, far-se-á eleição noventa dias depois de aberta a última vaga.",
+          "cond": [],
+          "exc": [],
+          "when": "noventa dias depois de aberta a última vaga",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Vagando os cargos de Presidente e Vice-Presidente da República, far-se-á eleição noventa dias depois de aberta a última vaga."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "Se a vacância ocorrer nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita pelo Congresso Nacional, na forma da lei.",
+          "cond": [
+            "vacância nos últimos dois anos do período presidencial"
+          ],
+          "exc": [],
+          "when": "trinta dias depois da última vaga",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ocorrendo a vacância nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Eleitos para Presidente e Vice-Presidente da República",
+          "what": "Em qualquer dos casos, os eleitos devem completar o período de seus antecessores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

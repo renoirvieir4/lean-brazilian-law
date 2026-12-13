@@ -1,0 +1,211 @@
+{
+  "art": "CF:202",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "previdência privada",
+          "what": "O regime de previdência privada é de caráter complementar e organizado de forma autônoma em relação ao Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social"
+        },
+        {
+          "kind": "permission",
+          "who": "participantes",
+          "what": "A adesão ao regime de previdência privada é facultativa e se baseia na constituição de reservas que garantam o benefício contratado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será facultativo, baseado na constituição de reservas que garantam o benefício contratado"
+        },
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "Lei complementar regula o regime de previdência privada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e regulado por lei complementar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "participante de planos de benefícios de entidades de previdência privada",
+          "what": "O participante tem pleno acesso às informações sobre a gestão de seu plano, assegurado pela lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:202",
+              "path": ""
+            }
+          ],
+          "quote": "assegurará ao participante de planos de benefícios de entidades de previdência privada o pleno acesso às informações relativas à gestão de seus respectivos planos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "participantes (contrato de trabalho e remuneração)",
+          "what": "As contribuições do empregador e os benefícios e condições contratuais dos planos de previdência privada não integram o contrato de trabalho dos participantes nem, salvo os benefícios já concedidos, sua remuneração.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [
+            "à exceção dos benefícios concedidos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não integram o contrato de trabalho dos participantes, assim como, à exceção dos benefícios concedidos, não integram a remuneração dos participantes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal, Municípios e entidades públicas",
+          "what": "É vedado aos entes públicos o aporte de recursos a entidade de previdência privada.",
+          "cond": [],
+          "exc": [
+            "salvo na qualidade de patrocinador"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedado o aporte de recursos a entidade de previdência privada"
+        },
+        {
+          "kind": "prohibition",
+          "who": "ente público patrocinador",
+          "what": "Como patrocinador, o ente público não pode, em hipótese alguma, ter contribuição normal superior à do segurado.",
+          "cond": [
+            "na qualidade de patrocinador"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "contribuição normal não superior à do segurado",
+          "scope": "",
+          "refs": [],
+          "quote": "em hipótese alguma, sua contribuição normal poderá exceder a do segurado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "Lei complementar disciplina a relação entre a União, os Estados, o Distrito Federal ou os Municípios, inclusive suas autarquias, fundações, sociedades de economia mista e empresas controladas direta ou indiretamente, enquanto patrocinadores de planos de benefícios previdenciários, e as entidades de previdência complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei complementar disciplinará a relação entre a União, Estados, Distrito Federal ou Municípios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "empresas privadas permissionárias e concessionárias de serviços públicos",
+          "what": "A lei complementar do § 4º aplica-se, no que couber, às empresas privadas permissionárias ou concessionárias de serviços públicos que patrocinem planos de benefícios.",
+          "cond": [
+            "quando patrocinadoras de planos de benefícios em entidades de previdência complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:202",
+              "path": "p4"
+            }
+          ],
+          "quote": "A lei complementar de que trata o § 4º aplicar-se-á, no que couber, às empresas privadas permissionárias ou concessionárias de prestação de serviços públicos, quando patrocinadoras de planos de benefícios em entidades de previdência complementar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "diretorias das entidades fechadas de previdência complementar",
+          "what": "Lei complementar estabelece os requisitos para designar os membros das diretorias das entidades fechadas de previdência complementar instituídas pelos patrocinadores do § 4º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:202",
+              "path": "p4"
+            }
+          ],
+          "quote": "Lei complementar estabelecerá os requisitos para a designação dos membros das diretorias das entidades fechadas de previdência complementar"
+        },
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "Lei complementar disciplina a inserção dos participantes nos colegiados e instâncias de decisão em que seus interesses sejam objeto de discussão e deliberação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "disciplinará a inserção dos participantes nos colegiados e instâncias de decisão em que seus interesses sejam objeto de discussão e deliberação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

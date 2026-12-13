@@ -1,0 +1,113 @@
+{
+  "art": "CF:25",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estados",
+          "what": "Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da Constituição Federal.",
+          "cond": [
+            "observância dos princípios desta Constituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estados",
+          "what": "São reservadas aos Estados as competências que não lhes sejam vedadas pela Constituição Federal.",
+          "cond": [
+            "competências não vedadas pela Constituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São reservadas aos Estados as competências que não lhes sejam vedadas por esta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estados",
+          "what": "Cabe aos Estados explorar diretamente, ou mediante concessão, os serviços locais de gás canalizado, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Cabe aos Estados explorar diretamente, ou mediante concessão, os serviços locais de gás canalizado, na forma da lei"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Presidente da República",
+          "what": "É vedada a edição de medida provisória para a regulamentação dos serviços locais de gás canalizado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a edição de medida provisória para a sua regulamentação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados",
+          "what": "Os Estados podem, mediante lei complementar, instituir regiões metropolitanas, aglomerações urbanas e microrregiões.",
+          "cond": [
+            "mediante lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Estados poderão, mediante lei complementar, instituir regiões metropolitanas, aglomerações urbanas e microrregiões"
+        },
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "Regiões metropolitanas, aglomerações urbanas e microrregiões são constituídas por agrupamentos de municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "constituídas por agrupamentos de municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

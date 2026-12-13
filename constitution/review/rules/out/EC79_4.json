@@ -1,0 +1,59 @@
+{
+  "art": "EC79:4",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "A União deve regulamentar, no prazo máximo de 180 dias contados da publicação desta Emenda, o enquadramento de servidores previsto no art. 31 da EC 19/1998 e no art. 89 do ADCT.",
+          "cond": [],
+          "exc": [],
+          "when": "no prazo máximo de 180 (cento e oitenta) dias, contado a partir da data de publicação desta Emenda Constitucional",
+          "amt": "180 (cento e oitenta) dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC19:31",
+              "path": ""
+            },
+            {
+              "art": "ADCT:89",
+              "path": ""
+            }
+          ],
+          "quote": "Cabe à União, no prazo máximo de 180 (cento e oitenta) dias, contado a partir da data de publicação desta Emenda Constitucional, regulamentar o enquadramento de servidores"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "optante (servidor ou policial que optou pelo enquadramento)",
+          "what": "Se a União não regulamentar o enquadramento no prazo do caput, o optante tem direito ao pagamento retroativo das diferenças remuneratórias desde o fim desse prazo.",
+          "cond": [
+            "a União não regulamentar o enquadramento no prazo do caput"
+          ],
+          "exc": [],
+          "when": "desde a data do encerramento do prazo para a regulamentação",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC79:4",
+              "path": ""
+            }
+          ],
+          "quote": "No caso de a União não regulamentar o enquadramento previsto no caput, o optante tem direito ao pagamento retroativo das diferenças remuneratórias desde a data do encerramento do prazo para a regulamentação referida neste artigo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

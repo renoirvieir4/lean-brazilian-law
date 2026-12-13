@@ -1,0 +1,93 @@
+{
+  "art": "CF:123",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Superior Tribunal Militar; Presidente da República; Senado Federal",
+          "what": "O Superior Tribunal Militar tem quinze Ministros vitalícios, nomeados pelo Presidente da República após aprovação da indicação pelo Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quinze Ministros vitalícios",
+          "scope": "",
+          "refs": [],
+          "quote": "compor-se-á de quinze Ministros vitalícios, nomeados pelo Presidente da República, depois de aprovada a indicação pelo Senado Federal"
+        },
+        {
+          "kind": "organization",
+          "who": "Superior Tribunal Militar",
+          "what": "Dos quinze Ministros, três são oficiais-generais da Marinha, quatro do Exército e três da Aeronáutica, todos da ativa e do posto mais elevado da carreira, e cinco são civis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três da Marinha; quatro do Exército; três da Aeronáutica; cinco civis",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo três dentre oficiais-generais da Marinha, quatro dentre oficiais-generais do Exército, três dentre oficiais-generais da Aeronáutica, todos da ativa e do posto mais elevado da carreira, e cinco dentre civis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente da República; Ministros civis",
+          "what": "Os Ministros civis do Superior Tribunal Militar são escolhidos pelo Presidente da República entre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, na forma dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "idade superior a trinta e cinco e inferior a setenta anos",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Ministros civis serão escolhidos pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, sendo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados",
+          "what": "Três Ministros civis do Superior Tribunal Militar são escolhidos entre advogados de notório saber jurídico e conduta ilibada, com mais de dez anos de efetiva atividade profissional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três; mais de dez anos",
+          "scope": "",
+          "refs": [],
+          "quote": "três dentre advogados de notório saber jurídico e conduta ilibada, com mais de dez anos de efetiva atividade profissional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juízes auditores; membros do Ministério Público da Justiça Militar",
+          "what": "Dois Ministros civis do Superior Tribunal Militar são escolhidos, por escolha paritária, entre juízes auditores e membros do Ministério Público da Justiça Militar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois, por escolha paritária",
+          "scope": "",
+          "refs": [],
+          "quote": "dois, por escolha paritária, dentre juízes auditores e membros do Ministério Público da Justiça Militar."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

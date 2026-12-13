@@ -1,0 +1,164 @@
+{
+  "art": "CF:149-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a:' introduz os incisos I a IV, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tributos dos arts. 156-A e 195, V",
+          "what": "Os tributos dos arts. 156-A e 195, V devem observar as mesmas regras quanto a fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tributos dos arts. 156-A e 195, V",
+          "what": "Os tributos dos arts. 156-A e 195, V devem observar as mesmas regras quanto às imunidades.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "imunidades;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tributos dos arts. 156-A e 195, V",
+          "what": "Os tributos dos arts. 156-A e 195, V devem observar as mesmas regras quanto a regimes específicos, diferenciados ou favorecidos de tributação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "regimes específicos, diferenciados ou favorecidos de tributação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "tributos dos arts. 156-A e 195, V",
+          "what": "Os tributos dos arts. 156-A e 195, V devem observar as mesmas regras quanto à não cumulatividade e ao creditamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "V"
+            }
+          ],
+          "quote": "regras de não cumulatividade e de creditamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "tributos dos arts. 156-A e 195, V",
+          "what": "Os tributos dos arts. 156-A e 195, V observam as imunidades do art. 150, VI.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "VI"
+            }
+          ],
+          "quote": "observarão as imunidades previstas no art. 150, VI"
+        },
+        {
+          "kind": "immunity",
+          "who": "entidades beneficentes de assistência social (isenção do art. 195, § 7º)",
+          "what": "A isenção de contribuição de que trata o art. 195, § 7º não se aplica a ambos os tributos dos arts. 156-A e 195, V.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "p7"
+            }
+          ],
+          "quote": "não se aplicando a ambos os tributos o disposto no art. 195, § 7º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

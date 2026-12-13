@@ -1,0 +1,228 @@
+{
+ "art": "EC103:23",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "dependentes de segurado do RGPS ou de servidor público federal",
+     "what": "A pensão por morte é equivalente a uma cota familiar de 50% do valor da aposentadoria recebida pelo segurado ou servidor (ou da que teria direito se aposentado por incapacidade permanente na data do óbito), acrescida de 10 pontos percentuais por dependente, até o máximo de 100%.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "cota familiar de 50%; 10 pontos percentuais por dependente; máximo de 100%",
+     "scope": "",
+     "refs": [],
+     "quote": "será equivalente a uma cota familiar de 50% (cinquenta por cento) do valor da aposentadoria recebida pelo segurado ou servidor"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "dependentes",
+     "what": "A cota de cada dependente cessa com a perda dessa qualidade e não é revertida aos demais; o valor de 100% da pensão é preservado quando restarem 5 ou mais dependentes.",
+     "cond": [
+      "perda da qualidade de dependente"
+     ],
+     "exc": [
+      "preservado o valor de 100% (cem por cento) da pensão por morte quando o número de dependentes remanescente for igual ou superior a 5 (cinco)"
+     ],
+     "when": "",
+     "amt": "100% com 5 (cinco) ou mais dependentes remanescentes",
+     "scope": "",
+     "refs": [],
+     "quote": "As cotas por dependente cessarão com a perda dessa qualidade e não serão reversíveis aos demais dependentes"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: the amounts for a dependent who is disabled are in incisos I and II, which carry the rules."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "dependente inválido ou com deficiência intelectual, mental ou grave",
+     "what": "Havendo dependente inválido ou com deficiência intelectual, mental ou grave, a pensão é de 100% da aposentadoria do segurado ou servidor (ou da que teria direito por incapacidade permanente na data do óbito), até o limite máximo de benefícios do RGPS.",
+     "cond": [
+      "existência de dependente inválido ou com deficiência intelectual, mental ou grave"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "100% (cem por cento), até o limite máximo de benefícios do RGPS",
+     "scope": "",
+     "refs": [],
+     "quote": "100% (cem por cento) da aposentadoria recebida pelo segurado ou servidor"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "dependente inválido ou com deficiência intelectual, mental ou grave",
+     "what": "Na parte do valor que supere o limite máximo de benefícios do RGPS, a pensão é uma cota familiar de 50%, acrescida de 10 pontos percentuais por dependente, até o máximo de 100%.",
+     "cond": [
+      "existência de dependente inválido ou com deficiência",
+      "valor que supere o limite máximo de benefícios do RGPS"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "cota familiar de 50%; 10 pontos percentuais por dependente; máximo de 100%",
+     "scope": "",
+     "refs": [],
+     "quote": "uma cota familiar de 50% (cinquenta por cento) acrescida de cotas de 10 (dez) pontos percentuais por dependente"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "órgão pagador da pensão",
+     "what": "Quando não restar dependente inválido ou com deficiência, a pensão é recalculada pelo caput e pelo § 1º.",
+     "cond": [
+      "não mais haver dependente inválido ou com deficiência intelectual, mental ou grave"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:23",
+       "path": ""
+      },
+      {
+       "art": "EC103:23",
+       "path": "p1"
+      }
+     ],
+     "quote": "o valor da pensão será recalculado na forma do disposto no caput e no § 1º"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "dependentes e segurados do RGPS e servidores federais",
+     "what": "A duração da pensão e das cotas, o rol de dependentes e as condições de enquadramento são os da Lei nº 8.213/1991.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão aqueles estabelecidos na Lei nº 8.213, de 24 de julho de 1991"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "dependente inválido ou com deficiência intelectual, mental ou grave",
+     "what": "A condição de dependente inválido ou com deficiência pode ser reconhecida antes do óbito do segurado, por avaliação biopsicossocial de equipe multiprofissional e interdisciplinar, com revisão periódica na forma da lei.",
+     "cond": [
+      "avaliação biopsicossocial por equipe multiprofissional e interdisciplinar",
+      "revisão periódica na forma da legislação"
+     ],
+     "exc": [],
+     "when": "antes do óbito do segurado",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "sua condição pode ser reconhecida previamente ao óbito do segurado"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "enteado e menor tutelado",
+     "what": "Para fins de recebimento da pensão por morte, equiparam-se a filho exclusivamente o enteado e o menor tutelado, desde que comprovada a dependência econômica.",
+     "cond": [
+      "comprovada a dependência econômica"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para fins de recebimento da pensão por morte",
+     "refs": [],
+     "quote": "Equiparam-se a filho, para fins de recebimento da pensão por morte, exclusivamente o enteado e o menor tutelado"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "legislador federal",
+     "what": "As regras sobre pensão deste artigo e da legislação vigente na entrada em vigor da EC podem ser alteradas por lei para o RGPS e para o regime próprio da União.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "poderão ser alteradas na forma da lei para o Regime Geral de Previdência Social e para o regime próprio de previdência social da União"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Às pensões dos dependentes de servidores estaduais, distritais e municipais aplicam-se as normas constitucionais e infraconstitucionais anteriores à EC, até que se alterem as leis dos respectivos regimes próprios.",
+     "cond": [
+      "enquanto não promovidas alterações na legislação interna do regime próprio"
+     ],
+     "exc": [],
+     "when": "enquanto não promovidas as alterações",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "enquanto não promovidas alterações na legislação interna relacionada ao respectivo regime próprio de previdência social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

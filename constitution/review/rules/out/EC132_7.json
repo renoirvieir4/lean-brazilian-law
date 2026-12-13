@@ -1,0 +1,192 @@
+{
+  "art": "EC132:7",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "A partir de 2027, a União compensa eventual redução dos valores do art. 159, I e II, causada pela substituição da arrecadação do imposto do art. 153, IV, pela do art. 153, VIII, nos termos de lei complementar.",
+          "cond": [
+            "substituição da arrecadação do imposto do art. 153, IV, pela do art. 153, VIII"
+          ],
+          "exc": [],
+          "when": "a partir de 2027",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:159",
+              "path": "I"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "IV"
+            },
+            {
+              "art": "CF:153",
+              "path": "VIII"
+            }
+          ],
+          "quote": "A partir de 2027, a União compensará eventual redução no montante dos valores entregues nos termos do art. 159, I e II, em razão da substituição da arrecadação do imposto previsto no art. 153, IV, pela arrecadação do imposto previsto no art. 153, VIII"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('A compensação de que trata o caput:'); os itens I e II carregam as regras."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "A compensação tem por referência a média dos recursos transferidos do imposto do art. 153, IV, de 2022 a 2026, atualizada conforme as alíneas a e b.",
+          "cond": [],
+          "exc": [],
+          "when": "média de 2022 a 2026",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "IV"
+            }
+          ],
+          "quote": "terá como referência a média de recursos transferidos do imposto previsto no art. 153, IV, de 2022 a 2026, atualizada:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I/a",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "Até 2027, a média é atualizada na forma da lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "até 2027",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "até 2027, na forma da lei complementar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I/b",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "A partir de 2028, a média é atualizada pela variação da arrecadação da contribuição do art. 195, V, apurada com a alíquota de referência do art. 130 do ADCT.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 2028",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "V"
+            },
+            {
+              "art": "ADCT:130",
+              "path": ""
+            }
+          ],
+          "quote": "a partir de 2028, pela variação do produto da arrecadação da contribuição prevista no art. 195, V, da Constituição Federal, apurada com base na alíquota de referência de que trata o art. 130 do Ato das Disposições Constitucionais Transitórias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União",
+          "what": "A entrega da compensação segue os mesmos critérios, prazos e garantias da entrega dos recursos do art. 159, I e II, da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:159",
+              "path": "I"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            }
+          ],
+          "quote": "observará os mesmos critérios, prazos e garantias aplicáveis à entrega de recursos de que trata o art. 159, I e II, da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Aplicam-se à compensação do caput as regras dos arts. 167, § 4º, 198, § 2º, 212 (caput e § 1º) e 212-A, II, da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167",
+              "path": "p4"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2"
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "CF:212",
+              "path": "p1"
+            },
+            {
+              "art": "CF:212-A",
+              "path": "II"
+            },
+            {
+              "art": "EC132:7",
+              "path": ""
+            }
+          ],
+          "quote": "Aplica-se à compensação de que trata o caput o disposto nos arts. 167, § 4º, 198, § 2º, 212, caput e § 1º, e 212-A, II, da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

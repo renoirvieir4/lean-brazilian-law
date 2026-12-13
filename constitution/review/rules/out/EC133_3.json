@@ -1,0 +1,52 @@
+{
+  "art": "EC133:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "partidos políticos",
+          "what": "Considera-se cumprida a aplicação de recursos em candidaturas de pessoas pretas e pardas feita pelos partidos nas eleições ocorridas até a promulgação desta Emenda, com base em lei, em outro ato normativo ou em decisão judicial.",
+          "cond": [],
+          "exc": [],
+          "when": "nas eleições ocorridas até a promulgação desta Emenda",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A aplicação de recursos de qualquer valor em candidaturas de pessoas pretas e pardas realizadas pelos partidos políticos nas eleições ocorridas até a promulgação desta Emenda Constitucional,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "partidos políticos",
+          "what": "A eficácia da regra do caput fica condicionada à aplicação, nas quatro eleições subsequentes à promulgação, a partir de 2026, do montante não aplicado para o cumprimento da cota racial nas eleições anteriores, sem prejuízo da cota fixada por esta Emenda.",
+          "cond": [
+            "aplicação do montante não aplicado nas eleições anteriores para a cota racial"
+          ],
+          "exc": [
+            "sem prejuízo do cumprimento da cota estabelecida nesta Emenda"
+          ],
+          "when": "nas 4 (quatro) eleições subsequentes à promulgação, a partir de 2026",
+          "amt": "4 (quatro) eleições",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC133:3",
+              "path": ""
+            }
+          ],
+          "quote": "A eficácia do disposto no caput deste artigo está condicionada à aplicação, nas 4 (quatro) eleições subsequentes à promulgação desta Emenda Constitucional, a partir de 2026,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

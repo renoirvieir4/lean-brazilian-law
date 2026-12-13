@@ -1,0 +1,60 @@
+{
+  "art": "CF:70",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Congresso Nacional",
+          "what": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e de suas entidades cabe ao Congresso Nacional, mediante controle externo, quanto à legalidade, legitimidade, economicidade, aplicação de subvenções e renúncia de receitas.",
+          "cond": [
+            "fiscalização da União e das entidades da administração direta e indireta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será exercida pelo Congresso Nacional, mediante controle externo"
+        },
+        {
+          "kind": "power",
+          "who": "Sistema de controle interno de cada Poder (Legislativo, Executivo e Judiciário)",
+          "what": "A mesma fiscalização cabe também ao sistema de controle interno de cada Poder.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e pelo sistema de controle interno de cada Poder"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Qualquer pessoa física ou jurídica, pública ou privada, que lide com dinheiros, bens e valores públicos da União",
+          "what": "Quem utiliza, arrecada, guarda, gerencia ou administra dinheiros, bens e valores públicos, ou pelos quais a União responda, ou assume obrigação pecuniária em nome dela, deve prestar contas.",
+          "cond": [
+            "utiliza, arrecada, guarda, gerencia ou administra dinheiros, bens e valores públicos, ou pelos quais a União responda",
+            "assume, em nome da União, obrigação de natureza pecuniária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

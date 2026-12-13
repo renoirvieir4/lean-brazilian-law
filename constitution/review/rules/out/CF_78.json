@@ -1,0 +1,59 @@
+{
+  "art": "CF:78",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente e Vice-Presidente da República; Congresso Nacional",
+          "what": "O Presidente e o Vice-Presidente tomam posse em sessão do Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tomarão posse em sessão do Congresso Nacional"
+        },
+        {
+          "kind": "duty",
+          "who": "Presidente e Vice-Presidente da República",
+          "what": "Ao tomar posse, prestam o compromisso de manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro e sustentar a união, a integridade e a independência do Brasil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prestando o compromisso de manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a independência do Brasil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Presidente ou Vice-Presidente da República",
+          "what": "Se o Presidente ou o Vice-Presidente não tiver assumido o cargo dez dias após a data fixada para a posse, o cargo é declarado vago.",
+          "cond": [
+            "não assumiu o cargo"
+          ],
+          "exc": [
+            "motivo de força maior"
+          ],
+          "when": "dez dias após a data fixada para a posse",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Se, decorridos dez dias da data fixada para a posse, o Presidente ou o Vice-Presidente, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

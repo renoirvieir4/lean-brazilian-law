@@ -1,0 +1,40 @@
+{
+  "art": "CF:190",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve regular e limitar a aquisição ou o arrendamento de propriedade rural por pessoa física ou jurídica estrangeira.",
+          "cond": [
+            "aquisição ou arrendamento de propriedade rural por pessoa estrangeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei regulará e limitará a aquisição ou o arrendamento de propriedade rural por pessoa física ou jurídica estrangeira"
+        },
+        {
+          "kind": "procedure",
+          "who": "legislador (casos de autorização do Congresso Nacional)",
+          "what": "A lei deve estabelecer os casos em que a aquisição ou o arrendamento de propriedade rural por estrangeiro depende de autorização do Congresso Nacional.",
+          "cond": [
+            "aquisição ou arrendamento de propriedade rural por pessoa estrangeira"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estabelecerá os casos que dependerão de autorização do Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

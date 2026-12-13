@@ -1,0 +1,635 @@
+{
+ "art": "ADCT:131",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "De 2029 a 2077, o produto da arrecadação do IBS dos Estados, do Distrito Federal e dos Municípios é distribuído a esses entes conforme este artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "de 2029 a 2077",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      }
+     ],
+     "quote": "De 2029 a 2077, o produto da arrecadação dos Estados, do Distrito Federal e dos Municípios com o imposto de que trata o art. 156-A da Constituição Federal será distribuído a esses entes federativos conforme o disposto neste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Serão retidos do IBS de cada ente, apurado com as alíquotas de referência do art. 130 ADCT, os percentuais dos incisos I a III, antes da aplicação do art. 158, IV, b, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": ""
+      },
+      {
+       "art": "CF:149-C",
+       "path": ""
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p4/II"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p5/I"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p5/IV"
+      },
+      {
+       "art": "CF:158",
+       "path": "IV/b"
+      }
+     ],
+     "quote": "Serão retidos do produto da arrecadação do imposto de cada Estado, do Distrito Federal e de cada Município apurada com base nas alíquotas de referência de que trata o art. 130 deste Ato das Disposições Constitucionais Transitórias"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Retenção de 80% (oitenta por cento) do produto do IBS de 2029 a 2032.",
+     "cond": [],
+     "exc": [],
+     "when": "de 2029 a 2032",
+     "amt": "80% (oitenta por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "de 2029 a 2032, 80% (oitenta por cento);"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Retenção de 90% (noventa por cento) do produto do IBS em 2033.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2033",
+     "amt": "90% (noventa por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "em 2033, 90% (noventa por cento);"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "De 2034 a 2077, a retenção é o percentual aplicado em 2033, reduzido à razão de 1/45 por ano.",
+     "cond": [],
+     "exc": [],
+     "when": "de 2034 a 2077",
+     "amt": "1/45 (um quarenta e cinco avos) por ano",
+     "scope": "",
+     "refs": [],
+     "quote": "de 2034 a 2077, percentual correspondente ao aplicado em 2033, reduzido à razão de 1/45 (um quarenta e cinco avos) por ano."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "O montante retido no § 1º é distribuído, pela lei complementar, proporcionalmente à receita média de cada ente, considerados os incisos I a III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:131",
+       "path": "p1"
+      }
+     ],
+     "quote": "Na forma estabelecida em lei complementar, o montante retido nos termos do § 1º será distribuído entre os Estados, o Distrito Federal e os Municípios proporcionalmente à receita média de cada ente federativo, devendo ser consideradas:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/I",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'no caso dos Estados:' introduz as alíneas a e b, que trazem as regras."
+  },
+  {
+   "path": "p2/I/a",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados",
+     "what": "Para os Estados, considera-se a arrecadação do ICMS (art. 155, II), após a aplicação do art. 158, IV, a, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      },
+      {
+       "art": "CF:158",
+       "path": "IV/a"
+      }
+     ],
+     "quote": "a arrecadação do imposto previsto no art. 155, II, após aplicação do disposto no art. 158, IV, \"a\", todos da Constituição Federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/I/b",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados",
+     "what": "Para os Estados, consideram-se as receitas dos fundos estaduais do art. 130, II, b, ADCT.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": "II/b"
+      }
+     ],
+     "quote": "as receitas destinadas aos fundos estaduais de que trata o art. 130, II, \"b\", deste Ato das Disposições Constitucionais Transitórias;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'no caso do Distrito Federal:' introduz as alíneas a e b, que trazem as regras."
+  },
+  {
+   "path": "p2/II/a",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Distrito Federal",
+     "what": "Para o Distrito Federal, considera-se a arrecadação do ICMS (art. 155, II).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "a arrecadação do imposto previsto no art. 155, II, da Constituição Federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II/b",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Distrito Federal",
+     "what": "Para o Distrito Federal, considera-se a arrecadação do ISS (art. 156, III).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156",
+       "path": "III"
+      }
+     ],
+     "quote": "a arrecadação do imposto previsto no art. 156, III, da Constituição Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: 'no caso dos Municípios:' introduz as alíneas a e b, que trazem as regras."
+  },
+  {
+   "path": "p2/III/a",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Municípios",
+     "what": "Para os Municípios, considera-se a arrecadação do ISS (art. 156, III).",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156",
+       "path": "III"
+      }
+     ],
+     "quote": "a arrecadação do imposto previsto no art. 156, III, da Constituição Federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III/b",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Municípios",
+     "what": "Para os Municípios, considera-se a parcela creditada na forma do art. 158, IV, a, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:158",
+       "path": "IV/a"
+      }
+     ],
+     "quote": "a parcela creditada na forma do art. 158, IV, \"a\", da Constituição Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados e Municípios",
+     "what": "Os recursos distribuídos aos Estados na forma do § 2º, I, deste artigo não se sujeitam à repartição com os Municípios prevista no art. 158, IV, b, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:158",
+       "path": "IV/b"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/I"
+      }
+     ],
+     "quote": "Não se aplica o disposto no art. 158, IV, \"b\", da Constituição Federal aos recursos distribuídos na forma do § 2º, I, deste artigo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "A parcela não retida no § 1º, após a retenção do art. 132 ADCT, é distribuída a cada Estado, ao Distrito Federal e a cada Município segundo a lei complementar do art. 156-A, § 5º, I, CF, computada a variação da alíquota fixada pelo ente em relação à de referência.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:132",
+       "path": ""
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p5/I"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p1"
+      }
+     ],
+     "quote": "será distribuída a cada Estado, ao Distrito Federal e a cada Município de acordo com os critérios da lei complementar de que trata o art. 156-A, § 5º, I, da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "lei complementar",
+     "what": "Os recursos deste artigo são distribuídos nos termos de lei complementar, aplicando-se as regras dos incisos I a III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os recursos de que trata este artigo serão distribuídos nos termos estabelecidos em lei complementar, aplicando-se o seguinte:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Os valores distribuídos constituem a base de cálculo dos fundos do art. 212-A, II, CF, observadas as alíneas a a c.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      }
+     ],
+     "quote": "constituirão a base de cálculo dos fundos de que trata o art. 212-A, II, da Constituição Federal, observado que:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I/a",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados",
+     "what": "Para os Estados, o percentual do art. 212-A, II, CF é aplicado proporcionalmente à razão entre a soma dos valores distribuídos nos termos do § 2º, I, a, e do § 4º e a soma dos valores distribuídos nos termos do § 2º, I e do § 4º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/I/a"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p4"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/I"
+      }
+     ],
+     "quote": "para os Estados, o percentual de que trata o art. 212-A, II, será aplicado proporcionalmente à razão entre a soma dos valores distribuídos a cada ente nos termos do § 2º, I, \"a\", e do § 4º, e a soma dos valores distribuídos nos termos do § 2º, I e do § 4º;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I/b",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Distrito Federal",
+     "what": "Para o Distrito Federal, o percentual do art. 212-A, II, CF é aplicado proporcionalmente à razão entre a soma dos valores distribuídos nos termos do § 2º, II, a, e do § 4º e a soma dos valores distribuídos nos termos do § 2º, II, e do § 4º, considerada, em ambas as somas, somente a parcela estadual dos valores do § 4º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/II/a"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p4"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/II"
+      }
+     ],
+     "quote": "para o Distrito Federal, o percentual de que trata o art. 212-A, II, será aplicado proporcionalmente à razão entre a soma dos valores distribuídos nos termos do § 2º, II, \"a\", e do § 4º"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/I/c",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Municípios",
+     "what": "Para os Municípios, o percentual do art. 212-A, II, CF é aplicado proporcionalmente à razão entre a soma dos valores do § 2º, III, b, e a soma dos valores do § 2º, III.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:212-A",
+       "path": "II"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/III/b"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/III"
+      }
+     ],
+     "quote": "para os Municípios, o percentual de que trata o art. 212-A, II, será aplicado proporcionalmente à razão entre a soma dos valores distribuídos nos termos do § 2º, III, \"b\", e a soma dos valores distribuídos nos termos do § 2º, III;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Os valores constituem as bases de cálculo dos arts. 29-A, 198, § 2º, 204, parágrafo único, 212 e 216, § 6º, CF, excetuados os valores do § 2º, I, b.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:29-A",
+       "path": ""
+      },
+      {
+       "art": "CF:198",
+       "path": "p2"
+      },
+      {
+       "art": "CF:204",
+       "path": "pu"
+      },
+      {
+       "art": "CF:212",
+       "path": ""
+      },
+      {
+       "art": "CF:216",
+       "path": "p6"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/I/b"
+      }
+     ],
+     "quote": "constituirão as bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212 e 216, § 6º, da Constituição Federal, excetuados os valores distribuídos nos termos do § 2º, I, \"b\";"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5/III",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Os valores podem ser vinculados para garantias de operações de crédito por antecipação de receita (art. 165, § 8º, CF), para pagamento de débitos com a União e para garantia ou contragarantia a ela, nos termos do art. 167, § 4º, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p8"
+      },
+      {
+       "art": "CF:167",
+       "path": "p4"
+      }
+     ],
+     "quote": "poderão ser vinculados para prestação de garantias às operações de crédito por antecipação de receita previstas no art. 165, § 8º, para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia, nos termos do art. 167, § 4º, todos da Constituição Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Durante o período do caput, não podem fixar alíquotas próprias do IBS inferiores às necessárias para garantir as retenções do § 1º e do art. 132 ADCT.",
+     "cond": [],
+     "exc": [],
+     "when": "durante o período do caput (2029 a 2077)",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "ADCT:132",
+       "path": ""
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p1"
+      },
+      {
+       "art": "ADCT:131",
+       "path": ""
+      }
+     ],
+     "quote": "é vedado aos Estados, ao Distrito Federal e aos Municípios fixar alíquotas próprias do imposto de que trata o art. 156-A da Constituição Federal inferiores às necessárias"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

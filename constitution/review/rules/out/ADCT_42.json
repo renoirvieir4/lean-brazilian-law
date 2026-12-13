@@ -1,0 +1,79 @@
+{
+ "art": "ADCT:42",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: durante 40 anos, a União aplica dos recursos da irrigação os percentuais dos incisos I e II."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (recursos da irrigação)",
+     "what": "Durante 40 anos, a União aplica 20% dos recursos destinados à irrigação na Região Centro-Oeste.",
+     "cond": [],
+     "exc": [],
+     "when": "durante 40 anos",
+     "amt": "20%",
+     "scope": "",
+     "refs": [],
+     "quote": "20% (vinte por cento) na Região Centro-Oeste;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (recursos da irrigação)",
+     "what": "Durante 40 anos, a União aplica 50% dos recursos destinados à irrigação na Região Nordeste, preferencialmente no Semiárido.",
+     "cond": [],
+     "exc": [],
+     "when": "durante 40 anos",
+     "amt": "50%",
+     "scope": "",
+     "refs": [],
+     "quote": "50% (cinquenta por cento) na Região Nordeste, preferencialmente no Semiárido."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (projetos de irrigação para agricultores familiares)",
+     "what": "No mínimo 50% dos percentuais dos incisos I e II são destinados a projetos de irrigação que beneficiem agricultores familiares.",
+     "cond": [
+      "agricultores familiares que atendam aos requisitos da legislação específica"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "no mínimo 50%",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:42",
+       "path": "I"
+      },
+      {
+       "art": "ADCT:42",
+       "path": "II"
+      }
+     ],
+     "quote": "Dos percentuais previstos nos incisos I e II do caput, no mínimo 50% (cinquenta por cento) serão destinados a projetos de irrigação que beneficiem agricultores familiares que atendam aos requisitos previstos em legislação específica."
+    }
+   ],
+   "faults": [],
+   "note": "Os incisos I e II somam 70% (20% + 50%) e o caput não declara total; sem total declarado não há soma a conferir. Sem falha."
+  }
+ ]
+}

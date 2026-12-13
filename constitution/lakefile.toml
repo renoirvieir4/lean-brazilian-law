@@ -1,0 +1,15 @@
+name = "lean-brazilian-federal-constitution"
+version = "0.1.0"
+testDriver = "cases"
+defaultTargets = ["BrConst"]
+
+[[lean_lib]]
+name = "BrConst"
+
+[[lean_exe]]
+name = "cases"
+root = "BrConst.Run"
+
+# Optional review data shared by the two codes and the combined audit.
+[[lean_lib]]
+name = "BrReview"

@@ -1,0 +1,138 @@
+{
+  "art": "ADCT:57",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados e Municípios devedores de contribuições previdenciárias",
+          "what": "Os débitos previdenciários até 30 de junho de 1988 são liquidados, com correção monetária, em cento e vinte parcelas mensais, desde que os devedores requeiram o parcelamento e iniciem o pagamento em cento e oitenta dias da promulgação da Constituição.",
+          "cond": [
+            "devedores requeiram o parcelamento",
+            "início do pagamento no prazo de cento e oitenta dias da promulgação da Constituição"
+          ],
+          "exc": [],
+          "when": "pagamento iniciado em cento e oitenta dias a contar da promulgação da Constituição",
+          "amt": "cento e vinte parcelas mensais",
+          "scope": "",
+          "refs": [],
+          "quote": "serão liquidados, com correção monetária, em cento e vinte parcelas mensais,"
+        },
+        {
+          "kind": "immunity",
+          "who": "Estados e Municípios devedores de contribuições previdenciárias",
+          "what": "No parcelamento desses débitos previdenciários são dispensados os juros e multas incidentes sobre eles.",
+          "cond": [
+            "mesmas condições do parcelamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dispensados os juros e multas sobre eles incidentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados e Municípios devedores",
+          "what": "Nos dois primeiros anos, o montante pago não é inferior a cinco por cento do débito consolidado e atualizado; o restante é dividido em parcelas mensais de igual valor.",
+          "cond": [],
+          "exc": [],
+          "when": "cada um dos dois primeiros anos",
+          "amt": "cinco por cento do total do débito consolidado e atualizado",
+          "scope": "",
+          "refs": [],
+          "quote": "O montante a ser pago em cada um dos dois primeiros anos não será inferior a cinco por cento do total do débito consolidado e atualizado, sendo o restante dividido em parcelas mensais de igual valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "devedores (Estados e Municípios)",
+          "what": "A liquidação pode incluir pagamentos por cessão de bens e prestação de serviços, nos termos da Lei nº 7.578.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A liquidação poderá incluir pagamentos na forma de cessão de bens e prestação de serviços"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estados e Municípios devedores",
+          "what": "Em garantia do parcelamento, Estados e Municípios devem consignar, anualmente, nos orçamentos as dotações necessárias ao pagamento dos débitos.",
+          "cond": [],
+          "exc": [],
+          "when": "anualmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Em garantia do cumprimento do parcelamento, os Estados e os Municípios consignarão, anualmente, nos respectivos orçamentos as dotações necessárias ao pagamento de seus débitos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Estados e Municípios devedores",
+          "what": "Descumprida qualquer condição do parcelamento, o débito vence por inteiro e passa a incidir juros de mora.",
+          "cond": [
+            "descumprimento de qualquer condição do parcelamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Descumprida qualquer das condições estabelecidas para concessão do parcelamento, o débito será considerado vencido em sua totalidade, sobre ele incidindo juros de mora"
+        },
+        {
+          "kind": "allocation",
+          "who": "Estados e Municípios devedores; previdência social",
+          "what": "Nesse caso, a parcela dos Fundos de Participação dos Estados e Municípios devedores é bloqueada e repassada à previdência social para pagamento dos débitos.",
+          "cond": [
+            "descumprimento de condição do parcelamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:159",
+              "path": "I"
+            }
+          ],
+          "quote": "parcela dos recursos correspondentes aos Fundos de Participação, destinada aos Estados e Municípios devedores, será bloqueada e repassada à previdência social para pagamento de seus débitos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

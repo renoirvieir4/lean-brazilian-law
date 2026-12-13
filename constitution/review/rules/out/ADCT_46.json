@@ -1,0 +1,117 @@
+{
+  "art": "ADCT:46",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credores de entidades submetidas a intervenção ou liquidação extrajudicial",
+          "what": "Os créditos junto a entidades submetidas a intervenção ou liquidação extrajudicial, mesmo convertidas em falência, são sujeitos à correção monetária desde o vencimento até o efetivo pagamento, sem interrupção ou suspensão.",
+          "cond": [
+            "créditos junto a entidades em intervenção ou liquidação extrajudicial"
+          ],
+          "exc": [],
+          "when": "desde o vencimento até o efetivo pagamento",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São sujeitos à correção monetária desde o vencimento, até seu efetivo pagamento, sem interrupção ou suspensão, os créditos junto a entidades submetidas aos regimes de intervenção ou liquidação extrajudicial, mesmo quando esses regimes sejam convertidos em falência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('O disposto neste artigo aplica-se também:'); the incisos I to IV carry the rules."
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credores de operações posteriores à decretação dos regimes",
+          "what": "A correção monetária do art. 46 também se aplica às operações realizadas depois da decretação dos regimes de intervenção ou liquidação referidos no caput.",
+          "cond": [
+            "operações posteriores à decretação dos regimes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:46",
+              "path": ""
+            }
+          ],
+          "quote": "às operações realizadas posteriormente à decretação dos regimes referidos no \"caput\" deste artigo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "credores em operações de crédito, garantia de depósitos e compra de obrigações",
+          "what": "A correção monetária do art. 46 também se aplica às operações de empréstimo, financiamento, refinanciamento, assistência financeira de liquidez, cessão ou sub-rogação de créditos ou cédulas hipotecárias, efetivação de garantia de depósitos do público ou de compra de obrigações passivas, inclusive as realizadas com recursos de fundos que tenham essas destinações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "às operações de empréstimo, financiamento, refinanciamento, assistência financeira de liquidez, cessão ou sub-rogação de créditos ou cédulas hipotecárias, efetivação de garantia de depósitos do público ou de compra de obrigações passivas, inclusive as realizadas com recursos de fundos que tenham essas destinações;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "credores",
+          "what": "A correção monetária do art. 46 também se aplica aos créditos anteriores à promulgação da Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "créditos anteriores à promulgação da Constituição",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos créditos anteriores à promulgação da Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/IV",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "entidades da administração pública (credoras)",
+          "what": "A correção monetária do art. 46 também se aplica aos créditos das entidades da administração pública anteriores à promulgação da Constituição que não tenham sido liquidados até 1 de janeiro de 1988.",
+          "cond": [
+            "créditos não liquidados"
+          ],
+          "exc": [],
+          "when": "créditos não liquidados até 1 de janeiro de 1988",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aos créditos das entidades da administração pública anteriores à promulgação da Constituição, não liquidados até 1 de janeiro de 1988."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

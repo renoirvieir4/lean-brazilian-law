@@ -1,0 +1,133 @@
+{
+  "art": "ADCT:87",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "débitos consignados em precatório judiciário",
+          "what": "Para o § 3º do art. 100 da Constituição e para o art. 78 do ADCT, são de pequeno valor, até a publicação das leis definidoras pelos entes federados, os débitos em precatório até os limites dos incisos I e II, observado o § 4º do art. 100.",
+          "cond": [
+            "até a publicação oficial das leis definidoras pelos entes da Federação",
+            "observado o § 4º do art. 100 da CF"
+          ],
+          "exc": [],
+          "when": "até que se dê a publicação oficial das respectivas leis definidoras",
+          "amt": "",
+          "scope": "para efeito do § 3º do art. 100 da CF e do art. 78 do ADCT",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            },
+            {
+              "art": "ADCT:78",
+              "path": ""
+            },
+            {
+              "art": "CF:100",
+              "path": "p4"
+            }
+          ],
+          "quote": "serão considerados de pequeno valor, até que se dê a publicação oficial das respectivas leis definidoras pelos entes da Federação"
+        }
+      ],
+      "faults": [],
+      "note": "O § 4º do art. 100 citado era, na redação da EC 37/2002 (que o incluiu), a vedação de fracionamento, hoje no § 8º; o atual § 4º (leis próprias de pequeno valor, com mínimo igual ao maior benefício do RGPS) também se ajusta à frase, por isso a citação não é tratada como falha."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Fazenda dos Estados e do Distrito Federal",
+          "what": "Até a publicação da lei definidora, são de pequeno valor os débitos em precatório de até quarenta salários-mínimos perante a Fazenda dos Estados e do Distrito Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "quarenta salários-mínimos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "quarenta salários-mínimos, perante a Fazenda dos Estados e do Distrito Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Fazenda dos Municípios",
+          "what": "Até a publicação da lei definidora, são de pequeno valor os débitos em precatório de até trinta salários-mínimos perante a Fazenda dos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "trinta salários-mínimos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "trinta salários-mínimos, perante a Fazenda dos Municípios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazendas Públicas devedoras",
+          "what": "Se a execução ultrapassar o limite de pequeno valor, o pagamento far-se-á sempre por meio de precatório.",
+          "cond": [
+            "execução acima do limite de pequeno valor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "Se o valor da execução ultrapassar o estabelecido neste artigo, o pagamento far-se-á, sempre, por meio de precatório"
+        },
+        {
+          "kind": "permission",
+          "who": "parte exequente",
+          "what": "O credor pode renunciar ao valor excedente do limite para receber o saldo sem precatório, na forma do § 3º do art. 100 da Constituição.",
+          "cond": [
+            "execução acima do limite de pequeno valor"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "sendo facultada à parte exeqüente a renúncia ao crédito do valor excedente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

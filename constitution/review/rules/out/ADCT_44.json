@@ -1,0 +1,107 @@
+{
+ "art": "ADCT:44",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "empresas brasileiras titulares de autorização de pesquisa, concessão de lavra e aproveitamento hidráulico",
+     "what": "Essas empresas têm quatro anos, a partir da promulgação, para cumprir os requisitos do art. 176, § 1º.",
+     "cond": [],
+     "exc": [],
+     "when": "quatro anos a partir da promulgação da Constituição",
+     "amt": "quatro anos",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:176",
+       "path": "p1"
+      }
+     ],
+     "quote": "terão quatro anos, a partir da promulgação da Constituição, para cumprir os requisitos do art. 176, § 1º."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "empresas brasileiras",
+     "what": "Ressalvadas as disposições de interesse nacional, as empresas brasileiras ficam dispensadas do art. 176, § 1º, se destinarem o produto da lavra e do beneficiamento à industrialização no território nacional.",
+     "cond": [
+      "produto da lavra e beneficiamento destinado à industrialização no território nacional"
+     ],
+     "exc": [
+      "disposições de interesse nacional previstas no texto constitucional"
+     ],
+     "when": "no prazo de até quatro anos da data da promulgação da Constituição",
+     "amt": "quatro anos",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:176",
+       "path": "p1"
+      }
+     ],
+     "quote": "as empresas brasileiras ficarão dispensadas do cumprimento do disposto no art. 176, § 1º, desde que, no prazo de até quatro anos da data da promulgação da Constituição, tenham o produto de sua lavra e beneficiamento destinado a industrialização no território nacional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "empresas brasileiras titulares de concessão de energia hidráulica",
+     "what": "As empresas brasileiras titulares de concessão de energia hidráulica para uso em seu processo de industrialização ficam dispensadas do art. 176, § 1º.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:176",
+       "path": "p1"
+      }
+     ],
+     "quote": "Ficarão também dispensadas do cumprimento do disposto no art. 176, § 1º, as empresas brasileiras titulares de concessão de energia hidráulica para uso em seu processo de industrialização."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "empresas brasileiras referidas no § 1º",
+     "what": "Essas empresas só podem ter autorizações de pesquisa e concessões de lavra ou de potencial hidráulico se a energia e o produto forem usados nos respectivos processos industriais.",
+     "cond": [
+      "energia e produto da lavra usados nos respectivos processos industriais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:44",
+       "path": "p1"
+      }
+     ],
+     "quote": "somente poderão ter autorizações de pesquisa e concessões de lavra ou potenciais de energia hidráulica, desde que a energia e o produto da lavra sejam utilizados nos respectivos processos industriais."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

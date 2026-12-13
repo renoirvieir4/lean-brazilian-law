@@ -1,0 +1,316 @@
+{
+  "art": "EC132:10",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Para fins do disposto no inciso II do § 6º do art. 156-A da Constituição Federal, consideram-se:'); os incisos I e II carregam as definições."
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('serviços financeiros:'); as alíneas a e b carregam as definições."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "São serviços financeiros as operações de crédito, câmbio, seguro, resseguro, consórcio, arrendamento mercantil, faturização, securitização, previdência privada, capitalização, arranjos de pagamento, operações com títulos e valores mobiliários (inclusive negociação e corretagem) e outras que impliquem captação, repasse, intermediação, gestão ou administração de recursos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o inciso II do § 6º do art. 156-A da CF",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "operações de crédito, câmbio, seguro, resseguro, consórcio, arrendamento mercantil, faturização, securitização, previdência privada, capitalização, arranjos de pagamento"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "São serviços financeiros também os prestados por administradoras de mercados organizados, infraestruturas de mercado, depositárias centrais e instituições autorizadas pelo Banco Central, na forma de lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o inciso II do § 6º do art. 156-A da CF",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "outros serviços prestados por entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais e por instituições autorizadas a funcionar pelo Banco Central do Brasil, na forma de lei complementar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('operações com bens imóveis:'); as alíneas a a d carregam as definições."
+    },
+    {
+      "path": "II/a",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "São operações com bens imóveis a construção e a incorporação imobiliária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o inciso II do § 6º do art. 156-A da CF",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "construção e incorporação imobiliária;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/b",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "São operações com bens imóveis o parcelamento do solo e a alienação de bem imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o inciso II do § 6º do art. 156-A da CF",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "parcelamento do solo e alienação de bem imóvel;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/c",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "São operações com bens imóveis a locação e o arrendamento de bem imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o inciso II do § 6º do art. 156-A da CF",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "locação e arrendamento de bem imóvel;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II/d",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "-",
+          "what": "São operações com bens imóveis a administração e a intermediação de bem imóvel.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para o inciso II do § 6º do art. 156-A da CF",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "administração e intermediação de bem imóvel."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Em relação às instituições financeiras bancárias:'); os incisos I e II carregam as regras."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "instituições financeiras bancárias",
+          "what": "Para os serviços bancários remunerados por tarifas e comissões, não se aplica o regime específico do art. 156-A, § 6º, II, da CF, observadas as normas das entidades reguladoras.",
+          "cond": [
+            "serviços remunerados por tarifas e comissões"
+          ],
+          "exc": [
+            "observado o disposto nas normas expedidas pelas entidades reguladoras"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "regime específico do art. 156-A, § 6º, II, da CF, em relação às instituições financeiras bancárias",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "não se aplica o regime específico de que trata o art. 156-A, § 6º, II, da Constituição Federal aos serviços remunerados por tarifas e comissões"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "instituições financeiras bancárias (demais serviços financeiros)",
+          "what": "Os demais serviços financeiros das instituições bancárias sujeitam-se ao regime específico do art. 156-A, § 6º, II, da CF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "regime específico do art. 156-A, § 6º, II, da CF, em relação às instituições financeiras bancárias",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "os demais serviços financeiros sujeitam-se ao regime específico de que trata o art. 156-A, § 6º, II, da Constituição Federal"
+        },
+        {
+          "kind": "transitional",
+          "who": "lei complementar (alíquotas e bases de cálculo do regime específico)",
+          "what": "Até o final do quinto ano de vigência do regime, alíquotas e bases de cálculo devem manter, em geral, a carga dos tributos extintos sobre as operações de crédito na data da promulgação.",
+          "cond": [],
+          "exc": [],
+          "when": "até o final do quinto ano da entrada em vigor do regime",
+          "amt": "quinto ano",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": "p6/II"
+            }
+          ],
+          "quote": "devendo as alíquotas e as bases de cálculo ser definidas de modo a manter, em caráter geral, até o final do quinto ano da entrada em vigor do regime, a carga tributária decorrente dos tributos extintos por esta Emenda Constitucional incidente sobre as operações de crédito na data de sua promulgação"
+        },
+        {
+          "kind": "duty",
+          "who": "lei complementar (operações relacionadas ao fundo de garantia do tempo de serviço)",
+          "what": "Deve-se manter, em caráter específico, a carga tributária sobre as operações relacionadas ao fundo de garantia do tempo de serviço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e a manter, em caráter específico, aquela incidente sobre as operações relacionadas ao fundo de garantia por tempo de serviço"
+        },
+        {
+          "kind": "permission",
+          "who": "lei complementar (operações relacionadas ao fundo de garantia do tempo de serviço)",
+          "what": "Para o fundo de garantia do tempo de serviço, pode-se definir alíquota e base de cálculo diferenciadas e abranger os serviços do inciso I deste parágrafo, sem o prazo de cinco anos.",
+          "cond": [],
+          "exc": [
+            "não se aplica o prazo previsto no inciso (quinto ano)"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:10",
+              "path": "p1/I"
+            }
+          ],
+          "quote": "podendo, neste caso, definir alíquota e base de cálculo diferenciadas e abranger os serviços de que trata o inciso I deste parágrafo, não se lhes aplicando o prazo previsto neste inciso"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "fundo de garantia por tempo de serviço",
+          "why": "O fundo chama-se 'fundo de garantia do tempo de serviço' (art. 7º, III, da CF, e assim o retoma o § 2º deste mesmo artigo); aqui está 'por tempo de serviço'. Está assim no texto publicado da EC 132/2023 (DOU). Sentido claro.",
+          "other": [
+            {
+              "art": "CF:7",
+              "path": "III"
+            },
+            {
+              "art": "EC132:10",
+              "path": "p2"
+            }
+          ],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar (fundos garantidores ou executores de políticas públicas)",
+          "what": "Por lei complementar, o tratamento do fundo de garantia por tempo de serviço (§ 1º, II) pode ser estendido a outros fundos garantidores ou executores de políticas públicas previstos em lei.",
+          "cond": [
+            "nos termos da lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:10",
+              "path": "p1/II"
+            }
+          ],
+          "quote": "poderá, nos termos da lei complementar, ser estendido para outros fundos garantidores ou executores de políticas públicas previstos em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

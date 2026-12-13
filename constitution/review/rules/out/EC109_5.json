@@ -1,0 +1,156 @@
+{
+ "art": "EC109:5",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "entes federativos (fundos públicos do Poder Executivo)",
+     "what": "O superávit financeiro das fontes de recursos dos fundos públicos do Poder Executivo, apurado ao fim de cada exercício, pode ser destinado às finalidades dos incisos I e II.",
+     "cond": [
+      "superávit financeiro apurado ao final de cada exercício"
+     ],
+     "exc": [
+      "exceto os saldos decorrentes do esforço de arrecadação dos servidores civis e militares da União"
+     ],
+     "when": "exercícios de 2021 a 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "poderá ser destinado:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "ente federativo com dívida pública",
+     "what": "O superávit pode ser destinado à amortização da dívida pública do respectivo ente, nos exercícios de 2021 e de 2022.",
+     "cond": [],
+     "exc": [],
+     "when": "exercícios de 2021 e de 2022",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à amortização da dívida pública do respectivo ente, nos exercícios de 2021 e de 2022"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "ente federativo",
+     "what": "O superávit pode ser destinado ao pagamento de que trata o § 12 do art. 198 CF, nos exercícios de 2023 a 2027.",
+     "cond": [],
+     "exc": [],
+     "when": "exercícios de 2023 a 2027",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:198",
+       "path": "p12"
+      }
+     ],
+     "quote": "ao pagamento de que trata o § 12 do art. 198 da Constituição Federal, nos exercícios de 2023 a 2027"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "ente federativo sem dívida pública a amortizar",
+     "what": "No período do inciso I, se o ente não tiver dívida pública a amortizar, o superávit é de livre aplicação.",
+     "cond": [
+      "ente sem dívida pública a amortizar",
+      "período do inciso I"
+     ],
+     "exc": [],
+     "when": "exercícios de 2021 e de 2022",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:5",
+       "path": "I"
+      }
+     ],
+     "quote": "será de livre aplicação"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Não se aplica o disposto no caput deste artigo:\". Incisos I and II carry the exclusions."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "fundos públicos de fomento e desenvolvimento regionais",
+     "what": "O caput não se aplica aos fundos de fomento e desenvolvimento regionais operados por instituição financeira de caráter regional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:5",
+       "path": ""
+      }
+     ],
+     "quote": "aos fundos públicos de fomento e desenvolvimento regionais, operados por instituição financeira de caráter regional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "fundos ressalvados no inciso IV do art. 167 CF",
+     "what": "O caput não se aplica aos fundos ressalvados no inciso IV do art. 167 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "IV"
+      },
+      {
+       "art": "EC109:5",
+       "path": ""
+      }
+     ],
+     "quote": "aos fundos ressalvados no inciso IV do art. 167 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

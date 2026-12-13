@@ -1,0 +1,91 @@
+{
+ "art": "ADCT:19",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "servidores públicos civis da União, dos Estados, do DF e dos Municípios",
+     "what": "São considerados estáveis no serviço público os servidores civis em exercício na data da promulgação da Constituição há pelo menos cinco anos continuados e não admitidos na forma do art. 37.",
+     "cond": [
+      "em exercício na data da promulgação da Constituição",
+      "não admitidos na forma do art. 37"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "cinco anos continuados",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:37",
+       "path": ""
+      }
+     ],
+     "quote": "Os servidores públicos civis da União, dos Estados, do Distrito Federal e dos Municípios, da administração direta, autárquica e das fundações públicas, em exercício na data da promulgação da Constituição, há pelo menos cinco anos continuados, e que não tenham sido admitidos na forma regulada no art. 37, da Constituição, são considerados estáveis no serviço público."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "servidores referidos no caput",
+     "what": "O tempo de serviço dos servidores referidos no caput é contado como título quando se submeterem a concurso para efetivação, na forma da lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O tempo de serviço dos servidores referidos neste artigo será contado como título quando se submeterem a concurso para fins de efetivação, na forma da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "ocupantes de cargos de confiança ou em comissão; livre exoneração",
+     "what": "A regra do caput não se aplica aos ocupantes de cargos de confiança ou em comissão nem aos que a lei declare de livre exoneração, cujo tempo de serviço não é computado para a estabilidade.",
+     "cond": [],
+     "exc": [
+      "exceto se se tratar de servidor"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O disposto neste artigo não se aplica aos ocupantes de cargos, funções e empregos de confiança ou em comissão, nem aos que a lei declare de livre exoneração, cujo tempo de serviço não será computado para os fins do \"caput\" deste artigo, exceto se se tratar de servidor."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "professores de nível superior",
+     "what": "A regra do art. 19 não se aplica aos professores de nível superior, nos termos da lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O disposto neste artigo não se aplica aos professores de nível superior, nos termos da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

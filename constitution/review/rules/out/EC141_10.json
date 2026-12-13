@@ -1,0 +1,58 @@
+{
+  "art": "EC141:10",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Esta Emenda Constitucional entra em vigor:\" introduces items I and II, which carry the vigência rules."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "vigência",
+          "what": "Esta Emenda entra em vigor, quanto à alteração do inciso XV do caput do art. 7º da Constituição promovida pelo art. 1º, após decorridos 2 meses de sua publicação.",
+          "cond": [],
+          "exc": [],
+          "when": "após decorridos 2 (dois) meses de sua publicação",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC141:1",
+              "path": ""
+            },
+            {
+              "art": "CF:7",
+              "path": "XV"
+            }
+          ],
+          "quote": "após decorridos 2 (dois) meses de sua publicação, em relação à alteração promovida pelo art. 1º desta Emenda Constitucional no inciso XV do caput do art. 7º da Constituição Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "vigência",
+          "what": "Esta Emenda entra em vigor, quanto aos demais dispositivos, na data de sua publicação.",
+          "cond": [],
+          "exc": [],
+          "when": "na data de sua publicação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na data de sua publicação, em relação aos demais dispositivos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

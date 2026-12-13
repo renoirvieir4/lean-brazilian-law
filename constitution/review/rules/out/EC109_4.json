@@ -1,0 +1,371 @@
+{
+ "art": "EC109:4",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República",
+     "what": "O Presidente da República deve encaminhar ao Congresso, em até 6 meses da promulgação da EC, plano de redução gradual de incentivos e benefícios federais tributários, com as proposições e as estimativas de impacto.",
+     "cond": [],
+     "exc": [],
+     "when": "em até 6 (seis) meses após a promulgação da EC",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Presidente da República deve encaminhar ao Congresso Nacional, em até 6 (seis) meses após a promulgação desta Emenda Constitucional, plano de redução gradual de incentivos e benefícios federais de natureza tributária"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: the proposições must reduce, together, the total of incentives in the caput. Incisos I and II carry the targets."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "proposições legislativas do caput",
+     "what": "Para o exercício em que forem encaminhadas, as proposições reduzem pelo menos 10% dos incentivos e benefícios vigentes na promulgação da EC, em termos anualizados.",
+     "cond": [],
+     "exc": [],
+     "when": "exercício em que forem encaminhadas",
+     "amt": "pelo menos 10% (dez por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "para o exercício em que forem encaminhadas, de pelo menos 10% (dez por cento), em termos anualizados"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "proposições legislativas do caput",
+     "what": "O montante dos incentivos e benefícios deve, em até 8 anos, não ultrapassar 2% do produto interno bruto.",
+     "cond": [],
+     "exc": [],
+     "when": "no prazo de até 8 (oito) anos",
+     "amt": "2% (dois por cento) do produto interno bruto",
+     "scope": "",
+     "refs": [],
+     "quote": "de modo que esse montante, no prazo de até 8 (oito) anos, não ultrapasse 2% (dois por cento) do produto interno bruto"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: the caput and the § 1º targets do not apply to the incentives in incisos I to VI. The incisos carry the exclusions."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "incentivos fundados no art. 146 CF",
+     "what": "O plano de redução do caput e as metas do § 1º não se aplicam aos incentivos e benefícios estabelecidos com fundamento na alínea d do inciso III do caput e no parágrafo único do art. 146 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:146",
+       "path": "III/d"
+      },
+      {
+       "art": "CF:146",
+       "path": "p1"
+      },
+      {
+       "art": "EC109:4",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "no parágrafo único do art. 146 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "entidades sem fins lucrativos",
+     "what": "O plano de redução do caput e as metas do § 1º não se aplicam aos incentivos e benefícios concedidos a entidades sem fins lucrativos com fundamento na alínea c do inciso VI do caput do art. 150 e no § 7º do art. 195 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:150",
+       "path": "VI/c"
+      },
+      {
+       "art": "CF:195",
+       "path": "p7"
+      },
+      {
+       "art": "EC109:4",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "concedidos a entidades sem fins lucrativos com fundamento na alínea"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "programas da alínea c do inciso I do caput do art. 159 CF",
+     "what": "O plano de redução do caput e as metas do § 1º não se aplicam aos incentivos e benefícios concedidos aos programas de que trata a alínea c do inciso I do caput do art. 159 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:159",
+       "path": "I/c"
+      },
+      {
+       "art": "EC109:4",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "concedidos aos programas de que trata a alínea"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "regime especial do ADCT, áreas de livre comércio e zonas francas, políticas de TIC e semicondutores",
+     "what": "O plano de redução do caput e as metas do § 1º não se aplicam aos incentivos e benefícios relativos ao regime especial do art. 40 do ADCT, às áreas de livre comércio e zonas francas e à política industrial para os setores de tecnologias da informação e comunicação e de semicondutores, na forma da lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:40",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "relativos ao regime especial estabelecido nos termos do art. 40 do Ato das Disposições Constitucionais Transitórias"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/V",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "incentivos sobre a cesta básica",
+     "what": "O plano de redução do caput e as metas do § 1º não se aplicam aos incentivos e benefícios relacionados aos produtos que compõem a cesta básica.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:4",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "relacionados aos produtos que compõem a cesta básica"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/VI",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "programas de bolsas de estudo em instituições privadas de ensino superior",
+     "what": "O plano de redução do caput e as metas do § 1º não se aplicam aos incentivos e benefícios concedidos aos programas estabelecidos em lei destinados à concessão de bolsas de estudo integrais e parciais para estudantes de cursos superiores em instituições privadas de ensino superior, com ou sem fins lucrativos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:4",
+       "path": ""
+      },
+      {
+       "art": "EC109:4",
+       "path": "p1"
+      }
+     ],
+     "quote": "concedidos aos programas estabelecidos em lei destinados à concessão de bolsas de estudo integrais e parciais"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "-",
+     "what": "Para o artigo, incentivo ou benefício tributário é o assim definido na mais recente publicação do demonstrativo do § 6º do art. 165 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para efeitos deste artigo",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p6"
+      }
+     ],
+     "quote": "considera-se incentivo ou benefício de natureza tributária aquele assim definido na mais recente publicação do demonstrativo a que se refere o § 6º do art. 165 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Lei complementar tratará de:\". Incisos I to III carry the rules."
+  },
+  {
+   "path": "p4/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "A lei complementar deve fixar critérios objetivos, metas e procedimentos para conceder e alterar incentivo ou benefício tributário, financeiro ou creditício que reduza receita ou aumente despesa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "critérios objetivos, metas de desempenho e procedimentos para a concessão e a alteração de incentivo ou benefício de natureza tributária, financeira ou creditícia"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "A lei complementar deve prever avaliação periódica obrigatória dos impactos econômico-sociais dos incentivos do inciso I, com divulgação irrestrita dos resultados.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:4",
+       "path": "p4/I"
+      }
+     ],
+     "quote": "com divulgação irrestrita dos respectivos resultados"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "punctuation",
+     "quote": "econômicosociais",
+     "why": "Hífen perdido no adjetivo composto: o texto compilado lê 'econômicosociais'; o texto publicado no DOU lê 'econômico-sociais'. Sentido claro.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p4/III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "lei complementar",
+     "what": "A lei complementar deve tratar da redução gradual dos incentivos fiscais federais tributários, sem prejuízo do plano do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC109:4",
+       "path": ""
+      }
+     ],
+     "quote": "redução gradual de incentivos fiscais federais de natureza tributária"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

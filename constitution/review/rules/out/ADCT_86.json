@@ -1,0 +1,186 @@
+{
+  "art": "ADCT:86",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazendas Públicas federal, estaduais, distrital e municipais",
+          "what": "Os débitos da Fazenda Pública oriundos de sentença transitada em julgado que preencham cumulativamente as condições dos incisos I a III são pagos conforme o art. 100 da Constituição, sem a regra de parcelamento do caput do art. 78 do ADCT.",
+          "cond": [
+            "débitos oriundos de sentença transitada em julgado",
+            "preenchimento cumulativo das condições dos incisos I a III"
+          ],
+          "exc": [
+            "não se aplica a regra de parcelamento do caput do art. 78 do ADCT"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            },
+            {
+              "art": "ADCT:78",
+              "path": ""
+            }
+          ],
+          "quote": "Serão pagos conforme disposto no art. 100 da Constituição Federal, não se lhes aplicando a regra de parcelamento estabelecida no caput do art. 78 deste Ato das Disposições Constitucionais Transitórias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "débitos da Fazenda Pública do caput",
+          "what": "Para o regime do caput, um dos requisitos é que o débito tenha sido objeto de emissão de precatórios judiciários.",
+          "cond": [
+            "ter sido objeto de emissão de precatórios judiciários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ter sido objeto de emissão de precatórios judiciários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "débitos da Fazenda Pública do caput",
+          "what": "Para o regime do caput, um dos requisitos é que o débito tenha sido definido como de pequeno valor pela lei do § 3º do art. 100 da Constituição ou pelo art. 87 do ADCT.",
+          "cond": [
+            "definido como de pequeno valor pela lei do § 3º do art. 100 da CF ou pelo art. 87 do ADCT"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p3"
+            },
+            {
+              "art": "ADCT:87",
+              "path": ""
+            }
+          ],
+          "quote": "ter sido definidos como de pequeno valor pela lei de que trata o § 3º do art. 100 da Constituição Federal ou pelo art. 87 deste Ato das Disposições Constitucionais Transitórias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "débitos da Fazenda Pública do caput",
+          "what": "Para o regime do caput, um dos requisitos é que o débito esteja, total ou parcialmente, pendente de pagamento na data da publicação da Emenda Constitucional nº 37/2002.",
+          "cond": [
+            "pendente de pagamento, total ou parcialmente, na data da publicação da EC 37/2002"
+          ],
+          "exc": [],
+          "when": "na data da publicação da Emenda Constitucional nº 37/2002",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estar, total ou parcialmente, pendentes de pagamento na data da publicação desta Emenda Constitucional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Fazendas Públicas devedoras",
+          "what": "Os débitos do caput, ou seus saldos, são pagos na ordem cronológica de apresentação dos precatórios, com precedência sobre os de maior valor.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:86",
+              "path": ""
+            }
+          ],
+          "quote": "serão pagos na ordem cronológica de apresentação dos respectivos precatórios, com precedência sobre os de maior valor"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Fazendas Públicas devedoras",
+          "what": "Os débitos do caput que ainda não tiverem sido pagos parcialmente nos termos do art. 78 do ADCT podem ser pagos em duas parcelas anuais, se a lei assim dispuser.",
+          "cond": [
+            "ainda não tiverem sido objeto de pagamento parcial nos termos do art. 78 do ADCT",
+            "se a lei assim dispuser"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "duas parcelas anuais",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:78",
+              "path": ""
+            },
+            {
+              "art": "ADCT:86",
+              "path": ""
+            }
+          ],
+          "quote": "poderão ser pagos em duas parcelas anuais, se assim dispuser a lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "credores de débitos de natureza alimentícia",
+          "what": "Observada a ordem cronológica de apresentação, os débitos de natureza alimentícia deste artigo têm precedência de pagamento sobre todos os demais.",
+          "cond": [
+            "observada a ordem cronológica de apresentação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os débitos de natureza alimentícia previstos neste artigo terão precedência para pagamento sobre todos os demais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

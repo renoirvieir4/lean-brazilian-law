@@ -1,0 +1,97 @@
+{
+  "art": "CF:131",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "Advocacia-Geral da União",
+          "what": "A Advocacia-Geral da União é a instituição que representa a União, diretamente ou por órgão vinculado, judicial e extrajudicialmente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente"
+        },
+        {
+          "kind": "power",
+          "who": "Advocacia-Geral da União",
+          "what": "Cabe à Advocacia-Geral da União, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.",
+          "cond": [
+            "nos termos da lei complementar que dispuser sobre sua organização e funcionamento"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Advogado-Geral da União; Presidente da República",
+          "what": "O chefe da Advocacia-Geral da União é o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maiores de trinta e cinco anos",
+          "scope": "",
+          "refs": [],
+          "quote": "A Advocacia-Geral da União tem por chefe o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "candidatos às classes iniciais das carreiras da Advocacia-Geral da União",
+          "what": "O ingresso nas classes iniciais das carreiras da Advocacia-Geral da União se faz mediante concurso público de provas e títulos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O ingresso nas classes iniciais das carreiras da instituição de que trata este artigo far-se-á mediante concurso público de provas e títulos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Procuradoria-Geral da Fazenda Nacional",
+          "what": "Na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional.",
+          "cond": [],
+          "exc": [
+            "observado o disposto em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional, observado o disposto em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+ "art": "EC103:34",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "ente federativo que extingue regime previdenciário",
+     "what": "Na extinção de regime previdenciário por lei, com migração para o RGPS, o ente observa os requisitos dos incisos até que lei federal discipline a matéria.",
+     "cond": [
+      "extinção por lei de regime previdenciário com migração para o RGPS"
+     ],
+     "exc": [],
+     "when": "até que lei federal disponha sobre a matéria",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão observados, até que lei federal disponha sobre a matéria, os seguintes requisitos pelo ente federativo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "ente federativo",
+     "what": "Na extinção e migração, o ente assume integralmente o pagamento dos benefícios concedidos durante o regime extinto e dos que já tinham requisitos cumpridos antes da extinção.",
+     "cond": [
+      "extinção por lei de regime previdenciário com migração para o RGPS"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "assunção integral da responsabilidade pelo pagamento dos benefícios concedidos durante a vigência do regime extinto, bem como daqueles cujos requisitos já tenham sido implementados antes da sua extinção"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "ente federativo",
+     "what": "Na extinção e migração, o ente prevê mecanismo de ressarcimento ou complementação de benefícios aos que contribuíram acima do limite máximo do RGPS.",
+     "cond": [
+      "extinção por lei de regime previdenciário com migração para o RGPS"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "previsão de mecanismo de ressarcimento ou de complementação de benefícios aos que tenham contribuído acima do limite máximo do Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"vinculação das reservas existentes no momento da extinção, exclusivamente:\". Alíneas a and b carry the rules."
+  },
+  {
+   "path": "III/a",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "ente federativo",
+     "what": "As reservas existentes na extinção ficam vinculadas, exclusivamente, ao pagamento dos benefícios concedidos e a conceder, ao ressarcimento de contribuições ou à complementação de benefícios, nos termos dos incisos I e II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:34",
+       "path": "I"
+      },
+      {
+       "art": "EC103:34",
+       "path": "II"
+      }
+     ],
+     "quote": "ao pagamento dos benefícios concedidos e a conceder, ao ressarcimento de contribuições ou à complementação de benefícios, na forma dos incisos I e II"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III/b",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "ente federativo",
+     "what": "As reservas existentes na extinção ficam vinculadas, exclusivamente, à compensação financeira com o RGPS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à compensação financeira com o Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "ente federativo com regime próprio em extinção",
+     "what": "A existência de superávit atuarial não impede a extinção do regime próprio nem a migração para o RGPS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A existência de superavit atuarial não constitui óbice à extinção de regime próprio de previdência social e à consequente migração para o Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

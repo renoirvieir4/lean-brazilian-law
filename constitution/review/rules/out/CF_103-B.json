@@ -1,0 +1,645 @@
+{
+  "art": "CF:103-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ compõe-se de 15 membros com mandato de dois anos, admitida uma recondução, na composição dos incisos I a XIII.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de 2 (dois) anos, admitida 1 (uma) recondução",
+          "amt": "15 (quinze) membros",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente do STF",
+          "what": "O Presidente do STF é um dos 15 membros do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente do Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro do STJ",
+          "what": "Um Ministro do STJ, indicado pelo respectivo tribunal, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um Ministro do Superior Tribunal de Justiça, indicado pelo respectivo tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro do TST",
+          "what": "Um Ministro do TST, indicado pelo respectivo tribunal, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um Ministro do Tribunal Superior do Trabalho, indicado pelo respectivo tribunal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "desembargador de TJ",
+          "what": "Um desembargador de Tribunal de Justiça, indicado pelo STF, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um desembargador de Tribunal de Justiça, indicado pelo Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juiz estadual",
+          "what": "Um juiz estadual, indicado pelo STF, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um juiz estadual, indicado pelo Supremo Tribunal Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juiz de TRF",
+          "what": "Um juiz de Tribunal Regional Federal, indicado pelo STJ, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um juiz de Tribunal Regional Federal, indicado pelo Superior Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juiz federal",
+          "what": "Um juiz federal, indicado pelo STJ, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um juiz federal, indicado pelo Superior Tribunal de Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juiz de TRT",
+          "what": "Um juiz de Tribunal Regional do Trabalho, indicado pelo TST, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um juiz de Tribunal Regional do Trabalho, indicado pelo Tribunal Superior do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "juiz do trabalho",
+          "what": "Um juiz do trabalho, indicado pelo TST, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um juiz do trabalho, indicado pelo Tribunal Superior do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "membro do MPU",
+          "what": "Um membro do Ministério Público da União, indicado pelo PGR, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um membro do Ministério Público da União, indicado pelo Procurador-Geral da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "membro do MP estadual",
+          "what": "Um membro do Ministério Público estadual, escolhido pelo PGR entre os nomes indicados pelo órgão competente de cada instituição estadual, é membro do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "um membro do Ministério Público estadual, escolhido pelo Procurador-Geral da República dentre os nomes indicados pelo órgão competente de cada instituição estadual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "advogados",
+          "what": "Dois advogados, indicados pelo Conselho Federal da OAB, são membros do CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "cidadãos",
+          "what": "Dois cidadãos de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal, são membros do CNJ.",
+          "cond": [
+            "notável saber jurídico e reputação ilibada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dois cidadãos, de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente e Vice-Presidente do STF",
+          "what": "O CNJ é presidido pelo Presidente do STF e, nas suas ausências e impedimentos, pelo Vice-Presidente do STF.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho será presidido pelo Presidente do Supremo Tribunal Federal e, nas suas ausências e impedimentos, pelo Vice-Presidente do Supremo Tribunal Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente da República e Senado Federal",
+          "what": "Os demais membros do CNJ são nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta do Senado Federal",
+          "scope": "",
+          "refs": [],
+          "quote": "Os demais membros do Conselho serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Supremo Tribunal Federal",
+          "what": "Não efetuadas, no prazo legal, as indicações previstas neste artigo, cabe ao STF fazer a escolha.",
+          "cond": [
+            "indicações não efetuadas no prazo legal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Não efetuadas, no prazo legal, as indicações previstas neste artigo, caberá a escolha ao Supremo Tribunal Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional de Justiça",
+          "what": "Compete ao CNJ o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, além de outras atribuições conferidas pelo Estatuto da Magistratura.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ zela pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Conselho Nacional de Justiça",
+          "what": "É vedada ao CNJ a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ zela pela observância do art. 37 e aprecia, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para as providências necessárias ao exato cumprimento da lei.",
+          "cond": [
+            "de ofício ou mediante provocação"
+          ],
+          "exc": [
+            "sem prejuízo da competência do Tribunal de Contas da União"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": ""
+            }
+          ],
+          "quote": "zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ recebe e conhece das reclamações contra membros ou órgãos do Poder Judiciário, inclusive contra seus serviços auxiliares, serventias e órgãos prestadores de serviços notariais e de registro que atuem por delegação do poder público ou oficializados, podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas.",
+          "cond": [],
+          "exc": [
+            "sem prejuízo da competência disciplinar e correicional dos tribunais"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber e conhecer das reclamações contra membros ou órgãos do Poder Judiciário"
+        },
+        {
+          "kind": "right",
+          "who": "reclamados perante o CNJ (membros e órgãos do Judiciário, serviços auxiliares, serventias e órgãos notariais e de registro)",
+          "what": "Nos procedimentos do CNJ de que trata o inciso III é assegurada ampla defesa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assegurada ampla defesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ deve representar ao Ministério Público no caso de crime contra a administração pública ou de abuso de autoridade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "representar ao Ministério Público, no caso de crime contra a administração pública ou de abuso de autoridade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ pode rever, de ofício ou mediante provocação, os processos disciplinares de juízes e membros de tribunais julgados há menos de um ano.",
+          "cond": [],
+          "exc": [],
+          "when": "processos julgados há menos de um ano",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "rever, de ofício ou mediante provocação, os processos disciplinares de juízes e membros de tribunais julgados há menos de um ano;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ deve elaborar semestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos diferentes órgãos do Poder Judiciário.",
+          "cond": [],
+          "exc": [],
+          "when": "semestralmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "elaborar semestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos diferentes órgãos do Poder Judiciário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Conselho Nacional de Justiça",
+          "what": "O CNJ deve elaborar relatório anual sobre a situação do Poder Judiciário no País e as atividades do Conselho, com as providências que julgar necessárias, o qual integra a mensagem do Presidente do STF remetida ao Congresso Nacional por ocasião da abertura da sessão legislativa.",
+          "cond": [],
+          "exc": [],
+          "when": "anual; por ocasião da abertura da sessão legislativa",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o qual deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser remetida ao Congresso Nacional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro do STJ (Ministro-Corregedor)",
+          "what": "O Ministro do STJ exerce a função de Ministro-Corregedor e fica excluído da distribuição de processos no Tribunal, com as atribuições do Estatuto da Magistratura e as dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Ministro do Superior Tribunal de Justiça exercerá a função de Ministro-Corregedor e ficará excluído da distribuição de processos no Tribunal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministro-Corregedor",
+          "what": "O Ministro-Corregedor recebe as reclamações e denúncias de qualquer interessado relativas aos magistrados e aos serviços judiciários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber as reclamações e denúncias, de qualquer interessado, relativas aos magistrados e aos serviços judiciários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministro-Corregedor",
+          "what": "O Ministro-Corregedor exerce funções executivas do Conselho, de inspeção e de correição geral.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer funções executivas do Conselho, de inspeção e de correição geral;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Ministro-Corregedor",
+          "what": "O Ministro-Corregedor requisita e designa magistrados, delegando-lhes atribuições, e requisita servidores de juízos ou tribunais, inclusive nos Estados, no Distrito Federal e nos Territórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "requisitar e designar magistrados, delegando-lhes atribuições, e requisitar servidores de juízos ou tribunais, inclusive nos Estados, Distrito Federal e Territórios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "PGR e Presidente do Conselho Federal da OAB",
+          "what": "O PGR e o Presidente do Conselho Federal da OAB oficiam junto ao CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Junto ao Conselho oficiarão o Procurador-Geral da República e o Presidente do Conselho Federal da Ordem dos Advogados do Brasil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União (inclusive no DF e nos Territórios)",
+          "what": "A União, inclusive no Distrito Federal e nos Territórios, deve criar ouvidorias de justiça.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União, inclusive no Distrito Federal e nos Territórios, criará ouvidorias de justiça"
+        },
+        {
+          "kind": "power",
+          "who": "ouvidorias de justiça",
+          "what": "As ouvidorias de justiça recebem reclamações e denúncias de qualquer interessado contra membros ou órgãos do Poder Judiciário ou contra seus serviços auxiliares, representando diretamente ao CNJ.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Poder Judiciário, ou contra seus serviços auxiliares, representando diretamente ao Conselho Nacional de Justiça."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

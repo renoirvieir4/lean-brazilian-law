@@ -1,0 +1,122 @@
+{
+  "art": "CF:64",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados",
+          "what": "A discussão e votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores começam na Câmara dos Deputados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A discussão e votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores terão início na Câmara dos Deputados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Presidente da República",
+          "what": "O Presidente da República pode solicitar urgência para apreciação de projetos de sua iniciativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Presidente da República poderá solicitar urgência para apreciação de projetos de sua iniciativa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Câmara dos Deputados e Senado Federal",
+          "what": "Se, no caso do § 1º, a Câmara e o Senado não se manifestarem sobre o projeto, cada Casa, sucessivamente, em até quarenta e cinco dias, sobresta as demais deliberações legislativas da respectiva Casa até que se ultime a votação.",
+          "cond": [
+            "urgência solicitada pelo Presidente da República (§ 1º)"
+          ],
+          "exc": [
+            "com exceção das que tenham prazo constitucional determinado"
+          ],
+          "when": "em até quarenta e cinco dias",
+          "amt": "quarenta e cinco dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:64",
+              "path": "p1"
+            }
+          ],
+          "quote": "sobrestar-se-ão todas as demais deliberações legislativas da respectiva Casa, com exceção das que tenham prazo constitucional determinado, até que se ultime a votação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados",
+          "what": "A Câmara dos Deputados aprecia as emendas do Senado Federal no prazo de dez dias, observado quanto ao mais o disposto no parágrafo anterior.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo de dez dias",
+          "amt": "dez dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:64",
+              "path": "p2"
+            }
+          ],
+          "quote": "A apreciação das emendas do Senado Federal pela Câmara dos Deputados far-se-á no prazo de dez dias, observado quanto ao mais o disposto no parágrafo anterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Congresso Nacional",
+          "what": "Os prazos do § 2º não correm nos períodos de recesso do Congresso Nacional e não se aplicam aos projetos de código.",
+          "cond": [],
+          "exc": [
+            "nos períodos de recesso do Congresso Nacional",
+            "aos projetos de código"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:64",
+              "path": "p2"
+            }
+          ],
+          "quote": "Os prazos do § 2º não correm nos períodos de recesso do Congresso Nacional, nem se aplicam aos projetos de código."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

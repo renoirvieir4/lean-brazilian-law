@@ -1,0 +1,119 @@
+{
+  "art": "CF:161",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Cabe à lei complementar:\" introduz as competências dos incisos I a III; cada inciso carrega sua regra."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar (Congresso Nacional)",
+          "what": "Lei complementar deve definir valor adicionado para fins do disposto no art. 158, § 1º, I.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:158",
+              "path": "p1/I"
+            }
+          ],
+          "quote": "definir valor adicionado para fins do disposto no art. 158, § 1º, I;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar (Congresso Nacional)",
+          "what": "Lei complementar deve estabelecer normas sobre a entrega dos recursos do art. 159, especialmente sobre os critérios de rateio dos fundos do inciso I do art. 159, para promover o equilíbrio socioeconômico entre Estados e entre Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:159",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": "I"
+            }
+          ],
+          "quote": "estabelecer normas sobre a entrega dos recursos de que trata o art. 159, especialmente sobre os critérios de rateio dos fundos previstos em seu inciso I, objetivando promover o equilíbrio sócio-econômico entre Estados e entre Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar (Congresso Nacional)",
+          "what": "Lei complementar deve dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações dos arts. 157, 158 e 159.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:157",
+              "path": ""
+            },
+            {
+              "art": "CF:158",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": ""
+            }
+          ],
+          "quote": "dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações previstas nos arts. 157, 158 e 159."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "O Tribunal de Contas da União efetua o cálculo das quotas dos fundos de participação do inciso II deste artigo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:161",
+              "path": "II"
+            }
+          ],
+          "quote": "O Tribunal de Contas da União efetuará o cálculo das quotas referentes aos fundos de participação a que alude o inciso II."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

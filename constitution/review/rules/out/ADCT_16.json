@@ -1,0 +1,99 @@
+{
+ "art": "ADCT:16",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Presidente da República, com aprovação do Senado Federal",
+     "what": "Até que se efetive o disposto no art. 32, § 2º, da Constituição, o Presidente da República, com aprovação do Senado Federal, indica o Governador e o Vice-Governador do Distrito Federal.",
+     "cond": [
+      "até que se efetive o disposto no art. 32, § 2º, da Constituição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:32",
+       "path": "p2"
+      }
+     ],
+     "quote": "Até que se efetive o disposto no art. 32, § 2º, da Constituição, caberá ao Presidente da República, com a aprovação do Senado Federal, indicar o Governador e o Vice-Governador do Distrito Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal",
+     "what": "A competência da Câmara Legislativa do Distrito Federal é exercida pelo Senado Federal enquanto ela não se instala.",
+     "cond": [
+      "Câmara Legislativa do Distrito Federal ainda não instalada"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A competência da Câmara Legislativa do Distrito Federal, até que se instale, será exercida pelo Senado Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Senado Federal; Tribunal de Contas do Distrito Federal",
+     "what": "Enquanto não instalada a Câmara Legislativa, o Senado Federal exerce o controle externo da fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Distrito Federal, com o auxílio do Tribunal de Contas do Distrito Federal.",
+     "cond": [
+      "Câmara Legislativa não instalada"
+     ],
+     "exc": [
+      "observado o disposto no art. 72 da Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:72",
+       "path": ""
+      }
+     ],
+     "quote": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Distrito Federal, enquanto não for instalada a Câmara Legislativa, será exercida pelo Senado Federal, mediante controle externo, com o auxílio do Tribunal de Contas do Distrito Federal, observado o disposto no art. 72 da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "União; Distrito Federal",
+     "what": "Incluem-se entre os bens do Distrito Federal aqueles que a União lhe atribuir na forma da lei.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Incluem-se entre os bens do Distrito Federal aqueles que lhe vierem a ser atribuídos pela União na forma da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

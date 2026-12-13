@@ -1,0 +1,465 @@
+{
+  "art": "CF:128",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'O Ministério Público abrange:' introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'o Ministério Público da União, que compreende:' introduz as alíneas a a d, cada uma com sua regra."
+    },
+    {
+      "path": "I/a",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministério Público da União",
+          "what": "O Ministério Público da União compreende o Ministério Público Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministério Público Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/b",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministério Público da União",
+          "what": "O Ministério Público da União compreende o Ministério Público do Trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministério Público do Trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/c",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministério Público da União",
+          "what": "O Ministério Público da União compreende o Ministério Público Militar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministério Público Militar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I/d",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministério Público da União",
+          "what": "O Ministério Público da União compreende o Ministério Público do Distrito Federal e Territórios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministério Público do Distrito Federal e Territórios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministérios Públicos dos Estados",
+          "what": "O Ministério Público abrange os Ministérios Públicos dos Estados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Ministérios Públicos dos Estados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministério Público da União; Procurador-Geral da República; Presidente da República; Senado Federal",
+          "what": "O chefe do Ministério Público da União é o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira maiores de trinta e cinco anos, após aprovação da maioria absoluta do Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de dois anos, permitida a recondução",
+          "amt": "maiores de trinta e cinco anos; maioria absoluta do Senado",
+          "scope": "",
+          "refs": [],
+          "quote": "tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Procurador-Geral da República; Presidente da República; Senado Federal",
+          "what": "A destituição do Procurador-Geral da República, por iniciativa do Presidente da República, depende de prévia autorização da maioria absoluta do Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta do Senado",
+          "scope": "",
+          "refs": [],
+          "quote": "A destituição do Procurador-Geral da República, por iniciativa do Presidente da República, deverá ser precedida de autorização da maioria absoluta do Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Ministérios Públicos dos Estados e do Distrito Federal e Territórios; Chefe do Poder Executivo",
+          "what": "Os Ministérios Públicos dos Estados e do Distrito Federal e Territórios formam lista tríplice de integrantes da carreira, na forma da lei respectiva, para escolha do seu Procurador-Geral, que é nomeado pelo Chefe do Poder Executivo.",
+          "cond": [],
+          "exc": [],
+          "when": "mandato de dois anos, permitida uma recondução",
+          "amt": "lista tríplice",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Ministérios Públicos dos Estados e o do Distrito Federal e Territórios formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Procuradores-Gerais nos Estados e no Distrito Federal e Territórios; Poder Legislativo",
+          "what": "Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios podem ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta do Poder Legislativo",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios poderão ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador complementar (União e Estados)",
+          "what": "Leis complementares da União e dos Estados devem estabelecer a organização, as atribuições e o estatuto de cada Ministério Público.",
+          "cond": [],
+          "exc": [
+            "observadas, quanto aos seus membros, as garantias do inciso I e as vedações do inciso II"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público"
+        },
+        {
+          "kind": "permission",
+          "who": "Procuradores-Gerais",
+          "what": "Os Procuradores-Gerais podem tomar a iniciativa das leis complementares que organizam o Ministério Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cuja iniciativa é facultada aos respectivos Procuradores-Gerais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'as seguintes garantias:' introduz as alíneas a a c, cada uma com sua garantia completa."
+    },
+    {
+      "path": "p5/I/a",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "membros do Ministério Público",
+          "what": "Leis complementares devem garantir aos membros do Ministério Público a vitaliciedade após dois anos de exercício, de modo que só percam o cargo por sentença judicial transitada em julgado.",
+          "cond": [
+            "após dois anos de exercício"
+          ],
+          "exc": [],
+          "when": "após dois anos de exercício",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/I/b",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "membros do Ministério Público; órgão colegiado competente do Ministério Público",
+          "what": "Leis complementares devem garantir aos membros do Ministério Público a inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa.",
+          "cond": [],
+          "exc": [
+            "salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa"
+          ],
+          "when": "",
+          "amt": "maioria absoluta dos membros do órgão colegiado competente",
+          "scope": "",
+          "refs": [],
+          "quote": "inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/I/c",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "membros do Ministério Público",
+          "what": "Leis complementares devem garantir aos membros do Ministério Público a irredutibilidade de subsídio, fixado na forma do art. 39, § 4º.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:39",
+              "path": "p4"
+            },
+            {
+              "art": "CF:37",
+              "path": "X"
+            },
+            {
+              "art": "CF:37",
+              "path": "XI"
+            },
+            {
+              "art": "CF:150",
+              "path": "II"
+            },
+            {
+              "art": "CF:153",
+              "path": "III"
+            },
+            {
+              "art": "CF:153",
+              "path": "p2/I"
+            }
+          ],
+          "quote": "irredutibilidade de subsídio, fixado na forma do art. 39, § 4º, e ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'as seguintes vedações:' introduz as alíneas a a f, cada uma com sua vedação completa."
+    },
+    {
+      "path": "p5/II/a",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público é vedado receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II/b",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público é vedado exercer a advocacia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer a advocacia;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II/c",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público é vedado participar de sociedade comercial, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "participar de sociedade comercial, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II/d",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público é vedado exercer qualquer outra função pública, ainda que em disponibilidade.",
+          "cond": [],
+          "exc": [
+            "salvo uma de magistério"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II/e",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público é vedado exercer atividade político-partidária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer atividade político-partidária;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II/f",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público é vedado receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas.",
+          "cond": [],
+          "exc": [
+            "ressalvadas as exceções previstas em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "membros do Ministério Público",
+          "what": "Aos membros do Ministério Público aplica-se a vedação do art. 95, parágrafo único, V.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:95",
+              "path": "pu/V"
+            }
+          ],
+          "quote": "Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

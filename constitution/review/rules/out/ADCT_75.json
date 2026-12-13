@@ -1,0 +1,115 @@
+{
+  "art": "ADCT:75",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "A cobrança da contribuição provisória do art. 74, instituída pela Lei nº 9.311, é prorrogada por trinta e seis meses, e sua vigência, por idêntico prazo.",
+          "cond": [],
+          "exc": [],
+          "when": "por trinta e seis meses",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:74",
+              "path": ""
+            }
+          ],
+          "quote": "É prorrogada, por trinta e seis meses, a cobrança da contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira de que trata o art. 74"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "contribuintes da contribuição provisória",
+          "what": "A alíquota é de trinta e oito centésimos por cento nos primeiros doze meses e de trinta centésimos por cento nos meses seguintes.",
+          "cond": [],
+          "exc": [],
+          "when": "primeiros doze meses; meses subsequentes",
+          "amt": "0,38% nos primeiros doze meses; 0,30% nos meses seguintes",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "p6"
+            }
+          ],
+          "quote": "a alíquota da contribuição será de trinta e oito centésimos por cento, nos primeiros doze meses, e de trinta centésimos, nos meses subseqüentes"
+        },
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo pode reduzir a alíquota, total ou parcialmente, nos limites definidos neste parágrafo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultado ao Poder Executivo reduzi-la total ou parcialmente, nos limites aqui definidos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "previdência social",
+          "what": "O resultado do aumento da arrecadação decorrente da alteração da alíquota é destinado ao custeio da previdência social.",
+          "cond": [],
+          "exc": [],
+          "when": "exercícios financeiros de 1999, 2000 e 2001",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O resultado do aumento da arrecadação, decorrente da alteração da alíquota, nos exercícios financeiros de 1999, 2000 e 2001, será destinado ao custeio da previdência social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União é autorizada a emitir títulos da dívida pública interna.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É a União autorizada a emitir títulos da dívida pública interna"
+        },
+        {
+          "kind": "allocation",
+          "who": "saúde e previdência social",
+          "what": "Os recursos dos títulos são destinados ao custeio da saúde e da previdência social, em montante equivalente ao produto da contribuição prevista e não realizada em 1999.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "montante equivalente ao produto da contribuição prevista e não realizada em 1999",
+          "scope": "",
+          "refs": [],
+          "quote": "cujos recursos serão destinados ao custeio da saúde e da previdência social, em montante equivalente ao produto da arrecadação da contribuição, prevista e não realizada em 1999."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

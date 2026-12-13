@@ -1,0 +1,309 @@
+{
+  "art": "CF:55",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Perderá o mandato o Deputado ou Senador:'); os incisos I a VI trazem os casos."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Deputado ou Senador",
+          "what": "Perde o mandato o Deputado ou Senador que infringir qualquer das proibições do art. 54.",
+          "cond": [
+            "infração de proibição do artigo anterior (art. 54)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:54",
+              "path": ""
+            }
+          ],
+          "quote": "que infringir qualquer das proibições estabelecidas no artigo anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Deputado ou Senador",
+          "what": "Perde o mandato o Deputado ou Senador cujo procedimento for declarado incompatível com o decoro parlamentar.",
+          "cond": [
+            "procedimento declarado incompatível com o decoro parlamentar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cujo procedimento for declarado incompatível com o decoro parlamentar;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Deputado ou Senador",
+          "what": "Perde o mandato o Deputado ou Senador que deixar de comparecer, em cada sessão legislativa, a terça parte das sessões ordinárias da Casa a que pertencer.",
+          "cond": [
+            "ausência não coberta por licença ou missão autorizada pela Casa"
+          ],
+          "exc": [
+            "salvo licença ou missão por esta autorizada"
+          ],
+          "when": "em cada sessão legislativa",
+          "amt": "terça parte das sessões ordinárias da Casa",
+          "scope": "",
+          "refs": [],
+          "quote": "que deixar de comparecer, em cada sessão legislativa, à terça parte das sessões ordinárias da Casa a que pertencer, salvo licença ou missão por esta autorizada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Deputado ou Senador",
+          "what": "Perde o mandato o Deputado ou Senador que perder ou tiver suspensos os direitos políticos.",
+          "cond": [
+            "perda ou suspensão dos direitos políticos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que perder ou tiver suspensos os direitos políticos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Deputado ou Senador",
+          "what": "Perde o mandato o Deputado ou Senador quando a Justiça Eleitoral o decretar, nos casos previstos na Constituição.",
+          "cond": [
+            "decretação pela Justiça Eleitoral nos casos previstos nesta Constituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "quando o decretar a Justiça Eleitoral, nos casos previstos nesta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Deputado ou Senador",
+          "what": "Perde o mandato o Deputado ou Senador que sofrer condenação criminal em sentença transitada em julgado.",
+          "cond": [
+            "condenação criminal em sentença transitada em julgado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que sofrer condenação criminal em sentença transitada em julgado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "membro do Congresso Nacional",
+          "what": "É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro do Congresso Nacional ou a percepção de vantagens indevidas.",
+          "cond": [
+            "além dos casos definidos no regimento interno"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro do Congresso Nacional ou a percepção de vantagens indevidas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Câmara dos Deputados ou Senado Federal",
+          "what": "Nos casos dos incisos I, II e VI, a perda do mandato é decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta, mediante provocação da respectiva Mesa ou de partido político representado no Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:55",
+              "path": "I"
+            },
+            {
+              "art": "CF:55",
+              "path": "II"
+            },
+            {
+              "art": "CF:55",
+              "path": "VI"
+            }
+          ],
+          "quote": "a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta, mediante provocação da respectiva Mesa ou de partido político representado no Congresso Nacional"
+        },
+        {
+          "kind": "right",
+          "who": "Deputado ou Senador",
+          "what": "Nos casos dos incisos I, II e VI, é assegurada ampla defesa ao parlamentar no processo de perda do mandato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:55",
+              "path": "I"
+            },
+            {
+              "art": "CF:55",
+              "path": "II"
+            },
+            {
+              "art": "CF:55",
+              "path": "VI"
+            }
+          ],
+          "quote": "assegurada ampla defesa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Mesa da Casa respectiva",
+          "what": "Nos casos dos incisos III a V, a perda do mandato é declarada pela Mesa da Casa respectiva, de ofício ou mediante provocação de qualquer de seus membros ou de partido político representado no Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:55",
+              "path": "III"
+            },
+            {
+              "art": "CF:55",
+              "path": "IV"
+            },
+            {
+              "art": "CF:55",
+              "path": "V"
+            }
+          ],
+          "quote": "a perda será declarada pela Mesa da Casa respectiva, de ofício ou mediante provocação de qualquer de seus membros, ou de partido político representado no Congresso Nacional"
+        },
+        {
+          "kind": "right",
+          "who": "Deputado ou Senador",
+          "what": "Nos casos dos incisos III a V, é assegurada ampla defesa ao parlamentar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:55",
+              "path": "III"
+            },
+            {
+              "art": "CF:55",
+              "path": "IV"
+            },
+            {
+              "art": "CF:55",
+              "path": "V"
+            }
+          ],
+          "quote": "assegurada ampla defesa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Parlamentar submetido a processo de perda de mandato",
+          "what": "A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato, nos termos deste artigo, tem seus efeitos suspensos até as deliberações finais dos §§ 2º e 3º.",
+          "cond": [
+            "renúncia de parlamentar submetido a processo de perda de mandato"
+          ],
+          "exc": [],
+          "when": "até as deliberações finais dos §§ 2º e 3º",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:55",
+              "path": "p2"
+            },
+            {
+              "art": "CF:55",
+              "path": "p3"
+            }
+          ],
+          "quote": "A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato, nos termos deste artigo, terá seus efeitos suspensos até as deliberações finais de que tratam os §§ 2º e 3º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

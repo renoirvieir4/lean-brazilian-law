@@ -1,0 +1,93 @@
+{
+  "art": "EC140:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "União (pagadora); agentes comunitários de saúde e de combate às endemias aposentados",
+          "what": "Garante-se aos agentes aposentados pelas regras dos arts. 6º e 7º ou por incapacidade permanente decorrente de acidente de trabalho, doença profissional ou doença do trabalho um benefício extraordinário pago pela União, correspondente à diferença entre a remuneração do cargo efetivo e os proventos do RGPS, reajustada com paridade e integralidade.",
+          "cond": [
+            "aposentadoria pelas regras dos arts. 6º e 7º ou por incapacidade permanente decorrente de acidente de trabalho, doença profissional ou doença do trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p4"
+            },
+            {
+              "art": "EC140:6",
+              "path": ""
+            },
+            {
+              "art": "EC140:7",
+              "path": ""
+            },
+            {
+              "art": "EC140:8",
+              "path": "p1"
+            }
+          ],
+          "quote": "Será garantido aos agentes comunitários de saúde e aos agentes de combate às endemias de que trata o § 4º do art. 198 da Constituição Federal,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidor agente comunitário de saúde ou de combate às endemias (cargo efetivo)",
+          "what": "Considera-se remuneração do servidor no cargo efetivo, para o cálculo dos proventos previstos no caput, o subsídio, o vencimento e as vantagens pecuniárias permanentes do cargo, estabelecidos em lei, acrescidos dos adicionais de caráter individual e das vantagens pessoais permanentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins de cálculo dos proventos de aposentadoria com fundamento no caput deste artigo",
+          "refs": [
+            {
+              "art": "EC140:8",
+              "path": ""
+            }
+          ],
+          "quote": "Considera-se remuneração do servidor público no cargo efetivo, para fins de cálculo dos proventos de aposentadoria com fundamento no disposto no caput deste artigo,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "agentes comunitários de saúde e de combate às endemias sem cargo efetivo",
+          "what": "O disposto neste artigo aplica-se aos agentes que não ocupem cargo efetivo até a efetivação do disposto no art. 12 desta Emenda.",
+          "cond": [
+            "não ocupar cargo efetivo"
+          ],
+          "exc": [],
+          "when": "até a efetivação do disposto no art. 12 desta Emenda",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:12",
+              "path": ""
+            }
+          ],
+          "quote": "O disposto neste artigo aplica-se aos agentes comunitários de saúde e aos agentes de combate às endemias que não ocupem cargo efetivo até a efetivação do disposto no art. 12 desta Emenda Constitucional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

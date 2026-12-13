@@ -1,0 +1,72 @@
+{
+  "art": "EC126:3",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (limite de despesas do art. 107 do ADCT)",
+          "what": "O limite do inciso I do caput do art. 107 do ADCT fica acrescido em R$ 145 bilhões para o exercício de 2023.",
+          "cond": [],
+          "exc": [],
+          "when": "para o exercício financeiro de 2023",
+          "amt": "R$ 145.000.000.000,00 (cento e quarenta e cinco bilhões de reais)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107",
+              "path": ""
+            }
+          ],
+          "quote": "fica acrescido em R$ 145.000.000.000,00 (cento e quarenta e cinco bilhões de reais) para o exercício financeiro de 2023"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "União",
+          "what": "As despesas decorrentes do aumento do limite do caput não entram na verificação da meta de resultado primário do art. 2º da Lei 14.436/2022.",
+          "cond": [
+            "despesas decorrentes do aumento de limite previsto no caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:3",
+              "path": ""
+            }
+          ],
+          "quote": "não serão consideradas para fins de verificação do cumprimento da meta de resultado primário estabelecida no caput do art. 2º da Lei nº 14.436, de 9 de agosto de 2022"
+        },
+        {
+          "kind": "immunity",
+          "who": "União",
+          "what": "No exercício de 2023, essas despesas ficam ressalvadas da vedação de operações de crédito que excedam as despesas de capital (art. 167, III, da CF).",
+          "cond": [],
+          "exc": [],
+          "when": "no exercício financeiro de 2023",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167",
+              "path": "III"
+            }
+          ],
+          "quote": "ficam ressalvadas, no exercício financeiro de 2023, do disposto no inciso III do caput do art. 167 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

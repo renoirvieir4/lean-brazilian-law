@@ -1,0 +1,62 @@
+{
+  "art": "EC98:7",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "aposentados e pensionistas, civis e militares, vinculados aos respectivos regimes próprios de previdência",
+          "what": "As disposições desta Emenda aplicam-se a esses aposentados e pensionistas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As disposições desta Emenda Constitucional aplicam-se aos aposentados e pensionistas, civis e militares, vinculados aos respectivos regimes próprios de previdência"
+        },
+        {
+          "kind": "prohibition",
+          "who": "entes pagadores",
+          "what": "É vedado pagar, a qualquer título, valores referentes a períodos anteriores à publicação desta Emenda aos aposentados e pensionistas abrangidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedado o pagamento, a qualquer título, de valores referentes a períodos anteriores à sua publicação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "regimes próprios de previdência social",
+          "what": "Haverá compensação financeira entre os regimes próprios de previdência por ocasião da aposentação ou da inclusão de aposentados e pensionistas em quadro em extinção da União.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no § 9º do art. 201 da Constituição Federal"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p9"
+            }
+          ],
+          "quote": "Haverá compensação financeira entre os regimes próprios de previdência por ocasião da aposentação ou da inclusão de aposentados e pensionistas em quadro em extinção da União, observado o disposto no § 9º do art. 201 da Constituição Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

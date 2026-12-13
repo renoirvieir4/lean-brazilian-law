@@ -1,0 +1,226 @@
+{
+ "art": "ADCT:35",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União; regiões macroeconômicas",
+     "what": "O art. 165, § 7º, é cumprido progressivamente, em até dez anos, distribuindo-se os recursos entre as regiões em razão proporcional à população, a partir da situação do biênio 1986-87.",
+     "cond": [],
+     "exc": [],
+     "when": "no prazo de até dez anos",
+     "amt": "dez anos; proporção à população",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p7"
+      }
+     ],
+     "quote": "O disposto no art. 165, § 7º, será cumprido de forma progressiva, no prazo de até dez anos, distribuindo-se os recursos entre as regiões macroeconômicas em razão proporcional à população, a partir da situação verificada no biênio 1986-87."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: excluem-se das despesas totais as relativas aos itens I a V, que são as regras."
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (despesas totais)",
+     "what": "Para o critério do art. 35, excluem-se das despesas totais as relativas aos projetos prioritários do plano plurianual.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "aos projetos considerados prioritários no plano plurianual;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (despesas totais)",
+     "what": "Para o critério do art. 35, excluem-se das despesas totais as relativas à segurança e defesa nacional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à segurança e defesa nacional;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/III",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (despesas totais)",
+     "what": "Para o critério do art. 35, excluem-se das despesas totais as relativas à manutenção dos órgãos federais no Distrito Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à manutenção dos órgãos federais no Distrito Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/IV",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (despesas totais)",
+     "what": "Para o critério do art. 35, excluem-se das despesas totais as relativas ao Congresso Nacional, ao Tribunal de Contas da União e ao Poder Judiciário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ao Congresso Nacional, ao Tribunal de Contas da União e ao Poder Judiciário;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/V",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União (despesas totais)",
+     "what": "Para o critério do art. 35, excluem-se das despesas totais as relativas ao serviço da dívida da administração federal direta e indireta, inclusive fundações.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "ao serviço da dívida da administração direta e indireta da União, inclusive fundações instituídas e mantidas pelo Poder Público federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: enquanto não entrar em vigor a lei complementar do art. 165, § 9º, I e II, valem os incisos I a III."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Poder Executivo; Congresso Nacional",
+     "what": "Até a lei complementar do art. 165, § 9º, I e II, o projeto do plano plurianual, para vigência até o final do primeiro exercício financeiro do mandato presidencial subsequente, é encaminhado até quatro meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa.",
+     "cond": [
+      "até a lei complementar do art. 165, § 9º, I e II"
+     ],
+     "exc": [],
+     "when": "até quatro meses antes do encerramento do primeiro exercício financeiro",
+     "amt": "quatro meses",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p9/I"
+      },
+      {
+       "art": "CF:165",
+       "path": "p9/II"
+      }
+     ],
+     "quote": "o projeto do plano plurianual, para vigência até o final do primeiro exercício financeiro do mandato presidencial subseqüente, será encaminhado até quatro meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Poder Executivo; Congresso Nacional",
+     "what": "Até a lei complementar do art. 165, § 9º, o projeto de lei de diretrizes orçamentárias é encaminhado até oito meses e meio antes do fim do exercício e devolvido para sanção até o fim do primeiro período da sessão legislativa.",
+     "cond": [
+      "até a lei complementar do art. 165, § 9º, I e II"
+     ],
+     "exc": [],
+     "when": "até oito meses e meio antes do encerramento do exercício financeiro",
+     "amt": "oito meses e meio",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p9/I"
+      },
+      {
+       "art": "CF:165",
+       "path": "p9/II"
+      }
+     ],
+     "quote": "o projeto de lei de diretrizes orçamentárias será encaminhado até oito meses e meio antes do encerramento do exercício financeiro e devolvido para sanção até o encerramento do primeiro período da sessão legislativa;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Poder Executivo; Congresso Nacional",
+     "what": "Até a lei complementar do art. 165, § 9º, o projeto de lei orçamentária da União é encaminhado até quatro meses antes do fim do exercício e devolvido para sanção até o fim da sessão legislativa.",
+     "cond": [
+      "até a lei complementar do art. 165, § 9º, I e II"
+     ],
+     "exc": [],
+     "when": "até quatro meses antes do encerramento do exercício financeiro",
+     "amt": "quatro meses",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:165",
+       "path": "p9/I"
+      },
+      {
+       "art": "CF:165",
+       "path": "p9/II"
+      }
+     ],
+     "quote": "o projeto de lei orçamentária da União será encaminhado até quatro meses antes do encerramento do exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa."
+    }
+   ],
+   "faults": [],
+   "note": "Prazos dos três projetos: PPA e LOA em quatro meses, LDO em oito meses e meio (15 de abril); não há figura permanente conflitante, pois o art. 165, § 9º, I, remete a lei complementar ainda não lida neste lote."
+  }
+ ]
+}

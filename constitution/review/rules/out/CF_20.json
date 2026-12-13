@@ -1,0 +1,302 @@
+{
+  "art": "CF:20",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: the incisos I to XI list the goods of the União."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei.",
+          "cond": [
+            "terras devolutas indispensáveis às finalidades indicadas",
+            "terras definidas em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais.",
+          "cond": [
+            "em terrenos de seu domínio",
+            "ou que banhem mais de um Estado",
+            "ou que sirvam de limites com outros países",
+            "ou que se estendam a território estrangeiro ou dele provenham"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União as ilhas fluviais e lacustres nas zonas limítrofes com outros países e as praias marítimas.",
+          "cond": [
+            "ilhas fluviais e lacustres nas zonas limítrofes com outros países"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas"
+        },
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União as ilhas oceânicas e costeiras, excluídas as que contenham a sede de Municípios, salvo as áreas afetadas ao serviço público e à unidade ambiental federal, e excluídas as referidas no art. 26, II.",
+          "cond": [],
+          "exc": [
+            "ilhas que contenham a sede de Municípios, salvo áreas afetadas ao serviço público e à unidade ambiental federal",
+            "ilhas referidas no art. 26, II"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:26",
+              "path": "II"
+            }
+          ],
+          "quote": "as ilhas oceânicas e as costeiras, excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União os recursos naturais da plataforma continental e da zona econômica exclusiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os recursos naturais da plataforma continental e da zona econômica exclusiva;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União o mar territorial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o mar territorial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União os terrenos de marinha e seus acrescidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os terrenos de marinha e seus acrescidos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União os potenciais de energia hidráulica.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os potenciais de energia hidráulica;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União os recursos minerais, inclusive os do subsolo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os recursos minerais, inclusive os do subsolo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "São bens da União as terras tradicionalmente ocupadas pelos índios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as terras tradicionalmente ocupadas pelos índios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Assegura-se à União, aos Estados, ao Distrito Federal e aos Municípios, nos termos da lei, a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurada, nos termos da lei, à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "União",
+          "what": "A faixa de até cento e cinquenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para a defesa do território nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "até cento e cinquenta quilômetros de largura",
+          "scope": "",
+          "refs": [],
+          "quote": "A faixa de até cento e cinqüenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei."
+        },
+        {
+          "kind": "duty",
+          "who": "lei (legislador federal)",
+          "what": "A ocupação e a utilização da faixa de fronteira serão reguladas em lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sua ocupação e utilização serão reguladas em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

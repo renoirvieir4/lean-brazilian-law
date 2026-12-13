@@ -1,0 +1,359 @@
+{
+ "art": "CF:144-A",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "órgãos de segurança pública",
+     "what": "Os órgãos de segurança pública articulam-se em regime de cooperação federativa por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, regido pelas diretrizes dos incisos deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "órgãos do Sistema Único de Segurança Pública",
+     "what": "Diretriz do Sistema Único de Segurança Pública, regido pelo regime de cooperação federativa do caput: atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei.",
+     "cond": [
+      "na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "órgãos do Sistema Único de Segurança Pública",
+     "what": "Diretriz do Sistema Único de Segurança Pública, regido pelo regime de cooperação federativa do caput: interoperabilidade de sistemas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "interoperabilidade de sistemas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "órgãos do Sistema Único de Segurança Pública",
+     "what": "Diretriz do Sistema Único de Segurança Pública, regido pelo regime de cooperação federativa do caput: compartilhamento de informações.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "compartilhamento de informações;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "IV",
+   "rules": [
+    {
+     "kind": "principle",
+     "who": "instituições e órgãos federais, distritais, estaduais e municipais",
+     "what": "Diretriz do Sistema Único de Segurança Pública, regido pelo regime de cooperação federativa do caput: atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações.",
+     "cond": [
+      "de interesse da prevenção, da investigação ou da instrução criminal",
+      "nos termos da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "integrantes de força-tarefa",
+     "what": "Os atos funcionais praticados pelos integrantes de força-tarefa têm validade em todo o território de sua atuação.",
+     "cond": [
+      "atos funcionais praticados por integrantes de força-tarefa"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei prevista no § 7º do art. 144)",
+     "what": "A lei prevista no § 7º do art. 144 deve disciplinar a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo, o que dispõem os incisos deste parágrafo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:144",
+       "path": "p7"
+      }
+     ],
+     "quote": "A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei do Sistema Único de Segurança Pública)",
+     "what": "A lei do Sistema Único de Segurança Pública deve estabelecer, no mínimo, as diretrizes de planejamento pactuado e de atuação descentralizada.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as diretrizes de planejamento pactuado e de atuação descentralizada;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei do Sistema Único de Segurança Pública)",
+     "what": "A lei do Sistema Único de Segurança Pública deve estabelecer, no mínimo, o registro simplificado de infrações de menor potencial ofensivo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o registro simplificado de infrações de menor potencial ofensivo;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei do Sistema Único de Segurança Pública)",
+     "what": "A lei do Sistema Único de Segurança Pública deve estabelecer, no mínimo, as regras para aquisição de material de natureza militar.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as regras para aquisição de material de natureza militar;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"o regime jurídico especial para:\" introduz as alíneas a a c, que carregam as regras."
+  },
+  {
+   "path": "p2/IV/a",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei do Sistema Único de Segurança Pública)",
+     "what": "A lei do Sistema Único de Segurança Pública deve estabelecer, no mínimo, regime jurídico especial para o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade.",
+     "cond": [
+      "inclusive dados sigilosos",
+      "assegurada a finalidade pública e a interoperabilidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV/b",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei do Sistema Único de Segurança Pública)",
+     "what": "A lei do Sistema Único de Segurança Pública deve estabelecer, no mínimo, regime jurídico especial para a regulação, a contratação e o desenvolvimento de tecnologias avançadas.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a regulação, a contratação e o desenvolvimento de tecnologias avançadas;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV/c",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "legislador (lei do Sistema Único de Segurança Pública)",
+     "what": "A lei do Sistema Único de Segurança Pública deve estabelecer, no mínimo, regime jurídico especial para a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares.",
+     "cond": [
+      "agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "candidatos a cargos de segurança pública e inteligência",
+     "what": "A investidura em cargos de segurança pública e de inteligência observa requisitos especiais, como a pesquisa social e o exame psicológico, nos termos da lei.",
+     "cond": [
+      "investidura em cargos de segurança pública e inteligência"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "todos",
+     "what": "Todos devem cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública.",
+     "cond": [
+      "na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "órgãos de segurança pública previstos nos incisos I a VI do caput do art. 144",
+     "what": "Os órgãos de segurança pública previstos nos incisos I a VI do caput do art. 144 devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e as infrações contra o meio ambiente, na forma da lei.",
+     "cond": [
+      "na forma da lei"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:144",
+       "path": "I"
+      },
+      {
+       "art": "CF:144",
+       "path": "II"
+      },
+      {
+       "art": "CF:144",
+       "path": "IV"
+      },
+      {
+       "art": "CF:144",
+       "path": "V"
+      },
+      {
+       "art": "CF:144",
+       "path": "VI"
+      }
+     ],
+     "quote": "Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição, devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei."
+    }
+   ],
+   "faults": [],
+   "note": "A remissão aos incisos I a VI inclui o inciso III do caput do art. 144, revogado; esse inciso não entra em refs."
+  }
+ ]
+}

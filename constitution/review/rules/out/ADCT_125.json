@@ -1,0 +1,197 @@
+{
+ "art": "ADCT:125",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União, Estados, Distrito Federal e Municípios",
+     "what": "Em 2026, o IBS é cobrado à alíquota estadual de 0,1% e a CBS à alíquota de 0,9%.",
+     "cond": [],
+     "exc": [],
+     "when": "em 2026",
+     "amt": "IBS estadual 0,1% (um décimo por cento); CBS 0,9% (nove décimos por cento)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "CF:195",
+       "path": "V"
+      }
+     ],
+     "quote": "Em 2026, o imposto previsto no art. 156-A será cobrado à alíquota estadual de 0,1% (um décimo por cento), e a contribuição prevista no art. 195, V, ambos da Constituição Federal, será cobrada à alíquota de 0,9% (nove décimos por cento)."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "contribuintes",
+     "what": "O montante recolhido em 2026 na forma do caput (o IBS à alíquota estadual de 0,1% e a CBS à alíquota de 0,9%) é compensado com o valor devido das contribuições do art. 195, I, b e IV, e da contribuição para o PIS (art. 239).",
+     "cond": [],
+     "exc": [],
+     "when": "em 2026",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "I/b"
+      },
+      {
+       "art": "CF:195",
+       "path": "IV"
+      },
+      {
+       "art": "CF:239",
+       "path": ""
+      },
+      {
+       "art": "ADCT:125",
+       "path": ""
+      }
+     ],
+     "quote": "O montante recolhido na forma do caput será compensado com o valor devido das contribuições previstas no art. 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "contribuinte",
+     "what": "Sem débitos suficientes para a compensação do § 1º, o contribuinte pode compensar o valor recolhido com qualquer outro tributo federal ou obter ressarcimento, mediante requerimento.",
+     "cond": [
+      "não possuir débitos suficientes para efetuar a compensação do § 1º"
+     ],
+     "exc": [],
+     "when": "em até 60 (sessenta) dias",
+     "amt": "60 (sessenta) dias",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:125",
+       "path": "p1"
+      }
+     ],
+     "quote": "Caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o § 1º, o valor recolhido poderá ser compensado com qualquer outro tributo federal ou ser ressarcido em até 60 (sessenta) dias, mediante requerimento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "União e Comitê Gestor do Imposto sobre Bens e Serviços",
+     "what": "A arrecadação do IBS decorrente do caput não observa as vinculações, repartições e destinações da Constituição e é aplicada, integral e sucessivamente, nas finalidades dos incisos I e II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-A",
+       "path": ""
+      },
+      {
+       "art": "ADCT:125",
+       "path": ""
+      }
+     ],
+     "quote": "A arrecadação do imposto previsto no art. 156-A da Constituição Federal decorrente do disposto no caput deste artigo não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Comitê Gestor do Imposto sobre Bens e Serviços",
+     "what": "A arrecadação do IBS decorrente do caput financia, em primeiro lugar, o Comitê Gestor do IBS, nos termos do § 2º, III, do art. 156-B CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:156-B",
+       "path": "p2/III"
+      }
+     ],
+     "quote": "o financiamento do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do art. 156-B, § 2º, III, da Constituição Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais",
+     "what": "A arrecadação do IBS decorrente do caput compõe o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto do art. 155, II, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:155",
+       "path": "II"
+      }
+     ],
+     "quote": "compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "sujeitos passivos (contribuintes)",
+     "what": "Durante o período do caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos do caput podem ser dispensados do recolhimento, nos termos de lei complementar.",
+     "cond": [
+      "cumprimento das obrigações acessórias relativas aos tributos do caput"
+     ],
+     "exc": [],
+     "when": "durante o período do caput (2026)",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:125",
+       "path": ""
+      }
+     ],
+     "quote": "Durante o período de que trata o caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+  "art": "CF:204",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "As ações governamentais de assistência social são realizadas com recursos do orçamento da seguridade social, previstos no art. 195, e de outras fontes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": ""
+            }
+          ],
+          "quote": "serão realizadas com recursos do orçamento da seguridade social, previstos no art. 195, além de outras fontes"
+        },
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "As ações de assistência social são organizadas com base nas diretrizes dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": "I"
+            },
+            {
+              "art": "CF:204",
+              "path": "II"
+            }
+          ],
+          "quote": "e organizadas com base nas seguintes diretrizes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União (normas gerais e coordenação); Estados e Municípios (coordenação e execução); entidades beneficentes e de assistência social",
+          "what": "Na descentralização político-administrativa da assistência social, cabem à União a coordenação e as normas gerais, e aos Estados e Municípios a coordenação e a execução dos programas, também às entidades beneficentes e de assistência social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": ""
+            }
+          ],
+          "quote": "descentralização político-administrativa, cabendo a coordenação e as normas gerais à esfera federal e a coordenação e a execução dos respectivos programas às esferas estadual e municipal, bem como a entidades beneficentes e de assistência social;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "população, por meio de organizações representativas",
+          "what": "A população, por meio de organizações representativas, participa da formulação das políticas e do controle das ações em todos os níveis.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": ""
+            }
+          ],
+          "quote": "participação da população, por meio de organizações representativas, na formulação das políticas e no controle das ações em todos os níveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados e Distrito Federal",
+          "what": "Os Estados e o Distrito Federal podem vincular a programa de apoio à inclusão e promoção social até cinco décimos por cento (0,5%) de sua receita tributária líquida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "até cinco décimos por cento (0,5%) da receita tributária líquida",
+          "scope": "",
+          "refs": [],
+          "quote": "É facultado aos Estados e ao Distrito Federal vincular a programa de apoio à inclusão e promoção social até cinco décimos por cento de sua receita tributária líquida"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados e Distrito Federal",
+          "what": "Esses recursos não podem ser aplicados no pagamento das despesas dos incisos I a III.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": "pu/I"
+            },
+            {
+              "art": "CF:204",
+              "path": "pu/II"
+            },
+            {
+              "art": "CF:204",
+              "path": "pu/III"
+            }
+          ],
+          "quote": "vedada a aplicação desses recursos no pagamento de:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estados e Distrito Federal",
+          "what": "Os recursos do programa de apoio não podem ser aplicados no pagamento de despesas com pessoal e encargos sociais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": "pu"
+            }
+          ],
+          "quote": "despesas com pessoal e encargos sociais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estados e Distrito Federal",
+          "what": "Os recursos do programa de apoio não podem ser aplicados no pagamento de serviço da dívida.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": "pu"
+            }
+          ],
+          "quote": "serviço da dívida;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estados e Distrito Federal",
+          "what": "Os recursos do programa de apoio não podem ser aplicados no pagamento de qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:204",
+              "path": "pu"
+            }
+          ],
+          "quote": "qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

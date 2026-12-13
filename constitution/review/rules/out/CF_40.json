@@ -1,0 +1,964 @@
+{
+  "art": "CF:40",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "regime próprio de previdência dos servidores titulares de cargo efetivo (entes federativos)",
+          "what": "O regime próprio de previdência dos servidores efetivos tem caráter contributivo e solidário, custeado pelo respectivo ente, pelos servidores ativos, pelos aposentados e pelos pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O servidor abrangido por regime próprio de previdência social será aposentado:\" introduz os incisos I a III, que trazem as hipóteses."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor abrangido por regime próprio de previdência social",
+          "what": "O servidor é aposentado por incapacidade permanente para o trabalho, no cargo que ocupa, quando insuscetível de readaptação.",
+          "cond": [
+            "incapacidade permanente insuscetível de readaptação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação"
+        },
+        {
+          "kind": "duty",
+          "who": "ente federativo (órgão de previdência)",
+          "what": "Nessa hipótese são obrigatórias avaliações periódicas para verificar a continuidade das condições que ensejaram a aposentadoria, na forma da lei do ente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor abrangido por regime próprio de previdência social",
+          "what": "O servidor é aposentado compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 ou aos 75 anos de idade, na forma de lei complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "70 (setenta) anos ou 75 (setenta e cinco) anos de idade",
+          "scope": "",
+          "refs": [],
+          "quote": "compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor abrangido por regime próprio de previdência social",
+          "what": "O servidor é aposentado por idade: no âmbito da União, aos 62 anos se mulher e aos 65 anos se homem; nos Estados, no DF e nos Municípios, na idade mínima fixada em emenda às respectivas Constituições e Leis Orgânicas; observados o tempo de contribuição e os requisitos da lei complementar do ente.",
+          "cond": [
+            "observados o tempo de contribuição e os requisitos da lei complementar do ente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "62 anos (mulher) e 65 anos (homem), no âmbito da União",
+          "scope": "",
+          "refs": [],
+          "quote": "no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "regime próprio de previdência (entes federativos)",
+          "what": "Os proventos de aposentadoria não podem ser inferiores ao valor mínimo do § 2º do art. 201 nem superiores ao limite máximo do Regime Geral de Previdência Social, observado o disposto nos §§ 14 a 16.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p2"
+            },
+            {
+              "art": "CF:40",
+              "path": "p14"
+            },
+            {
+              "art": "CF:40",
+              "path": "p15"
+            },
+            {
+              "art": "CF:40",
+              "path": "p16"
+            }
+          ],
+          "quote": "Os proventos de aposentadoria não poderão ser inferiores ao valor mínimo a que se refere o § 2º do art. 201 ou superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei do respectivo ente federativo",
+          "what": "As regras de cálculo dos proventos de aposentadoria são disciplinadas em lei do respectivo ente federativo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As regras para cálculo de proventos de aposentadoria serão disciplinadas em lei do respectivo ente federativo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "regime próprio de previdência social",
+          "what": "Não se adotam requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto nos §§ 4º-A, 4º-B, 4º-C, 5º e 5º-A deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4-A"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4-B"
+            },
+            {
+              "art": "CF:40",
+              "path": "p4-C"
+            },
+            {
+              "art": "CF:40",
+              "path": "p5"
+            },
+            {
+              "art": "CF:40",
+              "path": "p5-A"
+            }
+          ],
+          "quote": "É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4-A",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar do ente federativo",
+          "what": "Lei complementar do ente pode estabelecer idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência.",
+          "cond": [
+            "servidores com deficiência previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4-B",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar do ente federativo",
+          "what": "Lei complementar do ente pode estabelecer idade e tempo de contribuição diferenciados para aposentadoria de agentes penitenciários, agentes socioeducativos e policiais dos órgãos referidos nos arts. 51, IV, 52, XIII e 144, I a IV.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:51",
+              "path": "IV"
+            },
+            {
+              "art": "CF:52",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:144",
+              "path": "I"
+            },
+            {
+              "art": "CF:144",
+              "path": "II"
+            },
+            {
+              "art": "CF:144",
+              "path": "IV"
+            }
+          ],
+          "quote": "Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial"
+        }
+      ],
+      "faults": [],
+      "note": "Art. 144, III (polícia ferroviária federal) está revogado no corpus; a ref omite esse inciso."
+    },
+    {
+      "path": "p4-C",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei complementar do ente federativo",
+          "what": "Lei complementar do ente pode estabelecer idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes"
+        },
+        {
+          "kind": "prohibition",
+          "who": "lei complementar do ente federativo",
+          "what": "A caracterização dessa diferenciação não pode se dar por categoria profissional ou ocupação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada a caracterização por categoria profissional ou ocupação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ocupante do cargo de professor",
+          "what": "O professor tem idade mínima reduzida em cinco anos em relação à do inciso III do § 1º, desde que comprove tempo de efetivo exercício do magistério na educação infantil, no ensino fundamental e no ensino médio, na forma da lei complementar do ente.",
+          "cond": [
+            "comprovação de tempo de efetivo exercício das funções de magistério na educação infantil, no ensino fundamental e médio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 5 (cinco) anos na idade mínima",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "terão idade mínima reduzida em 5 (cinco) anos em relação às idades decorrentes da aplicação do disposto no inciso III do § 1º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5-A",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "agente comunitário de saúde e agente de combate às endemias",
+          "what": "O requisito de idade do inciso III do § 1º é de 57 anos para a mulher e 60 anos para o homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 anos de contribuição e de efetivo exercício na atividade.",
+          "cond": [
+            "mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na atividade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "57 anos (mulher) e 60 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p1/III"
+            }
+          ],
+          "quote": "será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "servidor aposentado pelo regime próprio",
+          "what": "É vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, ressalvadas as decorrentes de cargos acumuláveis na forma da Constituição.",
+          "cond": [],
+          "exc": [
+            "aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social"
+        },
+        {
+          "kind": "effect",
+          "who": "servidor aposentado pelo regime próprio",
+          "what": "Aplicam-se à acumulação de benefícios previdenciários as demais vedações, regras e condições do Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "dependentes do servidor (pensão por morte ou invalidez)",
+          "what": "Observado o § 2º do art. 201, a pensão por morte ou invalidez é concedida nos termos da lei do respectivo ente federativo.",
+          "cond": [
+            "observado o § 2º do art. 201"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p2"
+            }
+          ],
+          "quote": "o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo"
+        },
+        {
+          "kind": "permission",
+          "who": "lei do respectivo ente federativo",
+          "what": "A lei do ente pode tratar de forma mais favorável a hipótese de morte dos servidores do § 4º-B decorrente do exercício da função ou em razão dela.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4-B"
+            }
+          ],
+          "quote": "a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentados e pensionistas",
+          "what": "É assegurado o reajuste dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor (tempo de contribuição e tempo de serviço)",
+          "what": "O tempo de contribuição federal, estadual, distrital ou municipal é contado para fins de aposentadoria, observado o disposto nos §§ 9º e 9º-A do art. 201, e o tempo de serviço correspondente é contado para fins de disponibilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": "p9"
+            },
+            {
+              "art": "CF:201",
+              "path": "p9-A"
+            }
+          ],
+          "quote": "O tempo de contribuição federal, estadual, distrital ou municipal será contado para fins de aposentadoria, observado o disposto nos §§ 9º e 9º-A do art. 201, e o tempo de serviço correspondente será contado para fins de disponibilidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "lei",
+          "what": "A lei não pode estabelecer qualquer forma de contagem de tempo de contribuição fictício.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "servidor inativo que acumula proventos e remuneração",
+          "what": "O limite do art. 37, XI aplica-se à soma total dos proventos de inatividade, inclusive os de cargos acumulados e de outras atividades do regime geral, e ao montante que se somar à remuneração de cargo acumulável, de cargo em comissão ou de cargo eletivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "XI"
+            }
+          ],
+          "quote": "Aplica-se o limite fixado no art. 37, XI, à soma total dos proventos de inatividade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "regime próprio de previdência (entes federativos)",
+          "what": "Além deste artigo, observam-se no regime próprio de previdência, no que couber, os requisitos e critérios fixados para o Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Além do disposto neste artigo, serão observados, em regime próprio de previdência social, no que couber, os requisitos e critérios fixados para o Regime Geral de Previdência Social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "agente público ocupante exclusivamente de cargo em comissão, outro cargo temporário, mandato eletivo ou emprego público",
+          "what": "Ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público aplica-se o Regime Geral de Previdência Social.",
+          "cond": [
+            "ocupante exclusivamente de cargo em comissão, de outro cargo temporário, de mandato eletivo ou de emprego público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União, Estados, Distrito Federal e Municípios (Poder Executivo)",
+          "what": "Cada ente instituirá, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores efetivos, com benefícios limitados ao teto do Regime Geral de Previdência Social, ressalvado o disposto no § 16.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no § 16"
+          ],
+          "when": "",
+          "amt": "limite máximo dos benefícios do Regime Geral de Previdência Social",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p16"
+            }
+          ],
+          "quote": "instituirão, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "regime de previdência complementar",
+          "what": "O regime complementar oferece plano de benefícios somente na modalidade de contribuição definida, observa o art. 202 e é efetivado por entidade fechada ou aberta de previdência complementar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:202",
+              "path": ""
+            },
+            {
+              "art": "CF:40",
+              "path": "p14"
+            }
+          ],
+          "quote": "oferecerá plano de benefícios somente na modalidade contribuição definida"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "servidor ingressado até a publicação do ato de instituição do regime complementar",
+          "what": "Somente por opção prévia e expressa do servidor, aplicam-se os §§ 14 e 15 ao servidor que tiver ingressado no serviço público até a data da publicação do ato que institui o regime complementar.",
+          "cond": [
+            "opção prévia e expressa do servidor",
+            "ingresso até a data da publicação do ato de instituição do regime complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p14"
+            },
+            {
+              "art": "CF:40",
+              "path": "p15"
+            }
+          ],
+          "quote": "Somente mediante sua prévia e expressa opção, o disposto nos § § 14 e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "nos § § 14 e 15",
+          "why": "Símbolo \"§\" repetido e separado por espaço (\"nos § § 14 e 15\") em vez de \"§§\", como o próprio artigo escreve nos §§ 2º, 4º e 20 (\"§§ 14 a 16\", \"§§ 4º-A, ...\"); o sentido é claro.",
+          "other": [],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p17",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "regime próprio de previdência social (entes federativos)",
+          "what": "Os valores de remuneração considerados para o cálculo do benefício do § 3º são atualizados, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p3"
+            }
+          ],
+          "quote": "Todos os valores de remuneração considerados para o cálculo do benefício previsto no § 3° serão devidamente atualizados, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "aposentados e pensionistas cujos proventos superam o teto do Regime Geral de Previdência Social",
+          "what": "Incide contribuição sobre os proventos de aposentadorias e pensões deste regime que superem o limite máximo dos benefícios do Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mesmo percentual dos servidores titulares de cargos efetivos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:201",
+              "path": ""
+            }
+          ],
+          "quote": "Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p19",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor titular de cargo efetivo que opta por permanecer em atividade",
+          "what": "Segundo critérios da lei do ente, o servidor que cumpriu os requisitos da aposentadoria voluntária e optou por permanecer em atividade pode receber abono de permanência de até o valor da sua contribuição previdenciária.",
+          "cond": [
+            "cumpriu os requisitos da aposentadoria voluntária",
+            "optou por permanecer em atividade",
+            "critérios da lei do respectivo ente"
+          ],
+          "exc": [],
+          "when": "até completar a idade para aposentadoria compulsória",
+          "amt": "no máximo, o valor da própria contribuição previdenciária",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá fazer jus a um abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p20",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "entes federativos (regime próprio e órgão gestor)",
+          "what": "Não pode haver mais de um regime próprio de previdência social, nem mais de um órgão ou entidade gestora desse regime, em cada ente federativo, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que são responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar do § 22.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p22"
+            }
+          ],
+          "quote": "É vedada a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar de que trata o § 22."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Não se pode instituir novos regimes próprios de previdência social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Vedada a instituição de novos regimes próprios de previdência social"
+        },
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios já existentes, a lei complementar federal estabelece normas gerais de organização, de funcionamento e de responsabilidade na gestão, dispondo sobre os aspectos dos incisos I a X.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "lei complementar federal estabelecerá, para os que já existam, normas gerais de organização, de funcionamento e de responsabilidade em sua gestão"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre os requisitos para sua extinção e a consequente migração para o Regime Geral de Previdência Social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "requisitos para sua extinção e consequente migração para o Regime Geral de Previdência Social;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre o modelo de arrecadação, de aplicação e de utilização dos recursos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "modelo de arrecadação, de aplicação e de utilização dos recursos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre a fiscalização pela União e o controle externo e social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fiscalização pela União e controle externo e social;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre a definição de equilíbrio financeiro e atuarial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "definição de equilíbrio financeiro e atuarial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre as condições para instituição do fundo previdenciário de que trata o art. 249 e para a vinculação a ele dos recursos de contribuições e dos bens, direitos e ativos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:249",
+              "path": ""
+            }
+          ],
+          "quote": "condições para instituição do fundo com finalidade previdenciária de que trata o art. 249 e para vinculação a ele dos recursos provenientes de contribuições e dos bens, direitos e ativos de qualquer natureza;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre os mecanismos de equacionamento do déficit atuarial.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mecanismos de equacionamento do deficit atuarial;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre a estruturação do órgão ou entidade gestora, observados os princípios de governança, controle interno e transparência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estruturação do órgão ou entidade gestora do regime, observados os princípios relacionados com governança, controle interno e transparência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/VIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre as condições e hipóteses de responsabilização de quem atua na gestão do regime.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "condições e hipóteses para responsabilização daqueles que desempenhem atribuições relacionadas, direta ou indiretamente, com a gestão do regime;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/IX",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre as condições para adesão a consórcio público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "condições para adesão a consórcio público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22/X",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar federal",
+          "what": "Para os regimes próprios existentes, a lei complementar federal dispõe sobre os parâmetros para apuração da base de cálculo e definição de alíquota de contribuições ordinárias e extraordinárias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "parâmetros para apuração da base de cálculo e definição de alíquota de contribuições ordinárias e extraordinárias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

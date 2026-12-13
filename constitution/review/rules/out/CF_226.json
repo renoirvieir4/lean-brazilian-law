@@ -1,0 +1,224 @@
+{
+  "art": "CF:226",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Estado",
+          "what": "A família, como base da sociedade, tem especial proteção do Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A família, base da sociedade, tem especial proteção do Estado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "casamento",
+          "what": "O casamento é de natureza civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O casamento é civil e gratuita a celebração."
+        },
+        {
+          "kind": "right",
+          "who": "nubentes",
+          "what": "A celebração do casamento é gratuita.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O casamento é civil e gratuita a celebração."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "casamento religioso",
+          "what": "O casamento religioso produz efeito civil, nos termos da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O casamento religioso tem efeito civil, nos termos da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "união estável entre homem e mulher",
+          "what": "Para a proteção do Estado, a união estável entre o homem e a mulher é reconhecida como entidade familiar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para efeito da proteção do Estado",
+          "refs": [],
+          "quote": "Para efeito da proteção do Estado, é reconhecida a união estável entre o homem e a mulher como entidade familiar, devendo a lei facilitar sua conversão em casamento."
+        },
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve facilitar a conversão da união estável em casamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Para efeito da proteção do Estado, é reconhecida a união estável entre o homem e a mulher como entidade familiar, devendo a lei facilitar sua conversão em casamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "comunidade formada por qualquer dos pais e seus descendentes",
+          "what": "Também se considera entidade familiar a comunidade formada por qualquer dos pais e seus descendentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Entende-se, também, como entidade familiar a comunidade formada por qualquer dos pais e seus descendentes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "cônjuges (homem e mulher)",
+          "what": "Os direitos e deveres da sociedade conjugal são exercidos igualmente pelo homem e pela mulher.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os direitos e deveres referentes à sociedade conjugal são exercidos igualmente pelo homem e pela mulher."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "cônjuges",
+          "what": "O casamento civil pode ser dissolvido pelo divórcio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O casamento civil pode ser dissolvido pelo divórcio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "casal",
+          "what": "O planejamento familiar, fundado na dignidade da pessoa humana e na paternidade responsável, é livre decisão do casal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o planejamento familiar é livre decisão do casal"
+        },
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "Compete ao Estado propiciar recursos educacionais e científicos para o exercício do direito ao planejamento familiar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competindo ao Estado propiciar recursos educacionais e científicos para o exercício desse direito"
+        },
+        {
+          "kind": "prohibition",
+          "who": "instituições oficiais ou privadas",
+          "what": "É vedada qualquer forma coercitiva, por parte de instituições oficiais ou privadas, no planejamento familiar.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedada qualquer forma coercitiva por parte de instituições oficiais ou privadas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estado",
+          "what": "O Estado deve assegurar assistência à família, na pessoa de cada um dos seus integrantes, e criar mecanismos para coibir a violência no âmbito das relações familiares.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Estado assegurará a assistência à família na pessoa de cada um dos que a integram, criando mecanismos para coibir a violência no âmbito de suas relações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

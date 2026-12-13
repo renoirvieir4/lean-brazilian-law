@@ -1,0 +1,69 @@
+name: Lean CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    name: Build and verify Lean proofs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Reject sorry, admit and native_decide
+        run: python3 -I tools/no_sorry.py
+
+      - name: Run lake build and lake test
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
+          build-args: BrConst BrReview BrReview.Json
+          test: true
+          use-github-cache: true
+          use-mathlib-cache: false
+
+      - name: Check executable examples
+        run: |
+          for example in examples/*.lean; do
+            lake env lean "$example"
+          done
+
+      - name: Report the axioms used by the proofs
+        run: lake env lean tools/axioms.lean
+
+  audit:
+    name: Constitutional audit of both codes
+    needs: lean
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Reuse this commit's build when available. Lake rebuilds any missing targets.
+      - name: Restore and verify the Constitution library
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
+          build-args: BrConst BrReview BrReview.Json
+          use-github-cache: true
+          use-mathlib-cache: false
+
+      # Keep the two largest citation proofs out of the parallel build.
+      - name: Verify Civil Code bill references one at a time
+        env:
+          LEAN_NUM_THREADS: "1"
+        run: lake -d audit build +BrLaw.Bill.Lint.LintRefs +BrLaw.Bill.Lint.BillRefsSites
+
+      - name: Check the Civil and Criminal Codes against the Constitution
+        env:
+          LEAN_NUM_THREADS: "2"
+        run: lake -d audit build BrCross BrCross.Axioms

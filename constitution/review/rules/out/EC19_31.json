@@ -1,0 +1,244 @@
+{
+  "art": "EC19:31",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoas que foram servidores, policiais ou vinculados aos ex-Territórios do Amapá e de Roraima ou admitidos pelos Estados",
+          "what": "Essas pessoas podem integrar, por opção, quadro em extinção da administração pública federal, desde que comprovem o exercício ou o vínculo descrito no artigo.",
+          "cond": [
+            "exercício de funções nos ex-Territórios na data de sua transformação em Estado, ou admissão pelos Estados até outubro de 1993, ou vínculo mantido nesse período"
+          ],
+          "exc": [],
+          "when": "entre a data da transformação em Estado e outubro de 1993",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "poderão integrar, mediante opção, quadro em extinção da administração pública federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoas que foram servidores, policiais ou vinculados aos ex-Territórios do Amapá e de Roraima ou admitidos pelos Estados",
+          "what": "O enquadramento se dá no cargo em que foram originariamente admitidos ou em cargo equivalente.",
+          "cond": [],
+          "exc": [],
+          "when": "entre a transformação e a instalação dos Estados em outubro de 1993",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dar-se-á no cargo em que foram originariamente admitidos ou em cargo equivalente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "integrantes da carreira policial militar",
+          "what": "Os policiais militares continuam prestando serviço aos respectivos Estados como cedidos, sob o estatuto das corporações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os integrantes da carreira policial militar a que se refere o caput continuarão prestando serviços aos respectivos Estados, na condição de cedidos"
+        },
+        {
+          "kind": "right",
+          "who": "integrantes da carreira policial militar",
+          "what": "Os policiais militares cedidos têm direito às devidas promoções, observadas as atribuições compatíveis com seu grau hierárquico.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o direito às devidas promoções"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "pessoas de que trata o artigo",
+          "what": "As pessoas de que trata o artigo prestam serviços aos Estados ou a seus Municípios como servidores cedidos, sem ônus para o cessionário, até seu aproveitamento na administração federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As pessoas a que se referem este artigo prestarão serviços aos respectivos Estados ou a seus Municípios, na condição de servidores cedidos, sem ônus para o cessionário, até seu aproveitamento em órgão ou entidade da administração federal direta, autárquica ou fundacional"
+        },
+        {
+          "kind": "permission",
+          "who": "Estados (por delegação da União)",
+          "what": "Os Estados, por delegação da União, podem adotar os procedimentos para ceder servidores a seus Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo os Estados, por conta e delegação da União, adotar os procedimentos necessários à cessão de servidores a seus Municípios."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "As pessoas a que se referem este artigo",
+          "why": "Erro de concordância: o sujeito de \"se referem\" é \"este artigo\" (singular); deveria ser \"a que se refere este artigo\". Redação da EC 98/2017, igual no texto da Presidência. Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoas de que trata o artigo",
+          "what": "Para fins do caput, são meios probatórios de relação ou vínculo funcional, empregatício, estatutário ou de trabalho, independentemente de vínculo atual, além dos admitidos em lei, os seguintes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins do caput deste artigo",
+          "refs": [],
+          "quote": "são meios probatórios de relação ou vínculo funcional, empregatício, estatutário ou de trabalho, independentemente da existência de vínculo atual, além dos admitidos em lei:"
+        }
+      ],
+      "faults": [],
+      "note": "Lead-in com incisos I e II, que trazem os meios probatórios."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoas de que trata o artigo",
+          "what": "Meio probatório: o contrato, convênio, ajuste ou ato administrativo pelo qual a pessoa atuou como profissional, empregado, servidor ou prestador de serviço junto ao ex-Território, ao Estado ou à prefeitura, inclusive por cooperativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o contrato, o convênio, o ajuste ou o ato administrativo por meio do qual a pessoa tenha revestido a condição de profissional, empregado, servidor público, prestador de serviço ou trabalhador"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoas de que trata o artigo",
+          "what": "Para fins do caput, é meio probatório do vínculo, independentemente de vínculo atual, a retribuição, remuneração ou pagamento documentado ou formalizado à época (depósito em conta, ordem de pagamento, recibo, nota de empenho ou ordem bancária) em que se identifique a administração do ex-Território, do Estado ou de prefeitura como fonte pagadora ou origem direta dos recursos, assim como o pagamento feito à conta de fundo de participação ou de fundo especial, inclusive ao pessoal das tabelas especiais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para fins do caput do art. 31 da EC 19/1998",
+          "refs": [
+            {
+              "art": "EC19:31",
+              "path": ""
+            }
+          ],
+          "quote": "em que se identifique a administração pública do ex-Território, do Estado ou de prefeitura neles localizada como fonte pagadora ou origem direta dos recursos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "pessoas de que trata o artigo",
+          "what": "O enquadramento depende de a pessoa ter mantido relação ou vínculo com o ex-Território ou o Estado sucessor por, pelo menos, noventa dias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "noventa dias",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC19:31",
+              "path": "p4"
+            },
+            {
+              "art": "EC19:31",
+              "path": ""
+            }
+          ],
+          "quote": "o enquadramento referido no caput deste artigo dependerá de a pessoa ter mantido relação ou vínculo funcional, empregatício, estatutário ou de trabalho com o ex-Território ou o Estado que o tenha sucedido por, pelo menos, noventa dias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "pessoas de que trata o artigo (Amapá e Roraima)",
+          "what": "Para exercer em órgão estadual ou municipal do Amapá e de Roraima, elas têm direito a todas as gratificações e valores da estrutura remuneratória dos cargos de enquadramento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "farão jus à percepção de todas as gratificações e dos demais valores que componham a estrutura remuneratória dos cargos em que tenham sido enquadradas"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Estados e Municípios cessionários",
+          "what": "É vedado reduzir ou suprimir essas gratificações e valores por motivo de cessão ao Estado ou a seu Município.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedando-se reduzi-los ou suprimi-los por motivo de cessão ao Estado ou a seu Município."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "wrongWord",
+          "quote": "As pessoas a que se referem este artigo",
+          "why": "Erro de concordância: o sujeito de \"se referem\" é \"este artigo\" (singular); deveria ser \"a que se refere este artigo\". Redação da EC 98/2017, igual no texto da Presidência. Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "art": "EC114:7",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "entes da Federação que descumpriram a medida do art. 4º da LC 156/2016 e não firmaram o termo aditivo",
+          "what": "Esses entes podem restituir à União os valores diferidos pelo prazo adicional, proporcionalmente às prestações remanescentes, com encargos de adimplência, desde que adotem as medidas do art. 167-A da CF durante a restituição.",
+          "cond": [
+            "descumprimento da medida do art. 4º da LC 156/2016",
+            "opção por não firmar termo aditivo na forma do art. 4º-A da mesma LC",
+            "adoção, durante a restituição, das medidas do art. 167-A da CF"
+          ],
+          "exc": [],
+          "when": "durante o prazo de restituição dos valores",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": ""
+            }
+          ],
+          "quote": "poderão restituir à União os valores diferidos por força do prazo adicional proporcionalmente à quantidade de prestações remanescentes dos respectivos contratos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "art": "CF:167-A",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poderes Executivo, Legislativo e Judiciário, Ministério Público, Tribunal de Contas e Defensoria Pública do ente",
+          "what": "Quando a relação entre despesas correntes e receitas correntes supera 95% em doze meses, os órgãos do ente podem aplicar, enquanto persistir a situação, o mecanismo de ajuste fiscal de vedações.",
+          "cond": [
+            "relação entre despesas correntes e receitas correntes superior a 95% no período de 12 meses"
+          ],
+          "exc": [],
+          "when": "enquanto permanecer a situação",
+          "amt": "95% (noventa e cinco por cento) em 12 (doze) meses",
+          "scope": "",
+          "refs": [],
+          "quote": "é facultado aos Poderes Executivo, Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas e à Defensoria Pública do ente, enquanto permanecer a situação, aplicar o mecanismo de ajuste fiscal de vedação da:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a concessão de vantagem, aumento, reajuste ou adequação de remuneração de membros de Poder, de servidores e de militares, exceto a derivada de sentença judicial transitada em julgado ou de determinação legal anterior.",
+          "cond": [],
+          "exc": [
+            "derivados de sentença judicial transitada em julgado",
+            "determinação legal anterior ao início da aplicação das medidas"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "concessão, a qualquer título, de vantagem, aumento, reajuste ou adequação de remuneração de membros de Poder ou de órgão, de servidores e empregados públicos e de militares"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a criação de cargo, emprego ou função que implique aumento de despesa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criação de cargo, emprego ou função que implique aumento de despesa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a alteração de estrutura de carreira que implique aumento de despesa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "alteração de estrutura de carreira que implique aumento de despesa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a admissão ou contratação de pessoal, a qualquer título, ressalvadas as hipóteses das alíneas a a d.",
+          "cond": [],
+          "exc": [
+            "as hipóteses das alíneas a a d deste inciso"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "admissão ou contratação de pessoal, a qualquer título, ressalvadas:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "órgãos e entidades do ente",
+          "what": "Na hipótese de aplicação do mecanismo, admite-se a reposição de cargos de chefia e de direção que não acarretem aumento de despesa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as reposições de cargos de chefia e de direção que não acarretem aumento de despesa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "órgãos e entidades do ente",
+          "what": "Na hipótese de aplicação do mecanismo, admite-se a reposição decorrente de vacâncias de cargos efetivos ou vitalícios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as reposições decorrentes de vacâncias de cargos efetivos ou vitalícios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/c",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "órgãos e entidades do ente",
+          "what": "Na hipótese de aplicação do mecanismo, admitem-se as contratações temporárias do inciso IX do caput do art. 37.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "IX"
+            }
+          ],
+          "quote": "as contratações temporárias de que trata o inciso IX do caput do art. 37 desta Constituição; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/d",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "órgãos e entidades do ente",
+          "what": "Na hipótese de aplicação do mecanismo, admite-se a reposição de temporários para prestação de serviço militar e de alunos de órgãos de formação de militares.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as reposições de temporários para prestação de serviço militar e de alunos de órgãos de formação de militares;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a realização de concurso público, exceto para as reposições de vacâncias previstas no inciso IV.",
+          "cond": [],
+          "exc": [
+            "reposições de vacâncias previstas no inciso IV deste caput"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": "IV"
+            }
+          ],
+          "quote": "realização de concurso público, exceto para as reposições de vacâncias previstas no inciso IV deste caput;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de representação ou benefícios de qualquer natureza, inclusive indenizatórios, em favor de membros de Poder, do Ministério Público, da Defensoria Pública, de servidores, de empregados públicos e de militares.",
+          "cond": [],
+          "exc": [
+            "derivados de sentença judicial transitada em julgado ou de determinação legal anterior ao início da aplicação das medidas"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de representação ou benefícios de qualquer natureza"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a criação de despesa obrigatória.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criação de despesa obrigatória;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a adoção de medida que implique reajuste de despesa obrigatória acima da variação da inflação, observada a preservação do poder aquisitivo do inciso IV do caput do art. 7º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "IV"
+            }
+          ],
+          "quote": "adoção de medida que implique reajuste de despesa obrigatória acima da variação da inflação, observada a preservação do poder aquisitivo referida no inciso IV do caput do art. 7º desta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a criação ou expansão de programas e linhas de financiamento, bem como remissão, renegociação ou refinanciamento de dívidas que impliquem ampliação das despesas com subsídios e subvenções.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "criação ou expansão de programas e linhas de financiamento, bem como remissão, renegociação ou refinanciamento de dívidas que impliquem ampliação das despesas com subsídios e subvenções;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "órgãos e entidades do ente",
+          "what": "Enquanto aplicado o mecanismo de ajuste fiscal (relação despesas correntes/receitas correntes acima de 95%), é vedada a concessão ou ampliação de incentivo ou benefício de natureza tributária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "concessão ou ampliação de incentivo ou benefício de natureza tributária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Chefe do Poder Executivo (demais Poderes e órgãos autônomos, facultativamente)",
+          "what": "Quando a despesa corrente supera 85% da receita corrente, sem exceder o percentual do caput, as medidas do caput podem ser implementadas, no todo ou em parte, por atos do Chefe do Poder Executivo com vigência imediata.",
+          "cond": [
+            "despesa corrente supera 85% da receita corrente, sem exceder o percentual do caput"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "85% (oitenta e cinco por cento) da receita corrente",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": ""
+            }
+          ],
+          "quote": "as medidas nele indicadas podem ser, no todo ou em parte, implementadas por atos do Chefe do Poder Executivo com vigência imediata"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Chefe do Poder Executivo",
+          "what": "O ato do § 1º deve ser submetido, em regime de urgência, à apreciação do Poder Legislativo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": "p1"
+            }
+          ],
+          "quote": "O ato de que trata o § 1º deste artigo deve ser submetido, em regime de urgência, à apreciação do Poder Legislativo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O ato do § 1º perde a eficácia nas hipóteses dos incisos, reconhecida a validade dos atos praticados na sua vigência.",
+          "cond": [],
+          "exc": [
+            "reconhecida a validade dos atos praticados na sua vigência"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O ato perde a eficácia, reconhecida a validade dos atos praticados na sua vigência, quando:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O ato do § 1º perde a eficácia quando rejeitado pelo Poder Legislativo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "rejeitado pelo Poder Legislativo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O ato do § 1º perde a eficácia quando transcorrido o prazo de cento e oitenta dias sem que se ultime a sua apreciação.",
+          "cond": [],
+          "exc": [],
+          "when": "180 (cento e oitenta) dias",
+          "amt": "180 (cento e oitenta) dias",
+          "scope": "",
+          "refs": [],
+          "quote": "transcorrido o prazo de 180 (cento e oitenta) dias sem que se ultime a sua apreciação; ou"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "O ato do § 1º perde a eficácia quando apurado que não mais se verifica a hipótese do § 1º, mesmo após sua aprovação pelo Poder Legislativo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": "p1"
+            }
+          ],
+          "quote": "apurado que não mais se verifica a hipótese prevista no § 1º deste artigo, mesmo após a sua aprovação pelo Poder Legislativo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poderes e órgãos do ente",
+          "what": "A apuração referida neste artigo deve ser realizada bimestralmente.",
+          "cond": [],
+          "exc": [],
+          "when": "bimestral",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A apuração referida neste artigo deve ser realizada bimestralmente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"As disposições de que trata este artigo:\" introduz os incisos I e II, que carregam as regras."
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "-",
+          "what": "As disposições deste artigo não constituem obrigação de pagamento futuro pelo ente da Federação nem direitos de outrem sobre o erário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não constituem obrigação de pagamento futuro pelo ente da Federação ou direitos de outrem sobre o erário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Ressalva, não regra de conduta: as disposições deste artigo não revogam, dispensam nem suspendem o cumprimento de dispositivos constitucionais e legais sobre metas fiscais ou limites máximos de despesas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não revogam, dispensam ou suspendem o cumprimento de dispositivos constitucionais e legais que disponham sobre metas fiscais ou limites máximos de despesas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "ente da Federação",
+          "what": "Enquanto não adotadas por todos os Poderes e órgãos as medidas do caput, conforme declaração do respectivo Tribunal de Contas, é vedado ao ente da Federação o que segue nos incisos.",
+          "cond": [
+            "ocorrendo a hipótese do caput"
+          ],
+          "exc": [],
+          "when": "até que todas as medidas tenham sido adotadas por todos os Poderes e órgãos, de acordo com declaração do Tribunal de Contas",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-A",
+              "path": ""
+            }
+          ],
+          "quote": "Ocorrendo a hipótese de que trata o caput deste artigo, até que todas as medidas nele previstas tenham sido adotadas por todos os Poderes e órgãos nele mencionados, de acordo com declaração do respectivo Tribunal de Contas, é vedada:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "outro ente da Federação",
+          "what": "É vedada a concessão, por outro ente da Federação, de garantias ao ente envolvido.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a concessão, por qualquer outro ente da Federação, de garantias ao ente envolvido;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "ente envolvido",
+          "what": "É vedada a tomada de operação de crédito por parte do ente envolvido com outro ente da Federação, direta ou por seus fundos, autarquias, fundações ou empresas estatais dependentes, inclusive por novação, refinanciamento ou postergação de dívida anterior.",
+          "cond": [],
+          "exc": [
+            "ressalvados os financiamentos destinados a projetos específicos celebrados na forma de operações típicas das agências financeiras oficiais de fomento"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a tomada de operação de crédito por parte do ente envolvido com outro ente da Federação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

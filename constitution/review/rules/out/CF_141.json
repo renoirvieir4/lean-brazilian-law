@@ -1,0 +1,49 @@
+{
+ "art": "CF:141",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "-",
+     "what": "Cessados o estado de defesa ou o estado de sítio, cessam também seus efeitos.",
+     "cond": [
+      "cessado o estado de defesa ou o estado de sítio"
+     ],
+     "exc": [
+      "sem prejuízo da responsabilidade pelos ilícitos cometidos por seus executores ou agentes"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Cessado o estado de defesa ou o estado de sítio, cessarão também seus efeitos, sem prejuízo da responsabilidade pelos ilícitos cometidos por seus executores ou agentes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Presidente da República",
+     "what": "Logo que cesse o estado de defesa ou o estado de sítio, o Presidente da República deve relatar ao Congresso Nacional, em mensagem, as medidas aplicadas, com especificação e justificação das providências adotadas, relação nominal dos atingidos e indicação das restrições aplicadas.",
+     "cond": [
+      "cessação do estado de defesa ou do estado de sítio"
+     ],
+     "exc": [],
+     "when": "logo que cesse o estado de defesa ou o estado de sítio",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as medidas aplicadas em sua vigência serão relatadas pelo Presidente da República, em mensagem ao Congresso Nacional, com especificação e justificação das providências adotadas, com relação nominal dos atingidos e indicação das restrições aplicadas."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

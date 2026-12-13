@@ -1,0 +1,294 @@
+{
+  "art": "CF:114",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Compete à Justiça do Trabalho processar e julgar:' introduz os incisos I a IX, que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar as ações oriundas da relação de trabalho, abrangidos os entes de direito público externo e a administração pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ações oriundas da relação de trabalho, abrangidos os entes de direito público externo e da administração pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar as ações que envolvam o exercício do direito de greve.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ações que envolvam exercício do direito de greve;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar as ações sobre representação sindical, entre sindicatos, entre sindicatos e trabalhadores, e entre sindicatos e empregadores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ações sobre representação sindical, entre sindicatos, entre sindicatos e trabalhadores, e entre sindicatos e empregadores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar os mandados de segurança, habeas corpus e habeas data quando o ato questionado envolver matéria sujeita à sua jurisdição.",
+          "cond": [
+            "o ato questionado envolver matéria sujeita à jurisdição trabalhista"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os mandados de segurança, habeas corpus e habeas data, quando o ato questionado envolver matéria sujeita à sua jurisdição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho; órgãos com jurisdição trabalhista",
+          "what": "Compete à Justiça do Trabalho processar e julgar os conflitos de competência entre órgãos com jurisdição trabalhista.",
+          "cond": [],
+          "exc": [
+            "ressalvado o disposto no art. 102, I, o"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:102",
+              "path": "I/o"
+            }
+          ],
+          "quote": "os conflitos de competência entre órgãos com jurisdição trabalhista, ressalvado o disposto no art. 102, I, o;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar as ações de indenização por dano moral ou patrimonial decorrentes da relação de trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ações de indenização por dano moral ou patrimonial, decorrentes da relação de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar as ações relativas às penalidades administrativas impostas aos empregadores pelos órgãos de fiscalização das relações de trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as ações relativas às penalidades administrativas impostas aos empregadores pelos órgãos de fiscalização das relações de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho executar, de ofício, as contribuições sociais previstas no art. 195, I, a, e II, e seus acréscimos legais, decorrentes das sentenças que proferir.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:195",
+              "path": "II"
+            }
+          ],
+          "quote": "a execução, de ofício, das contribuições sociais previstas no art. 195, I, a, e II, e seus acréscimos legais, decorrentes das sentenças que proferir;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Compete à Justiça do Trabalho processar e julgar outras controvérsias decorrentes da relação de trabalho, na forma da lei.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "outras controvérsias decorrentes da relação de trabalho, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "partes",
+          "what": "Frustrada a negociação coletiva, as partes podem eleger árbitros.",
+          "cond": [
+            "frustrada a negociação coletiva"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Frustrada a negociação coletiva, as partes poderão eleger árbitros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "partes, de comum acordo",
+          "what": "Havendo recusa de qualquer das partes à negociação coletiva ou à arbitragem, as partes, de comum acordo, podem ajuizar dissídio coletivo de natureza econômica.",
+          "cond": [
+            "recusa de qualquer das partes à negociação coletiva ou à arbitragem"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é facultado às mesmas, de comum acordo, ajuizar dissídio coletivo de natureza econômica"
+        },
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Nesse dissídio coletivo econômico, a Justiça do Trabalho pode decidir o conflito.",
+          "cond": [
+            "ajuizamento de dissídio coletivo de natureza econômica"
+          ],
+          "exc": [
+            "respeitadas as disposições mínimas legais de proteção ao trabalho, bem como as convencionadas anteriormente"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "podendo a Justiça do Trabalho decidir o conflito"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Ministério Público do Trabalho",
+          "what": "Em greve em atividade essencial, com possibilidade de lesão do interesse público, o Ministério Público do Trabalho pode ajuizar dissídio coletivo.",
+          "cond": [
+            "greve em atividade essencial",
+            "possibilidade de lesão do interesse público"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministério Público do Trabalho poderá ajuizar dissídio coletivo"
+        },
+        {
+          "kind": "power",
+          "who": "Justiça do Trabalho",
+          "what": "Nesse caso, compete à Justiça do Trabalho decidir o conflito.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competindo à Justiça do Trabalho decidir o conflito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

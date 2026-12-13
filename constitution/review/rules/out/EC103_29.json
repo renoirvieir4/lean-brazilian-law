@@ -1,0 +1,142 @@
+{
+ "art": "EC103:29",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurado com remuneração mensal inferior ao limite mínimo do salário de contribuição",
+     "what": "Até que lei sobre o § 14 do art. 195 CF entre em vigor, o segurado cuja remuneração mensal fique abaixo do limite mínimo pode adotar as opções dos incisos I a III.",
+     "cond": [
+      "até que entre em vigor lei sobre o § 14 do art. 195",
+      "remuneração mensal inferior ao limite mínimo mensal do salário de contribuição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "p14"
+      }
+     ],
+     "quote": "Até que entre em vigor lei que disponha sobre o § 14 do art. 195 da Constituição Federal"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "segurado",
+     "what": "Até que lei sobre o § 14 do art. 195 entre em vigor, o segurado pode complementar a sua contribuição até o limite mínimo exigido.",
+     "cond": [
+      "remuneração mensal inferior ao limite mínimo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "p14"
+      }
+     ],
+     "quote": "complementar a sua contribuição, de forma a alcançar o limite mínimo exigido"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "segurado",
+     "what": "Até que lei sobre o § 14 do art. 195 entre em vigor, o segurado pode usar o valor que exceder o limite mínimo de uma competência em outra.",
+     "cond": [
+      "remuneração mensal inferior ao limite mínimo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "p14"
+      }
+     ],
+     "quote": "utilizar o valor da contribuição que exceder o limite mínimo de contribuição de uma competência em outra"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "segurado",
+     "what": "Até que lei sobre o § 14 do art. 195 entre em vigor, o segurado pode agrupar contribuições inferiores ao limite mínimo de competências diferentes.",
+     "cond": [
+      "remuneração mensal inferior ao limite mínimo"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:195",
+       "path": "p14"
+      }
+     ],
+     "quote": "agrupar contribuições inferiores ao limite mínimo de diferentes competências, para aproveitamento em contribuições mínimas mensais"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "segurado",
+     "what": "Os ajustes de complementação ou agrupamento dos incisos I a III só podem ser feitos dentro do mesmo ano civil.",
+     "cond": [],
+     "exc": [],
+     "when": "dentro do mesmo ano civil",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:29",
+       "path": "I"
+      },
+      {
+       "art": "EC103:29",
+       "path": "II"
+      },
+      {
+       "art": "EC103:29",
+       "path": "III"
+      }
+     ],
+     "quote": "somente poderão ser feitos ao longo do mesmo ano civil"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

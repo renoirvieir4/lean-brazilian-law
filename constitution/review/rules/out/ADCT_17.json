@@ -1,0 +1,82 @@
+{
+ "art": "ADCT:17",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Administração pública (quem paga)",
+     "what": "Os vencimentos, remunerações, vantagens, adicionais e proventos de aposentadoria pagos em desacordo com a Constituição são imediatamente reduzidos aos limites dela decorrentes.",
+     "cond": [
+      "percepção em desacordo com a Constituição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão imediatamente reduzidos aos limites dela decorrentes, não se admitindo, neste caso, invocação de direito adquirido ou percepção de excesso a qualquer título."
+    },
+    {
+     "kind": "prohibition",
+     "who": "servidores e aposentados beneficiados",
+     "what": "Nesses casos não se admite invocar direito adquirido nem receber excesso a qualquer título.",
+     "cond": [
+      "percepção em desacordo com a Constituição"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "não se admitindo, neste caso, invocação de direito adquirido ou percepção de excesso a qualquer título."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "médico militar",
+     "what": "É assegurado ao médico militar o exercício cumulativo de dois cargos ou empregos privativos de médico na administração pública direta ou indireta.",
+     "cond": [
+      "cargos ou empregos privativos de médico exercidos por médico militar"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É assegurado o exercício cumulativo de dois cargos ou empregos privativos de médico que estejam sendo exercidos por médico militar na administração pública direta ou indireta."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "profissionais de saúde",
+     "what": "É assegurado aos profissionais de saúde o exercício cumulativo de dois cargos ou empregos privativos de sua profissão na administração pública direta ou indireta.",
+     "cond": [
+      "cargos ou empregos privativos de profissionais de saúde exercidos na administração pública"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É assegurado o exercício cumulativo de dois cargos ou empregos privativos de profissionais de saúde que estejam sendo exercidos na administração pública direta ou indireta."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "art": "ADCT:132",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "Estados, Distrito Federal e Municípios",
+     "what": "Do IBS apurado com as alíquotas de referência, deduzida a retenção do art. 131, § 1º, retém-se 5% para distribuição aos entes com as menores razões dos incisos I e II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "5% (cinco por cento)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:130",
+       "path": ""
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p1"
+      }
+     ],
+     "quote": "será retido montante correspondente a 5% (cinco por cento) para distribuição aos entes com as menores razões entre:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "entes federativos",
+     "what": "Primeiro critério dos 5%: o valor apurado nos termos dos arts. 149-C e 156-A, § 4º, II, e § 5º, I e IV, CF, com base nas alíquotas de referência, após o art. 158, IV, b, CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:149-C",
+       "path": ""
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p4/II"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p5/I"
+      },
+      {
+       "art": "CF:156-A",
+       "path": "p5/IV"
+      },
+      {
+       "art": "CF:158",
+       "path": "IV/b"
+      }
+     ],
+     "quote": "o valor apurado nos termos dos arts. 149-C e 156-A, § 4º, II, e § 5º, I e IV, com base nas alíquotas de referência, após a aplicação do disposto no art. 158, IV, \"b\", todos da Constituição Federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "allocation",
+     "who": "entes federativos",
+     "what": "Segundo critério dos 5%: a respectiva receita média, apurada nos termos do art. 131, § 2º, I, II e III, ADCT, limitada a três vezes a média nacional por habitante da respectiva esfera federativa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "3 (três) vezes a média nacional por habitante",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:131",
+       "path": "p2/I"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/II"
+      },
+      {
+       "art": "ADCT:131",
+       "path": "p2/III"
+      }
+     ],
+     "quote": "a respectiva receita média, apurada nos termos do art. 131, § 2º, I, II e III, deste Ato das Disposições Constitucionais Transitórias, limitada a 3 (três) vezes a média nacional por habitante da respectiva esfera federativa."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "entes que recebem recursos",
+     "what": "Os recursos são distribuídos sequencial e sucessivamente aos entes de menores razões, de modo que, ao final, todos os que recebem tenham a mesma razão entre o valor do inciso I mais o recebido e a receita média do inciso II.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:132",
+       "path": ""
+      }
+     ],
+     "quote": "Os recursos serão distribuídos, sequencial e sucessivamente, aos entes com as menores razões de que trata o caput"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "extraWord",
+     "quote": "seja observada a mesma a razão entre:",
+     "why": "Artigo 'a' repetido: 'seja observada a mesma a razão entre' deveria ser 'seja observada a mesma razão entre'. Está assim no texto publicado da EC 132/2023 (DOU); o sentido é claro.",
+     "other": [],
+     "secondReading": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "p1/I",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "entes que recebem recursos",
+     "what": "A razão tem como numerador a soma do valor do inciso I do caput com o valor recebido nos termos deste artigo.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:132",
+       "path": "I"
+      }
+     ],
+     "quote": "a soma do valor apurado nos termos do inciso I do caput com o valor recebido nos termos deste artigo; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1/II",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "entes que recebem recursos",
+     "what": "A razão tem como denominador a receita média apurada na forma do inciso II do caput.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:132",
+       "path": "II"
+      }
+     ],
+     "quote": "a receita média apurada na forma do inciso II do caput."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "entes federativos",
+     "what": "Aplica-se aos recursos distribuídos por este artigo o disposto no § 5º do art. 131 ADCT.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:131",
+       "path": "p5"
+      }
+     ],
+     "quote": "Aplica-se aos recursos distribuídos na forma deste artigo o disposto no art. 131, § 5º deste Ato das Disposições Constitucionais Transitórias."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "legislador complementar",
+     "what": "Lei complementar estabelece os critérios para a redução gradativa do percentual de 5% do caput, entre 2078 e 2097, até a sua extinção.",
+     "cond": [],
+     "exc": [],
+     "when": "entre 2078 e 2097",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:132",
+       "path": ""
+      }
+     ],
+     "quote": "Lei complementar estabelecerá os critérios para a redução gradativa, entre 2078 e 2097, do percentual de que trata o caput, até a sua extinção."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

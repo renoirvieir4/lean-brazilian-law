@@ -1,0 +1,774 @@
+{
+  "art": "CF:198",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "ações e serviços públicos de saúde (sistema único de saúde)",
+          "what": "As ações e os serviços públicos de saúde integram uma rede regionalizada e hierarquizada e formam um sistema único, organizado segundo as diretrizes dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "I"
+            },
+            {
+              "art": "CF:198",
+              "path": "II"
+            },
+            {
+              "art": "CF:198",
+              "path": "III"
+            },
+            {
+              "art": "CF:198",
+              "path": "IV"
+            }
+          ],
+          "quote": "As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com as seguintes diretrizes:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público (esferas de governo)",
+          "what": "O sistema único de saúde é organizado com descentralização, com direção única em cada esfera de governo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": ""
+            }
+          ],
+          "quote": "descentralização, com direção única em cada esfera de governo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "O sistema único de saúde é organizado com atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": ""
+            }
+          ],
+          "quote": "atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "O sistema único de saúde é organizado com participação da comunidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": ""
+            }
+          ],
+          "quote": "participação da comunidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "Poder Público; agentes comunitários de saúde e de combate às endemias",
+          "what": "O sistema único de saúde conta com atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, atividade essencial ao sistema e exclusiva de Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": ""
+            }
+          ],
+          "quote": "atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao sistema único de saúde e exclusiva de Estado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "O sistema único de saúde é financiado com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": ""
+            }
+          ],
+          "quote": "O sistema único de saúde será financiado, nos termos do art. 195, com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "União, Estados, Distrito Federal e Municípios aplicam, a cada ano, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre as bases dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "anualmente",
+          "amt": "recursos mínimos (percentuais calculados sobre as bases dos incisos)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2/I"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2/II"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2/III"
+            }
+          ],
+          "quote": "aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Para a União, o mínimo de saúde é calculado sobre a receita corrente líquida do respectivo exercício financeiro, em percentual não inferior a 15%.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "não inferior a 15% (quinze por cento) da receita corrente líquida",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2"
+            }
+          ],
+          "quote": "no caso da União, a receita corrente líquida do respectivo exercício financeiro, não podendo ser inferior a 15% (quinze por cento);"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados e Distrito Federal",
+          "what": "Para os Estados e o Distrito Federal, a base do mínimo de saúde é a arrecadação dos impostos dos arts. 155 e 156-A e os recursos dos arts. 157 e 159, I, a, e II; o percentual é o que a lei complementar fixar (§ 3º, I).",
+          "cond": [],
+          "exc": [
+            "deduzidas as parcelas que forem transferidas aos respectivos Municípios"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": ""
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:157",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            },
+            {
+              "art": "CF:198",
+              "path": "p3/I"
+            }
+          ],
+          "quote": "no caso dos Estados e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 155 e 156-A e dos recursos de que tratam os arts. 157 e 159, I, \"a\", e II, deduzidas as parcelas que forem transferidas aos respectivos Municípios;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios e Distrito Federal",
+          "what": "Para os Municípios e o Distrito Federal, a base do mínimo de saúde é a arrecadação dos impostos dos arts. 156 e 156-A e os recursos dos arts. 158 e 159, I, b, e § 3º; o percentual é o que a lei complementar fixar (§ 3º, I).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156",
+              "path": ""
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:158",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:159",
+              "path": "p3"
+            },
+            {
+              "art": "CF:198",
+              "path": "p3/I"
+            }
+          ],
+          "quote": "no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 156 e 156-A e dos recursos de que tratam os arts. 158 e 159, I, \"b\", e § 3º."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei complementar",
+          "what": "Lei complementar deve estabelecer os itens dos incisos I a III e será reavaliada pelo menos a cada cinco anos.",
+          "cond": [],
+          "exc": [],
+          "when": "reavaliada pelo menos a cada cinco anos",
+          "amt": "cinco anos",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p3/I"
+            },
+            {
+              "art": "CF:198",
+              "path": "p3/II"
+            },
+            {
+              "art": "CF:198",
+              "path": "p3/III"
+            }
+          ],
+          "quote": "Lei complementar, que será reavaliada pelo menos a cada cinco anos, estabelecerá:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "lei complementar",
+          "what": "A lei complementar fixa os percentuais das aplicações previstas nos incisos II e III do § 2º.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2/II"
+            },
+            {
+              "art": "CF:198",
+              "path": "p2/III"
+            }
+          ],
+          "quote": "os percentuais de que tratam os incisos II e III do § 2º;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "lei complementar",
+          "what": "A lei complementar fixa os critérios de rateio dos recursos da União vinculados à saúde para Estados, Distrito Federal e Municípios, e dos Estados para seus Municípios, visando à progressiva redução das disparidades regionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os critérios de rateio dos recursos da União vinculados à saúde destinados aos Estados, ao Distrito Federal e aos Municípios, e dos Estados destinados a seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei complementar",
+          "what": "A lei complementar fixa as normas de fiscalização, avaliação e controle das despesas com saúde nas esferas federal, estadual, distrital e municipal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as normas de fiscalização, avaliação e controle das despesas com saúde nas esferas federal, estadual, distrital e municipal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "gestores locais do sistema único de saúde",
+          "what": "Os gestores locais do sistema único de saúde podem admitir agentes comunitários de saúde e agentes de combate às endemias por processo seletivo público.",
+          "cond": [
+            "de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os gestores locais do sistema único de saúde poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4-A",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Poder Público (contratação de agentes comunitários de saúde e de combate às endemias)",
+          "what": "É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias.",
+          "cond": [],
+          "exc": [
+            "salvo a hipótese de emergência em saúde pública, na forma da lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4-B",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "agentes comunitários de saúde e de combate às endemias",
+          "what": "Os agentes de que trata o § 4º submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p4"
+            }
+          ],
+          "quote": "Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei federal (União)",
+          "what": "Lei federal deve dispor sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes dos Planos de Carreira e a regulamentação das atividades de agentes comunitários de saúde e de combate às endemias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei federal disporá sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias"
+        },
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios para o cumprimento do piso salarial.",
+          "cond": [
+            "nos termos da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor com funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias",
+          "what": "Além das hipóteses dos arts. 41, § 1º, e 169, § 4º, o servidor que exerça funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias pode perder o cargo por descumprimento dos requisitos específicos, fixados em lei, para o seu exercício.",
+          "cond": [
+            "em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:41",
+              "path": "p1"
+            },
+            {
+              "art": "CF:169",
+              "path": "p4"
+            }
+          ],
+          "quote": "poderá perder o cargo em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "O vencimento dos agentes comunitários de saúde e de combate às endemias fica sob responsabilidade da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias fica sob responsabilidade da União"
+        },
+        {
+          "kind": "power",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer consectários, vantagens, incentivos, auxílios, gratificações e indenizações para valorizar o trabalho desses agentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer, além de outros consectários e vantagens, incentivos, auxílios, gratificações e indenizações, a fim de valorizar o trabalho desses profissionais"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Os recursos para pagar o vencimento dos agentes comunitários de saúde e de combate às endemias são consignados no orçamento geral da União, com dotação própria e exclusiva.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os recursos destinados ao pagamento do vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias serão consignados no orçamento geral da União com dotação própria e exclusiva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "O vencimento dos agentes comunitários de saúde e de combate às endemias não pode ser inferior a dois salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "2 (dois) salários mínimos (piso do vencimento)",
+          "scope": "",
+          "refs": [],
+          "quote": "O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias não será inferior a 2 (dois) salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "agentes comunitários de saúde e agentes de combate às endemias",
+          "what": "Os agentes comunitários de saúde e os agentes de combate às endemias têm direito, em razão dos riscos inerentes às funções desempenhadas, à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p5-A"
+            },
+            {
+              "art": "CF:201",
+              "path": "p8-A"
+            }
+          ],
+          "quote": "terão, em razão dos riscos inerentes às funções desempenhadas, direito à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição"
+        },
+        {
+          "kind": "right",
+          "who": "agentes comunitários de saúde e agentes de combate às endemias",
+          "what": "Os agentes comunitários de saúde e os agentes de combate às endemias têm direito, em razão dos riscos inerentes às funções desempenhadas, ao adicional de insalubridade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "e ao adicional de insalubridade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Os recursos que a União repassa aos Estados, ao Distrito Federal e aos Municípios para pagar o vencimento ou qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não entram no cálculo do limite de despesa com pessoal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "lei federal (União)",
+          "what": "Lei federal deve instituir pisos salariais profissionais nacionais para enfermeiro, técnico de enfermagem, auxiliar de enfermagem e parteira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira"
+        },
+        {
+          "kind": "duty",
+          "who": "pessoas jurídicas de direito público e de direito privado",
+          "what": "Esses pisos devem ser observados por pessoas jurídicas de direito público e de direito privado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a serem observados por pessoas jurídicas de direito público e de direito privado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "Até o fim do exercício financeiro em que for publicada a lei do § 12, os entes adequam a remuneração dos cargos ou dos planos de carreira aos pisos de cada categoria profissional.",
+          "cond": [],
+          "exc": [],
+          "when": "até o final do exercício financeiro em que for publicada a lei de que trata o § 12",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p12"
+            }
+          ],
+          "quote": "adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal, aos Municípios, às entidades filantrópicas e aos prestadores contratualizados, para o cumprimento dos pisos do § 12.",
+          "cond": [
+            "nos termos da lei",
+            "prestadores de serviços contratualizados que atendam, no mínimo, 60% de seus pacientes pelo sistema único de saúde"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60% (sessenta por cento) dos pacientes pelo SUS (mínimo para prestadores)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p12"
+            }
+          ],
+          "quote": "Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "Os recursos federais para a assistência financeira complementar da União aos Estados, ao Distrito Federal, aos Municípios, às entidades filantrópicas e aos prestadores contratualizados que atendam ao menos 60% de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais do § 12, são consignados no orçamento geral da União com dotação própria e exclusiva.",
+          "cond": [
+            "prestadores de serviços contratualizados que atendam, no mínimo, 60% de seus pacientes pelo sistema único de saúde"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "60% (sessenta por cento) de pacientes pelo SUS (condição dos prestadores)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p14"
+            },
+            {
+              "art": "CF:198",
+              "path": "p12"
+            }
+          ],
+          "quote": "serão consignados no orçamento geral da União com dotação própria e exclusiva"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

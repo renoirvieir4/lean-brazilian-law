@@ -1,0 +1,189 @@
+{
+  "art": "CF:41",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidores nomeados para cargo efetivo em virtude de concurso público",
+          "what": "Os servidores nomeados para cargo de provimento efetivo em virtude de concurso público tornam-se estáveis após três anos de efetivo exercício.",
+          "cond": [
+            "nomeação para cargo de provimento efetivo em virtude de concurso público"
+          ],
+          "exc": [],
+          "when": "após três anos de efetivo exercício",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Administração pública (perda do cargo do servidor estável)",
+          "what": "O servidor público estável só pode perder o cargo nos casos dos incisos I a III deste parágrafo.",
+          "cond": [],
+          "exc": [
+            "casos dos incisos I a III deste parágrafo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O servidor público estável só perderá o cargo:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor público estável",
+          "what": "O servidor estável perde o cargo em virtude de sentença judicial transitada em julgado.",
+          "cond": [
+            "sentença judicial transitada em julgado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em virtude de sentença judicial transitada em julgado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor público estável",
+          "what": "O servidor estável perde o cargo mediante processo administrativo em que se assegure ampla defesa.",
+          "cond": [
+            "processo administrativo com ampla defesa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante processo administrativo em que lhe seja assegurada ampla defesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor público estável",
+          "what": "O servidor estável perde o cargo mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa.",
+          "cond": [
+            "avaliação periódica de desempenho na forma de lei complementar",
+            "ampla defesa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor público estável demitido",
+          "what": "Invalidada por sentença judicial a demissão do servidor estável, ele é reintegrado.",
+          "cond": [
+            "demissão invalidada por sentença judicial"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado"
+        },
+        {
+          "kind": "effect",
+          "who": "ocupante da vaga do servidor reintegrado",
+          "what": "O eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem, sem direito a indenização, ou aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.",
+          "cond": [
+            "reintegração do servidor estável cuja demissão foi invalidada por sentença judicial",
+            "ocupante da vaga estável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "remuneração proporcional ao tempo de serviço (disponibilidade)",
+          "scope": "",
+          "refs": [],
+          "quote": "o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor estável em cargo extinto ou declarado desnecessário",
+          "what": "Extinto o cargo ou declarada sua desnecessidade, o servidor estável fica em disponibilidade, com remuneração proporcional ao tempo de serviço.",
+          "cond": [
+            "extinção do cargo ou declaração da sua desnecessidade"
+          ],
+          "exc": [],
+          "when": "até seu adequado aproveitamento em outro cargo",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Administração pública (comissão de avaliação especial)",
+          "what": "Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
+          "cond": [
+            "condição para a aquisição da estabilidade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

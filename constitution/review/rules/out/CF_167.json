@@ -1,0 +1,576 @@
+{
+  "art": "CF:167",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"São vedados:\" introduz os incisos I a XIV, que são as proibições; cada inciso carrega a regra."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedado o início de programas ou projetos não incluídos na lei orçamentária anual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o início de programas ou projetos não incluídos na lei orçamentária anual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas por créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo.",
+          "cond": [],
+          "exc": [
+            "ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta"
+          ],
+          "when": "",
+          "amt": "maioria absoluta do Poder Legislativo",
+          "scope": "",
+          "refs": [],
+          "quote": "a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos dos arts. 158 e 159, a destinação de recursos para ações e serviços públicos de saúde (art. 198, § 2º), para manutenção e desenvolvimento do ensino (art. 212) e para atividades da administração tributária (art. 37, XXII), a prestação de garantias às operações de crédito por antecipação de receita (art. 165, § 8º) e o disposto no § 4º deste artigo.",
+          "cond": [],
+          "exc": [
+            "repartição do produto da arrecadação dos impostos dos arts. 158 e 159",
+            "destinação de recursos para ações e serviços públicos de saúde (art. 198, § 2º)",
+            "manutenção e desenvolvimento do ensino (art. 212)",
+            "atividades da administração tributária (art. 37, XXII)",
+            "garantias às operações de crédito por antecipação de receita (art. 165, § 8º)",
+            "o disposto no § 4º deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:158",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": ""
+            },
+            {
+              "art": "CF:198",
+              "path": "p2"
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "CF:37",
+              "path": "XXII"
+            },
+            {
+              "art": "CF:165",
+              "path": "p8"
+            },
+            {
+              "art": "CF:167",
+              "path": "p4"
+            }
+          ],
+          "quote": "a vinculação de receita de impostos a órgão, fundo ou despesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, sem prévia autorização legislativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização legislativa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a concessão ou utilização de créditos ilimitados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a concessão ou utilização de créditos ilimitados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive os do art. 165, § 5º.",
+          "cond": [
+            "sem autorização legislativa específica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:165",
+              "path": "p5"
+            }
+          ],
+          "quote": "a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, § 5º;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a instituição de fundos de qualquer natureza, sem prévia autorização legislativa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Governos Federal e Estaduais e suas instituições financeiras",
+          "what": "É vedada a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, para pagamento de despesas com pessoal ativo, inativo e pensionista dos Estados, do Distrito Federal e dos Municípios.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a utilização dos recursos das contribuições sociais do art. 195, I, a, e II, para despesas distintas do pagamento de benefícios do regime geral de previdência social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:195",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:195",
+              "path": "II"
+            },
+            {
+              "art": "CF:201",
+              "path": ""
+            }
+          ],
+          "quote": "a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a utilização de recursos de regime próprio de previdência social, inclusive dos valores dos fundos do art. 249, para despesas distintas do pagamento dos benefícios do respectivo fundo e das despesas necessárias à sua organização e funcionamento.",
+          "cond": [
+            "na forma da lei complementar de que trata o § 22 do art. 40"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p22"
+            },
+            {
+              "art": "CF:249",
+              "path": ""
+            }
+          ],
+          "quote": "a utilização de recursos de regime próprio de previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União e instituições financeiras federais",
+          "what": "É vedada a transferência voluntária de recursos, a concessão de avais, garantias e subvenções pela União, e de empréstimos e financiamentos por instituições financeiras federais, aos Estados, ao Distrito Federal e aos Municípios.",
+          "cond": [
+            "descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administração pública",
+          "what": "É vedada a criação de fundo público quando seus objetivos puderem ser alcançados por vinculação de receitas orçamentárias específicas ou por execução direta de órgão ou entidade.",
+          "cond": [
+            "objetivos alcançáveis por vinculação de receitas específicas ou por execução direta"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "administrador público",
+          "what": "Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão"
+        },
+        {
+          "kind": "effect",
+          "who": "administrador público responsável",
+          "what": "A inobservância do § 1º sujeita o responsável a crime de responsabilidade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de crime de responsabilidade"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "-",
+          "what": "Os créditos especiais e extraordinários vigoram no exercício financeiro em que forem autorizados; se o ato de autorização for promulgado nos últimos quatro meses do exercício, os saldos reabertos são incorporados ao orçamento do exercício seguinte.",
+          "cond": [],
+          "exc": [
+            "salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício"
+          ],
+          "when": "exercício financeiro em que forem autorizados",
+          "amt": "quatro meses",
+          "scope": "",
+          "refs": [],
+          "quote": "Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Executivo (crédito extraordinário)",
+          "what": "A abertura de crédito extraordinário só é admitida para despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o art. 62.",
+          "cond": [
+            "despesas imprevisíveis e urgentes"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:62",
+              "path": ""
+            }
+          ],
+          "quote": "A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União, Estados, Distrito Federal e Municípios",
+          "what": "É permitida a vinculação das receitas dos arts. 155, 156, 156-A, 157 e 158, das alíneas a, b, d, e e f do inciso I e do inciso II do art. 159, para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia.",
+          "cond": [
+            "para pagamento de débitos com a União, ou para prestar-lhe garantia ou contragarantia"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": ""
+            },
+            {
+              "art": "CF:156",
+              "path": ""
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:157",
+              "path": ""
+            },
+            {
+              "art": "CF:158",
+              "path": ""
+            },
+            {
+              "art": "CF:159",
+              "path": "I/a"
+            },
+            {
+              "art": "CF:159",
+              "path": "I/b"
+            },
+            {
+              "art": "CF:159",
+              "path": "I/d"
+            },
+            {
+              "art": "CF:159",
+              "path": "I/e"
+            },
+            {
+              "art": "CF:159",
+              "path": "I/f"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            }
+          ],
+          "quote": "É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas \"a\", \"b\", \"d\", \"e\" e \"f\" do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "A transposição, o remanejamento ou a transferência de recursos entre categorias de programação podem ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, por ato do Poder Executivo, para viabilizar resultados de projetos restritos a essas funções.",
+          "cond": [
+            "no âmbito das atividades de ciência, tecnologia e inovação",
+            "para viabilizar resultados de projetos restritos a essas funções"
+          ],
+          "exc": [
+            "sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167",
+              "path": "VI"
+            }
+          ],
+          "quote": "poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União",
+          "what": "Para apurar o limite do inciso III, as receitas de operações de crédito da gestão da dívida pública mobiliária federal somente são consideradas no exercício em que for realizada a respectiva despesa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167",
+              "path": "III"
+            }
+          ],
+          "quote": "as receitas das operações de crédito efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "lei",
+          "what": "A lei não pode impor nem transferir a União, Estados, Distrito Federal ou Municípios encargo financeiro decorrente da prestação de serviço público, inclusive de pessoal, sem previsão de fonte orçamentária e financeira ou de transferência de recursos para seu custeio.",
+          "cond": [
+            "sem previsão de fonte orçamentária e financeira, ou de transferência de recursos financeiros para o custeio"
+          ],
+          "exc": [
+            "ressalvadas as obrigações assumidas espontaneamente pelos entes federados",
+            "aquelas decorrentes da fixação do salário mínimo, na forma do inciso IV do caput do art. 7º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "IV"
+            }
+          ],
+          "quote": "A lei não imporá nem transferirá qualquer encargo financeiro decorrente da prestação de serviço público"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

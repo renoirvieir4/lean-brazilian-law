@@ -1,0 +1,212 @@
+{
+ "art": "ADCT:120",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "Fica reconhecido, no ano de 2022, o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e derivados e dos seus impactos sociais.",
+     "cond": [],
+     "exc": [],
+     "when": "no ano de 2022",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Fica reconhecido, no ano de 2022, o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e seus derivados e dos impactos sociais dela decorrentes."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "As medidas para enfrentar ou mitigar os impactos do estado de emergência de 2022, até os limites de despesas de uma única e exclusiva norma constitucional, observam os incisos I a III deste parágrafo.",
+     "cond": [],
+     "exc": [],
+     "when": "no ano de 2022",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "as medidas implementadas, até os limites de despesas previstos em uma única e exclusiva norma constitucional observarão o seguinte:"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "wrongWord",
+     "quote": "Para enfretamento ou mitigação dos impactos decorrentes do estado de emergência reconhecido",
+     "why": "'enfretamento' deve ser 'enfrentamento' (falta o n); o erro está no texto publicado da EC 123/2022 (DOU), não só na compilação; o sentido é claro.",
+     "other": [],
+     "secondReading": "confirmed"
+    },
+    {
+     "kind": "punctuation",
+     "quote": "as medidas implementadas, até os limites de despesas previstos em uma única e exclusiva norma constitucional observarão o seguinte:",
+     "why": "A vírgula depois de 'implementadas' abre a intercalação 'até os limites de despesas previstos em uma única e exclusiva norma constitucional', que não é fechada antes do verbo 'observarão': falta a vírgula depois de 'constitucional' (ou sobra a primeira), e o sujeito fica separado do verbo por uma só vírgula. Está assim no texto publicado da EC 123/2022 (DOU); o sentido é claro.",
+     "other": [],
+     "secondReading": "added"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "path": "pu/I",
+   "rules": [],
+   "faults": [],
+   "note": "Caput do inciso I apenas introduz as alíneas a a c (quanto às despesas), que trazem as regras."
+  },
+  {
+   "path": "pu/I/a",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "Quanto às despesas do enfrentamento do estado de emergência de 2022, elas são atendidas por meio de crédito extraordinário.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão atendidas por meio de crédito extraordinário;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/I/b",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "União",
+     "what": "Quanto às despesas do enfrentamento do estado de emergência de 2022, elas não são consideradas para apuração da meta de resultado primário da lei de diretrizes orçamentárias nem para o limite das despesas primárias.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:107",
+       "path": ""
+      }
+     ],
+     "quote": "não serão consideradas para fins de apuração da meta de resultado primário estabelecida no caput do art. 2º da Lei nº 14.194, de 20 de agosto de 2021"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/I/c",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "Quanto às despesas do enfrentamento do estado de emergência de 2022, ficam ressalvadas do inciso III do caput do art. 167 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "III"
+      }
+     ],
+     "quote": "ficarão ressalvadas do disposto no inciso III do caput do art. 167 da Constituição Federal;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/II",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "A abertura do crédito extraordinário para o atendimento das medidas de 2022 dá-se independentemente dos requisitos do § 3º do art. 167 CF.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "p3"
+      }
+     ],
+     "quote": "a abertura do crédito extraordinário para seu atendimento dar-se-á independentemente da observância dos requisitos exigidos no § 3º do art. 167 da Constituição Federal; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/III",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "Nas medidas de 2022, ficam dispensadas as limitações legais, inclusive quanto à necessidade de compensação, nas hipóteses das alíneas a e b.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "a dispensa das limitações legais, inclusive quanto à necessidade de compensação:"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/III/a",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "Nas medidas de 2022, ficam dispensadas as limitações legais à criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento de despesa.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa; e"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu/III/b",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "Nas medidas de 2022, ficam dispensadas as limitações legais à renúncia de receita que possa ocorrer.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "à renúncia de receita que possa ocorrer."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "art": "ADCT:26",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "Congresso Nacional; Comissão mista",
+     "what": "Em um ano da promulgação, o Congresso Nacional, por comissão mista, faz exame analítico e pericial dos atos e fatos geradores do endividamento externo brasileiro.",
+     "cond": [],
+     "exc": [],
+     "when": "no prazo de um ano a contar da promulgação da Constituição",
+     "amt": "um ano",
+     "scope": "",
+     "refs": [],
+     "quote": "No prazo de um ano a contar da promulgação da Constituição, o Congresso Nacional promoverá, através de Comissão mista, exame analítico e pericial dos atos e fatos geradores do endividamento externo brasileiro."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Comissão mista",
+     "what": "A comissão mista tem a força legal de comissão parlamentar de inquérito para requisição e convocação, com o auxílio do Tribunal de Contas da União.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "A Comissão terá a força legal de Comissão parlamentar de inquérito para os fins de requisição e convocação, e atuará com o auxílio do Tribunal de Contas da União."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Congresso Nacional",
+     "what": "Apurada irregularidade, o Congresso Nacional propõe ao Poder Executivo a declaração de nulidade do ato e encaminha o processo ao Ministério Público Federal.",
+     "cond": [
+      "apurada irregularidade"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "o Congresso Nacional proporá ao Poder Executivo a declaração de nulidade do ato e encaminhará o processo ao Ministério Público Federal"
+    },
+    {
+     "kind": "duty",
+     "who": "Ministério Público Federal",
+     "what": "Recebido o processo, o Ministério Público Federal formaliza, no prazo de sessenta dias, a ação cabível.",
+     "cond": [
+      "apurada irregularidade",
+      "processo encaminhado pelo Congresso Nacional"
+     ],
+     "exc": [],
+     "when": "no prazo de sessenta dias",
+     "amt": "sessenta dias",
+     "scope": "",
+     "refs": [],
+     "quote": "que formalizará, no prazo de sessenta dias, a ação cabível."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

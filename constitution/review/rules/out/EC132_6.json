@@ -1,0 +1,245 @@
+{
+  "art": "EC132:6",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Até que lei complementar disponha sobre a matéria:'); os incisos I a IV e os §§ 1º e 2º carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios (parcelas do art. 158, IV, b)",
+          "what": "Até que lei complementar disponha, o crédito das parcelas do art. 158, IV, b (parcela municipal do imposto do art. 156-A), obedecido o § 2º do art. 158, observa, no que couber, os critérios e prazos do ICMS da LC 63/1990.",
+          "cond": [
+            "até que lei complementar disponha sobre a matéria"
+          ],
+          "exc": [],
+          "when": "até que lei complementar disponha sobre a matéria",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:158",
+              "path": "IV/b"
+            },
+            {
+              "art": "CF:158",
+              "path": "p2"
+            },
+            {
+              "art": "EC132:1",
+              "path": ""
+            }
+          ],
+          "quote": "observará, no que couber, os critérios e os prazos aplicáveis ao Imposto sobre Operações relativas à Circulação de Mercadorias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União (entrega dos recursos do art. 153, VIII, nos termos do art. 159, I)",
+          "what": "Até que lei complementar disponha, a entrega dos recursos do art. 153, VIII, nos termos do art. 159, I, observa os critérios e condições da LC 62/1989.",
+          "cond": [
+            "até que lei complementar disponha sobre a matéria"
+          ],
+          "exc": [],
+          "when": "até que lei complementar disponha sobre a matéria",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "VIII"
+            },
+            {
+              "art": "CF:159",
+              "path": "I"
+            },
+            {
+              "art": "EC132:1",
+              "path": ""
+            }
+          ],
+          "quote": "observará os critérios e as condições da Lei Complementar nº 62, de 28 de dezembro de 1989"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União (entrega do imposto do art. 153, VIII, nos termos do art. 159, II)",
+          "what": "Até que lei complementar disponha, a entrega dos recursos do art. 153, VIII, nos termos do art. 159, II, observa a LC 61/1989.",
+          "cond": [
+            "até que lei complementar disponha sobre a matéria"
+          ],
+          "exc": [],
+          "when": "até que lei complementar disponha sobre a matéria",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:153",
+              "path": "VIII"
+            },
+            {
+              "art": "CF:159",
+              "path": "II"
+            },
+            {
+              "art": "EC132:1",
+              "path": ""
+            }
+          ],
+          "quote": "observará a Lei Complementar nº 61, de 26 de dezembro de 1989"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('as bases de cálculo dos percentuais dos Estados, do Distrito Federal e dos Municípios de que trata a LC 141/2012 compreenderão também:'); as alíneas a e b carregam as regras."
+    },
+    {
+      "path": "IV/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios (bases de cálculo da LC 141/2012)",
+          "what": "Até que lei complementar disponha, as bases de cálculo dos percentuais dos entes da LC 141/2012 incluem as parcelas do imposto do art. 156-A, com os acréscimos e deduções do crédito do art. 158, IV, b.",
+          "cond": [
+            "até que lei complementar disponha sobre a matéria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:156-A",
+              "path": ""
+            },
+            {
+              "art": "CF:158",
+              "path": "IV/b"
+            },
+            {
+              "art": "EC132:1",
+              "path": ""
+            }
+          ],
+          "quote": "as respectivas parcelas do imposto de que trata o art. 156-A"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios (bases de cálculo da LC 141/2012)",
+          "what": "As bases de cálculo do IV incluem os valores recebidos nos termos dos arts. 131 e 132 do ADCT, com a redação dada pelo art. 2º da Emenda.",
+          "cond": [
+            "até que lei complementar disponha sobre a matéria"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:131",
+              "path": ""
+            },
+            {
+              "art": "ADCT:132",
+              "path": ""
+            },
+            {
+              "art": "EC132:2",
+              "path": ""
+            }
+          ],
+          "quote": "os valores recebidos nos termos dos arts. 131 e 132 do Ato das Disposições Constitucionais Transitórias, com redação dada pelo art. 2º desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios (vinculações de receita)",
+          "what": "As vinculações de receita dos impostos dos arts. 155, II, e 156, III, fixadas em legislação até a promulgação da Emenda aplicam-se, no mesmo percentual, à receita do imposto do art. 156-A do ente competente.",
+          "cond": [
+            "vinculações estabelecidas em legislação até a promulgação desta Emenda Constitucional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "II"
+            },
+            {
+              "art": "CF:156",
+              "path": "III"
+            },
+            {
+              "art": "CF:156-A",
+              "path": ""
+            }
+          ],
+          "quote": "serão aplicadas, em mesmo percentual, sobre a receita do imposto previsto no art. 156-A do ente federativo competente"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "O § 1º aplica-se enquanto a legislação estadual, distrital ou municipal não alterar as referidas vinculações.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não houver alteração na legislação dos Estados, Distrito Federal ou Municípios",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC132:6",
+              "path": "p1"
+            }
+          ],
+          "quote": "Aplica-se o disposto no § 1º deste artigo enquanto não houver alteração na legislação dos Estados, Distrito Federal ou Municípios que trata das referidas vinculações"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

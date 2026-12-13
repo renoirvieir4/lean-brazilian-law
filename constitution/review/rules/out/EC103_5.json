@@ -1,0 +1,124 @@
+{
+  "art": "EC103:5",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "policial civil do DF, policiais da União, da Câmara e do Senado, e agente federal penitenciário ou socioeducativo ingressado até a EC",
+          "what": "Esses servidores podem aposentar-se na forma da Lei Complementar nº 51/1985, observada a idade mínima de 55 anos para ambos os sexos ou o disposto no § 3º.",
+          "cond": [
+            "ingresso na respectiva carreira até a data de entrada em vigor desta Emenda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "55 anos de idade (ambos os sexos)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:21",
+              "path": "XIV"
+            },
+            {
+              "art": "CF:51",
+              "path": "IV"
+            },
+            {
+              "art": "CF:52",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:144",
+              "path": "I"
+            },
+            {
+              "art": "CF:144",
+              "path": "II"
+            },
+            {
+              "art": "CF:144",
+              "path": "III"
+            },
+            {
+              "art": "EC103:5",
+              "path": "p3"
+            }
+          ],
+          "quote": "observada a idade mínima de 55 (cinquenta e cinco) anos para ambos os sexos ou o disposto no § 3º"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "servidores das carreiras de que trata o caput",
+          "what": "Serão considerados tempo de exercício em cargo de natureza estritamente policial o tempo de atividade militar nas Forças Armadas, nas polícias militares e nos corpos de bombeiros, e o tempo como agente penitenciário ou socioeducativo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "para os fins do inciso II do art. 1º da Lei Complementar nº 51/1985",
+          "refs": [],
+          "quote": "Serão considerados tempo de exercício em cargo de natureza estritamente policial"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Estados, quanto às aposentadorias de que trata o § 4º-B do art. 40 da CF",
+          "what": "Aplicam-se às aposentadorias desses servidores estaduais as normas constitucionais e infraconstitucionais anteriores à EC, enquanto não alterada a legislação interna do regime próprio.",
+          "cond": [],
+          "exc": [],
+          "when": "enquanto não promovidas alterações na legislação interna do regime próprio",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:40",
+              "path": "p4-B"
+            }
+          ],
+          "quote": "Aplicam-se às aposentadorias dos servidores dos Estados de que trata o § 4º-B do art. 40 da Constituição Federal as normas constitucionais e infraconstitucionais anteriores à data de entrada em vigor desta Emenda Constitucional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "servidores de que trata o caput",
+          "what": "Esses servidores podem aposentar-se aos 52 anos (mulher) e 53 anos (homem), desde que cumprido período adicional de contribuição correspondente ao tempo que faltaria, na data da EC, para o tempo de contribuição da LC 51/1985.",
+          "cond": [
+            "cumprido período adicional de contribuição correspondente ao tempo que faltaria na data da EC"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "52 anos (mulher); 53 anos (homem)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:5",
+              "path": ""
+            }
+          ],
+          "quote": "poderão aposentar-se aos 52 (cinquenta e dois) anos de idade, se mulher, e aos 53 (cinquenta e três) anos de idade, se homem"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

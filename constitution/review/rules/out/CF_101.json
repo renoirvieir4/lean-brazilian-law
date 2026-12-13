@@ -1,0 +1,55 @@
+{
+  "art": "CF:101",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Supremo Tribunal Federal",
+          "what": "O STF compõe-se de onze Ministros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "onze Ministros",
+          "scope": "",
+          "refs": [],
+          "quote": "O Supremo Tribunal Federal compõe-se de onze Ministros"
+        },
+        {
+          "kind": "definition",
+          "who": "candidatos a Ministro do STF",
+          "what": "Os Ministros do STF são escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais de trinta e cinco e menos de setenta anos de idade",
+          "scope": "para a escolha dos Ministros do STF",
+          "refs": [],
+          "quote": "escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Presidente da República e Senado Federal",
+          "what": "Os Ministros do STF são nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "maioria absoluta do Senado Federal",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

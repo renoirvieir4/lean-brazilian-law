@@ -1,0 +1,228 @@
+{
+  "art": "CF:173",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estado (exploração direta de atividade econômica)",
+          "what": "O Estado não pode explorar diretamente atividade econômica, salvo quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei, e nos casos previstos nesta Constituição.",
+          "cond": [
+            "necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei"
+          ],
+          "exc": [
+            "casos previstos nesta Constituição"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei do estatuto das empresas estatais)",
+          "what": "A lei deve estabelecer o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços, dispondo sobre os incisos I a V.",
+          "cond": [
+            "empresa pública, sociedade de economia mista e subsidiárias que explorem atividade econômica"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços, dispondo sobre:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (estatuto das empresas estatais)",
+          "what": "O estatuto deve dispor sobre a função social da empresa estatal e as formas de sua fiscalização pelo Estado e pela sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sua função social e formas de fiscalização pelo Estado e pela sociedade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador; empresa pública e sociedade de economia mista",
+          "what": "O estatuto deve sujeitar a empresa estatal ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador; empresa pública e sociedade de economia mista",
+          "what": "O estatuto deve prever licitação e contratação de obras, serviços, compras e alienações, observados os princípios da administração pública.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "licitação e contratação de obras, serviços, compras e alienações, observados os princípios da administração pública;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (estatuto das empresas estatais)",
+          "what": "A lei do estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica deve dispor sobre a constituição e o funcionamento dos conselhos de administração e fiscal, com a participação de acionistas minoritários.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a constituição e o funcionamento dos conselhos de administração e fiscal, com a participação de acionistas minoritários;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (estatuto das empresas estatais)",
+          "what": "A lei do estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica deve dispor sobre os mandatos, a avaliação de desempenho e a responsabilidade dos administradores.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os mandatos, a avaliação de desempenho e a responsabilidade dos administradores."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empresa pública e sociedade de economia mista",
+          "what": "Empresas públicas e sociedades de economia mista não podem gozar de privilégios fiscais que não se estendam às do setor privado.",
+          "cond": [
+            "privilégio fiscal não extensivo às empresas do setor privado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não extensivos às do setor privado."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve regulamentar as relações da empresa pública com o Estado e com a sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei regulamentará as relações da empresa pública com o Estado e a sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve reprimir o abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência ou ao aumento arbitrário dos lucros.",
+          "cond": [
+            "abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência ou ao aumento arbitrário dos lucros"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei reprimirá o abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador; pessoa jurídica que pratique o ato",
+          "what": "A lei deve estabelecer a responsabilidade da pessoa jurídica pelos atos contra a ordem econômica e financeira e contra a economia popular, sujeitando-a a punições compatíveis com sua natureza.",
+          "cond": [
+            "atos praticados contra a ordem econômica e financeira e contra a economia popular"
+          ],
+          "exc": [
+            "sem prejuízo da responsabilidade individual dos dirigentes da pessoa jurídica"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei, sem prejuízo da responsabilidade individual dos dirigentes da pessoa jurídica, estabelecerá a responsabilidade desta, sujeitando-a às punições compatíveis com sua natureza, nos atos praticados contra a ordem econômica e financeira e contra a economia popular."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

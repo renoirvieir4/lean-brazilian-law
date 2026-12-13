@@ -1,0 +1,61 @@
+{
+ "art": "EC106:4",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "immunity",
+     "who": "União",
+     "what": "Durante todo o exercício financeiro em que vigore a calamidade, fica dispensada a observância do inciso III do caput do art. 167 CF (regra de ouro).",
+     "cond": [
+      "exercício financeiro em que vigore a calamidade pública nacional"
+     ],
+     "exc": [],
+     "when": "integralidade do exercício financeiro em que vigore a calamidade",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:167",
+       "path": "III"
+      },
+      {
+       "art": "EC106:1",
+       "path": ""
+      }
+     ],
+     "quote": "Será dispensada, durante a integralidade do exercício financeiro em que vigore a calamidade pública nacional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "duty",
+     "who": "Ministério da Economia",
+     "what": "O Ministério da Economia publica, a cada 30 dias, relatório com os valores e o custo das operações de crédito realizadas durante a calamidade.",
+     "cond": [
+      "durante a vigência do estado de calamidade pública nacional"
+     ],
+     "exc": [],
+     "when": "a cada 30 (trinta) dias",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC106:1",
+       "path": ""
+      }
+     ],
+     "quote": "publicará, a cada 30 (trinta) dias, relatório com os valores e o custo das operações de crédito"
+    }
+   ],
+   "faults": [],
+   "note": "The ministry named here no longer exists under this name, but the duty is spent with the calamity (EC106:11 ends the EC when the calamity ends); not flagged."
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+  "art": "CF:60",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('A Constituição poderá ser emendada mediante proposta:'); os incisos I a III dizem quem propõe."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal",
+          "what": "A Constituição pode ser emendada por proposta de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um terço, no mínimo, dos membros",
+          "scope": "",
+          "refs": [],
+          "quote": "de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "A Constituição pode ser emendada por proposta do Presidente da República.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "do Presidente da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Assembleias Legislativas das unidades da Federação",
+          "what": "A Constituição pode ser emendada por proposta de mais da metade das Assembleias Legislativas das unidades da Federação, manifestando-se cada uma pela maioria relativa de seus membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "mais da metade das Assembleias Legislativas; maioria relativa de seus membros de cada uma",
+          "scope": "",
+          "refs": [],
+          "quote": "de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "A Constituição não pode ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.",
+          "cond": [
+            "vigência de intervenção federal, de estado de defesa ou de estado de sítio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Cada Casa do Congresso Nacional",
+          "what": "A proposta de emenda é discutida e votada em cada Casa do Congresso Nacional, em dois turnos, e considera-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "três quintos dos votos dos respectivos membros, em ambos os turnos",
+          "scope": "",
+          "refs": [],
+          "quote": "A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Mesas da Câmara dos Deputados e do Senado Federal",
+          "what": "A emenda à Constituição é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Não será objeto de deliberação a proposta de emenda tendente a abolir:'); os incisos I a IV trazem as matérias."
+    },
+    {
+      "path": "p4/I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não será objeto de deliberação a proposta de emenda tendente a abolir a forma federativa de Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a forma federativa de Estado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não será objeto de deliberação a proposta de emenda tendente a abolir o voto direto, secreto, universal e periódico.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o voto direto, secreto, universal e periódico;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/III",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não será objeto de deliberação a proposta de emenda tendente a abolir a separação dos Poderes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a separação dos Poderes;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/IV",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "Não será objeto de deliberação a proposta de emenda tendente a abolir os direitos e garantias individuais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os direitos e garantias individuais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Congresso Nacional",
+          "what": "A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.",
+          "cond": [],
+          "exc": [],
+          "when": "na mesma sessão legislativa",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

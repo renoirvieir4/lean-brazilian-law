@@ -1,0 +1,769 @@
+{
+  "art": "CF:84",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Compete privativamente ao Presidente da República:'; the incisos and the paragraph único carry the powers."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República nomear e exonerar os Ministros de Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nomear e exonerar os Ministros de Estado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República; Ministros de Estado",
+          "what": "Compete privativamente ao Presidente da República exercer, com o auxílio dos Ministros de Estado, a direção superior da administração federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer, com o auxílio dos Ministros de Estado, a direção superior da administração federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República vetar projetos de lei, total ou parcialmente.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vetar projetos de lei, total ou parcialmente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'dispor, mediante decreto, sobre:'; alíneas a and b carry the decree powers."
+    },
+    {
+      "path": "VI/a",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República dispor, mediante decreto, sobre a organização e o funcionamento da administração federal.",
+          "cond": [
+            "não implicar aumento de despesa",
+            "não implicar criação ou extinção de órgãos públicos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI/b",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República dispor, mediante decreto, sobre a extinção de funções ou cargos públicos.",
+          "cond": [
+            "funções ou cargos públicos vagos"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "extinção de funções ou cargos públicos, quando vagos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República celebrar tratados, convenções e atos internacionais.",
+          "cond": [
+            "sujeitos a referendo do Congresso Nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República decretar o estado de defesa e o estado de sítio.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "decretar o estado de defesa e o estado de sítio;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República decretar e executar a intervenção federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "decretar e executar a intervenção federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "O Presidente deve remeter ao Congresso Nacional mensagem e plano de governo, expondo a situação do País e solicitando as providências que julgar necessárias.",
+          "cond": [],
+          "exc": [],
+          "when": "por ocasião da abertura da sessão legislativa",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "remeter mensagem e plano de governo ao Congresso Nacional por ocasião da abertura da sessão legislativa, expondo a situação do País e solicitando as providências que julgar necessárias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República conceder indulto e comutar penas.",
+          "cond": [
+            "com audiência, se necessário, dos órgãos instituídos em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "conceder indulto e comutar penas, com audiência, se necessário, dos órgãos instituídos em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República; Forças Armadas",
+          "what": "Compete privativamente ao Presidente da República exercer o comando supremo das Forças Armadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer o comando supremo das Forças Armadas"
+        },
+        {
+          "kind": "power",
+          "who": "Presidente da República; Comandantes da Marinha, do Exército e da Aeronáutica",
+          "what": "Compete privativamente ao Presidente da República nomear os Comandantes da Marinha, do Exército e da Aeronáutica, promover seus oficiais-generais e nomeá-los para os cargos que lhes são privativos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nomear os Comandantes da Marinha, do Exército e da Aeronáutica, promover seus oficiais-generais e nomeá-los para os cargos que lhes são privativos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República; Senado Federal",
+          "what": "Compete privativamente ao Presidente da República nomear, após aprovação do Senado Federal, os Ministros do STF e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do banco central.",
+          "cond": [
+            "após aprovação pelo Senado Federal"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nomear, após aprovação pelo Senado Federal, os Ministros do Supremo Tribunal Federal e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do banco central"
+        },
+        {
+          "kind": "power",
+          "who": "Presidente da República; Senado Federal",
+          "what": "Compete privativamente ao Presidente da República nomear, após aprovação pelo Senado Federal, outros servidores, quando determinado em lei.",
+          "cond": [
+            "após aprovação pelo Senado Federal",
+            "quando determinado em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "outros servidores, quando determinado em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República nomear os Ministros do Tribunal de Contas da União, observado o disposto no art. 73.",
+          "cond": [],
+          "exc": [
+            "observado o disposto no art. 73"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:73",
+              "path": ""
+            }
+          ],
+          "quote": "nomear, observado o disposto no art. 73, os Ministros do Tribunal de Contas da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República nomear os magistrados, nos casos previstos nesta Constituição, e o Advogado-Geral da União.",
+          "cond": [
+            "magistrados nos casos previstos nesta Constituição"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nomear os magistrados, nos casos previstos nesta Constituição, e o Advogado-Geral da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República nomear membros do Conselho da República.",
+          "cond": [
+            "nos termos do art. 89, VII"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:89",
+              "path": "VII"
+            }
+          ],
+          "quote": "nomear membros do Conselho da República, nos termos do art. 89, VII;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República convocar e presidir o Conselho da República e o Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "convocar e presidir o Conselho da República e o Conselho de Defesa Nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República; Congresso Nacional",
+          "what": "Compete privativamente ao Presidente da República declarar guerra, no caso de agressão estrangeira.",
+          "cond": [
+            "agressão estrangeira",
+            "autorização do Congresso Nacional ou, quando a agressão ocorrer no intervalo das sessões legislativas, referendo dele"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "declarar guerra, no caso de agressão estrangeira, autorizado pelo Congresso Nacional ou referendado por ele, quando ocorrida no intervalo das sessões legislativas"
+        },
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Nas mesmas condições, compete ao Presidente decretar, total ou parcialmente, a mobilização nacional.",
+          "cond": [
+            "mesmas condições da declaração de guerra: agressão estrangeira e autorização do Congresso Nacional ou, quando ocorrida no intervalo das sessões legislativas, seu referendo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "decretar, total ou parcialmente, a mobilização nacional"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República celebrar a paz.",
+          "cond": [
+            "autorizado ou com referendo do Congresso Nacional"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "celebrar a paz, autorizado ou com o referendo do Congresso Nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República conferir condecorações e distinções honoríficas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "conferir condecorações e distinções honoríficas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete ao Presidente da República permitir que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente.",
+          "cond": [
+            "nos casos previstos em lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "permitir, nos casos previstos em lei complementar, que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "O Presidente deve enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstas nesta Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXIV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Presidente da República",
+          "what": "O Presidente deve prestar anualmente ao Congresso Nacional, dentro de sessenta dias após a abertura da sessão legislativa, as contas do exercício anterior.",
+          "cond": [],
+          "exc": [],
+          "when": "anualmente, dentro de sessenta dias após a abertura da sessão legislativa",
+          "amt": "sessenta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "prestar, anualmente, ao Congresso Nacional, dentro de sessenta dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República prover e extinguir os cargos públicos federais.",
+          "cond": [
+            "na forma da lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prover e extinguir os cargos públicos federais, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXVI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete ao Presidente da República editar medidas provisórias com força de lei.",
+          "cond": [
+            "nos termos do art. 62"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:62",
+              "path": ""
+            }
+          ],
+          "quote": "editar medidas provisórias com força de lei, nos termos do art. 62;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXVII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete ao Presidente da República exercer outras atribuições previstas nesta Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "exercer outras atribuições previstas nesta Constituição."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "exercer outras atribuições previstas nesta Constituição.",
+          "why": "XXVII keeps the full stop it had as the last inciso in 1988, although EC 109/2021 and EC 142/2026 added XXVIII and XXIX after it; the other incisos end with ';'. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "XXVIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete ao Presidente da República propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B a 167-G.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-B",
+              "path": ""
+            },
+            {
+              "art": "CF:167-C",
+              "path": ""
+            },
+            {
+              "art": "CF:167-D",
+              "path": ""
+            },
+            {
+              "art": "CF:167-E",
+              "path": ""
+            },
+            {
+              "art": "CF:167-F",
+              "path": ""
+            },
+            {
+              "art": "CF:167-G",
+              "path": ""
+            }
+          ],
+          "quote": "propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "167-F e 167-G desta Constituição.",
+          "why": "XXVIII (EC 109/2021) ends with a full stop although EC 142/2026, which left it unchanged, added XXIX after it; the other incisos end with ';'. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "XXIX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Presidente da República",
+          "what": "Compete privativamente ao Presidente da República fixar a Política Nacional de Inteligência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fixar a Política Nacional de Inteligência."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Presidente da República; Ministros de Estado; Procurador-Geral da República; Advogado-Geral da União",
+          "what": "O Presidente da República pode delegar as atribuições dos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:84",
+              "path": "VI"
+            },
+            {
+              "art": "CF:84",
+              "path": "XII"
+            },
+            {
+              "art": "CF:84",
+              "path": "XXV"
+            }
+          ],
+          "quote": "O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União"
+        },
+        {
+          "kind": "duty",
+          "who": "Ministros de Estado; Procurador-Geral da República; Advogado-Geral da União (delegatários)",
+          "what": "Os delegatários devem observar os limites traçados nas respectivas delegações.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:84",
+              "path": "VI"
+            },
+            {
+              "art": "CF:84",
+              "path": "XII"
+            },
+            {
+              "art": "CF:84",
+              "path": "XXV"
+            }
+          ],
+          "quote": "que observarão os limites traçados nas respectivas delegações."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

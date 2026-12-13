@@ -1,0 +1,115 @@
+{
+  "art": "CF:51",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Compete privativamente à Câmara dos Deputados:'); os incisos I a V trazem as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados",
+          "what": "Compete privativamente à Câmara dos Deputados autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "dois terços de seus membros",
+          "scope": "",
+          "refs": [],
+          "quote": "autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados",
+          "what": "Compete privativamente à Câmara dos Deputados proceder à tomada de contas do Presidente da República quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa.",
+          "cond": [
+            "contas não apresentadas ao Congresso Nacional no prazo"
+          ],
+          "exc": [],
+          "when": "sessenta dias após a abertura da sessão legislativa",
+          "amt": "sessenta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados",
+          "what": "Compete privativamente à Câmara dos Deputados elaborar seu regimento interno.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "elaborar seu regimento interno;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados",
+          "what": "Compete privativamente à Câmara dos Deputados dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, bem como a iniciativa de lei para fixação da respectiva remuneração.",
+          "cond": [],
+          "exc": [
+            "observados os parâmetros estabelecidos na lei de diretrizes orçamentárias"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Câmara dos Deputados",
+          "what": "Compete privativamente à Câmara dos Deputados eleger membros do Conselho da República, nos termos do art. 89, VII.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:89",
+              "path": "VII"
+            }
+          ],
+          "quote": "eleger membros do Conselho da República, nos termos do art. 89, VII."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

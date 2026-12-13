@@ -1,0 +1,719 @@
+{
+  "art": "CF:165",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Leis de iniciativa do Poder Executivo estabelecerão:\" introduz os incisos I a III (PPA, LDO e LOA), que carregam as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Executivo (iniciativa de lei)",
+          "what": "Leis de iniciativa do Poder Executivo estabelecerão o plano plurianual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o plano plurianual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Executivo (iniciativa de lei)",
+          "what": "Leis de iniciativa do Poder Executivo estabelecerão as diretrizes orçamentárias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "as diretrizes orçamentárias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poder Executivo (iniciativa de lei)",
+          "what": "Leis de iniciativa do Poder Executivo estabelecerão os orçamentos anuais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os orçamentos anuais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (administração pública federal)",
+          "what": "O plano plurianual estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para os programas de duração continuada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "União (lei de diretrizes orçamentárias)",
+          "what": "A lei de diretrizes orçamentárias compreende as metas e prioridades da administração pública federal, estabelece as diretrizes de política fiscal e suas metas em consonância com a trajetória sustentável da dívida pública, orienta a elaboração da lei orçamentária anual, dispõe sobre as alterações da legislação tributária e fixa a política de aplicação das agências financeiras oficiais de fomento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Executivo",
+          "what": "O Poder Executivo publica relatório resumido da execução orçamentária até trinta dias após o encerramento de cada bimestre.",
+          "cond": [],
+          "exc": [],
+          "when": "até trinta dias após o encerramento de cada bimestre",
+          "amt": "trinta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "poder público (planos e programas)",
+          "what": "Os planos e programas nacionais, regionais e setoriais previstos na Constituição devem ser elaborados em consonância com o plano plurianual e apreciados pelo Congresso Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os planos e programas nacionais, regionais e setoriais previstos nesta Constituição serão elaborados em consonância com o plano plurianual e apreciados pelo Congresso Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"A lei orçamentária anual compreenderá:\" introduz os orçamentos dos incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "p5/I",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei orçamentária anual",
+          "what": "A lei orçamentária anual compreende o orçamento fiscal dos Poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/II",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei orçamentária anual",
+          "what": "A lei orçamentária anual compreende o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p5/III",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei orçamentária anual",
+          "what": "A lei orçamentária anual compreende o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, bem como os fundos e fundações instituídos e mantidos pelo Poder Público.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p6",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Poder Executivo (projeto de lei orçamentária)",
+          "what": "O projeto de lei orçamentária deve ser acompanhado de demonstrativo regionalizado do efeito, sobre receitas e despesas, de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p7",
+      "rules": [
+        {
+          "kind": "principle",
+          "who": "-",
+          "what": "Os orçamentos fiscal e de investimento, compatibilizados com o plano plurianual, têm entre suas funções reduzir desigualdades inter-regionais, segundo critério populacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "orçamentos previstos no § 5º, I e II",
+          "refs": [
+            {
+              "art": "CF:165",
+              "path": "p5/I"
+            },
+            {
+              "art": "CF:165",
+              "path": "p5/II"
+            }
+          ],
+          "quote": "Os orçamentos previstos no § 5º, I e II, deste artigo, compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades inter-regionais, segundo critério populacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p8",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "legislador orçamentário (lei orçamentária anual)",
+          "what": "A lei orçamentária anual não pode conter dispositivo estranho à previsão da receita e à fixação da despesa.",
+          "cond": [],
+          "exc": [
+            "não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Cabe à lei complementar:\" introduz as competências dos incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "p9/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar (Congresso Nacional)",
+          "what": "Lei complementar dispõe sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei de diretrizes orçamentárias e da lei orçamentária anual.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei de diretrizes orçamentárias e da lei orçamentária anual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar (Congresso Nacional)",
+          "what": "Lei complementar estabelece normas de gestão financeira e patrimonial da administração direta e indireta, bem como condições para a instituição e o funcionamento de fundos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estabelecer normas de gestão financeira e patrimonial da administração direta e indireta bem como condições para a instituição e funcionamento de fundos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p9/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "lei complementar (Congresso Nacional)",
+          "what": "Lei complementar dispõe sobre critérios para a execução equitativa e sobre os procedimentos para impedimentos legais e técnicos, restos a pagar e limitação de programações obrigatórias, para a realização dos §§ 11 e 12 do art. 166.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:166",
+              "path": "p11"
+            },
+            {
+              "art": "CF:166",
+              "path": "p12"
+            }
+          ],
+          "quote": "dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver impedimentos legais e técnicos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p10",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administração pública",
+          "what": "A administração deve executar as programações orçamentárias, adotando os meios e as medidas necessários para garantir a efetiva entrega de bens e serviços à sociedade.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"O disposto no § 10 deste artigo, nos termos da lei de diretrizes orçamentárias:\" introduz os incisos I a III, que carregam as regras."
+    },
+    {
+      "path": "p11/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administração pública (execução do § 10)",
+          "what": "O dever de executar as programações do § 10, nos termos da LDO, fica subordinado ao cumprimento de dispositivos que estabeleçam metas fiscais ou limites de despesas, sem impedir o cancelamento necessário à abertura de créditos adicionais.",
+          "cond": [
+            "cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas"
+          ],
+          "exc": [
+            "não impede o cancelamento necessário à abertura de créditos adicionais"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:165",
+              "path": "p10"
+            }
+          ],
+          "quote": "subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas e não impede o cancelamento necessário à abertura de créditos adicionais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administração pública (execução do § 10)",
+          "what": "O dever de executar as programações do § 10, nos termos da LDO, não se aplica nos casos de impedimentos de ordem técnica devidamente justificados.",
+          "cond": [],
+          "exc": [
+            "impedimentos de ordem técnica devidamente justificados"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não se aplica nos casos de impedimentos de ordem técnica devidamente justificados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p11/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "administração pública (execução do § 10)",
+          "what": "O dever de executar as programações do § 10, nos termos da LDO, aplica-se exclusivamente às despesas primárias discricionárias.",
+          "cond": [
+            "apenas despesas primárias discricionárias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aplica-se exclusivamente às despesas primárias discricionárias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p12",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "lei de diretrizes orçamentárias",
+          "what": "A lei de diretrizes orçamentárias integra, para o exercício a que se refere e para pelo menos os dois exercícios subsequentes, anexo com previsão de agregados fiscais e a proporção dos recursos para investimentos a alocar na lei orçamentária anual para a continuidade dos em andamento.",
+          "cond": [],
+          "exc": [],
+          "when": "exercício a que se refere e pelo menos os 2 (dois) exercícios subsequentes",
+          "amt": "2 (dois) exercícios subsequentes",
+          "scope": "",
+          "refs": [],
+          "quote": "Integrará a lei de diretrizes orçamentárias, para o exercício a que se refere e, pelo menos, para os 2 (dois) exercícios subsequentes"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p13",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Delimitação de aplicação, não de conteúdo: o inciso III do § 9º e os §§ 10, 11 e 12 aplicam-se exclusivamente aos orçamentos fiscal e da seguridade social da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "limita a aplicação dos §§ 9º, III, 10, 11 e 12 aos orçamentos fiscal e da seguridade social da União",
+          "refs": [
+            {
+              "art": "CF:165",
+              "path": "p9/III"
+            },
+            {
+              "art": "CF:165",
+              "path": "p10"
+            },
+            {
+              "art": "CF:165",
+              "path": "p11"
+            },
+            {
+              "art": "CF:165",
+              "path": "p12"
+            }
+          ],
+          "quote": "O disposto no inciso III do § 9º e nos §§ 10, 11 e 12 deste artigo aplica-se exclusivamente aos orçamentos fiscal e da seguridade social da União."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p14",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei orçamentária anual",
+          "what": "A lei orçamentária anual pode conter previsões de despesas para exercícios seguintes, com especificação dos investimentos plurianuais e dos em andamento.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei orçamentária anual poderá conter previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p15",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "União",
+          "what": "A União organiza e mantém registro centralizado de projetos de investimento, por Estado ou Distrito Federal, com análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União organizará e manterá registro centralizado de projetos de investimento contendo, por Estado ou Distrito Federal, pelo menos, análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p16",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legisladores orçamentários (leis de que trata o artigo)",
+          "what": "As leis orçamentárias devem observar, no que couber, os resultados do monitoramento e da avaliação das políticas públicas previstos no § 16 do art. 37.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:37",
+              "path": "p16"
+            }
+          ],
+          "quote": "As leis de que trata este artigo devem observar, no que couber, os resultados do monitoramento e da avaliação das políticas públicas previstos no § 16 do art. 37 desta Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p17",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "Para cumprir o disposto no § 11, I, o Poder Executivo pode reduzir ou limitar, na elaboração e na execução das leis orçamentárias, as despesas com subsídios, subvenções e benefícios de natureza financeira, inclusive indenizações e restituições por perdas econômicas.",
+          "cond": [
+            "para cumprimento do disposto no § 11, I"
+          ],
+          "exc": [
+            "observado o ato jurídico perfeito"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:165",
+              "path": "p11/I"
+            }
+          ],
+          "quote": "o Poder Executivo poderá reduzir ou limitar, na elaboração e na execução das leis orçamentárias"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p18",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Executivo",
+          "what": "A partir de 2026, as despesas com precatórios e requisições de pequeno valor são excluídas do limite individualizado do Poder Executivo fixado na lei complementar do art. 6º da EC 126/2022.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir do exercício financeiro de 2026",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:6",
+              "path": ""
+            }
+          ],
+          "quote": "A partir do exercício financeiro de 2026, serão excluídas do limite individualizado do Poder Executivo estabelecido na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, as despesas com precatórios e requisições de pequeno valor."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p19",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Executivo",
+          "what": "A partir de 2026, o limite individualizado do Poder Executivo é o fixado na lei complementar do art. 6º da EC 126/2022, considerados os créditos incorporados ao limite de 2025 e deduzido o limite do art. 107-A do ADCT considerado no PLOA de 2025, corrigido pelo IPCA.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 2026",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:6",
+              "path": ""
+            },
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            }
+          ],
+          "quote": "o limite individualizado para o Poder Executivo é aquele estabelecido nos termos da lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p20",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Poder Executivo",
+          "what": "Os §§ 18 e 19 não implicam revisão da base de cálculo dos limites individualizados fixados na lei complementar do art. 6º da EC 126/2022.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC126:6",
+              "path": ""
+            },
+            {
+              "art": "CF:165",
+              "path": "p18"
+            },
+            {
+              "art": "CF:165",
+              "path": "p19"
+            }
+          ],
+          "quote": "O disposto nos §§ 18 e 19 deste artigo não implicará revisão da base de cálculo dos limites individualizados estabelecidos na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p21",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "A partir de 2027, as despesas anuais da União com precatórios e requisições de pequeno valor são incorporadas gradualmente na apuração da meta de resultado primário da LDO, de forma cumulativa a cada exercício.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 2027",
+          "amt": "no mínimo 10% (dez por cento) do montante previsto, cumulativamente a cada exercício",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": ""
+            }
+          ],
+          "quote": "serão incorporadas gradualmente na apuração da meta de resultado primário estabelecida na lei de diretrizes orçamentárias, de forma cumulativa a cada exercício, em, no mínimo, 10% (dez por cento) do montante previsto dessas despesas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p22",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "Para o exercício de 2026, o valor excedente ao limite do art. 107-A do ADCT não é computado na meta de resultado primário da LDO.",
+          "cond": [],
+          "exc": [],
+          "when": "exercício financeiro de 2026",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:107-A",
+              "path": ""
+            }
+          ],
+          "quote": "Para o exercício financeiro de 2026, não será computado na meta de resultado primário estabelecida na lei de diretrizes orçamentárias o valor excedente ao limite de que trata o art. 107-A do Ato das Disposições Constitucionais Transitórias."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

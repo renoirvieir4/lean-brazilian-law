@@ -1,0 +1,126 @@
+{
+ "art": "EC103:36",
+ "units": [
+  {
+   "path": "",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: \"Esta Emenda Constitucional entra em vigor:\". Incisos I to III give the effective dates."
+  },
+  {
+   "path": "I",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Vigência: no primeiro dia do quarto mês após a publicação da EC para os arts. 11, 28 e 32 da EC.",
+     "cond": [],
+     "exc": [],
+     "when": "primeiro dia do quarto mês subsequente ao da publicação",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:11",
+       "path": ""
+      },
+      {
+       "art": "EC103:28",
+       "path": ""
+      },
+      {
+       "art": "EC103:32",
+       "path": ""
+      }
+     ],
+     "quote": "no primeiro dia do quarto mês subsequente ao da data de publicação desta Emenda Constitucional, quanto ao disposto nos arts. 11, 28 e 32"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "II",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "regimes próprios dos Estados, do Distrito Federal e dos Municípios",
+     "what": "Para os RPPS estaduais, distritais e municipais, a alteração do art. 149 CF e as revogações da alínea a do inciso I e dos incisos III e IV do art. 35 entram em vigor na data de publicação de lei de iniciativa privativa do respectivo Poder Executivo que as referende integralmente.",
+     "cond": [],
+     "exc": [],
+     "when": "data de publicação de lei de iniciativa privativa do respectivo Poder Executivo",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:1",
+       "path": ""
+      },
+      {
+       "art": "CF:149",
+       "path": ""
+      },
+      {
+       "art": "EC103:35",
+       "path": "I/a"
+      },
+      {
+       "art": "EC103:35",
+       "path": "III"
+      },
+      {
+       "art": "EC103:35",
+       "path": "IV"
+      }
+     ],
+     "quote": "na data de publicação de lei de iniciativa privativa do respectivo Poder Executivo que as referende integralmente"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "III",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "Vigência: nos demais casos, a EC entra em vigor na data de sua publicação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "nos demais casos, na data de sua publicação"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "other",
+     "who": "-",
+     "what": "A lei do inciso II do caput não produz efeitos anteriores à sua publicação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:36",
+       "path": "II"
+      }
+     ],
+     "quote": "não produzirá efeitos anteriores à data de sua publicação"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

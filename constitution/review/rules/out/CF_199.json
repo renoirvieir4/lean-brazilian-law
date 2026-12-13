@@ -1,0 +1,128 @@
+{
+  "art": "CF:199",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "iniciativa privada",
+          "what": "A assistência à saúde é livre à iniciativa privada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A assistência à saúde é livre à iniciativa privada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "instituições privadas",
+          "what": "As instituições privadas podem participar de forma complementar do sistema único de saúde, segundo as suas diretrizes, mediante contrato de direito público ou convênio.",
+          "cond": [
+            "mediante contrato de direito público ou convênio"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio"
+        },
+        {
+          "kind": "principle",
+          "who": "Poder Público",
+          "what": "Na escolha das instituições privadas têm preferência as entidades filantrópicas e as sem fins lucrativos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tendo preferência as entidades filantrópicas e as sem fins lucrativos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Poder Público",
+          "what": "É vedada a destinação de recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empresas e capitais estrangeiros",
+          "what": "É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País.",
+          "cond": [],
+          "exc": [
+            "salvo nos casos previstos em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei dispõe sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para transplante, pesquisa e tratamento, e a coleta, o processamento e a transfusão de sangue e seus derivados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento"
+        },
+        {
+          "kind": "prohibition",
+          "who": "-",
+          "what": "É vedado todo tipo de comercialização das substâncias e materiais referidos (órgãos, tecidos, substâncias humanas, sangue e seus derivados).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo vedado todo tipo de comercialização"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

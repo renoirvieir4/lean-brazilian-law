@@ -1,0 +1,292 @@
+{
+ "art": "ADCT:27",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Superior Tribunal de Justiça; Supremo Tribunal Federal",
+     "what": "O Superior Tribunal de Justiça é instalado sob a presidência do Supremo Tribunal Federal.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "O Superior Tribunal de Justiça será instalado sob a Presidência do Supremo Tribunal Federal."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Supremo Tribunal Federal",
+     "what": "Até a instalação do Superior Tribunal de Justiça, o Supremo Tribunal Federal exerce as atribuições e competências da ordem constitucional anterior.",
+     "cond": [
+      "antes da instalação do Superior Tribunal de Justiça"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Até que se instale o Superior Tribunal de Justiça, o Supremo Tribunal Federal exercerá as atribuições e competências definidas na ordem constitucional precedente."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [],
+   "faults": [],
+   "note": "Lead-in: a composição inicial far-se-á pelos incisos I e II, que trazem as regras."
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Ministros do Tribunal Federal de Recursos",
+     "what": "A composição inicial do Superior Tribunal de Justiça inclui, por aproveitamento, os Ministros do Tribunal Federal de Recursos.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "pelo aproveitamento dos Ministros do Tribunal Federal de Recursos;"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Presidente da República",
+     "what": "A composição inicial do Superior Tribunal de Justiça completa-se por nomeação dos Ministros necessários ao número constitucional.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:104",
+       "path": ""
+      }
+     ],
+     "quote": "pela nomeação dos Ministros que sejam necessários para completar o número estabelecido na Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "definition",
+     "who": "Ministros do Tribunal Federal de Recursos",
+     "what": "Os atuais Ministros do Tribunal Federal de Recursos são considerados pertencentes à classe de que provieram, quando de sua nomeação.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "para os efeitos do disposto na Constituição",
+     "refs": [],
+     "quote": "os atuais Ministros do Tribunal Federal de Recursos serão considerados pertencentes à classe de que provieram, quando de sua nomeação."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "effect",
+     "who": "Ministros aposentados do Tribunal Federal de Recursos",
+     "what": "Instalado o Tribunal, os Ministros aposentados do Tribunal Federal de Recursos tornam-se, automaticamente, Ministros aposentados do Superior Tribunal de Justiça.",
+     "cond": [
+      "instalado o Superior Tribunal de Justiça"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Instalado o Tribunal, os Ministros aposentados do Tribunal Federal de Recursos tornar-se-ão, automaticamente, Ministros aposentados do Superior Tribunal de Justiça."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "procedure",
+     "who": "Tribunal Federal de Recursos",
+     "what": "Os Ministros do inciso II do § 2º são indicados em lista tríplice pelo Tribunal Federal de Recursos, observado o parágrafo único do art. 104.",
+     "cond": [],
+     "exc": [
+      "observado o disposto no art. 104, parágrafo único, da Constituição"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:104",
+       "path": "pu"
+      },
+      {
+       "art": "ADCT:27",
+       "path": "p2/II"
+      }
+     ],
+     "quote": "Os Ministros a que se refere o § 2º, II, serão indicados em lista tríplice pelo Tribunal Federal de Recursos, observado o disposto no art. 104, parágrafo único, da Constituição."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Tribunais Regionais Federais",
+     "what": "Ficam criados cinco Tribunais Regionais Federais, com sede e jurisdição fixadas pelo Tribunal Federal de Recursos, a serem instalados no prazo de seis meses.",
+     "cond": [],
+     "exc": [],
+     "when": "no prazo de seis meses a contar da promulgação da Constituição",
+     "amt": "cinco Tribunais Regionais Federais; seis meses",
+     "scope": "",
+     "refs": [],
+     "quote": "Ficam criados cinco Tribunais Regionais Federais, a serem instalados no prazo de seis meses a contar da promulgação da Constituição, com a jurisdição e sede que lhes fixar o Tribunal Federal de Recursos, tendo em conta o número de processos e sua localização geográfica."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Tribunal Federal de Recursos",
+     "what": "Até a instalação dos Tribunais Regionais Federais, o Tribunal Federal de Recursos exerce a competência deles em todo o território nacional, promove sua instalação e indica, em lista tríplice, os candidatos a todos os cargos da composição inicial, podendo a lista incluir juízes federais de qualquer região, observado o § 9º.",
+     "cond": [
+      "antes da instalação dos Tribunais Regionais Federais"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "ADCT:27",
+       "path": "p9"
+      }
+     ],
+     "quote": "Até que se instalem os Tribunais Regionais Federais, o Tribunal Federal de Recursos exercerá a competência a eles atribuída em todo o território nacional"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p8",
+   "rules": [
+    {
+     "kind": "prohibition",
+     "who": "Poder Público",
+     "what": "Desde a promulgação da Constituição, é vedado prover vagas de Ministros do Tribunal Federal de Recursos.",
+     "cond": [],
+     "exc": [],
+     "when": "a partir da promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "É vedado, a partir da promulgação da Constituição, o provimento de vagas de Ministros do Tribunal Federal de Recursos."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p9",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "Tribunal Federal de Recursos (promoção)",
+     "what": "Quando não houver juiz federal com o tempo mínimo do art. 107, II, a promoção pode contemplar juiz com menos de cinco anos no cargo.",
+     "cond": [
+      "inexistência de juiz federal com o tempo mínimo do art. 107, II"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "cinco anos",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:107",
+       "path": "II"
+      }
+     ],
+     "quote": "Quando não houver juiz federal que conte o tempo mínimo previsto no art. 107, II, da Constituição, a promoção poderá contemplar juiz com menos de cinco anos no exercício do cargo."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p10",
+   "rules": [
+    {
+     "kind": "power",
+     "who": "Justiça Federal; Tribunais Regionais Federais; Superior Tribunal de Justiça",
+     "what": "Compete à Justiça Federal julgar as ações nela propostas até a promulgação da Constituição, e aos Tribunais Regionais Federais e ao Superior Tribunal de Justiça julgar as ações rescisórias das decisões até então proferidas pela Justiça Federal, inclusive daquelas cuja matéria tenha passado à competência de outro ramo do Judiciário.",
+     "cond": [],
+     "exc": [],
+     "when": "ações propostas até a promulgação da Constituição",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "Compete à Justiça Federal julgar as ações nela propostas até a data da promulgação da Constituição"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p11",
+   "rules": [
+    {
+     "kind": "organization",
+     "who": "Tribunais Regionais Federais da 6ª a 9ª Região",
+     "what": "São criados os Tribunais Regionais Federais da 6ª Região (Curitiba), 7ª (Belo Horizonte), 8ª (Salvador) e 9ª (Manaus), com as respectivas jurisdições.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "quatro Tribunais Regionais Federais (6ª a 9ª Região)",
+     "scope": "",
+     "refs": [],
+     "quote": "São criados, ainda, os seguintes Tribunais Regionais Federais"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

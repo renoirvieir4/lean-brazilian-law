@@ -1,0 +1,87 @@
+{
+  "art": "EC140:9",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Fica assegurado ... aposentados até a data de promulgação desta Emenda Constitucional, na forma da lei, o direito:\" introduces items I and II, which carry the rights."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "agentes comunitários de saúde e de combate às endemias aposentados até a promulgação (RPPS)",
+          "what": "Fica assegurado, na forma da lei, o direito à revisão da renda dos proventos no âmbito dos regimes próprios de previdência, custeada na forma do art. 10, desde que tenham atendido aos requisitos dos arts. 3º, 4º ou 5º até a concessão da aposentadoria.",
+          "cond": [
+            "requisitos dos arts. 3º, 4º ou 5º atendidos até a concessão da aposentadoria"
+          ],
+          "exc": [
+            "vedados pagamentos retroativos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:10",
+              "path": ""
+            },
+            {
+              "art": "EC140:3",
+              "path": ""
+            },
+            {
+              "art": "EC140:4",
+              "path": ""
+            },
+            {
+              "art": "EC140:5",
+              "path": ""
+            }
+          ],
+          "quote": "à revisão da renda dos seus proventos, no âmbito dos regimes próprios de previdência social, a ser custeada na forma do art. 10,"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "segurados do Regime Geral de Previdência Social aposentados até a promulgação",
+          "what": "Fica assegurado, na forma da lei, o pagamento do benefício extraordinário do art. 8º aos segurados do RGPS que tenham atendido aos requisitos dos arts. 6º ou 7º até a concessão da aposentadoria.",
+          "cond": [
+            "requisitos dos arts. 6º ou 7º atendidos até a concessão da aposentadoria"
+          ],
+          "exc": [
+            "vedados pagamentos retroativos"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC140:8",
+              "path": ""
+            },
+            {
+              "art": "EC140:6",
+              "path": ""
+            },
+            {
+              "art": "EC140:7",
+              "path": ""
+            }
+          ],
+          "quote": "ao pagamento do benefício extraordinário de que trata o art. 8º aos segurados do Regime Geral de Previdência Social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "art": "CF:167-D",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "proposições legislativas e atos do Poder Executivo",
+          "what": "Proposições legislativas e atos do Poder Executivo com propósito exclusivo de enfrentar a calamidade e suas consequências ficam dispensados das limitações legais à criação, expansão ou aperfeiçoamento de ação governamental que aumente despesa, e à concessão de benefício tributário com renúncia de receita.",
+          "cond": [
+            "propósito exclusivo de enfrentar a calamidade e suas consequências sociais e econômicas",
+            "vigência e efeitos restritos à sua duração",
+            "não impliquem despesa obrigatória de caráter continuado"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ficam dispensados da observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "pessoa jurídica em débito com a seguridade social",
+          "what": "Durante a calamidade pública de âmbito nacional do art. 167-B, não se aplica a restrição do § 3º do art. 195 à pessoa jurídica em débito com a seguridade social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:167-B",
+              "path": ""
+            },
+            {
+              "art": "CF:195",
+              "path": "p3"
+            }
+          ],
+          "quote": "não se aplica o disposto no § 3º do art. 195 desta Constituição"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "art": "EC103:11",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "servidores ativos, aposentados e pensionistas da União (arts. 4º, 5º e 6º da Lei nº 10.887/2004)",
+          "what": "Até que lei altere a alíquota da contribuição previdenciária desses arts., a alíquota é de 14% (quatorze por cento).",
+          "cond": [],
+          "exc": [],
+          "when": "até que entre em vigor lei que altere a alíquota",
+          "amt": "14% (quatorze por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "Até que entre em vigor lei que altere a alíquota da contribuição previdenciária de que tratam os arts. 4º, 5º e 6º da Lei nº 10.887, de 18 de junho de 2004, esta será de 14 (quatorze por cento)."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "missingWord",
+          "quote": "esta será de 14 (quatorze por cento)",
+          "why": "The figure lacks its percent sign: '14 (quatorze por cento)' should read '14% (quatorze por cento)', as EC 103/2019 reads in the DOU and as every other rate of the amendment is written (e.g. art. 28). Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "contribuintes de que trata o caput",
+          "what": "A alíquota de 14% é reduzida ou majorada conforme o valor da base de contribuição ou do benefício, pelos parâmetros dos incisos I a VIII.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            }
+          ],
+          "quote": "será reduzida ou majorada, considerado o valor da base de contribuição ou do benefício recebido, de acordo com os seguintes parâmetros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício de até 1 salário-mínimo, a alíquota de 14% tem redução de 6,5 pontos percentuais (alíquota de 7,5%).",
+          "cond": [
+            "base ou benefício até 1 (um) salário-mínimo"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 6,5 pontos percentuais (alíquota de 7,5%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "até 1 (um) salário-mínimo, redução de seis inteiros e cinco décimos pontos percentuais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício acima de 1 salário-mínimo até R$ 2.000,00, a alíquota de 14% tem redução de 5 pontos percentuais (alíquota de 9%).",
+          "cond": [
+            "base ou benefício acima de 1 salário-mínimo até R$ 2.000,00"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 5 pontos percentuais (alíquota de 9%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "acima de 1 (um) salário-mínimo até R$ 2.000,00 (dois mil reais), redução de cinco pontos percentuais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício de R$ 2.000,01 até R$ 3.000,00, a alíquota de 14% tem redução de 2 pontos percentuais (alíquota de 12%).",
+          "cond": [
+            "base ou benefício de R$ 2.000,01 até R$ 3.000,00"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução de 2 pontos percentuais (alíquota de 12%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "de R$ 2.000,01 (dois mil reais e um centavo) até R$ 3.000,00 (três mil reais), redução de dois pontos percentuais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício de R$ 3.000,01 até R$ 5.839,45, a alíquota é de 14%, sem redução ou acréscimo.",
+          "cond": [
+            "base ou benefício de R$ 3.000,01 até R$ 5.839,45"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "sem redução ou acréscimo (alíquota de 14%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "de R$ 3.000,01 (três mil reais e um centavo) até R$ 5.839,45 (cinco mil, oitocentos e trinta e nove reais e quarenta e cinco centavos), sem redução ou acréscimo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/V",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício de R$ 5.839,46 até R$ 10.000,00, a alíquota de 14% tem acréscimo de meio ponto percentual (alíquota de 14,5%).",
+          "cond": [
+            "base ou benefício de R$ 5.839,46 até R$ 10.000,00"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "acréscimo de 0,5 ponto percentual (alíquota de 14,5%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "de R$ 5.839,46 (cinco mil, oitocentos e trinta e nove reais e quarenta e seis centavos) até R$ 10.000,00 (dez mil reais), acréscimo de meio ponto percentual;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício de R$ 10.000,01 até R$ 20.000,00, a alíquota de 14% tem acréscimo de 2,5 pontos percentuais (alíquota de 16,5%).",
+          "cond": [
+            "base ou benefício de R$ 10.000,01 até R$ 20.000,00"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "acréscimo de 2,5 pontos percentuais (alíquota de 16,5%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "de R$ 10.000,01 (dez mil reais e um centavo) até R$ 20.000,00 (vinte mil reais), acréscimo de dois inteiros e cinco décimos pontos percentuais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício de R$ 20.000,01 até R$ 39.000,00, a alíquota de 14% tem acréscimo de 5 pontos percentuais (alíquota de 19%).",
+          "cond": [
+            "base ou benefício de R$ 20.000,01 até R$ 39.000,00"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "acréscimo de 5 pontos percentuais (alíquota de 19%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "de R$ 20.000,01 (vinte mil reais e um centavo) até R$ 39.000,00 (trinta e nove mil reais), acréscimo de cinco pontos percentuais; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/VIII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "contribuintes de que trata o caput",
+          "what": "Para base ou benefício acima de R$ 39.000,00, a alíquota de 14% tem acréscimo de 8 pontos percentuais (alíquota de 22%).",
+          "cond": [
+            "base ou benefício acima de R$ 39.000,00"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "acréscimo de 8 pontos percentuais (alíquota de 22%)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "acima de R$ 39.000,00 (trinta e nove mil reais), acréscimo de oito pontos percentuais."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "servidor ativo contribuinte",
+          "what": "A alíquota reduzida ou majorada aplica-se de forma progressiva, incidindo cada alíquota sobre a faixa de valores dos respectivos limites.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "será aplicada de forma progressiva sobre a base de contribuição do servidor ativo, incidindo cada alíquota sobre a faixa de valores compreendida nos respectivos limites"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Poderes da União (valores do § 1º)",
+          "what": "Os valores do § 1º são reajustados a partir da entrada em vigor desta Emenda, na mesma data e com o mesmo índice do reajuste dos benefícios do RGPS, exceto os vinculados ao salário-mínimo.",
+          "cond": [],
+          "exc": [
+            "ressalvados aqueles vinculados ao salário-mínimo, aos quais se aplica a legislação específica"
+          ],
+          "when": "a partir da data de entrada em vigor desta Emenda Constitucional",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "serão reajustados, a partir da data de entrada em vigor desta Emenda Constitucional, na mesma data e com o mesmo índice em que se der o reajuste dos benefícios do Regime Geral de Previdência Social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "aposentados e pensionistas de quaisquer dos Poderes da União, incluídas autarquias e fundações",
+          "what": "Devem contribuir à alíquota do caput, com a redução ou majoração do § 1º, sobre a parcela dos proventos e pensões que supere o limite máximo do RGPS, considerada a totalidade do benefício para definir a alíquota.",
+          "cond": [
+            "parcela dos proventos e pensões que supere o limite máximo estabelecido para os benefícios do RGPS"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "EC103:11",
+              "path": ""
+            },
+            {
+              "art": "EC103:11",
+              "path": "p1"
+            }
+          ],
+          "quote": "será devida pelos aposentados e pensionistas de quaisquer dos Poderes da União"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "art": "ADCT:33",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "entidades devedoras de precatórios",
+     "what": "Os precatórios pendentes na promulgação, com juros e correção, podem ser pagos em moeda corrente, com atualização, em prestações anuais, iguais e sucessivas, no prazo máximo de oito anos a partir de 1º de julho de 1989, por decisão do Poder Executivo editada em até cento e oitenta dias.",
+     "cond": [
+      "decisão do Poder Executivo editada até cento e oitenta dias da promulgação da Constituição"
+     ],
+     "exc": [
+      "ressalvados os créditos de natureza alimentar"
+     ],
+     "when": "prazo máximo de oito anos, a partir de 1º de julho de 1989",
+     "amt": "oito anos; prestações anuais, iguais e sucessivas",
+     "scope": "",
+     "refs": [],
+     "quote": "poderá ser pago em moeda corrente, com atualização, em prestações anuais, iguais e sucessivas, no prazo máximo de oito anos, a partir de 1º de julho de 1989"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "pu",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "entidades devedoras",
+     "what": "As entidades devedoras podem emitir, a cada ano, títulos de dívida pública no exato montante do dispêndio, não computáveis no limite global de endividamento.",
+     "cond": [
+      "para o cumprimento do disposto no art. 33"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "exato montante do dispêndio",
+     "scope": "",
+     "refs": [],
+     "quote": "Poderão as entidades devedoras, para o cumprimento do disposto neste artigo, emitir, em cada ano, no exato montante do dispêndio, títulos de dívida pública não computáveis para efeito do limite global de endividamento."
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

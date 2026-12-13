@@ -1,0 +1,110 @@
+{
+  "art": "EC3:2",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "União",
+          "what": "A União pode instituir, nos termos de lei complementar, imposto sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira, com vigência até 31 de dezembro de 1994.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "vigência até 31 de dezembro de 1994",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A União poderá instituir, nos termos de lei complementar, com vigência até 31 de dezembro de 1994, imposto sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "União",
+          "what": "A alíquota do imposto provisório sobre movimentação financeira instituído pela União não pode exceder 0,25% (vinte e cinco centésimos por cento).",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "0,25% (vinte e cinco centésimos por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "A alíquota do imposto de que trata este artigo não excederá a vinte e cinco centésimos por cento"
+        },
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "Pode reduzir ou restabelecer a alíquota, total ou parcialmente, nas condições e limites fixados em lei.",
+          "cond": [
+            "nas condições e limites fixados em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultado ao Poder Executivo reduzi-la ou restabelecê-la, total ou parcialmente, nas condições e limites fixados em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "A União pode cobrar o imposto deste artigo sem observar a anterioridade do art. 150, III, b, nem as imunidades do art. 150, VI, nem o § 5º do art. 153 (regime exclusivo do ouro ativo financeiro), que não se aplicam a ele.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/b"
+            },
+            {
+              "art": "CF:150",
+              "path": "VI"
+            },
+            {
+              "art": "CF:153",
+              "path": "p5"
+            }
+          ],
+          "quote": "Ao imposto de que trata este artigo não se aplica o art. 150, III, b, e VI, nem o disposto no § 5.º do art. 153 da Constituição."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União",
+          "what": "O produto da arrecadação do imposto não se sujeita a repartição com outra entidade federada.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O produto da arrecadação do imposto de que trata este artigo não se encontra sujeito a qualquer modalidade de repartição com outra entidade federada."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

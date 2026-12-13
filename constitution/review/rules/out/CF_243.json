@@ -1,0 +1,65 @@
+{
+  "art": "CF:243",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "proprietários de imóveis rurais e urbanos",
+          "what": "Propriedades rurais e urbanas em que se localizem culturas ilegais de plantas psicotrópicas, ou em que se explore trabalho escravo, na forma da lei, são expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem indenização ao proprietário.",
+          "cond": [
+            "culturas ilegais de plantas psicotrópicas ou exploração de trabalho escravo, na forma da lei, no imóvel"
+          ],
+          "exc": [
+            "sem prejuízo de outras sanções previstas em lei",
+            "observado, no que couber, o disposto no art. 5º"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:5",
+              "path": ""
+            }
+          ],
+          "quote": "serão expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "titulares de bens apreendidos",
+          "what": "Todo bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins ou da exploração de trabalho escravo é confiscado.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado"
+        },
+        {
+          "kind": "allocation",
+          "who": "fundo especial",
+          "what": "O bem confiscado reverte a fundo especial com destinação específica, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reverterá a fundo especial com destinação específica, na forma da lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

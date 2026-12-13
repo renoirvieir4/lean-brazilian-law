@@ -1,0 +1,42 @@
+{
+  "art": "CF:83",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Presidente e Vice-Presidente da República",
+          "what": "O Presidente e o Vice-Presidente não podem ausentar-se do País por período superior a quinze dias sem licença do Congresso Nacional.",
+          "cond": [
+            "ausência do País por período superior a quinze dias"
+          ],
+          "exc": [
+            "licença do Congresso Nacional"
+          ],
+          "when": "",
+          "amt": "quinze dias",
+          "scope": "",
+          "refs": [],
+          "quote": "não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias"
+        },
+        {
+          "kind": "effect",
+          "who": "Presidente e Vice-Presidente da República",
+          "what": "A ausência do País, sem licença e por período superior a quinze dias, acarreta a perda do cargo.",
+          "cond": [
+            "ausência não licenciada por período superior a quinze dias"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sob pena de perda do cargo"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

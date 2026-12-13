@@ -1,0 +1,61 @@
+{
+  "art": "ADCT:103",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "Estados, Distrito Federal, Municípios e suas autarquias, fundações e empresas estatais dependentes",
+          "what": "Enquanto pagarem a parcela mensal do caput do art. 101, esses entes e suas entidades dependentes não podem sofrer sequestro de valores.",
+          "cond": [
+            "pagamento da parcela mensal do caput do art. 101 em curso"
+          ],
+          "exc": [
+            "não liberação tempestiva dos recursos"
+          ],
+          "when": "enquanto pagarem a parcela mensal do art. 101",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:101",
+              "path": ""
+            }
+          ],
+          "quote": "nem eles, nem as respectivas autarquias, fundações e empresas estatais dependentes poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Durante o regime do art. 101, ficam vedadas desapropriações por entes cujo estoque de precatórios pendentes, incluídos os de suas entidades indiretas, supere 70% da receita corrente líquida, salvo as de necessidade pública nas áreas listadas.",
+          "cond": [
+            "estoque de precatórios pendentes superior a 70% da receita corrente líquida"
+          ],
+          "exc": [
+            "desapropriações para fins de necessidade pública nas áreas de saúde, educação, segurança pública, transporte público, saneamento básico e habitação de interesse social"
+          ],
+          "when": "",
+          "amt": "70% (setenta por cento) da receita corrente líquida",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:101",
+              "path": ""
+            }
+          ],
+          "quote": "ficam vedadas desapropriações pelos Estados, pelo Distrito Federal e pelos Municípios, cujos estoques de precatórios ainda pendentes de pagamento, incluídos os precatórios a pagar de suas entidades da administração indireta, sejam superiores a 70% (setenta por cento) das respectivas receitas correntes líquidas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

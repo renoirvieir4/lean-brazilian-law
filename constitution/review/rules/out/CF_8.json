@@ -1,0 +1,215 @@
+{
+  "art": "CF:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhadores e empregadores (associação profissional ou sindical)",
+          "what": "É livre a associação profissional ou sindical, observado o que segue.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "É livre a associação profissional ou sindical, observado o seguinte:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Poder Público (lei)",
+          "what": "A lei não pode exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente.",
+          "cond": [],
+          "exc": [
+            "ressalvado o registro no órgão competente"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a lei não poderá exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Poder Público",
+          "what": "É vedada ao Poder Público a interferência e a intervenção na organização sindical.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "vedadas ao Poder Público a interferência e a intervenção na organização sindical"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "organizações sindicais (categorias profissionais e econômicas)",
+          "what": "É vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados e não pode ser inferior à área de um Município.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "base territorial não inferior à área de um Município",
+          "scope": "",
+          "refs": [],
+          "quote": "é vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "sindicato",
+          "what": "Cabe ao sindicato a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "assembleia geral do sindicato",
+          "what": "A assembleia geral fixa a contribuição para custeio do sistema confederativo da representação sindical, descontada em folha da categoria profissional, independentemente da contribuição prevista em lei.",
+          "cond": [
+            "em se tratando de categoria profissional (desconto em folha)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a assembléia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "ninguém (trabalhador ou empregador)",
+          "what": "Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "sindicatos",
+          "what": "Os sindicatos devem participar das negociações coletivas de trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "aposentado filiado",
+          "what": "O aposentado filiado tem direito a votar e ser votado nas organizações sindicais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o aposentado filiado tem direito a votar e ser votado nas organizações sindicais;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empregador",
+          "what": "É vedada a dispensa do empregado sindicalizado desde o registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato.",
+          "cond": [],
+          "exc": [
+            "salvo se cometer falta grave nos termos da lei"
+          ],
+          "when": "a partir do registro da candidatura até um ano após o final do mandato",
+          "amt": "um ano após o final do mandato",
+          "scope": "",
+          "refs": [],
+          "quote": "é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "definition",
+          "who": "sindicatos rurais e colônias de pescadores",
+          "what": "As disposições deste artigo aplicam-se também à organização de sindicatos rurais e de colônias de pescadores.",
+          "cond": [
+            "atendidas as condições que a lei estabelecer"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "organização de sindicatos rurais e de colônias de pescadores",
+          "refs": [],
+          "quote": "As disposições deste artigo aplicam-se à organização de sindicatos rurais e de colônias de pescadores, atendidas as condições que a lei estabelecer"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

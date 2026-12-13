@@ -1,0 +1,285 @@
+{
+  "art": "CF:91",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Conselho de Defesa Nacional; Presidente da República",
+          "what": "O Conselho de Defesa Nacional é órgão de consulta do Presidente da República nos assuntos relacionados com a soberania nacional e a defesa do Estado democrático, do qual participam como membros natos os enumerados nos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Conselho de Defesa Nacional é órgão de consulta do Presidente da República nos assuntos relacionados com a soberania nacional e a defesa do Estado democrático, e dele participam como membros natos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Vice-Presidente da República",
+          "what": "O Vice-Presidente da República é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Vice-Presidente da República;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente da Câmara dos Deputados",
+          "what": "O Presidente da Câmara dos Deputados é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente da Câmara dos Deputados;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Presidente do Senado Federal",
+          "what": "O Presidente do Senado Federal é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Presidente do Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro da Justiça",
+          "what": "O Ministro da Justiça é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministro da Justiça;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro de Estado da Defesa",
+          "what": "O Ministro de Estado da Defesa é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministro de Estado da Defesa;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro das Relações Exteriores",
+          "what": "O Ministro das Relações Exteriores é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministro das Relações Exteriores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Ministro do Planejamento",
+          "what": "O Ministro do Planejamento é membro nato do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Ministro do Planejamento."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "o Ministro do Planejamento.",
+          "why": "VII keeps the full stop it had as the last inciso in 1988, although EC 23/1999, which left VII unchanged, added VIII after it; the other incisos end with ';'. Meaning clear.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "organization",
+          "who": "Comandantes da Marinha, do Exército e da Aeronáutica",
+          "what": "Os Comandantes da Marinha, do Exército e da Aeronáutica são membros natos do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "os Comandantes da Marinha, do Exército e da Aeronáutica."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Compete ao Conselho de Defesa Nacional:'; the incisos I to IV carry the competences."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho de Defesa Nacional",
+          "what": "Compete ao Conselho de Defesa Nacional opinar nas hipóteses de declaração de guerra e de celebração da paz, nos termos desta Constituição.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "opinar nas hipóteses de declaração de guerra e de celebração da paz, nos termos desta Constituição;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho de Defesa Nacional",
+          "what": "Compete ao Conselho de Defesa Nacional opinar sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "opinar sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho de Defesa Nacional",
+          "what": "Compete ao Conselho de Defesa Nacional propor os critérios e condições de utilização de áreas indispensáveis à segurança do território nacional e opinar sobre seu efetivo uso, especialmente na faixa de fronteira e nas relacionadas com a preservação e a exploração dos recursos naturais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "propor os critérios e condições de utilização de áreas indispensáveis à segurança do território nacional e opinar sobre seu efetivo uso, especialmente na faixa de fronteira e nas relacionadas com a preservação e a exploração dos recursos naturais de qualquer tipo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Conselho de Defesa Nacional",
+          "what": "Compete ao Conselho de Defesa Nacional estudar, propor e acompanhar iniciativas necessárias a garantir a independência nacional e a defesa do Estado democrático.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "estudar, propor e acompanhar o desenvolvimento de iniciativas necessárias a garantir a independência nacional e a defesa do Estado democrático."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Legislador federal",
+          "what": "A lei deve regular a organização e o funcionamento do Conselho de Defesa Nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei regulará a organização e o funcionamento do Conselho de Defesa Nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

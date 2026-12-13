@@ -1,0 +1,58 @@
+{
+  "art": "EC114:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Esta Emenda Constitucional entra em vigor:'); os incisos I e II carregam as regras de vigência."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Vigência: a alteração do § 5º do art. 100 da CF, feita pelo art. 1º desta Emenda, entra em vigor a partir de 2022.",
+          "cond": [],
+          "exc": [],
+          "when": "a partir de 2022",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p5"
+            },
+            {
+              "art": "EC114:1",
+              "path": ""
+            }
+          ],
+          "quote": "a partir de 2022, para a alteração do § 5º do art. 100 da Constituição Federal, constante do art. 1º desta Emenda Constitucional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "-",
+          "what": "Vigência: os demais dispositivos entram em vigor na data da publicação da Emenda.",
+          "cond": [],
+          "exc": [],
+          "when": "na data de sua publicação",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na data de sua publicação, para os demais dispositivos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

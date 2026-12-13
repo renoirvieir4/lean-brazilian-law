@@ -1,0 +1,73 @@
+{
+  "art": "CF:185",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'São insuscetíveis de desapropriação para fins de reforma agrária:' introduz os incisos I e II."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "proprietário de pequena ou média propriedade rural",
+          "what": "A pequena e a média propriedade rural, assim definidas em lei, são insuscetíveis de desapropriação para fins de reforma agrária, desde que o proprietário não possua outra.",
+          "cond": [
+            "pequena ou média propriedade rural, assim definida em lei",
+            "proprietário que não possua outra propriedade"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não possua outra;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "proprietário de propriedade produtiva",
+          "what": "A propriedade produtiva é insuscetível de desapropriação para fins de reforma agrária.",
+          "cond": [
+            "propriedade produtiva"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a propriedade produtiva."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve garantir tratamento especial à propriedade produtiva e fixar normas para o cumprimento dos requisitos da função social.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei garantirá tratamento especial à propriedade produtiva e fixará normas para o cumprimento dos requisitos relativos a sua função social."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

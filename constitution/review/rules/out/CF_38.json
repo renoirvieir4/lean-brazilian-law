@@ -1,0 +1,151 @@
+{
+  "art": "CF:38",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:\" introduz os incisos I a V, que trazem as regras."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor investido em mandato eletivo federal, estadual ou distrital",
+          "what": "O servidor investido em mandato eletivo federal, estadual ou distrital fica afastado de seu cargo, emprego ou função.",
+          "cond": [
+            "mandato eletivo federal, estadual ou distrital"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "servidor investido em mandato de Prefeito",
+          "what": "O servidor investido em mandato de Prefeito é afastado do cargo, emprego ou função.",
+          "cond": [
+            "mandato de Prefeito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "investido no mandato de Prefeito, será afastado do cargo, emprego ou função"
+        },
+        {
+          "kind": "permission",
+          "who": "servidor investido em mandato de Prefeito",
+          "what": "O servidor investido em mandato de Prefeito pode optar pela sua remuneração.",
+          "cond": [
+            "mandato de Prefeito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo-lhe facultado optar pela sua remuneração"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor investido em mandato de Vereador",
+          "what": "O servidor investido em mandato de Vereador, havendo compatibilidade de horários, percebe as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo.",
+          "cond": [
+            "havendo compatibilidade de horários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo"
+        },
+        {
+          "kind": "effect",
+          "who": "servidor investido em mandato de Vereador",
+          "what": "Não havendo compatibilidade de horários, aplica-se ao servidor vereador a norma do inciso II (afastamento do cargo).",
+          "cond": [
+            "não havendo compatibilidade de horários"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:38",
+              "path": "II"
+            }
+          ],
+          "quote": "não havendo compatibilidade, será aplicada a norma do inciso anterior"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor afastado para mandato eletivo",
+          "what": "Em qualquer caso que exija afastamento para mandato eletivo, o tempo de serviço do servidor é contado para todos os efeitos legais.",
+          "cond": [
+            "caso que exija afastamento para o exercício de mandato eletivo"
+          ],
+          "exc": [
+            "promoção por merecimento"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "servidor segurado de regime próprio de previdência social",
+          "what": "O servidor segurado de regime próprio de previdência social permanece filiado a esse regime, no ente federativo de origem.",
+          "cond": [
+            "ser segurado de regime próprio de previdência social"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

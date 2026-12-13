@@ -1,0 +1,110 @@
+{
+  "art": "CF:35",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "Estado; União (em Municípios de Território Federal)",
+          "what": "O Estado não pode intervir em seus Municípios, nem a União nos Municípios de Território Federal, salvo nos casos dos incisos I a IV deste artigo.",
+          "cond": [],
+          "exc": [
+            "casos dos incisos I a IV deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Estado não intervirá em seus Municípios, nem a União nos Municípios localizados em Território Federal, exceto quando:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado (ou União, em Município de Território Federal)",
+          "what": "Admite-se intervenção em Município quando deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada.",
+          "cond": [
+            "dívida fundada não paga por dois anos consecutivos, sem motivo de força maior"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado (ou União, em Município de Território Federal)",
+          "what": "Admite-se intervenção em Município quando não forem prestadas as contas devidas, na forma da lei.",
+          "cond": [
+            "contas devidas não prestadas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "não forem prestadas contas devidas, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado (ou União, em Município de Território Federal)",
+          "what": "Admite-se intervenção em Município quando não tiver sido aplicado o mínimo exigido da receita municipal em ensino e em ações e serviços públicos de saúde.",
+          "cond": [
+            "não aplicação do mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "mínimo constitucional da receita municipal (ensino e saúde)",
+          "scope": "",
+          "refs": [],
+          "quote": "não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Estado (Tribunal de Justiça)",
+          "what": "Admite-se intervenção em Município quando o Tribunal de Justiça der provimento à representação para assegurar a observância de princípios da Constituição Estadual ou para prover a execução de lei, de ordem ou de decisão judicial.",
+          "cond": [
+            "provimento pelo Tribunal de Justiça de representação"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "art": "ADCT:76-B",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios",
+          "what": "Até 31 de dezembro de 2032, as receitas municipais relativas a impostos, contribuições, taxas e multas (com adicionais e outras receitas correntes) ficam desvinculadas, nos percentuais dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "até 31 de dezembro de 2032",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São desvinculadas de órgão, fundo ou despesa, até 31 de dezembro de 2032, as receitas dos Municípios relativas a impostos, contribuições, taxas e multas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Municípios",
+          "what": "Até 31 de dezembro de 2026, 50% das receitas municipais ficam desvinculadas.",
+          "cond": [],
+          "exc": [],
+          "when": "até 31 de dezembro de 2026",
+          "amt": "50% (cinquenta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "50% (cinquenta por cento), até 31 de dezembro de 2026; e"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "transitional",
+          "who": "Municípios",
+          "what": "De 1º de janeiro de 2027 a 31 de dezembro de 2032, 30% das receitas municipais ficam desvinculadas.",
+          "cond": [],
+          "exc": [],
+          "when": "de 1º de janeiro de 2027 a 31 de dezembro de 2032",
+          "amt": "30% (trinta por cento)",
+          "scope": "",
+          "refs": [],
+          "quote": "30% (trinta por cento), de 1º de janeiro de 2027 a 31 de dezembro de 2032."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in ('Excetuam-se das desvinculações de que trata o caput deste artigo:'); the incisos I to IV carry the exceptions."
+    },
+    {
+      "path": "p1/I",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Municípios (saúde e ensino)",
+          "what": "Ficam fora da desvinculação os recursos da saúde e do ensino do inciso III do § 2º do art. 198 e do art. 212 da Constituição.",
+          "cond": [],
+          "exc": [
+            "recursos da saúde e do ensino"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:198",
+              "path": "p2/III"
+            },
+            {
+              "art": "CF:212",
+              "path": ""
+            },
+            {
+              "art": "ADCT:76-B",
+              "path": ""
+            }
+          ],
+          "quote": "recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, o inciso III do § 2º do art. 198 e o art. 212 da Constituição Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/II",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "servidores",
+          "what": "Ficam fora da desvinculação as receitas de contribuições previdenciárias e de assistência à saúde dos servidores.",
+          "cond": [],
+          "exc": [
+            "contribuições previdenciárias e assistência à saúde dos servidores"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "receitas de contribuições previdenciárias e de assistência à saúde dos servidores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/III",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "entes da Federação",
+          "what": "Ficam fora da desvinculação as transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei.",
+          "cond": [],
+          "exc": [
+            "transferências entre entes da Federação com destinação especificada em lei"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1/IV",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Tribunal de Contas do Município",
+          "what": "Ficam fora da desvinculação os fundos instituídos pelo Tribunal de Contas do Município.",
+          "cond": [],
+          "exc": [
+            "fundos do Tribunal de Contas do Município"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fundos instituídos pelo Tribunal de Contas do Município."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Municípios (Poder Executivo municipal)",
+          "what": "Até a data do caput, os superávits financeiros dos fundos públicos municipais, do exercício anterior, podem ser usados exclusivamente no financiamento de políticas locais de saúde, educação e adaptação às mudanças climáticas.",
+          "cond": [
+            "superávits financeiros verificados no exercício financeiro imediatamente anterior",
+            "fundos públicos instituídos pelo Poder Executivo municipal"
+          ],
+          "exc": [],
+          "when": "a cada exercício financeiro, até 31 de dezembro de 2032 (data do caput)",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:76-B",
+              "path": ""
+            }
+          ],
+          "quote": "poderão ser utilizados, exclusivamente para o financiamento de políticas públicas locais de saúde, educação e adaptação às mudanças climáticas, os superávits financeiros"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

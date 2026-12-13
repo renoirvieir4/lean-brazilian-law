@@ -1,0 +1,108 @@
+{
+  "art": "ADCT:102",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "Estados, Distrito Federal e Municípios em mora (regime do art. 101)",
+          "what": "Enquanto vigorar o regime especial, pelo menos 50% dos recursos destinados pelo art. 101 ao pagamento dos precatórios em mora são utilizados no pagamento segundo a ordem cronológica de apresentação.",
+          "cond": [
+            "vigência do regime especial do art. 101"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "50% (cinquenta por cento)",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:101",
+              "path": ""
+            },
+            {
+              "art": "CF:100",
+              "path": "p2"
+            }
+          ],
+          "quote": "pelo menos 50% (cinquenta por cento) dos recursos que, nos termos do art. 101 deste Ato das Disposições Constitucionais Transitórias, forem destinados ao pagamento dos precatórios em mora"
+        },
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios em mora (regime do art. 101)",
+          "what": "Esses recursos são pagos na ordem cronológica de apresentação, respeitadas as preferências dos créditos alimentares, e, dentro delas, as de idade, saúde e deficiência, nos termos do § 2º do art. 100 da CF.",
+          "cond": [
+            "preferências dos créditos alimentares (idade, saúde e deficiência, § 2º do art. 100 da CF)"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:100",
+              "path": "p2"
+            }
+          ],
+          "quote": "serão utilizados no pagamento segundo a ordem cronológica de apresentação, respeitadas as preferências dos créditos alimentares"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados, Distrito Federal e Municípios (recursos remanescentes)",
+          "what": "Por opção do ente, por ato do Poder Executivo, os recursos remanescentes podem pagar precatórios por acordos diretos perante juízos auxiliares de conciliação, com redução máxima de 40% do crédito atualizado.",
+          "cond": [
+            "opção do ente por ato do respectivo Poder Executivo",
+            "observada a ordem de preferência dos credores",
+            "crédito sem recurso ou defesa judicial pendente",
+            "requisitos definidos na regulamentação do ente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "redução máxima de 40% (quarenta por cento) do valor do crédito atualizado",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser destinada ao pagamento mediante acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima de 40% (quarenta por cento) do valor do crédito atualizado"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "procedure",
+          "who": "Estados, Distrito Federal e Municípios em mora (regime do art. 101)",
+          "what": "Durante o regime do art. 101, as preferências de idade, saúde e deficiência são atendidas até o quíntuplo do valor de pequeno valor fixado em lei; o restante segue a ordem cronológica.",
+          "cond": [
+            "vigência do regime especial do art. 101"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "quíntuplo do valor de pequeno valor fixado em lei",
+          "scope": "",
+          "refs": [
+            {
+              "art": "ADCT:101",
+              "path": ""
+            },
+            {
+              "art": "CF:100",
+              "path": "p3"
+            }
+          ],
+          "quote": "as preferências relativas à idade, ao estado de saúde e à deficiência serão atendidas até o valor equivalente ao quíntuplo fixado em lei para os fins do disposto no § 3º do art. 100 da Constituição Federal"
+        }
+      ],
+      "faults": [],
+      "note": "Não sinalizado: o § 2º do art. 100 da CF fixa o triplo para essas preferências; este quíntuplo vale só para o regime do art. 101 e prevalece como regra especial."
+    }
+  ]
+}

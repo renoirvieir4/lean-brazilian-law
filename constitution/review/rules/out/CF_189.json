@@ -1,0 +1,59 @@
+{
+  "art": "CF:189",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "beneficiários da distribuição de imóveis rurais pela reforma agrária",
+          "what": "Os beneficiários da reforma agrária recebem títulos de domínio ou de concessão de uso sobre os imóveis rurais distribuídos.",
+          "cond": [
+            "distribuição de imóveis rurais pela reforma agrária"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os beneficiários da distribuição de imóveis rurais pela reforma agrária receberão títulos de domínio ou de concessão de uso,"
+        },
+        {
+          "kind": "prohibition",
+          "who": "beneficiários da reforma agrária",
+          "what": "Os títulos recebidos pelos beneficiários da reforma agrária não podem ser negociados pelo prazo de dez anos.",
+          "cond": [],
+          "exc": [],
+          "when": "pelo prazo de dez anos",
+          "amt": "dez anos",
+          "scope": "",
+          "refs": [],
+          "quote": "inegociáveis pelo prazo de dez anos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "pu",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "homem ou mulher (beneficiários)",
+          "what": "O título de domínio e a concessão de uso são conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil, nos termos e condições previstos em lei.",
+          "cond": [
+            "nos termos e condições previstos em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil, nos termos e condições previstos em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

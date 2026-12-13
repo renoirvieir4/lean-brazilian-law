@@ -1,0 +1,444 @@
+{
+ "art": "EC103:26",
+ "units": [
+  {
+   "path": "",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados do RGPS e servidores da União",
+     "what": "Até que lei discipline o cálculo dos benefícios do regime próprio da União e do RGPS, usa-se a média aritmética simples dos salários de contribuição e das remunerações adotados como base para contribuições ao regime próprio e ao RGPS, ou como base para contribuições decorrentes das atividades militares (arts. 42 e 142 CF), atualizados monetariamente, correspondentes a 100% do período contributivo desde a competência julho de 1994 ou desde o início da contribuição, se posterior.",
+     "cond": [
+      "até que lei discipline o cálculo dos benefícios"
+     ],
+     "exc": [],
+     "when": "desde a competência julho de 1994, ou desde o início da contribuição se posterior",
+     "amt": "100% (cem por cento) do período contributivo",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:42",
+       "path": ""
+      },
+      {
+       "art": "CF:142",
+       "path": ""
+      }
+     ],
+     "quote": "Até que lei discipline o cálculo dos benefícios do regime próprio de previdência social da União e do Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p1",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "servidores e segurados",
+     "what": "A média do caput é limitada ao valor máximo do salário de contribuição do RGPS, para os segurados do regime e para o servidor que ingressou após a previdência complementar ou que optou por ela.",
+     "cond": [
+      "servidor que ingressou após a implantação da previdência complementar ou que exerceu a opção"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "valor máximo do salário de contribuição do RGPS",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:40",
+       "path": "p14"
+      },
+      {
+       "art": "CF:40",
+       "path": "p15"
+      },
+      {
+       "art": "CF:40",
+       "path": "p16"
+      },
+      {
+       "art": "EC103:26",
+       "path": ""
+      }
+     ],
+     "quote": "A média a que se refere o caput será limitada ao valor máximo do salário de contribuição do Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "segurados nos casos dos incisos I a IV",
+     "what": "Nos casos dos incisos, o benefício de aposentadoria é 60% da média definida no caput e no § 1º, com acréscimo de 2 pontos percentuais por ano de contribuição que exceder 20 anos.",
+     "cond": [
+      "casos dos incisos I a IV do § 2º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "60% (sessenta por cento) da média; +2 pontos percentuais por ano acima de 20 anos de contribuição",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:26",
+       "path": ""
+      },
+      {
+       "art": "EC103:26",
+       "path": "p1"
+      }
+     ],
+     "quote": "O valor do benefício de aposentadoria corresponderá a 60% (sessenta por cento) da média aritmética definida na forma prevista no caput e no § 1º"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados das regras de transição citadas",
+     "what": "Aplica-se a fórmula do § 2º (60% mais 2 pontos percentuais por ano acima de 20 anos) aos casos das regras de transição citadas.",
+     "cond": [
+      "caso das regras de transição citadas"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:4",
+       "path": "p6/II"
+      },
+      {
+       "art": "EC103:15",
+       "path": "p4"
+      },
+      {
+       "art": "EC103:16",
+       "path": "p3"
+      },
+      {
+       "art": "EC103:18",
+       "path": "p2"
+      }
+     ],
+     "quote": "do inciso II do § 6º do art. 4º, do § 4º do art. 15, do § 3º do art. 16 e do § 2º do art. 18"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados da regra de transição citada",
+     "what": "Aplica-se a fórmula do § 2º ao caso do § 4º do art. 10, ressalvados o inciso II do § 3º e o § 4º deste artigo.",
+     "cond": [
+      "caso do § 4º do art. 10"
+     ],
+     "exc": [
+      "ressalvado o disposto no inciso II do § 3º e no § 4º deste artigo"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:10",
+       "path": "p4"
+      },
+      {
+       "art": "EC103:26",
+       "path": "p3/II"
+      },
+      {
+       "art": "EC103:26",
+       "path": "p4"
+      }
+     ],
+     "quote": "do § 4º do art. 10, ressalvado o disposto no inciso II do § 3º e no § 4º deste artigo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/III",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados do RGPS com aposentadoria por incapacidade permanente",
+     "what": "Aplica-se a fórmula do § 2º à aposentadoria por incapacidade permanente dos segurados do RGPS, ressalvado o inciso II do § 3º.",
+     "cond": [
+      "aposentadoria por incapacidade permanente do RGPS"
+     ],
+     "exc": [
+      "ressalvado o disposto no inciso II do § 3º deste artigo"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:26",
+       "path": "p3/II"
+      }
+     ],
+     "quote": "de aposentadoria por incapacidade permanente aos segurados do Regime Geral de Previdência Social, ressalvado o disposto no inciso II do § 3º deste artigo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p2/IV",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados das regras de transição citadas",
+     "what": "Aplica-se a fórmula do § 2º aos casos dos §§ 2º dos arts. 19 e 21, ressalvado o § 5º deste artigo.",
+     "cond": [
+      "casos dos §§ 2º dos arts. 19 e 21"
+     ],
+     "exc": [
+      "ressalvado o disposto no § 5º deste artigo"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:19",
+       "path": "p2"
+      },
+      {
+       "art": "EC103:21",
+       "path": "p2"
+      },
+      {
+       "art": "EC103:26",
+       "path": "p5"
+      }
+     ],
+     "quote": "do § 2º do art. 19 e do § 2º do art. 21, ressalvado o disposto no § 5º deste artigo"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados nos casos dos incisos I e II",
+     "what": "Nos casos dos incisos, o benefício de aposentadoria é de 100% da média definida no caput e no § 1º.",
+     "cond": [
+      "casos dos incisos I e II do § 3º"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "100% (cem por cento) da média",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:26",
+       "path": ""
+      },
+      {
+       "art": "EC103:26",
+       "path": "p1"
+      }
+     ],
+     "quote": "O valor do benefício de aposentadoria corresponderá a 100% (cem por cento) da média aritmética definida na forma prevista no caput e no § 1º"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/I",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados do caso citado",
+     "what": "A média integral de 100% aplica-se no caso do inciso II do § 2º do art. 20.",
+     "cond": [
+      "caso do inciso II do § 2º do art. 20"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "100% (cem por cento)",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:20",
+       "path": "p2/II"
+      }
+     ],
+     "quote": "no caso do inciso II do § 2º do art. 20"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p3/II",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados com aposentadoria por incapacidade permanente",
+     "what": "A média integral de 100% aplica-se à aposentadoria por incapacidade permanente decorrente de acidente de trabalho, doença profissional ou doença do trabalho.",
+     "cond": [
+      "incapacidade permanente decorrente de acidente de trabalho, doença profissional ou doença do trabalho"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "100% (cem por cento)",
+     "scope": "",
+     "refs": [],
+     "quote": "no caso de aposentadoria por incapacidade permanente, quando decorrer de acidente de trabalho, de doença profissional e de doença do trabalho"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p4",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "servidores públicos federais aposentados compulsoriamente (inciso III do § 1º do art. 10)",
+     "what": "O valor da aposentadoria compulsória do servidor público federal (inciso III do § 1º do art. 10) é o tempo de contribuição dividido por 20 anos, limitado a um inteiro, multiplicado pelo valor apurado na forma do caput do § 2º deste artigo, ressalvado o cumprimento de critérios de acesso à aposentadoria voluntária que resulte em situação mais favorável.",
+     "cond": [
+      "segurados do inciso III do § 1º do art. 10"
+     ],
+     "exc": [
+      "ressalvado o caso de cumprimento de critérios de acesso para aposentadoria voluntária que resulte em situação mais favorável"
+     ],
+     "when": "",
+     "amt": "tempo de contribuição / 20 anos, limitado a 1 (um) inteiro",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:10",
+       "path": "p1/III"
+      },
+      {
+       "art": "EC103:26",
+       "path": "p2"
+      }
+     ],
+     "quote": "corresponderá ao resultado do tempo de contribuição dividido por 20 (vinte) anos, limitado a um inteiro"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p5",
+   "rules": [
+    {
+     "kind": "transitional",
+     "who": "segurados dos arts. 19 e 21 e mulheres filiadas ao RGPS",
+     "what": "O acréscimo do § 2º é aplicado a cada ano que exceder 15 anos de contribuição para os segurados citados e para as mulheres filiadas ao RGPS.",
+     "cond": [
+      "segurados da alínea a do inciso I do § 1º do art. 19 e do inciso I do art. 21",
+      "mulheres filiadas ao RGPS"
+     ],
+     "exc": [],
+     "when": "",
+     "amt": "15 (quinze) anos de tempo de contribuição",
+     "scope": "",
+     "refs": [
+      {
+       "art": "EC103:19",
+       "path": "p1/I/a"
+      },
+      {
+       "art": "EC103:21",
+       "path": "I"
+      },
+      {
+       "art": "EC103:26",
+       "path": "p2"
+      }
+     ],
+     "quote": "será aplicado para cada ano que exceder 15 (quinze) anos de tempo de contribuição"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p6",
+   "rules": [
+    {
+     "kind": "permission",
+     "who": "segurados",
+     "what": "Podem ser excluídas da média as contribuições que reduzam o valor do benefício, desde que mantido o tempo mínimo exigido; o tempo excluído não serve para nenhuma outra finalidade.",
+     "cond": [
+      "desde que mantido o tempo mínimo de contribuição exigido"
+     ],
+     "exc": [
+      "vedada a utilização do tempo excluído para qualquer finalidade, inclusive para o acréscimo dos §§ 2º e 5º, para a averbação em outro regime previdenciário ou para a obtenção dos proventos de inatividade dos arts. 42 e 142"
+     ],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [
+      {
+       "art": "CF:42",
+       "path": ""
+      },
+      {
+       "art": "CF:142",
+       "path": ""
+      },
+      {
+       "art": "EC103:26",
+       "path": "p2"
+      },
+      {
+       "art": "EC103:26",
+       "path": "p5"
+      }
+     ],
+     "quote": "Poderão ser excluídas da média as contribuições que resultem em redução do valor do benefício"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  },
+  {
+   "path": "p7",
+   "rules": [
+    {
+     "kind": "right",
+     "who": "beneficiários dos benefícios calculados por este artigo",
+     "what": "Os benefícios calculados por este artigo são reajustados nos termos fixados para o RGPS.",
+     "cond": [],
+     "exc": [],
+     "when": "",
+     "amt": "",
+     "scope": "",
+     "refs": [],
+     "quote": "serão reajustados nos termos estabelecidos para o Regime Geral de Previdência Social"
+    }
+   ],
+   "faults": [],
+   "note": ""
+  }
+ ]
+}

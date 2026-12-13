@@ -1,0 +1,49 @@
+{
+  "art": "EC133:8",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: \"É dispensada a emissão do recibo eleitoral nas seguintes hipóteses:\" introduces items I and II, which carry the rules."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "partidos políticos",
+          "what": "Fica dispensada a emissão de recibo eleitoral para doação do Fundo Especial de Financiamento de Campanha e do fundo partidário feita pelo partido aos candidatos e às candidatas por transferência bancária.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "doação do Fundo Especial de Financiamento de Campanha e do fundo partidário por meio de transferência bancária feita pelo partido aos candidatos e às candidatas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "immunity",
+          "who": "partidos políticos, candidatos e candidatas",
+          "what": "Fica dispensada a emissão de recibo eleitoral para doações recebidas por meio de Pix por partidos, candidatos e candidatas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "doações recebidas por meio de Pix por partidos, candidatos e candidatas."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

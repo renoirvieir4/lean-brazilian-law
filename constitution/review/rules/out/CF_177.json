@@ -1,0 +1,430 @@
+{
+  "art": "CF:177",
+  "units": [
+    {
+      "path": "",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'Constituem monopólio da União:' introduz os incisos I a V, que trazem as atividades reservadas à União."
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Constitui monopólio da União a pesquisa e a lavra das jazidas de petróleo, de gás natural e de outros hidrocarbonetos fluidos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a pesquisa e a lavra das jazidas de petróleo e gás natural e outros hidrocarbonetos fluidos;"
+        }
+      ],
+      "faults": [],
+      "note": "Regra especial sobre petróleo e gás; prevalece sobre a regra geral de autorização ou concessão do art. 176, § 1º (não há conflito)."
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Constitui monopólio da União a refinação do petróleo nacional ou estrangeiro.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "a refinação do petróleo nacional ou estrangeiro;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Constitui monopólio da União a importação e a exportação dos produtos e derivados básicos resultantes das atividades dos incisos I e II.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:177",
+              "path": "I"
+            },
+            {
+              "art": "CF:177",
+              "path": "II"
+            }
+          ],
+          "quote": "a importação e exportação dos produtos e derivados básicos resultantes das atividades previstas nos incisos anteriores;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Constitui monopólio da União o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos no País, e o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer origem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer origem;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "União",
+          "what": "Constitui monopólio da União a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus derivados, salvo os radioisótopos, cuja produção, comercialização e utilização podem ser autorizadas sob regime de permissão.",
+          "cond": [],
+          "exc": [
+            "radioisótopos cuja produção, comercialização e utilização poderão ser autorizadas sob regime de permissão"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:21",
+              "path": "XXIII/b"
+            },
+            {
+              "art": "CF:21",
+              "path": "XXIII/c"
+            }
+          ],
+          "quote": "a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus derivados, com exceção dos radioisótopos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União",
+          "what": "A União pode contratar com empresas estatais ou privadas a realização das atividades dos incisos I a IV, observadas as condições estabelecidas em lei.",
+          "cond": [
+            "atividades previstas nos incisos I a IV"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:177",
+              "path": "I"
+            },
+            {
+              "art": "CF:177",
+              "path": "II"
+            },
+            {
+              "art": "CF:177",
+              "path": "III"
+            },
+            {
+              "art": "CF:177",
+              "path": "IV"
+            }
+          ],
+          "quote": "A União poderá contratar com empresas estatais ou privadas a realização das atividades previstas nos incisos I a IV deste artigo observadas as condições estabelecidas em lei."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'A lei a que se refere o § 1º disporá sobre:' introduz os incisos I a III, que trazem as regras."
+    },
+    {
+      "path": "p2/I",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei a que se refere o § 1º)",
+          "what": "A lei a que se refere o § 1º deve dispor sobre a garantia do fornecimento de derivados de petróleo em todo o território nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:177",
+              "path": "p1"
+            }
+          ],
+          "quote": "a garantia do fornecimento dos derivados de petróleo em todo o território nacional;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/II",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei a que se refere o § 1º)",
+          "what": "A lei a que se refere o § 1º deve dispor sobre as condições de contratação.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:177",
+              "path": "p1"
+            }
+          ],
+          "quote": "as condições de contratação;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2/III",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei a que se refere o § 1º)",
+          "what": "A lei a que se refere o § 1º deve dispor sobre a estrutura e as atribuições do órgão regulador do monopólio da União.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:177",
+              "path": "p1"
+            }
+          ],
+          "quote": "a estrutura e atribuições do órgão regulador do monopólio da União;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador",
+          "what": "A lei deve dispor sobre o transporte e a utilização de materiais radioativos no território nacional.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei disporá sobre o transporte e a utilização de materiais radioativos no território nacional."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "legislador (lei que institua a contribuição de intervenção no domínio econômico)",
+          "what": "A lei que institua contribuição de intervenção no domínio econômico sobre petróleo e seus derivados, gás natural e seus derivados e álcool combustível deve atender aos requisitos dos incisos I e II.",
+          "cond": [
+            "lei que institua contribuição de intervenção no domínio econômico sobre importação ou comercialização de petróleo e derivados, gás natural e derivados e álcool combustível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'a alíquota da contribuição poderá ser:' introduz as alíneas a e b, que trazem as regras."
+    },
+    {
+      "path": "p4/I/a",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "União (alíquota da contribuição)",
+          "what": "A alíquota da contribuição de intervenção no domínio econômico sobre petróleo, gás natural e álcool combustível pode ser diferenciada por produto ou uso.",
+          "cond": [
+            "contribuição de intervenção no domínio econômico sobre petróleo, gás natural e álcool combustível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "diferenciada por produto ou uso;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/I/b",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Poder Executivo",
+          "what": "A alíquota da contribuição de intervenção no domínio econômico sobre petróleo, gás natural e álcool combustível pode ser reduzida e restabelecida por ato do Poder Executivo, sem sujeição à anterioridade do exercício financeiro do art. 150, III, b.",
+          "cond": [
+            "contribuição de intervenção no domínio econômico sobre petróleo, gás natural e álcool combustível"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:150",
+              "path": "III/b"
+            }
+          ],
+          "quote": "reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150,III, b;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II",
+      "rules": [],
+      "faults": [],
+      "note": "Lead-in: 'os recursos arrecadados serão destinados:' introduz as alíneas a a d, que trazem as destinações."
+    },
+    {
+      "path": "p4/II/a",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (recursos da contribuição)",
+          "what": "Os recursos da contribuição serão destinados ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II/b",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (recursos da contribuição)",
+          "what": "Os recursos da contribuição serão destinados ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4/II/c",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (recursos da contribuição)",
+          "what": "Os recursos da contribuição serão destinados ao financiamento de programas de infraestrutura de transportes.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao financiamento de programas de infra-estrutura de transportes."
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "ao financiamento de programas de infra-estrutura de transportes.",
+          "why": "A alínea c), última da lista na EC 33/2001, termina em ponto final, mas a EC 132/2023, que a deixou intacta, acrescentou a alínea d) depois dela; deveria terminar em ponto e vírgula, como a) e b). Sentido claro.",
+          "other": [
+            {
+              "art": "CF:177",
+              "path": "p4/II/d"
+            }
+          ],
+          "secondReading": "confirmed"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "path": "p4/II/d",
+      "rules": [
+        {
+          "kind": "allocation",
+          "who": "União (recursos da contribuição)",
+          "what": "Os recursos da contribuição serão destinados ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

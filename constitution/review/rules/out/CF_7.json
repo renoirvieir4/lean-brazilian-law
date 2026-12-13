@@ -1,0 +1,968 @@
+{
+  "art": "CF:7",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhadores urbanos e rurais",
+          "what": "São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social, os enumerados nos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem relação de emprego protegida contra despedida arbitrária ou sem justa causa.",
+          "cond": [
+            "nos termos de lei complementar"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "relação de emprego protegida contra despedida arbitrária ou sem justa causa"
+        },
+        {
+          "kind": "duty",
+          "who": "lei complementar (legislador)",
+          "what": "Lei complementar deve prever indenização compensatória e outros direitos ao trabalhador despedido sem justa causa.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador em desemprego involuntário",
+          "what": "O trabalhador tem seguro-desemprego em caso de desemprego involuntário.",
+          "cond": [
+            "desemprego involuntário"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "seguro-desemprego, em caso de desemprego involuntário;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem fundo de garantia do tempo de serviço.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fundo de garantia do tempo de serviço;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem direito a salário mínimo, fixado em lei, nacionalmente unificado, capaz de atender a suas necessidades vitais básicas e às de sua família com moradia, alimentação, educação, saúde, lazer, vestuário, higiene, transporte e previdência social, com reajustes periódicos que lhe preservem o poder aquisitivo.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salário mínimo, fixado em lei, nacionalmente unificado, capaz de atender a suas necessidades vitais básicas"
+        },
+        {
+          "kind": "prohibition",
+          "who": "Poder Público e particulares",
+          "what": "É vedada a vinculação do salário mínimo para qualquer fim.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sendo vedada sua vinculação para qualquer fim"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem piso salarial proporcional à extensão e à complexidade do trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "piso salarial proporcional à extensão e à complexidade do trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O salário é irredutível, salvo o disposto em convenção ou acordo coletivo.",
+          "cond": [],
+          "exc": [
+            "salvo o disposto em convenção ou acordo coletivo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador com remuneração variável",
+          "what": "É garantido ao trabalhador com remuneração variável salário nunca inferior ao mínimo.",
+          "cond": [
+            "remuneração variável"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "nunca inferior ao salário mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "garantia de salário, nunca inferior ao mínimo, para os que percebem remuneração variável;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem décimo terceiro salário com base na remuneração integral ou no valor da aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "décimo terceiro salário com base na remuneração integral ou no valor da aposentadoria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "A remuneração do trabalho noturno é superior à do diurno.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "remuneração do trabalho noturno superior à do diurno;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O salário é protegido na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proteção do salário na forma da lei"
+        },
+        {
+          "kind": "prohibition",
+          "who": "empregador",
+          "what": "A retenção dolosa do salário constitui crime.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "constituindo crime sua retenção dolosa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem participação nos lucros ou resultados, desvinculada da remuneração, e, excepcionalmente, na gestão da empresa, conforme definido em lei.",
+          "cond": [
+            "participação na gestão da empresa apenas excepcionalmente, conforme definido em lei"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "participação nos lucros, ou resultados, desvinculada da remuneração, e, excepcionalmente, participação na gestão da empresa, conforme definido em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador de baixa renda",
+          "what": "O trabalhador de baixa renda tem salário-família pago em razão de seu dependente, nos termos da lei.",
+          "cond": [
+            "trabalhador de baixa renda"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "salário-família pago em razão do dependente do trabalhador de baixa renda nos termos da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "A duração normal do trabalho não é superior a oito horas diárias e quarenta horas semanais.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "8 (oito) horas diárias e 40 (quarenta) horas semanais",
+          "scope": "",
+          "refs": [],
+          "quote": "duração do trabalho normal não superior a 8 (oito) horas diárias e 40 (quarenta) horas semanais"
+        },
+        {
+          "kind": "permission",
+          "who": "empregador e trabalhador (por acordo ou convenção coletiva)",
+          "what": "Por acordo ou convenção coletiva de trabalho, pode-se compensar horários e reduzir a jornada.",
+          "cond": [
+            "mediante acordo ou convenção coletiva de trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador em turnos ininterruptos de revezamento",
+          "what": "O trabalhador em turnos ininterruptos de revezamento tem jornada de seis horas.",
+          "cond": [
+            "trabalho em turnos ininterruptos de revezamento"
+          ],
+          "exc": [
+            "salvo negociação coletiva"
+          ],
+          "when": "",
+          "amt": "seis horas",
+          "scope": "",
+          "refs": [],
+          "quote": "jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem repouso semanal remunerado, preferencialmente aos domingos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "repouso semanal remunerado, preferencialmente aos domingos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador (serviço extraordinário)",
+          "what": "A remuneração do serviço extraordinário é superior, no mínimo, em cinquenta por cento à do normal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "no mínimo cinquenta por cento (50%) acima da remuneração normal",
+          "scope": "",
+          "refs": [],
+          "quote": "remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem férias anuais remuneradas com pelo menos um terço a mais do que o salário normal.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "um terço a mais do que o salário normal, no mínimo",
+          "scope": "",
+          "refs": [],
+          "quote": "gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XVIII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "gestante",
+          "what": "A gestante tem licença, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "cento e vinte dias",
+          "scope": "",
+          "refs": [],
+          "quote": "licença à gestante, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XIX",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador (pai)",
+          "what": "O trabalhador tem licença-paternidade, nos termos fixados em lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "licença-paternidade, nos termos fixados em lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XX",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "mulher trabalhadora",
+          "what": "A mulher tem proteção do mercado de trabalho, mediante incentivos específicos, nos termos da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proteção do mercado de trabalho da mulher, mediante incentivos específicos, nos termos da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem aviso prévio proporcional ao tempo de serviço, de no mínimo trinta dias, nos termos da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "no mínimo trinta dias",
+          "scope": "",
+          "refs": [],
+          "quote": "aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXIII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador em atividade penosa, insalubre ou perigosa",
+          "what": "O trabalhador tem adicional de remuneração nas atividades penosas, insalubres ou perigosas, na forma da lei.",
+          "cond": [
+            "atividades penosas, insalubres ou perigosas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "adicional de remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXIV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem direito à aposentadoria.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aposentadoria;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhadores urbanos e rurais (filhos e dependentes)",
+          "what": "Os filhos e dependentes dos trabalhadores têm assistência gratuita em creches e pré-escolas desde o nascimento até os 5 (cinco) anos de idade.",
+          "cond": [],
+          "exc": [],
+          "when": "desde o nascimento até 5 (cinco) anos de idade",
+          "amt": "5 (cinco) anos de idade",
+          "scope": "",
+          "refs": [],
+          "quote": "assistência gratuita aos filhos e dependentes desde o nascimento até 5 (cinco) anos de idade em creches e pré-escolas"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXVI",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhadores",
+          "what": "São reconhecidas as convenções e acordos coletivos de trabalho.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "reconhecimento das convenções e acordos coletivos de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXVII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador",
+          "what": "O trabalhador tem proteção em face da automação, na forma da lei.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proteção em face da automação, na forma da lei;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXVIII",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador (empregador responsável pelo seguro)",
+          "what": "O trabalhador tem seguro contra acidentes de trabalho a cargo do empregador.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "seguro contra acidentes de trabalho, a cargo do empregador"
+        },
+        {
+          "kind": "duty",
+          "who": "empregador",
+          "what": "O seguro contra acidentes de trabalho não exclui a indenização a que o empregador está obrigado quando incorrer em dolo ou culpa.",
+          "cond": [
+            "quando o empregador incorrer em dolo ou culpa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "sem excluir a indenização a que este está obrigado, quando incorrer em dolo ou culpa"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXIX",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhadores urbanos e rurais",
+          "what": "O trabalhador urbano ou rural tem ação quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de cinco anos, até o limite de dois anos após a extinção do contrato.",
+          "cond": [],
+          "exc": [],
+          "when": "prazo prescricional de cinco anos, até o limite de dois anos após a extinção do contrato de trabalho",
+          "amt": "cinco anos; limite de dois anos após a extinção do contrato",
+          "scope": "",
+          "refs": [],
+          "quote": "ação, quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXX",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empregador",
+          "what": "É proibida a diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXXI",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empregador",
+          "what": "É proibida qualquer discriminação no tocante a salário e critérios de admissão do trabalhador com deficiência.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de qualquer discriminação no tocante a salário e critérios de admissão do trabalhador portador de deficiência;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXXII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empregador",
+          "what": "É proibida a distinção entre trabalho manual, técnico e intelectual ou entre os profissionais respectivos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de distinção entre trabalho manual, técnico e intelectual ou entre os profissionais respectivos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXXIII",
+      "rules": [
+        {
+          "kind": "prohibition",
+          "who": "empregador",
+          "what": "É proibido trabalho noturno, perigoso ou insalubre a menores de dezoito anos, e qualquer trabalho a menores de dezesseis anos.",
+          "cond": [],
+          "exc": [
+            "salvo na condição de aprendiz, a partir de quatorze anos"
+          ],
+          "when": "",
+          "amt": "dezoito anos; dezesseis anos; quatorze anos (aprendiz)",
+          "scope": "",
+          "refs": [],
+          "quote": "proibição de trabalho noturno, perigoso ou insalubre a menores de dezoito e de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XXXIV",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhador avulso e trabalhador com vínculo empregatício permanente",
+          "what": "Há igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso"
+        }
+      ],
+      "faults": [
+        {
+          "kind": "punctuation",
+          "quote": "e o trabalhador avulso",
+          "why": "O inciso XXXIV, último do caput, termina sem pontuação no texto oficial compilado (Planalto), antes dos parágrafos; os incisos anteriores terminam em ponto e vírgula e o último deveria terminar em ponto. Sentido claro.",
+          "other": [],
+          "secondReading": "added"
+        }
+      ],
+      "note": "Input words end without punctuation; the official compiled text (Planalto) has the same omission. Flagged by the second reader as a punctuation slip."
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "right",
+          "who": "trabalhadores domésticos",
+          "what": "Aos trabalhadores domésticos são assegurados os direitos dos incisos IV, VI, VII, VIII, X, XIII, XV, XVI, XVII, XVIII, XIX, XXI, XXII, XXIV, XXVI, XXX, XXXI e XXXIII.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "IV"
+            },
+            {
+              "art": "CF:7",
+              "path": "VI"
+            },
+            {
+              "art": "CF:7",
+              "path": "VII"
+            },
+            {
+              "art": "CF:7",
+              "path": "VIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "X"
+            },
+            {
+              "art": "CF:7",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XV"
+            },
+            {
+              "art": "CF:7",
+              "path": "XVI"
+            },
+            {
+              "art": "CF:7",
+              "path": "XVII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XVIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XIX"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXI"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXIV"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXVI"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXX"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXXI"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXXIII"
+            }
+          ],
+          "quote": "os direitos previstos nos incisos IV, VI, VII, VIII, X, XIII, XV, XVI, XVII, XVIII, XIX, XXI, XXII, XXIV, XXVI, XXX, XXXI e XXXIII"
+        },
+        {
+          "kind": "right",
+          "who": "trabalhadores domésticos",
+          "what": "Aos trabalhadores domésticos são assegurados, atendidas as condições da lei, os direitos dos incisos I, II, III, IX, XII, XXV e XXVIII, bem como a integração à previdência social.",
+          "cond": [
+            "atendidas as condições estabelecidas em lei"
+          ],
+          "exc": [
+            "observada a simplificação do cumprimento das obrigações tributárias, principais e acessórias, decorrentes da relação de trabalho e suas peculiaridades"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "I"
+            },
+            {
+              "art": "CF:7",
+              "path": "II"
+            },
+            {
+              "art": "CF:7",
+              "path": "III"
+            },
+            {
+              "art": "CF:7",
+              "path": "IX"
+            },
+            {
+              "art": "CF:7",
+              "path": "XII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXV"
+            },
+            {
+              "art": "CF:7",
+              "path": "XXVIII"
+            }
+          ],
+          "quote": "os previstos nos incisos I, II, III, IX, XII, XXV e XXVIII, bem como a sua integração à previdência social"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "convenção ou acordo coletivo de trabalho",
+          "what": "Excepcionalmente, convenção ou acordo coletivo pode estabelecer regime compensatório, inclusive para trabalhadores em regimes diferenciados, que assegure, na média, dois dias de repouso semanal remunerado no mês-calendário.",
+          "cond": [
+            "excepcionalmente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "média de 2 (dois) dias de repouso semanal remunerado no mês-calendário",
+          "scope": "",
+          "refs": [],
+          "quote": "estabelecer regime compensatório que assegure, na média, 2 (dois) dias de repouso semanal remunerado dentro do mês-calendário"
+        },
+        {
+          "kind": "right",
+          "who": "trabalhadores sujeitos ao regime compensatório",
+          "what": "No regime compensatório estabelecido por convenção ou acordo coletivo, é garantido o gozo de pelo menos 1 (um) dos dias de repouso dentro do período máximo de 1 (uma) semana de trabalho.",
+          "cond": [
+            "no regime compensatório estabelecido por convenção ou acordo coletivo de trabalho"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "pelo menos 1 (um) dos dias dentro de 1 (uma) semana de trabalho",
+          "scope": "",
+          "refs": [],
+          "quote": "garantido o gozo de pelo menos 1 (um) dos dias dentro do período máximo de 1 (uma) semana de trabalho"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "lei (legislador)",
+          "what": "A lei pode dispor sobre hipóteses e condições em que a duração do trabalho e os dias de repouso semanal remunerado observem regimes diferenciados.",
+          "cond": [],
+          "exc": [
+            "respeitados os limites previstos nos incisos XIII, XIV e XV do caput deste artigo"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:7",
+              "path": "XIII"
+            },
+            {
+              "art": "CF:7",
+              "path": "XIV"
+            },
+            {
+              "art": "CF:7",
+              "path": "XV"
+            }
+          ],
+          "quote": "Lei poderá dispor sobre hipóteses e condições em que a duração do trabalho e os dias de repouso semanal remunerado poderão observar regimes diferenciados"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "art": "CF:71",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Congresso Nacional; Tribunal de Contas da União",
+          "what": "O controle externo cabe ao Congresso Nacional, com o auxílio do Tribunal de Contas da União, a quem competem as atribuições dos incisos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "I",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União; Presidente da República",
+          "what": "Compete ao TCU apreciar as contas que o Presidente da República presta anualmente, por meio de parecer prévio.",
+          "cond": [],
+          "exc": [],
+          "when": "parecer prévio elaborado em sessenta dias a contar do recebimento das contas",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "II",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União; administradores e responsáveis por dinheiros, bens e valores públicos",
+          "what": "Compete ao TCU julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público federal, e as de quem der causa a perda, extravio ou outra irregularidade com prejuízo ao erário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "III",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "Compete ao TCU apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, bem como a das concessões de aposentadorias, reformas e pensões.",
+          "cond": [],
+          "exc": [
+            "excetuadas as nomeações para cargo de provimento em comissão",
+            "ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório"
+          ],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IV",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "Compete ao TCU realizar, por iniciativa própria ou a pedido da Câmara dos Deputados, do Senado Federal, de comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial nas unidades dos Poderes e nas entidades referidas no inciso II.",
+          "cond": [
+            "por iniciativa própria ou a pedido da Câmara, do Senado, de comissão técnica ou de inquérito"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:71",
+              "path": "II"
+            }
+          ],
+          "quote": "realizar, por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de Comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "V",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "Compete ao TCU fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, direta ou indiretamente, nos termos do tratado constitutivo.",
+          "cond": [
+            "União participe do capital social, direta ou indiretamente"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, de forma direta ou indireta, nos termos do tratado constitutivo;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "Compete ao TCU fiscalizar a aplicação de recursos repassados pela União por convênio, acordo, ajuste ou instrumento congênere a Estado, ao Distrito Federal ou a Município.",
+          "cond": [
+            "recursos repassados pela União mediante convênio, acordo, ajuste ou instrumento congênere"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "fiscalizar a aplicação de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VII",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunal de Contas da União",
+          "what": "O TCU deve prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas ou comissão, sobre a fiscalização e os resultados de auditorias e inspeções realizadas.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas, ou por qualquer das respectivas Comissões, sobre a fiscalização contábil, financeira, orçamentária, operacional e patrimonial e sobre resultados de auditorias e inspeções realizadas;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "VIII",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União; responsáveis",
+          "what": "Compete ao TCU aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei.",
+          "cond": [
+            "ilegalidade de despesa ou irregularidade de contas"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei"
+        },
+        {
+          "kind": "duty",
+          "who": "Legislador federal",
+          "what": "A lei deve estabelecer, entre outras cominações, multa proporcional ao dano causado ao erário.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "multa proporcional ao dano causado ao erário",
+          "scope": "",
+          "refs": [],
+          "quote": "que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "IX",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União; órgão ou entidade fiscalizada",
+          "what": "Compete ao TCU assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei.",
+          "cond": [
+            "ilegalidade verificada"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "X",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União; Câmara dos Deputados; Senado Federal",
+          "what": "Compete ao TCU sustar a execução do ato impugnado, se não atendida a determinação do inciso IX, comunicando a decisão à Câmara dos Deputados e ao Senado Federal.",
+          "cond": [
+            "determinação do inciso IX não atendida"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:71",
+              "path": "IX"
+            }
+          ],
+          "quote": "sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "XI",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União; Poder competente",
+          "what": "Compete ao TCU representar ao Poder competente sobre irregularidades ou abusos apurados.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "representar ao Poder competente sobre irregularidades ou abusos apurados."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Congresso Nacional",
+          "what": "No caso de contrato, o ato de sustação é adotado diretamente pelo Congresso Nacional.",
+          "cond": [
+            "caso de contrato"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "No caso de contrato, o ato de sustação será adotado diretamente pelo Congresso Nacional"
+        },
+        {
+          "kind": "duty",
+          "who": "Congresso Nacional",
+          "what": "O Congresso Nacional deve solicitar de imediato ao Poder Executivo as medidas cabíveis.",
+          "cond": [],
+          "exc": [],
+          "when": "de imediato",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "que solicitará, de imediato, ao Poder Executivo as medidas cabíveis."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "power",
+          "who": "Tribunal de Contas da União",
+          "what": "Se o Congresso Nacional ou o Poder Executivo não efetivar, no prazo de noventa dias, as medidas do parágrafo anterior, o TCU decide a respeito.",
+          "cond": [
+            "medidas do § 1º não efetivadas"
+          ],
+          "exc": [],
+          "when": "no prazo de noventa dias",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:71",
+              "path": "p1"
+            }
+          ],
+          "quote": "Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p3",
+      "rules": [
+        {
+          "kind": "effect",
+          "who": "Responsáveis por débito ou multa imputados pelo TCU",
+          "what": "As decisões do TCU que imputem débito ou multa têm eficácia de título executivo.",
+          "cond": [
+            "decisão que resulte imputação de débito ou multa"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p4",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Tribunal de Contas da União",
+          "what": "O TCU deve encaminhar ao Congresso Nacional relatório de suas atividades, trimestral e anualmente.",
+          "cond": [],
+          "exc": [],
+          "when": "trimestral e anualmente",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "O Tribunal encaminhará ao Congresso Nacional, trimestral e anualmente, relatório de suas atividades."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

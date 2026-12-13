@@ -1,0 +1,87 @@
+{
+  "art": "ADCT:82",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "duty",
+          "who": "Estados, Distrito Federal e Municípios",
+          "what": "Os Estados, o DF e os Municípios devem instituir Fundos de Combate à Pobreza, com os recursos deste artigo e outros que destinarem.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "Os Estados, o Distrito Federal e os Municípios devem instituir Fundos de Combate à Pobreza, com os recursos de que trata este artigo e outros que vierem a destinar"
+        },
+        {
+          "kind": "organization",
+          "who": "entidades gestoras dos Fundos de Combate à Pobreza",
+          "what": "Os Fundos devem ser geridos por entidades que contem com a participação da sociedade civil.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [],
+          "quote": "devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p1",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Estados e Distrito Federal",
+          "what": "Para financiar os Fundos estaduais e distrital, pode ser criado adicional de até dois pontos percentuais no ICMS sobre produtos e serviços supérfluos, nas condições da lei complementar, sem aplicar a esse percentual o art. 158, IV, da Constituição.",
+          "cond": [
+            "nas condições definidas na lei complementar do art. 155, § 2º, XII"
+          ],
+          "exc": [
+            "não se aplicando sobre este percentual o disposto no art. 158, IV, da Constituição"
+          ],
+          "when": "",
+          "amt": "até dois pontos percentuais",
+          "scope": "",
+          "refs": [
+            {
+              "art": "CF:155",
+              "path": "p2/XII"
+            },
+            {
+              "art": "CF:158",
+              "path": "IV"
+            }
+          ],
+          "quote": "poderá ser criado adicional de até dois pontos percentuais na alíquota do Imposto sobre Circulação de Mercadorias e Serviços - ICMS"
+        }
+      ],
+      "faults": [],
+      "note": ""
+    },
+    {
+      "path": "p2",
+      "rules": [
+        {
+          "kind": "permission",
+          "who": "Municípios",
+          "what": "Para financiar os Fundos municipais, pode ser criado adicional de até meio ponto percentual no ISS sobre serviços supérfluos.",
+          "cond": [],
+          "exc": [],
+          "when": "",
+          "amt": "até meio ponto percentual",
+          "scope": "",
+          "refs": [],
+          "quote": "poderá ser criado adicional de até meio ponto percentual na alíquota do Imposto sobre serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

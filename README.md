@@ -20,7 +20,9 @@ lake exe law criminal '{"balance":{"imposedDays":360,"servedDays":340}}'
 
 Use `lake build` and `lake test` for the Lean build and sample suite.
 The full check also serializes two memory-intensive proofs, runs all examples, lists proof axioms
-and tests constitutional priority. Use `import BrazilLaw` in Lean. No Mathlib or remote law packages are required.
+and tests constitutional priority. It [exports the Lean data](tests/Correspondence.lean) and checks every
+unit, rule annotation and catalog index against the agent's view. Use `import BrazilLaw` in Lean.
+No Mathlib or remote law packages are required.
 
 ## Agent skill and legal documents
 

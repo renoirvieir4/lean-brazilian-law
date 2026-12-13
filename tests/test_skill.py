@@ -1,5 +1,6 @@
 """Verify agent behavior against the checked-in statutes and the real Lean binary."""
 import copy
+from collections import defaultdict
 import json
 import os
 from pathlib import Path
@@ -12,7 +13,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills/brazilian-law"
 sys.path.insert(0, str(SKILL / "scripts"))
-from corpus import Corpus
+from corpus import Corpus, key
 from dossier import assess, render
 from law import Lean
 
@@ -62,6 +63,27 @@ class AgentTests(unittest.TestCase):
             (folder / "constitution/data/corpus.json").write_text("{}")
             with self.assertRaisesRegex(ValueError, "Unverified data file"):
                 Corpus(folder)
+
+    def test_every_lean_unit_annotation_and_catalog_index(self):
+        raw = subprocess.check_output(["lake", "env", "lean", "--run", "tests/Correspondence.lean"],
+                                      cwd=ROOT, text=True)
+        rows = defaultdict(list)
+        for kind, label, path, *values in map(json.loads, raw.rstrip("\n").split("\n")):
+            rows[kind, key(label, path)].append(values)
+        # Across units the batches may have a different order. Within a unit
+        # order determines the index used by an agent in its applications.
+        for ref, u in self.c.units.items():
+            self.assertEqual(rows.pop(("unit", ref), []),
+                             [[u["words"], u["printed"], u["status"], u["notes"], u["rubric"] or ""]], ref)
+            annotations, entries = [], []
+            for rule in self.c.rules.get(ref, []):
+                values = [rule[k] for k in ("kind", "who", "what", "cond", "exc", "when", "amt", "scope", "quote")]
+                annotations.append(values + [[[loc["art"], loc["path"]] for loc in rule["refs"]]])
+                if rule["kind"] in {"permission", "duty", "prohibition"}:
+                    entries.append([rule["kind"], rule["quote"]])
+            self.assertEqual(rows.pop(("norm", ref), []), annotations, ref)
+            self.assertEqual(rows.pop(("entry", ref), []), entries, ref)
+        self.assertFalse(rows, list(rows)[:5])
 
     def test_search_and_paths(self):
         hit = self.c.search("imoveis usucapiao", "constitution", 5, False)

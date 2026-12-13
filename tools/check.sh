@@ -6,7 +6,7 @@ export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-2}"
 for area in constitution civil criminal; do
     python3 -I "$area/tools/no_sorry.py"
 done
-if grep -nwE 'admit|sorry|native_decide' Main.lean BrazilLaw.lean BrazilLaw/*.lean; then
+if grep -nwE 'admit|sorry|native_decide' Main.lean BrazilLaw.lean BrazilLaw/*.lean tests/*.lean; then
     exit 1
 fi
 LEAN_NUM_THREADS=1 lake build +BrLaw.Bill.Lint.LintRefs +BrLaw.Bill.Lint.BillRefsSites
